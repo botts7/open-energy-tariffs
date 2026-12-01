@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-01",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,82 +246,52 @@
         "2775"
       ]
     },
-    "sourceId": "AGL907743MBE6@EME",
-    "sourceUpdated": "2026-09-30T14:08:00.622Z"
+    "sourceId": "AGL1067250MBE3@EME",
+    "sourceUpdated": "2026-12-01T03:22:02.228Z"
   },
   "tariff": {
     "kind": "tou",
     "import": {
       "bands": [
         {
-          "id": "transitional-business-peak",
-          "name": "Transitional Business Peak",
-          "rate": 0.4429,
+          "id": "time-of-use-peak",
+          "name": "Time of Use Peak",
+          "rate": 0.58479,
           "role": "peak"
         },
         {
-          "id": "transitional-business-off-peak",
-          "name": "Transitional Business Off-Peak",
-          "rate": 0.1538,
+          "id": "time-of-use-off-peak",
+          "name": "Time of Use Off Peak",
+          "rate": 0.20293,
           "role": "offpeak"
-        },
-        {
-          "id": "transitional-business-shoulder",
-          "name": "Transitional Business Shoulder",
-          "rate": 0.2207,
-          "role": "shoulder"
         }
       ],
       "schedule": [
         {
           "days": "weekday",
-          "from": "14:00",
-          "to": "20:00",
-          "band": "transitional-business-peak"
-        },
-        {
-          "days": "all",
-          "from": "22:00",
-          "to": "07:00",
-          "band": "transitional-business-off-peak"
+          "from": "15:00",
+          "to": "21:00",
+          "band": "time-of-use-peak"
         },
         {
           "days": "weekday",
-          "from": "07:00",
-          "to": "14:00",
-          "band": "transitional-business-shoulder"
-        },
-        {
-          "days": "weekday",
-          "from": "20:00",
-          "to": "22:00",
-          "band": "transitional-business-shoulder"
+          "from": "21:00",
+          "to": "15:00",
+          "band": "time-of-use-off-peak"
         },
         {
           "days": "weekend",
-          "from": "07:00",
-          "to": "22:00",
-          "band": "transitional-business-shoulder"
+          "from": "00:00",
+          "to": "24:00",
+          "band": "time-of-use-off-peak"
         }
       ]
     },
     "supply": {
-      "daily": 3.171
+      "daily": 3.16994
     },
     "export": {
       "flatRate": 0.03
-    },
-    "controlledLoad": [
-      {
-        "id": "controlled-load-1",
-        "name": "Controlled Load 1",
-        "rate": 0.1579
-      },
-      {
-        "id": "controlled-load-2",
-        "name": "Controlled Load 2",
-        "rate": 0.1882
-      }
-    ]
+    }
   }
 }

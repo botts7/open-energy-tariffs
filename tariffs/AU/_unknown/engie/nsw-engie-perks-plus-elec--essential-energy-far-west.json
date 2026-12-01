@@ -5,14 +5,14 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
-    "plan": "NSW ENGIE - Perks Plus Elec",
+    "plan": "NSW ENGIE -Perks Plus Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-01",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -295,8 +295,8 @@
         "3707"
       ]
     },
-    "sourceId": "ENG1207379MRE2@EME",
-    "sourceUpdated": "2026-10-26T14:05:33.970Z"
+    "sourceId": "ENG1220961MRE1@EME",
+    "sourceUpdated": "2026-11-30T14:05:24.075Z"
   },
   "tariff": {
     "kind": "tou",
@@ -361,17 +361,10 @@
       ]
     },
     "supply": {
-      "daily": 2.6169
+      "daily": 2.4746
     },
     "export": {
       "flatRate": 0.03
-    },
-    "controlledLoad": [
-      {
-        "id": "single-rate-controlled-load",
-        "name": "Single Rate Controlled Load",
-        "rate": 0.1808
-      }
-    ]
+    }
   }
 }
