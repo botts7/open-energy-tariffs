@@ -1390,6 +1390,11 @@
           "id": "au-act-evoenergy-origin-energy-origin-standing",
           "plan": "Origin Standing",
           "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
+          "verified": false
         }
       ],
       "Red Energy": [
@@ -2532,6 +2537,16 @@
         {
           "id": "au-essential-energy-standard-alinta-energy-homedeal-connect-myaccount-offer-single-rate-cl",
           "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-alinta-energy-homedeal-connect-myaccount-offer-time-of-use",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-alinta-energy-homedeal-connect-myaccount-offer-time-of-use-cl",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
           "verified": false
         },
         {
@@ -4685,7 +4700,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-perks-plus-elec",
-          "plan": "NSW ENGIE - Perks Plus Elec",
+          "plan": "NSW ENGIE -Perks Plus Elec",
           "verified": false
         },
         {
@@ -5162,6 +5177,11 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -5189,6 +5209,11 @@
         {
           "id": "au-ausnet-services-electricity-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -5227,6 +5252,11 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -5244,6 +5274,11 @@
         {
           "id": "au-essential-energy-far-west-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -6308,6 +6343,11 @@
         {
           "id": "au-ausnet-services-electricity-origin-energy-origin-battery-starter-2-period-tou",
           "plan": "Origin Battery Starter (2 Period TOU)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-business-affinity-steady-chameleon-dec-26-single-rate",
+          "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
           "verified": false
         },
         {
@@ -8731,6 +8771,16 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-weekend-shift-dec-26-time-of-use",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-weekend-shift-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-victorian-default-offer-2-period-tou",
           "plan": "Victorian Default Offer (2 Period TOU)",
           "verified": false
@@ -8883,6 +8933,11 @@
         {
           "id": "au-essential-energy-far-west-origin-energy-origin-weekday-shift-new-and-moving-customers-only",
           "plan": "Origin Weekday Shift - New and Moving Customers Only",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
           "verified": false
         },
         {
@@ -11331,6 +11386,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-alinta-energy-homedeal-connect-myaccount-offer-dmd-sr-intro-cl",
+          "plan": "HomeDeal Connect (MyAccount offer) - Dmd SR Intro + CL",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-alinta-energy-homedeal-connect-myaccount-offer-single-rate",
           "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
           "verified": false
@@ -11338,6 +11398,16 @@
         {
           "id": "au-nsw-ausgrid-alinta-energy-homedeal-connect-myaccount-offer-single-rate-cl",
           "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-alinta-energy-homedeal-connect-myaccount-offer-time-of-use",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-alinta-energy-homedeal-connect-myaccount-offer-time-of-use-cl",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
           "verified": false
         },
         {
@@ -11908,6 +11978,16 @@
         {
           "id": "au-nsw-endeavour-alinta-energy-homedeal-connect-myaccount-offer-single-rate-cl",
           "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate + CL",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-alinta-energy-homedeal-connect-myaccount-offer-time-of-use",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-alinta-energy-homedeal-connect-myaccount-offer-time-of-use-cl",
+          "plan": "HomeDeal Connect (MyAccount offer) - Time of Use + CL",
           "verified": false
         },
         {
@@ -13849,7 +13929,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-perks-plus-elec",
-          "plan": "NSW ENGIE - Perks Plus Elec",
+          "plan": "NSW ENGIE -Perks Plus Elec",
           "verified": false
         },
         {
@@ -14019,7 +14099,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-perks-plus-elec",
-          "plan": "NSW ENGIE - Perks Plus Elec",
+          "plan": "NSW ENGIE -Perks Plus Elec",
           "verified": false
         },
         {
@@ -14724,6 +14804,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -14741,6 +14826,11 @@
         {
           "id": "au-nsw-ausgrid-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -14784,6 +14874,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -14801,6 +14896,11 @@
         {
           "id": "au-nsw-endeavour-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -14844,6 +14944,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-essential-energy-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-nsw-essential-energy-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -14861,6 +14966,11 @@
         {
           "id": "au-nsw-essential-energy-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-essential-energy-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -16868,6 +16978,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-origin-energy-origin-business-affinity-steady-field-sales",
+          "plan": "Origin Business Affinity Steady - Field Sales",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-origin-energy-origin-business-affinity-variable-ongoing-1-click-sw",
           "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
           "verified": false
@@ -17128,6 +17243,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-origin-energy-origin-aff-var-eplus-ongoing-obs-new-move-cust-only",
           "plan": "Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only",
           "verified": false
@@ -17270,6 +17390,11 @@
         {
           "id": "au-nsw-endeavour-origin-energy-origin-battery-starter",
           "plan": "Origin Battery Starter",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-origin-energy-origin-business-affinity-steady-field-sales",
+          "plan": "Origin Business Affinity Steady - Field Sales",
           "verified": false
         },
         {
@@ -17528,6 +17653,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
+          "verified": false
+        },
+        {
           "id": "au-nsw-essential-energy-origin-energy-origin-aff-var-eplus-ongoing-obs-new-move-cust-only",
           "plan": "Origin Aff Var ePlus Ongoing -OBS- New & Move Cust Only",
           "verified": false
@@ -17660,6 +17790,11 @@
         {
           "id": "au-nsw-essential-energy-origin-energy-origin-battery-earner",
           "plan": "Origin Battery Earner",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-essential-energy-origin-energy-origin-business-affinity-steady-field-sales",
+          "plan": "Origin Business Affinity Steady - Field Sales",
           "verified": false
         },
         {
@@ -17905,6 +18040,11 @@
         {
           "id": "au-nsw-essential-energy-origin-energy-origin-weekday-shift-new-and-moving-customers-only",
           "plan": "Origin Weekday Shift - New and Moving Customers Only",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-essential-energy-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
           "verified": false
         }
       ],
@@ -20732,7 +20872,7 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-perks-plus-elec",
-          "plan": "QLD ENGIE - Perks Plus Elec",
+          "plan": "QLD ENGIE- Perks Plus Elec",
           "verified": false
         },
         {
@@ -21087,6 +21227,11 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -21104,6 +21249,11 @@
         {
           "id": "au-qld-energex-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -21133,6 +21283,26 @@
         }
       ],
       "Nectr": [
+        {
+          "id": "au-qld-energex-nectr-battery-evening-export-tou-cl-1-november-2026",
+          "plan": "Battery Evening Export TOU + CL 1 - November 2026",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-nectr-battery-evening-export-tou-cl-2-november-2026",
+          "plan": "Battery Evening Export TOU + CL 2 - November 2026",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-nectr-battery-evening-export-tou-cl1-2-november-2026",
+          "plan": "Battery Evening Export TOU + CL1&2 - November 2026",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-nectr-battery-evening-export-tou-november-2026",
+          "plan": "Battery Evening Export TOU - November 2026",
+          "verified": false
+        },
         {
           "id": "au-qld-energex-nectr-nectr-business-buzz",
           "plan": "Nectr Business Buzz",
@@ -21921,6 +22091,11 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-origin-energy-origin-business-affinity-steady-field-sales",
+          "plan": "Origin Business Affinity Steady - Field Sales",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-origin-energy-origin-business-affinity-variable-ongoing-1-click-sw",
           "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
           "verified": false
@@ -22153,6 +22328,11 @@
         {
           "id": "au-qld-energex-origin-energy-origin-weekday-shift-new-and-moving-customers-only",
           "plan": "Origin Weekday Shift - New and Moving Customers Only",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
           "verified": false
         },
         {
@@ -24040,7 +24220,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-perks-plus-elec",
-          "plan": "SA ENGIE -Perks Plus Elec",
+          "plan": "SA ENGIE-Perks Plus Elec",
           "verified": false
         },
         {
@@ -24634,6 +24814,11 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -24651,6 +24836,11 @@
         {
           "id": "au-sa-sa-power-networks-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -24910,6 +25100,11 @@
         {
           "id": "au-sa-sa-power-networks-origin-energy-origin-battery-starter",
           "plan": "Origin Battery Starter",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-origin-energy-origin-business-affinity-steady-field-sales",
+          "plan": "Origin Business Affinity Steady - Field Sales",
           "verified": false
         },
         {
@@ -25175,6 +25370,11 @@
         {
           "id": "au-sa-sa-power-networks-origin-energy-origin-weekday-shift-new-and-moving-customers-only",
           "plan": "Origin Weekday Shift - New and Moving Customers Only",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-origin-energy-origin-weekend-shift",
+          "plan": "Origin Weekend Shift",
           "verified": false
         }
       ],
@@ -32933,6 +33133,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -32960,6 +33165,11 @@
         {
           "id": "au-vic-citipower-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -32998,6 +33208,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -33025,6 +33240,11 @@
         {
           "id": "au-vic-jemena-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -33063,6 +33283,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -33090,6 +33315,11 @@
         {
           "id": "au-vic-powercor-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -33128,6 +33358,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-momentum-energy-home-hustle",
+          "plan": "Home Hustle",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-momentum-energy-home-run-electricity",
           "plan": "Home Run Electricity",
           "verified": false
@@ -33155,6 +33390,11 @@
         {
           "id": "au-vic-united-energy-momentum-energy-pure-business",
           "plan": "Pure Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-momentum-energy-solar-surplus",
+          "plan": "Solar Surplus",
           "verified": false
         },
         {
@@ -35099,6 +35339,11 @@
         {
           "id": "au-vic-citipower-origin-energy-origin-battery-starter-2-period-tou",
           "plan": "Origin Battery Starter (2 Period TOU)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-business-affinity-steady-chameleon-dec-26-single-rate",
+          "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
           "verified": false
         },
         {
@@ -38022,6 +38267,16 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-origin-energy-origin-weekend-shift-dec-26-time-of-use",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-weekend-shift-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-victorian-default-offer-2-period-tou",
           "plan": "Victorian Default Offer (2 Period TOU)",
           "verified": false
@@ -38999,6 +39254,11 @@
         {
           "id": "au-vic-jemena-origin-energy-origin-battery-starter-2-period-tou",
           "plan": "Origin Battery Starter (2 Period TOU)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-business-affinity-steady-chameleon-dec-26-single-rate",
+          "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
           "verified": false
         },
         {
@@ -41222,6 +41482,16 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-weekend-shift-dec-26-time-of-use",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-weekend-shift-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-victorian-default-offer-2-period-tou",
           "plan": "Victorian Default Offer (2 Period TOU)",
           "verified": false
@@ -42199,6 +42469,11 @@
         {
           "id": "au-vic-powercor-origin-energy-origin-battery-starter-2-period-tou",
           "plan": "Origin Battery Starter (2 Period TOU)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-business-affinity-steady-chameleon-dec-26-single-rate",
+          "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
           "verified": false
         },
         {
@@ -45167,6 +45442,16 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-weekend-shift-dec-26-time-of-use",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-weekend-shift-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-victorian-default-offer-2-period-tou",
           "plan": "Victorian Default Offer (2 Period TOU)",
           "verified": false
@@ -46144,6 +46429,11 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-battery-starter-2-period-tou",
           "plan": "Origin Battery Starter (2 Period TOU)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-business-affinity-steady-chameleon-dec-26-single-rate",
+          "plan": "Origin Business Affinity Steady - Chameleon- Dec'26 (Single Rate)",
           "verified": false
         },
         {
@@ -48554,6 +48844,16 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-weekday-shift-oct-26-time-of-use-with-dedicated-circuit",
           "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-weekend-shift-dec-26-time-of-use",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-weekend-shift-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Weekend Shift - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {

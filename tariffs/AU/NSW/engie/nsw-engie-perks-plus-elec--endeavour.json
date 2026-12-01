@@ -6,14 +6,14 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ENGIE",
-    "plan": "NSW ENGIE - Perks Plus Elec",
+    "plan": "NSW ENGIE -Perks Plus Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-01",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -151,8 +151,8 @@
         "2850"
       ]
     },
-    "sourceId": "ENG1208423MRE2@EME",
-    "sourceUpdated": "2026-10-26T14:05:38.638Z"
+    "sourceId": "ENG1220960MRE1@EME",
+    "sourceUpdated": "2026-11-30T14:05:23.659Z"
   },
   "tariff": {
     "kind": "tou",
@@ -161,43 +161,60 @@
         {
           "id": "peak",
           "name": "Peak",
-          "rate": 0.3152,
+          "rate": 0.3862,
           "role": "peak"
         },
         {
-          "id": "solar-sponge",
-          "name": "Solar Sponge",
-          "rate": 0.1639,
+          "id": "off-peak",
+          "name": "Off-Peak",
+          "rate": 0.2534,
           "role": "offpeak"
+        },
+        {
+          "id": "shoulder",
+          "name": "Shoulder",
+          "rate": 0.3134,
+          "role": "shoulder"
         }
       ],
       "schedule": [
         {
-          "days": "all",
-          "from": "14:00",
-          "to": "10:00",
+          "days": "weekday",
+          "from": "13:00",
+          "to": "20:00",
           "band": "peak"
         },
         {
-          "days": "all",
-          "from": "10:00",
-          "to": "14:00",
-          "band": "solar-sponge"
+          "days": "weekday",
+          "from": "22:00",
+          "to": "07:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "13:00",
+          "band": "shoulder"
+        },
+        {
+          "days": "weekday",
+          "from": "20:00",
+          "to": "22:00",
+          "band": "shoulder"
         }
       ]
     },
     "supply": {
-      "daily": 1.8092
+      "daily": 1.683
     },
     "export": {
       "flatRate": 0.03
-    },
-    "controlledLoad": [
-      {
-        "id": "single-rate-controlled-load",
-        "name": "Single Rate Controlled Load",
-        "rate": 0.2007
-      }
-    ]
+    }
   }
 }
