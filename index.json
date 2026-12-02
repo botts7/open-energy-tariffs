@@ -54235,6 +54235,11 @@
       ],
       "Zeanet": [
         {
+          "id": "dk-zeanet-nettarif-c",
+          "plan": "Nettarif C",
+          "verified": false
+        },
+        {
           "id": "dk-zeanet-nettarif-c-time",
           "plan": "Nettarif C time",
           "verified": false
