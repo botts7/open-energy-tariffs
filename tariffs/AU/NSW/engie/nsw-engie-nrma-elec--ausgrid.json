@@ -6,14 +6,14 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "ENGIE",
-    "plan": "NSW_ ENGIE NRMA Elec",
+    "plan": "NSW- ENGIE - NRMA Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-07-06",
+    "updated": "2026-12-08",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +246,8 @@
         "2775"
       ]
     },
-    "sourceId": "ENG1112763MRE1@EME",
-    "sourceUpdated": "2026-06-30T14:06:56.053Z"
+    "sourceId": "ENG1207269MRE3@EME",
+    "sourceUpdated": "2026-10-26T14:05:34.324Z"
   },
   "tariff": {
     "kind": "tou",
@@ -256,13 +256,13 @@
         {
           "id": "summer-peak",
           "name": "Summer Peak",
-          "rate": 0.34,
+          "rate": 0.5472,
           "role": "peak"
         },
         {
           "id": "summer-off-peak",
           "name": "Summer Off Peak",
-          "rate": 0.2829,
+          "rate": 0.2185,
           "role": "offpeak"
         }
       ],
@@ -282,17 +282,10 @@
       ]
     },
     "supply": {
-      "daily": 1.5873
+      "daily": 1.6037
     },
     "export": {
       "flatRate": 0.03
-    },
-    "controlledLoad": [
-      {
-        "id": "single-rate-controlled-load",
-        "name": "Single Rate Controlled Load",
-        "rate": 0.1754
-      }
-    ]
+    }
   }
 }
