@@ -6,14 +6,14 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ENGIE",
-    "plan": "NSW_ ENGIE NRMA Elec",
+    "plan": "NSW- ENGIE - NRMA Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-07-06",
+    "updated": "2026-12-08",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -151,8 +151,8 @@
         "2850"
       ]
     },
-    "sourceId": "ENG1114705MRE1@EME",
-    "sourceUpdated": "2026-06-30T14:08:27.213Z"
+    "sourceId": "ENG1208379MRE3@EME",
+    "sourceUpdated": "2026-10-26T14:05:38.630Z"
   },
   "tariff": {
     "kind": "tou",
@@ -185,21 +185,21 @@
           "band": "summer-peak"
         },
         {
-          "days": "weekday",
+          "days": "all",
           "from": "14:00",
           "to": "16:00",
           "band": "summer-off-peak"
         },
         {
-          "days": "weekday",
+          "days": "all",
           "from": "20:00",
           "to": "10:00",
           "band": "summer-off-peak"
         },
         {
           "days": "weekend",
-          "from": "14:00",
-          "to": "10:00",
+          "from": "16:00",
+          "to": "20:00",
           "band": "summer-off-peak"
         },
         {
@@ -211,17 +211,10 @@
       ]
     },
     "supply": {
-      "daily": 1.8092
+      "daily": 1.683
     },
     "export": {
       "flatRate": 0.03
-    },
-    "controlledLoad": [
-      {
-        "id": "single-rate-controlled-load",
-        "name": "Single Rate Controlled Load",
-        "rate": 0.2007
-      }
-    ]
+    }
   }
 }

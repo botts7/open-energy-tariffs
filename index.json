@@ -1197,6 +1197,16 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-origin-energy-origin-battery-charge",
+          "plan": "Origin Battery Charge",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-origin-energy-origin-battery-earner",
+          "plan": "Origin Battery Earner",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-origin-energy-origin-business-affinity-variable-ongoing-1-click-sw",
           "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
           "verified": false
@@ -1372,6 +1382,11 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-origin-energy-origin-night-shift",
+          "plan": "Origin Night Shift",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-origin-energy-origin-solar-boost",
           "plan": "Origin Solar Boost",
           "verified": false
@@ -1389,6 +1404,11 @@
         {
           "id": "au-act-evoenergy-origin-energy-origin-standing",
           "plan": "Origin Standing",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-origin-energy-origin-weekday-shift",
+          "plan": "Origin Weekday Shift",
           "verified": false
         },
         {
@@ -4615,7 +4635,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-everyday-elec",
-          "plan": "NSW_ ENGIE Everyday Elec",
+          "plan": "NSW ENGIE - Everyday Elec",
           "verified": false
         },
         {
@@ -4680,7 +4700,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-nrma-elec",
-          "plan": "NSW_ ENGIE NRMA Elec",
+          "plan": "NSW- ENGIE - NRMA Elec",
           "verified": false
         },
         {
@@ -4720,7 +4740,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-solar-elec",
-          "plan": "NSW _ ENGIE Solar Elec",
+          "plan": "NSW ENGIE -Solar Elec",
           "verified": false
         },
         {
@@ -11972,7 +11992,7 @@
         },
         {
           "id": "au-nsw-endeavour-alinta-energy-homedeal-connect-myaccount-offer-single-rate",
-          "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
+          "plan": "HomeDeal Connect (MyAccount offer) - Single Rate",
           "verified": false
         },
         {
@@ -13844,7 +13864,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-everyday-elec",
-          "plan": "NSW_ ENGIE Everyday Elec",
+          "plan": "NSW ENGIE - Everyday Elec",
           "verified": false
         },
         {
@@ -13909,7 +13929,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-nrma-elec",
-          "plan": "NSW_ ENGIE NRMA Elec",
+          "plan": "NSW- ENGIE - NRMA Elec",
           "verified": false
         },
         {
@@ -13949,7 +13969,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-solar-elec",
-          "plan": "NSW _ ENGIE Solar Elec",
+          "plan": "NSW ENGIE -Solar Elec",
           "verified": false
         },
         {
@@ -14014,7 +14034,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-everyday-elec",
-          "plan": "NSW_ ENGIE Everyday Elec",
+          "plan": "NSW ENGIE - Everyday Elec",
           "verified": false
         },
         {
@@ -14079,7 +14099,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-nrma-elec",
-          "plan": "NSW_ ENGIE NRMA Elec",
+          "plan": "NSW- ENGIE - NRMA Elec",
           "verified": false
         },
         {
@@ -14119,7 +14139,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-solar-elec",
-          "plan": "NSW _ ENGIE Solar Elec",
+          "plan": "NSW ENGIE -Solar Elec",
           "verified": false
         },
         {
@@ -20892,7 +20912,7 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-solar-elec",
-          "plan": "QLD _ ENGIE Solar Elec",
+          "plan": "QLD ENGIE -Solar Elec",
           "verified": false
         },
         {
