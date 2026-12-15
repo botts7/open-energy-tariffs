@@ -4594,6 +4594,11 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-engie-nsw-engie-battery-set-and-forget-extra-elec",
+          "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-everyday-elec",
           "plan": "NSW _ ENGIE - Business Everyday Elec",
           "verified": false
@@ -9442,6 +9447,11 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -9452,13 +9462,48 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-red-energy-red-power5",
           "plan": "Red Power5",
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
           "verified": false
         },
         {
@@ -13823,6 +13868,11 @@
       ],
       "ENGIE": [
         {
+          "id": "au-nsw-ausgrid-engie-nsw-engie-battery-set-and-forget-extra-elec",
+          "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-everyday-elec",
           "plan": "NSW _ ENGIE - Business Everyday Elec",
           "verified": false
@@ -13990,6 +14040,11 @@
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-vpp-advantage-elec",
           "plan": "NSW-ENGIE VPP Advantage Elec",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-engie-nsw-engie-battery-set-and-forget-extra-elec",
+          "plan": "NSW ENGIE Battery Set and Forget_Extra elec",
           "verified": false
         },
         {
@@ -49583,6 +49638,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -49593,13 +49653,48 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-red-energy-red-power5",
           "plan": "Red Power5",
           "verified": false
         },
         {
+          "id": "au-vic-citipower-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
           "verified": false
         },
         {
@@ -49653,6 +49748,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -49663,13 +49763,48 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-red-energy-red-power5",
           "plan": "Red Power5",
           "verified": false
         },
         {
+          "id": "au-vic-jemena-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
           "verified": false
         },
         {
@@ -49723,6 +49858,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -49733,13 +49873,48 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-red-energy-red-power5",
           "plan": "Red Power5",
           "verified": false
         },
         {
+          "id": "au-vic-powercor-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
           "verified": false
         },
         {
@@ -49793,6 +49968,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -49803,13 +49983,48 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-red-energy-red-power5",
           "plan": "Red Power5",
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
           "verified": false
         },
         {

@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +246,8 @@
         "2775"
       ]
     },
-    "sourceId": "AGL1067190MRE2@EME",
-    "sourceUpdated": "2026-12-01T03:21:55.816Z"
+    "sourceId": "AGL1067190MRE3@EME",
+    "sourceUpdated": "2026-12-08T14:05:31.218Z"
   },
   "tariff": {
     "kind": "tou",
@@ -256,13 +256,13 @@
         {
           "id": "time-of-use-peak",
           "name": "Time of Use Peak",
-          "rate": 0.54724,
+          "rate": 0.5472,
           "role": "peak"
         },
         {
           "id": "time-of-use-off-peak",
           "name": "Time of Use Off Peak",
-          "rate": 0.21853,
+          "rate": 0.2185,
           "role": "offpeak"
         }
       ],
@@ -282,7 +282,7 @@
       ]
     },
     "supply": {
-      "daily": 1.60237
+      "daily": 1.6023
     },
     "export": {
       "flatRate": 0.08

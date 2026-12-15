@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,31 +221,58 @@
         "4581"
       ]
     },
-    "sourceId": "AGL15287SRE36@EME",
-    "sourceUpdated": "2026-11-30T23:22:24.136Z"
+    "sourceId": "AGL1189608SRE3@EME",
+    "sourceUpdated": "2026-12-09T01:02:53.469Z"
   },
   "tariff": {
-    "kind": "flat",
+    "kind": "tou",
     "import": {
-      "flatRate": 0.254312
+      "bands": [
+        {
+          "id": "time-of-use-peak",
+          "name": "Time of Use Peak",
+          "rate": 0.434416,
+          "role": "peak"
+        },
+        {
+          "id": "time-of-use-off-peak",
+          "name": "Time of Use Off Peak",
+          "rate": 0.063498,
+          "role": "offpeak"
+        },
+        {
+          "id": "time-of-use-shoulder",
+          "name": "Time of Use Shoulder",
+          "rate": 0.22996,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "16:00",
+          "to": "21:00",
+          "band": "time-of-use-peak"
+        },
+        {
+          "days": "all",
+          "from": "11:00",
+          "to": "16:00",
+          "band": "time-of-use-off-peak"
+        },
+        {
+          "days": "all",
+          "from": "21:00",
+          "to": "11:00",
+          "band": "time-of-use-shoulder"
+        }
+      ]
     },
     "supply": {
-      "daily": 1.745599
+      "daily": 1.616846
     },
     "export": {
       "flatRate": 0
-    },
-    "controlledLoad": [
-      {
-        "id": "controlled-load-1",
-        "name": "Controlled Load 1",
-        "rate": 0.149245
-      },
-      {
-        "id": "controlled-load-2",
-        "name": "Controlled Load 2",
-        "rate": 0.152119
-      }
-    ]
+    }
   }
 }

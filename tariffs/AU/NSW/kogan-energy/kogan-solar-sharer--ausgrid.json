@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-15",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +246,8 @@
         "2775"
       ]
     },
-    "sourceId": "KOG1060532MRE5@EME",
-    "sourceUpdated": "2026-09-30T14:06:53.412Z"
+    "sourceId": "KOG1221647MRE1@EME",
+    "sourceUpdated": "2026-12-09T14:05:24.469Z"
   },
   "tariff": {
     "kind": "tou",
@@ -260,10 +260,10 @@
           "role": "peak"
         },
         {
-          "id": "off-peak",
-          "name": "Off Peak",
+          "id": "shoulder",
+          "name": "Shoulder",
           "rate": 0.250543,
-          "role": "offpeak"
+          "role": "shoulder"
         },
         {
           "id": "super-off-peak",
@@ -283,19 +283,19 @@
           "days": "all",
           "from": "21:00",
           "to": "24:00",
-          "band": "off-peak"
+          "band": "shoulder"
         },
         {
           "days": "all",
           "from": "00:00",
           "to": "11:00",
-          "band": "off-peak"
+          "band": "shoulder"
         },
         {
           "days": "all",
           "from": "14:00",
           "to": "15:00",
-          "band": "off-peak"
+          "band": "shoulder"
         },
         {
           "days": "all",
