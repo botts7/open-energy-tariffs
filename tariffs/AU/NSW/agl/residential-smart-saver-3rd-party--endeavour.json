@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -170,16 +170,67 @@
         "2850"
       ]
     },
-    "sourceId": "AGL1056007MRE3@EME",
-    "sourceUpdated": "2026-12-01T03:21:50.935Z"
+    "sourceId": "AGL1067181MRE3@EME",
+    "sourceUpdated": "2026-12-08T14:05:29.062Z"
   },
   "tariff": {
-    "kind": "flat",
+    "kind": "tou",
     "import": {
-      "flatRate": 0.2759
+      "bands": [
+        {
+          "id": "time-of-use-peak",
+          "name": "Time of Use Peak",
+          "rate": 0.381,
+          "role": "peak"
+        },
+        {
+          "id": "time-of-use-off-peak",
+          "name": "Time of Use Off Peak",
+          "rate": 0.292,
+          "role": "offpeak"
+        },
+        {
+          "id": "solar-soak-shoulder",
+          "name": "Solar Soak / Shoulder",
+          "rate": 0.101,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "20:00",
+          "band": "time-of-use-peak"
+        },
+        {
+          "days": "weekday",
+          "from": "20:00",
+          "to": "10:00",
+          "band": "time-of-use-off-peak"
+        },
+        {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "16:00",
+          "band": "time-of-use-off-peak"
+        },
+        {
+          "days": "weekend",
+          "from": "14:00",
+          "to": "10:00",
+          "band": "time-of-use-off-peak"
+        },
+        {
+          "days": "all",
+          "from": "10:00",
+          "to": "14:00",
+          "band": "solar-soak-shoulder"
+        }
+      ]
     },
     "supply": {
-      "daily": 1.5136
+      "daily": 1.5147
     },
     "export": {
       "flatRate": 0.03

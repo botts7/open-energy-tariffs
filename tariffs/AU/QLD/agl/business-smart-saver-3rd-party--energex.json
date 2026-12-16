@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,82 +221,19 @@
         "4581"
       ]
     },
-    "sourceId": "AGL1067202MBE2@EME",
-    "sourceUpdated": "2026-12-01T03:22:01.954Z"
+    "sourceId": "AGL907673MBE7@EME",
+    "sourceUpdated": "2026-12-08T14:05:38.626Z"
   },
   "tariff": {
-    "kind": "tou",
+    "kind": "flat",
     "import": {
-      "bands": [
-        {
-          "id": "time-of-use-peak",
-          "name": "Time of Use Peak",
-          "rate": 0.49516,
-          "role": "peak"
-        },
-        {
-          "id": "time-of-use-off-peak",
-          "name": "Time of Use Off Peak",
-          "rate": 0.07544,
-          "role": "offpeak"
-        },
-        {
-          "id": "time-of-use-shoulder",
-          "name": "Time of Use Shoulder",
-          "rate": 0.23364,
-          "role": "shoulder"
-        }
-      ],
-      "schedule": [
-        {
-          "days": "weekday",
-          "from": "17:00",
-          "to": "20:00",
-          "band": "time-of-use-peak"
-        },
-        {
-          "days": "all",
-          "from": "11:00",
-          "to": "13:00",
-          "band": "time-of-use-off-peak"
-        },
-        {
-          "days": "weekday",
-          "from": "20:00",
-          "to": "11:00",
-          "band": "time-of-use-shoulder"
-        },
-        {
-          "days": "weekday",
-          "from": "13:00",
-          "to": "17:00",
-          "band": "time-of-use-shoulder"
-        },
-        {
-          "days": "weekend",
-          "from": "13:00",
-          "to": "11:00",
-          "band": "time-of-use-shoulder"
-        }
-      ]
+      "flatRate": 0.1966
     },
     "supply": {
-      "daily": 2.25768
+      "daily": 2.2575
     },
     "export": {
-      "flatRate": 0.02
-    },
-    "controlledLoad": [
-      {
-        "id": "controlled-load-1",
-        "name": "Controlled Load 1",
-        "rate": 0.1417
-      },
-      {
-        "id": "controlled-load-2",
-        "name": "Controlled Load 2",
-        "rate": 0.1445
-      }
-    ]
+      "flatRate": 0.03
+    }
   }
 }
