@@ -79,3 +79,21 @@ feed and we build a reproducible importer (like the AU/CH/DK/FR/TW/CO ones).
 We never run submitter-authored code in the trusted build; importers are written /
 reviewed by maintainers (or a declarative `fieldMap`), fetched over HTTPS with
 size/time limits, every gate green before merge.
+
+### Building the importer (maintainers)
+
+1. **Find the table or API** and check you can reach it. Most national statistics
+   offices have a key-less one (PxWeb, OData, SPARQL, CKAN, Socrata, REST/JSON, CSV).
+2. **Build** `importers/<name>/{fetch,map,run}.mjs` + `map.test.mjs`, mirroring an
+   existing importer. Keep `map` pure and unit-tested; `fetch` does the I/O.
+3. **Pick where it runs:**
+   - *Reachable from your machine* → run
+     `node importers/<name>/run.mjs --updated YYYY-MM-DD`, then `npm run check`, and
+     commit `tariffs/**` + `index.json`.
+   - *Only reachable from CI* → add a step to `.github/workflows/import-data.yml`,
+     unit-test the parser with a synthetic fixture, then run the **import-data**
+     workflow and review the data PR it opens.
+   - *Copyleft (CC-BY-SA / ODbL)* → build it in the
+     [extended repo](https://github.com/botts7/open-energy-tariffs-extended) instead;
+     core CI rejects copyleft licences.
+4. **Replace** any "calibrated estimate" placeholder for that country.
