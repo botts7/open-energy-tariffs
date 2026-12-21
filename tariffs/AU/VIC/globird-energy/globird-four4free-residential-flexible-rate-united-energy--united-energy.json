@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-21",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -119,8 +119,8 @@
         "3977"
       ]
     },
-    "sourceId": "GLO812644MR@VEC",
-    "sourceUpdated": "2026-11-01T23:44:42Z"
+    "sourceId": "GLO820248MR@VEC",
+    "sourceUpdated": "2026-12-21T20:42:57Z"
   },
   "tariff": {
     "kind": "tou",
@@ -129,7 +129,7 @@
         {
           "id": "flexible",
           "name": "Flexible",
-          "rate": 0.345,
+          "rate": 0.4,
           "role": "peak"
         },
         {
@@ -141,7 +141,7 @@
         {
           "id": "flexible-3",
           "name": "Flexible",
-          "rate": 0.203,
+          "rate": 0.24,
           "role": "shoulder"
         }
       ],
@@ -179,7 +179,7 @@
       ]
     },
     "supply": {
-      "daily": 1.15
+      "daily": 1.2
     }
   }
 }

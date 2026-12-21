@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-21",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -334,8 +334,8 @@
         "3764"
       ]
     },
-    "sourceId": "GLO812638MR@VEC",
-    "sourceUpdated": "2026-11-01T23:44:41Z"
+    "sourceId": "GLO820242MR@VEC",
+    "sourceUpdated": "2026-12-21T20:42:56Z"
   },
   "tariff": {
     "kind": "tou",
@@ -344,7 +344,7 @@
         {
           "id": "time-of-use",
           "name": "Time of Use",
-          "rate": 0.276,
+          "rate": 0.357,
           "role": "peak"
         },
         {
@@ -376,13 +376,13 @@
       ]
     },
     "supply": {
-      "daily": 1.33
+      "daily": 1.32
     },
     "controlledLoad": [
       {
         "id": "controlled-load",
         "name": "Controlled Load",
-        "rate": 0.19
+        "rate": 0.2
       }
     ]
   }
