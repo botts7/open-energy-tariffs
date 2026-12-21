@@ -21,6 +21,7 @@ source research in [SOURCES.md](SOURCES.md).
 | AER CDR (AU generic plans) | `cdr` | **`other`** — public Product Reference Data via the AER's sanctioned Consumer Data Right API (no formal open licence; see §7) | ✅ yes (store + display) | **Attribution** "© AER, via CDR Product Reference Data, not endorsed by the AER" wherever shown | ✅ importer + map show it |
 | OpenEI URDB / IURDB (US/intl) | `urdb` | **CC0-1.0** | ✅ yes | none (cite OpenEI/NREL as courtesy) | ✅ |
 | Octopus Energy (UK) | `octopus` | **No open licence** (ToS forbids distributing content) | ❌ **never** store/redistribute | display only via **on-device runtime fetch**; fixtures/sample use **illustrative** rates | ✅ no real rates committed |
+| CRE regulated tariffs (France, EDF Tarif Bleu) | `provider` | **`other`** — no licence stated on data.gouv.fr (`notspecified`); CRE legal notice applies (see §8) | ⚠️ on the CRE notice's terms; confirmation from the CRE outstanding | cite **CRE** + date, link the source, keep the data's integrity | ⚠️ terms carried in `meta.notes` |
 | Community / your own plan | `manual` | **CC0-1.0** | ✅ yes | none | ✅ |
 
 Dynamic providers (Amber, Tibber, Nord Pool, aWATTar, Octopus Agile) are **not
@@ -102,3 +103,20 @@ So we **may** store and display this data (public, non-personal Product Referenc
 obtained via the sanctioned API; the plan facts are also on retailers' Energy Fact
 Sheets), but we must **not** overstate the licence as CC BY 4.0. We therefore record
 `license: other`, attribute the AER + CDR, and state we are not endorsed by the AER.
+
+## 8. Why CRE (France) data is `other`, not Etalab 2.0
+
+Entries imported from the CRE's regulated-tariff CSVs used to say the data was under
+Licence Ouverte / Etalab 2.0. We have no source for that. data.gouv.fr lists the
+[dataset](https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels)
+with `license: notspecified`, and the CRE's
+[open-data page](https://www.cre.fr/documents/open-data) calls its datasets freely
+reusable ("réutilisables librement") without naming a licence.
+
+What we rely on instead is the CRE's
+[legal notice](https://www.cre.fr/mentions-legales-et-politique-de-confidentialite.html),
+which allows reproduction of its published pages and documents provided their integrity
+is respected and the source and date are cited with a link. We therefore record
+`license: other`, name the CRE and the retrieval date, and disclose our one numeric
+change (annual fixed charge converted to a daily one). Record Etalab 2.0 only if the CRE
+confirms it in writing or on the dataset page.

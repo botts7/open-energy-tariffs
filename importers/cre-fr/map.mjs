@@ -7,18 +7,18 @@
 // README) before trusting committed output. Side-effect-free + framework-free so
 // it can run at BUILD time or be unit-tested with fixtures.
 //
-// Licence: Licence Ouverte / Etalab 2.0 (commercial reuse + redistribution with
-// attribution). Recorded as license:"other" — the schema enum has no Etalab
-// value, and Etalab 2.0 is CC-BY-compatible but not literally CC BY 4.0.
+// Licence: none stated for the dataset (data.gouv.fr lists "notspecified"), so
+// entries are license:"other". Reuse rests on the CRE legal notice; see
+// LICENSING.md §8. Do not record this as Etalab 2.0 unless the CRE confirms it.
 
 import { slug, money, round, dayComplement, assignRoles } from '../_lib/canonical.mjs';
 
 export { slug, money };
 
 const SOURCE_URL =
-  'https://www.data.gouv.fr/fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite/';
+  'https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels';
 const NOTES =
-  'Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu), published by the CRE as open data on data.gouv.fr under Licence Ouverte / Etalab 2.0 (commercial reuse + redistribution with attribution). Attribute the CRE; recorded as license:other (Etalab 2.0 ~ CC BY).';
+  'Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l\'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.';
 
 /**
  * Build the import schedule for an Heures Pleines / Heures Creuses plan from the
