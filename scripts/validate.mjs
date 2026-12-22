@@ -8,6 +8,7 @@ import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
+import { dayTypeIssues } from '../packages/sdk-js/daytype.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -79,6 +80,9 @@ for (const f of files) {
           errors.push(`${rel}: schedule references band "${iv.band}" not in bands [${[...bandIds].join(', ')}]`);
     }
   }
+  // Day-type plans: calendar references the schema cannot check.
+  for (const issue of dayTypeIssues(entry.tariff)) errors.push(`${rel}: ${issue}`);
+
   for (const cl of entry.tariff.controlledLoad || []) {
     if (Array.isArray(cl.schedule))
       for (const iv of cl.schedule)
