@@ -13,7 +13,7 @@
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-21",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -82,16 +82,16 @@
         "3753"
       ]
     },
-    "sourceId": "GLO811969MR@VEC",
-    "sourceUpdated": "2026-10-27T03:57:49Z"
+    "sourceId": "GLO820123MR@VEC",
+    "sourceUpdated": "2026-12-21T20:42:49Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.188
+      "flatRate": 0.256
     },
     "supply": {
-      "daily": 0.88
+      "daily": 1.09
     }
   }
 }

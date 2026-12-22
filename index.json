@@ -524,6 +524,11 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-amber-electric-amber-small-business-plan-extra-large-usage",
           "plan": "Amber Small Business Plan (Extra Large Usage)",
           "verified": false
@@ -1252,6 +1257,16 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-origin-energy-origin-business-go-solar-variable",
           "plan": "Origin Business Go Solar Variable",
           "verified": false
@@ -1599,6 +1614,21 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-business-capacity-demand",
+          "plan": "Red Business (Capacity Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-business-demand",
+          "plan": "Red Business (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -1634,6 +1664,146 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-living-energy-010",
+          "plan": "Red Living Energy (010)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-living-energy-020",
+          "plan": "Red Living Energy (020)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-living-energy-030",
+          "plan": "Red Living Energy (030)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-living-energy-sunsoak",
+          "plan": "Red Living Energy (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-living-energy-sunsoak-demand",
+          "plan": "Red Living Energy (SunSoak Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-business-plus-capacity-demand",
+          "plan": "Red Qantas Business Plus (Capacity Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-business-plus-demand",
+          "plan": "Red Qantas Business Plus (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-home-business-capacity-demand",
+          "plan": "Red Qantas Home Business (Capacity Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-home-business-demand",
+          "plan": "Red Qantas Home Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-010",
+          "plan": "Red Qantas Plan (010)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-020",
+          "plan": "Red Qantas Plan (020)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-030",
+          "plan": "Red Qantas Plan (030)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled-010",
+          "plan": "Red Qantas Plan (Bundled)(010)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled-020",
+          "plan": "Red Qantas Plan (Bundled)(020)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled-030",
+          "plan": "Red Qantas Plan (Bundled)(030)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled-sunsoak",
+          "plan": "Red Qantas Plan (Bundled)(SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-bundled-sunsoak-demand",
+          "plan": "Red Qantas Plan (Bundled)(SunSoak Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-sunsoak",
+          "plan": "Red Qantas Plan (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-qantas-plan-sunsoak-demand",
+          "plan": "Red Qantas Plan (SunSoak Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815-010",
+          "plan": "Red Rotary D9815 (010)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815-020",
+          "plan": "Red Rotary D9815 (020)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815-030",
+          "plan": "Red Rotary D9815 (030)",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
           "verified": false
@@ -1664,6 +1834,36 @@
           "verified": false
         },
         {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815-sunsoak",
+          "plan": "Red Rotary D9815 (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-rotary-d9815-sunsoak-demand",
+          "plan": "Red Rotary D9815 (SunSoak Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife-010",
+          "plan": "Red Wildlife (010)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife-020",
+          "plan": "Red Wildlife (020)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife-030",
+          "plan": "Red Wildlife (030)",
+          "verified": false
+        },
+        {
           "id": "au-act-evoenergy-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -1691,6 +1891,16 @@
         {
           "id": "au-act-evoenergy-red-energy-red-wildlife-saver-sunsoak-demand",
           "plan": "Red Wildlife Saver (SunSoak Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife-sunsoak",
+          "plan": "Red Wildlife (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-act-evoenergy-red-energy-red-wildlife-sunsoak-demand",
+          "plan": "Red Wildlife (SunSoak Demand)",
           "verified": false
         },
         {
@@ -3012,6 +3222,11 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-amber-electric-amber-small-business-plan-sme",
+          "plan": "Amber Small Business Plan SME",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-amber-electric-amber-small-business-plan-tou-extra-large-usage",
           "plan": "Amber Small Business Plan TOU (Extra Large Usage)",
           "verified": false
@@ -3079,6 +3294,11 @@
         {
           "id": "au-essential-energy-standard-amber-electric-amber-plan-controlled-load",
           "plan": "Amber Plan + Controlled Load",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
           "verified": false
         },
         {
@@ -4821,6 +5041,26 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-ausnet-services-electricity",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-AusNet Services (electricity)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-globird-energy-globird-classic-residential-flat-rate-without-controlled-load-ausnet-services-electricity",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate Without Controlled Load)-AusNet Services (electricity)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-globird-energy-globird-classic-residential-flexible-rate-ausnet-services-electricity",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate) AusNet Services (electricity)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-globird-energy-globird-classic-residential-flexible-rate-with-cl-ausnet-services-electricity",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate With CL) AusNet Services (electricity)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-globird-energy-globird-combo-four4free-residential-flexible-rate-ausnet-services-electricity",
           "plan": "GloBird  Combo FOUR4FREE Residential (Flexible Rate) AusNet Services (electricity)",
           "verified": false
@@ -5566,6 +5806,26 @@
       ],
       "Origin Energy": [
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-cheap-bills-oct-26-single-rate",
           "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Single Rate)",
           "verified": false
@@ -5593,6 +5853,26 @@
         {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-comparable-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Comparable (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -5656,6 +5936,26 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-club-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare Club - July'26 (Single Rate)",
           "verified": false
@@ -5716,6 +6016,26 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare the Market - July'26 (Single Rate)",
           "verified": false
@@ -5763,6 +6083,26 @@
         {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-compare-the-market-single-rate-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Compare the Market (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -5956,6 +6296,26 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-go-switch-july-26-single-rate",
           "plan": "Origin Affinity Variable - Go Switch - July'26 (Single Rate)",
           "verified": false
@@ -6133,6 +6493,26 @@
         {
           "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-one-click-switch-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - One Click Switch (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -7946,6 +8326,11 @@
           "verified": false
         },
         {
+          "id": "au-ausnet-services-electricity-origin-energy-origin-business-steady-dec-26-single-rate",
+          "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
           "id": "au-ausnet-services-electricity-origin-energy-origin-business-usage-advantage-2-period-tou",
           "plan": "Origin Business Usage Advantage (2 Period TOU)",
           "verified": false
@@ -9632,6 +10017,16 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-business-demand",
+          "plan": "Red Business (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -9652,6 +10047,16 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-red-energy-red-business-sunsoak",
+          "plan": "Red Business (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-business-tou-interval",
+          "plan": "Red Business (TOU Interval)",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-red-energy-red-ev-saver",
           "plan": "Red EV Saver",
           "verified": false
@@ -9664,6 +10069,101 @@
         {
           "id": "au-essential-energy-far-west-red-energy-red-ev-saver-sunsoak",
           "plan": "Red EV Saver (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-living-energy-demand",
+          "plan": "Red Living Energy (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-living-energy-sunsoak",
+          "plan": "Red Living Energy (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-business-plus-demand",
+          "plan": "Red Qantas Business Plus (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-business-plus-sunsoak",
+          "plan": "Red Qantas Business Plus (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-business-plus-tou-interval",
+          "plan": "Red Qantas Business Plus (TOU Interval)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-home-business-demand",
+          "plan": "Red Qantas Home Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-home-business-sunsoak",
+          "plan": "Red Qantas Home Business (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-home-business-tou-interval",
+          "plan": "Red Qantas Home Business (TOU Interval)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan-bundled-demand",
+          "plan": "Red Qantas Plan (Bundled)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan-bundled-sunsoak",
+          "plan": "Red Qantas Plan (Bundled)(SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan-demand",
+          "plan": "Red Qantas Plan (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-qantas-plan-sunsoak",
+          "plan": "Red Qantas Plan (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-rotary-d9815-demand",
+          "plan": "Red Rotary D9815 (Demand)",
           "verified": false
         },
         {
@@ -9682,6 +10182,11 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-red-energy-red-rotary-d9815-sunsoak",
+          "plan": "Red Rotary D9815 (SunSoak)",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-red-energy-red-taronga-flex",
           "plan": "Red Taronga Flex",
           "verified": false
@@ -9697,6 +10202,16 @@
           "verified": false
         },
         {
+          "id": "au-essential-energy-far-west-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-wildlife-demand",
+          "plan": "Red Wildlife (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-essential-energy-far-west-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -9709,6 +10224,11 @@
         {
           "id": "au-essential-energy-far-west-red-energy-red-wildlife-saver-sunsoak",
           "plan": "Red Wildlife Saver (SunSoak)",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-far-west-red-energy-red-wildlife-sunsoak",
+          "plan": "Red Wildlife (SunSoak)",
           "verified": false
         },
         {
@@ -10170,6 +10690,26 @@
         {
           "id": "au-essential-energy-standard-actewagl-energy-rewards-tou-with-cl-2-12-off-supply-usage",
           "plan": "Energy Rewards - TOU with CL 2 12% off supply & usage",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-actewagl-essential-certain-saver-home",
+          "plan": "Essential Certain Saver - home",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-actewagl-essential-certain-saver-home-controlled-load-1",
+          "plan": "Essential Certain Saver - home + controlled load 1",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-actewagl-essential-certain-saver-home-controlled-load-1-2",
+          "plan": "Essential Certain Saver - home + controlled load 1&2",
+          "verified": false
+        },
+        {
+          "id": "au-essential-energy-standard-actewagl-essential-certain-saver-home-controlled-load-2",
+          "plan": "Essential Certain Saver - home + controlled load 2",
           "verified": false
         },
         {
@@ -12348,6 +12888,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-amber-electric-amber-small-business-plan-extra-large-usage",
           "plan": "Amber Small Business Plan (Extra Large Usage)",
           "verified": false
@@ -12510,6 +13055,11 @@
         {
           "id": "au-nsw-endeavour-amber-electric-amber-plan-controlled-load",
           "plan": "Amber Plan + Controlled Load",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
           "verified": false
         },
         {
@@ -17113,6 +17663,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-origin-energy-origin-business-easy",
           "plan": "Origin Business Easy",
           "verified": false
@@ -17528,6 +18088,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-origin-energy-origin-business-go-solar-variable",
           "plan": "Origin Business Go Solar Variable",
           "verified": false
@@ -17925,6 +18495,16 @@
         {
           "id": "au-nsw-essential-energy-origin-energy-origin-business-basic",
           "plan": "Origin Business Basic",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-essential-energy-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-essential-energy-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
           "verified": false
         },
         {
@@ -18424,6 +19004,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-business-demand",
+          "plan": "Red Business (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -18444,6 +19034,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-red-energy-red-business-tou-demand",
+          "plan": "Red Business (TOU Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-business-tou-transitional",
+          "plan": "Red Business (TOU Transitional)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-red-energy-red-ev-saver",
           "plan": "Red EV Saver",
           "verified": false
@@ -18456,6 +19056,101 @@
         {
           "id": "au-nsw-ausgrid-red-energy-red-ev-saver-tou-transitional",
           "plan": "Red EV Saver (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-living-energy-demand",
+          "plan": "Red Living Energy (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-living-energy-tou-transitional",
+          "plan": "Red Living Energy (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-business-plus-demand",
+          "plan": "Red Qantas Business Plus (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-business-plus-tou-demand",
+          "plan": "Red Qantas Business Plus (TOU Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-business-plus-tou-transitional",
+          "plan": "Red Qantas Business Plus (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-home-business-demand",
+          "plan": "Red Qantas Home Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-home-business-tou-demand",
+          "plan": "Red Qantas Home Business (TOU Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-home-business-tou-transitional",
+          "plan": "Red Qantas Home Business (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan-bundled-demand",
+          "plan": "Red Qantas Plan (Bundled)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan-bundled-tou-transitional",
+          "plan": "Red Qantas Plan (Bundled)(TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan-demand",
+          "plan": "Red Qantas Plan (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-qantas-plan-tou-transitional",
+          "plan": "Red Qantas Plan (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-rotary-d9815-demand",
+          "plan": "Red Rotary D9815 (Demand)",
           "verified": false
         },
         {
@@ -18474,6 +19169,11 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-red-energy-red-rotary-d9815-tou-transitional",
+          "plan": "Red Rotary D9815 (TOU Transitional)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-red-energy-red-taronga-flex",
           "plan": "Red Taronga Flex",
           "verified": false
@@ -18489,6 +19189,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-ausgrid-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-wildlife-demand",
+          "plan": "Red Wildlife (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-ausgrid-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -18501,6 +19211,11 @@
         {
           "id": "au-nsw-ausgrid-red-energy-red-wildlife-saver-tou-transitional",
           "plan": "Red Wildlife Saver (TOU Transitional)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-ausgrid-red-energy-red-wildlife-tou-transitional",
+          "plan": "Red Wildlife (TOU Transitional)",
           "verified": false
         },
         {
@@ -18679,6 +19394,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-business-demand",
+          "plan": "Red Business (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -18691,6 +19416,11 @@
         {
           "id": "au-nsw-endeavour-red-energy-red-business-saver-tou-seasonal",
           "plan": "Red Business Saver (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-business-tou-seasonal",
+          "plan": "Red Business (TOU Seasonal)",
           "verified": false
         },
         {
@@ -18709,6 +19439,91 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-living-energy-demand",
+          "plan": "Red Living Energy (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-living-energy-tou-seasonal",
+          "plan": "Red Living Energy (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-business-plus-demand",
+          "plan": "Red Qantas Business Plus (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-business-plus-tou-seasonal",
+          "plan": "Red Qantas Business Plus (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-home-business-demand",
+          "plan": "Red Qantas Home Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-home-business-tou-seasonal",
+          "plan": "Red Qantas Home Business (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan-bundled-demand",
+          "plan": "Red Qantas Plan (Bundled)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan-bundled-tou-seasonal",
+          "plan": "Red Qantas Plan (Bundled)(TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan-demand",
+          "plan": "Red Qantas Plan (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-qantas-plan-tou-seasonal",
+          "plan": "Red Qantas Plan (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-rotary-d9815-demand",
+          "plan": "Red Rotary D9815 (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-red-energy-red-rotary-d9815-saver",
           "plan": "Red Rotary D9815 Saver",
           "verified": false
@@ -18721,6 +19536,11 @@
         {
           "id": "au-nsw-endeavour-red-energy-red-rotary-d9815-saver-tou-seasonal",
           "plan": "Red Rotary D9815 Saver (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-rotary-d9815-tou-seasonal",
+          "plan": "Red Rotary D9815 (TOU Seasonal)",
           "verified": false
         },
         {
@@ -18739,6 +19559,16 @@
           "verified": false
         },
         {
+          "id": "au-nsw-endeavour-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-wildlife-demand",
+          "plan": "Red Wildlife (Demand)",
+          "verified": false
+        },
+        {
           "id": "au-nsw-endeavour-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -18751,6 +19581,11 @@
         {
           "id": "au-nsw-endeavour-red-energy-red-wildlife-saver-tou-seasonal",
           "plan": "Red Wildlife Saver (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-red-energy-red-wildlife-tou-seasonal",
+          "plan": "Red Wildlife (TOU Seasonal)",
           "verified": false
         },
         {
@@ -19015,6 +19850,26 @@
         {
           "id": "au-nsw-endeavour-actewagl-business-time-of-use-plan-with-controlled-load",
           "plan": "Business time-of use plan with controlled load",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-actewagl-endeavour-certain-saver-home",
+          "plan": "Endeavour Certain Saver - home",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-actewagl-endeavour-certain-saver-home-controlled-load-1",
+          "plan": "Endeavour Certain Saver - home + controlled load 1",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-actewagl-endeavour-certain-saver-home-controlled-load-1-2",
+          "plan": "Endeavour Certain Saver - home + controlled load 1&2",
+          "verified": false
+        },
+        {
+          "id": "au-nsw-endeavour-actewagl-endeavour-certain-saver-home-controlled-load-2",
+          "plan": "Endeavour Certain Saver - home + controlled load 2",
           "verified": false
         },
         {
@@ -19893,6 +20748,11 @@
         {
           "id": "au-qld-energex-amber-electric-amber-plan-controlled-load",
           "plan": "Amber Plan + Controlled Load",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
           "verified": false
         },
         {
@@ -22226,6 +23086,16 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-origin-energy-origin-business-go-solar-variable",
           "plan": "Origin Business Go Solar Variable",
           "verified": false
@@ -22767,6 +23637,46 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-150-sign-up-credit",
+          "plan": "Red Business ($150 Sign Up Credit)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-150-sign-up-credit-demand",
+          "plan": "Red Business ($150 Sign Up Credit)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-150-sign-up-credit-demand-v2",
+          "plan": "Red Business ($150 Sign Up Credit)(Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-150-sign-up-credit-tou-int-v2",
+          "plan": "Red Business ($150 Sign Up Credit)(TOU INT V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-150-sign-up-credit-wift",
+          "plan": "Red Business ($150 Sign Up Credit)(WIFT)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-demand",
+          "plan": "Red Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-demand-v2",
+          "plan": "Red Business (Demand V2)",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -22817,6 +23727,16 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-red-energy-red-business-tou-interval-v2",
+          "plan": "Red Business (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-business-wift",
+          "plan": "Red Business (WIFT)",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-red-energy-red-ev-saver",
           "plan": "Red EV Saver",
           "verified": false
@@ -22837,8 +23757,193 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-demand",
+          "plan": "Red Living Energy (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-demand-v2",
+          "plan": "Red Living Energy (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-solar",
+          "plan": "Red Living Energy Solar",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-solar-demand",
+          "plan": "Red Living Energy Solar (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-solar-demand-v2",
+          "plan": "Red Living Energy Solar (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-solar-tou-interval-v2",
+          "plan": "Red Living Energy Solar (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-living-energy-tou-interval-v2",
+          "plan": "Red Living Energy (TOU Interval V2)",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-red-energy-red-power5-tou-interval-v2",
           "plan": "Red Power5 (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-business-plus-demand",
+          "plan": "Red Qantas Business Plus (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-business-plus-demand-v2",
+          "plan": "Red Qantas Business Plus (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-business-plus-tou-interval-v2",
+          "plan": "Red Qantas Business Plus (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-business-plus-wift",
+          "plan": "Red Qantas Business Plus (WIFT)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-home-business-demand",
+          "plan": "Red Qantas Home Business (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-home-business-demand-v2",
+          "plan": "Red Qantas Home Business (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-home-business-tou-interval-v2",
+          "plan": "Red Qantas Home Business (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-home-business-wift",
+          "plan": "Red Qantas Home Business (WIFT)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-bundled-demand",
+          "plan": "Red Qantas Plan (Bundled)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-bundled-demand-v2",
+          "plan": "Red Qantas Plan (Bundled)(Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-bundled-tou-interval-v2",
+          "plan": "Red Qantas Plan (Bundled)(TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-demand",
+          "plan": "Red Qantas Plan (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-demand-v2",
+          "plan": "Red Qantas Plan (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-plan-tou-interval-v2",
+          "plan": "Red Qantas Plan (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar",
+          "plan": "Red Qantas Solar",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-bundled",
+          "plan": "Red Qantas Solar (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-bundled-demand",
+          "plan": "Red Qantas Solar (Bundled)(Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-bundled-demand-v2",
+          "plan": "Red Qantas Solar (Bundled)(Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-bundled-tou-interval-v2",
+          "plan": "Red Qantas Solar (Bundled)(TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-demand",
+          "plan": "Red Qantas Solar (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-demand-v2",
+          "plan": "Red Qantas Solar (Demand V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-qantas-solar-tou-interval-v2",
+          "plan": "Red Qantas Solar (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-rotary-d9815-demand",
+          "plan": "Red Rotary D9815 (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-rotary-d9815-demand-v2",
+          "plan": "Red Rotary D9815 (Demand V2)",
           "verified": false
         },
         {
@@ -22862,6 +23967,26 @@
           "verified": false
         },
         {
+          "id": "au-qld-energex-red-energy-red-rotary-d9815-tou-interval-v2",
+          "plan": "Red Rotary D9815 (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-wildlife-demand",
+          "plan": "Red Wildlife (Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-wildlife-demand-v2",
+          "plan": "Red Wildlife (Demand V2)",
+          "verified": false
+        },
+        {
           "id": "au-qld-energex-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -22879,6 +24004,11 @@
         {
           "id": "au-qld-energex-red-energy-red-wildlife-saver-tou-interval-v2",
           "plan": "Red Wildlife Saver (TOU Interval V2)",
+          "verified": false
+        },
+        {
+          "id": "au-qld-energex-red-energy-red-wildlife-tou-interval-v2",
+          "plan": "Red Wildlife (TOU Interval V2)",
           "verified": false
         },
         {
@@ -23714,6 +24844,11 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-amber-electric-amber-small-business-plan",
+          "plan": "Amber Small Business Plan",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-amber-electric-amber-small-business-plan-extra-large-usage",
           "plan": "Amber Small Business Plan (Extra Large Usage)",
           "verified": false
@@ -24193,6 +25328,11 @@
         }
       ],
       "ENGIE": [
+        {
+          "id": "au-sa-sa-power-networks-engie-sa-engie-battery-set-and-forget-extra-elec",
+          "plan": "SA ENGIE Battery Set and Forget_Extra elec",
+          "verified": false
+        },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-business-everyday-elec",
           "plan": "SA ENGIE - Business Everyday Elec",
@@ -25238,6 +26378,16 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-origin-energy-origin-business-day-shift",
+          "plan": "Origin Business Day Shift",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-origin-energy-origin-business-early-shift",
+          "plan": "Origin Business Early Shift",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-origin-energy-origin-business-go-solar-variable",
           "plan": "Origin Business Go Solar Variable",
           "verified": false
@@ -25619,6 +26769,11 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-red-energy-red-business",
+          "plan": "Red Business",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-red-energy-red-business-saver",
           "plan": "Red Business Saver",
           "verified": false
@@ -25634,8 +26789,83 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-red-energy-red-business-seasonal-demand",
+          "plan": "Red Business (Seasonal Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-business-tou-seasonal",
+          "plan": "Red Business (TOU Seasonal)",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-red-energy-red-ev-saver",
           "plan": "Red EV Saver",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-living-energy",
+          "plan": "Red Living Energy",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-living-energy-toucl",
+          "plan": "Red Living Energy (TOUCL)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-business-plus",
+          "plan": "Red Qantas Business Plus",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-business-plus-seasonal-demand",
+          "plan": "Red Qantas Business Plus (Seasonal Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-business-plus-tou-seasonal",
+          "plan": "Red Qantas Business Plus (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-home-business",
+          "plan": "Red Qantas Home Business",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-home-business-seasonal-demand",
+          "plan": "Red Qantas Home Business (Seasonal Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-home-business-tou-seasonal",
+          "plan": "Red Qantas Home Business (TOU Seasonal)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-plan",
+          "plan": "Red Qantas Plan",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-plan-bundled",
+          "plan": "Red Qantas Plan (Bundled)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-plan-bundled-toucl",
+          "plan": "Red Qantas Plan (Bundled)(TOUCL)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-qantas-plan-toucl",
+          "plan": "Red Qantas Plan (TOUCL)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-rotary-d9815",
+          "plan": "Red Rotary D9815",
           "verified": false
         },
         {
@@ -25649,6 +26879,16 @@
           "verified": false
         },
         {
+          "id": "au-sa-sa-power-networks-red-energy-red-rotary-d9815-toucl",
+          "plan": "Red Rotary D9815 (TOUCL)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-wildlife",
+          "plan": "Red Wildlife",
+          "verified": false
+        },
+        {
           "id": "au-sa-sa-power-networks-red-energy-red-wildlife-saver",
           "plan": "Red Wildlife Saver",
           "verified": false
@@ -25656,6 +26896,11 @@
         {
           "id": "au-sa-sa-power-networks-red-energy-red-wildlife-saver-toucl",
           "plan": "Red Wildlife Saver (TOUCL)",
+          "verified": false
+        },
+        {
+          "id": "au-sa-sa-power-networks-red-energy-red-wildlife-toucl",
+          "plan": "Red Wildlife (TOUCL)",
           "verified": false
         },
         {
@@ -28048,6 +29293,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-amber-electric-amber-small-business-plan-sme",
+          "plan": "Amber Small Business Plan SME",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-amber-electric-amber-small-business-plan-tou-extra-large-usage",
           "plan": "Amber Small Business Plan TOU (Extra Large Usage)",
           "verified": false
@@ -28250,6 +29500,11 @@
         {
           "id": "au-vic-jemena-amber-electric-amber-small-business-plan-small-usage-sme",
           "plan": "Amber Small Business Plan (Small Usage) SME",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-amber-electric-amber-small-business-plan-sme",
+          "plan": "Amber Small Business Plan SME",
           "verified": false
         },
         {
@@ -28458,6 +29713,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-amber-electric-amber-small-business-plan-sme",
+          "plan": "Amber Small Business Plan SME",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-amber-electric-amber-small-business-plan-tou-extra-large-usage",
           "plan": "Amber Small Business Plan TOU (Extra Large Usage)",
           "verified": false
@@ -28660,6 +29920,11 @@
         {
           "id": "au-vic-united-energy-amber-electric-amber-small-business-plan-small-usage-sme",
           "plan": "Amber Small Business Plan (Small Usage) SME",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-amber-electric-amber-small-business-plan-sme",
+          "plan": "Amber Small Business Plan SME",
           "verified": false
         },
         {
@@ -31652,6 +32917,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-citipower",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate  With Controlled Load)-Citipower",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-globird-energy-globird-classic-residential-flat-rate-without-controlled-load-citipower",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate  Without Controlled Load)-Citipower",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-globird-energy-globird-classic-residential-flexible-rate-citipower",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate) Citipower",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-globird-energy-globird-classic-residential-flexible-rate-with-cl-citipower",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate With CL) Citipower",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-globird-energy-globird-combo-four4free-residential-flexible-rate-citipower",
           "plan": "GloBird  Combo FOUR4FREE Residential (Flexible Rate ) Citipower",
           "verified": false
@@ -32004,6 +33289,26 @@
         {
           "id": "au-vic-jemena-globird-energy-globird-boost-residential-two-rate-with-cl-jemena",
           "plan": "GloBird  BOOST Residential (Two Rate With CL) Jemena",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-jemena",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-Jemena",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-globird-energy-globird-classic-residential-flat-rate-without-controlled-load-jemena",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate Without Controlled Load)-Jemena",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-globird-energy-globird-classic-residential-flexible-rate-jemena",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate) Jemena",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-globird-energy-globird-classic-residential-flexible-rate-with-cl-jemena",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate With CL) Jemena",
           "verified": false
         },
         {
@@ -32367,6 +33672,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-powercor",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-Powercor",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-globird-energy-globird-classic-residential-flat-rate-without-controlled-load-powercor",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate Without Controlled Load)-Powercor",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-globird-energy-globird-classic-residential-flexible-rate-powercor",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate) Powercor",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-globird-energy-globird-classic-residential-flexible-ratewith-cl-powercor",
+          "plan": "GloBird  CLASSIC Residential (Flexible RateWith CL) Powercor",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-globird-energy-globird-combo-four4free-residential-flexible-rate-powercor",
           "plan": "GloBird  Combo FOUR4FREE Residential (Flexible Rate) Powercor",
           "verified": false
@@ -32719,6 +34044,26 @@
         {
           "id": "au-vic-united-energy-globird-energy-globird-boost-residential-two-rate-with-cl-united-energy",
           "plan": "GloBird  BOOST Residential (Two Rate With CL) United Energy",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-united-energy",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-United Energy",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-globird-energy-globird-classic-residential-flat-rate-without-controlled-load-united-energy",
+          "plan": "GloBird  CLASSIC Residential (Flat Rate Without Controlled Load)-United Energy",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-globird-energy-globird-classic-residential-flexible-rate-united-energy",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate) United Energy",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-globird-energy-globird-classic-residential-flexible-rate-with-cl-united-energy",
+          "plan": "GloBird  CLASSIC Residential (Flexible Rate With CL) United Energy",
           "verified": false
         },
         {
@@ -34517,6 +35862,31 @@
       ],
       "Origin Energy": [
         {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-cheap-bills-oct-26-residential-demand",
           "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
           "verified": false
@@ -34549,6 +35919,36 @@
         {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Comparable (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -34642,6 +36042,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-club-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare Club - July'26 (Single Rate)",
           "verified": false
@@ -34702,6 +36122,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare the Market - July'26 (Single Rate)",
           "verified": false
@@ -34749,6 +36189,31 @@
         {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-compare-the-market-single-rate-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Compare the Market (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-electricity-monster-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -34957,6 +36422,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-go-switch-july-26-single-rate",
           "plan": "Origin Affinity Variable - Go Switch - July'26 (Single Rate)",
           "verified": false
@@ -35134,6 +36619,31 @@
         {
           "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - One Click Switch (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-citipower-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -37322,6 +38832,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-citipower-origin-energy-origin-business-steady-dec-26-single-rate",
+          "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
           "id": "au-vic-citipower-origin-energy-origin-business-usage-advantage-2-period-tou",
           "plan": "Origin Business Usage Advantage (2 Period TOU)",
           "verified": false
@@ -38432,6 +39947,31 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-cheap-bills-oct-26-residential-demand",
           "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
           "verified": false
@@ -38464,6 +40004,36 @@
         {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Comparable (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -38557,6 +40127,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-club-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare Club - July'26 (Single Rate)",
           "verified": false
@@ -38617,6 +40207,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare the Market - July'26 (Single Rate)",
           "verified": false
@@ -38664,6 +40274,31 @@
         {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-compare-the-market-single-rate-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Compare the Market (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-electricity-monster-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -38872,6 +40507,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-go-switch-july-26-single-rate",
           "plan": "Origin Affinity Variable - Go Switch - July'26 (Single Rate)",
           "verified": false
@@ -39049,6 +40704,31 @@
         {
           "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - One Click Switch (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-jemena-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -40687,6 +42367,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-jemena-origin-energy-origin-business-steady-dec-26-single-rate",
+          "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
           "id": "au-vic-jemena-origin-energy-origin-business-usage-advantage-2-period-tou",
           "plan": "Origin Business Usage Advantage (2 Period TOU)",
           "verified": false
@@ -41647,6 +43332,31 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-cheap-bills-oct-26-residential-demand",
           "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
           "verified": false
@@ -41679,6 +43389,36 @@
         {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Comparable (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -41772,6 +43512,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-club-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare Club - July'26 (Single Rate)",
           "verified": false
@@ -41832,6 +43592,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare the Market - July'26 (Single Rate)",
           "verified": false
@@ -41879,6 +43659,31 @@
         {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-compare-the-market-single-rate-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Compare the Market (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-electricity-monster-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -42087,6 +43892,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-go-switch-july-26-single-rate",
           "plan": "Origin Affinity Variable - Go Switch - July'26 (Single Rate)",
           "verified": false
@@ -42264,6 +44089,31 @@
         {
           "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - One Click Switch (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-powercor-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -44482,6 +46332,11 @@
           "verified": false
         },
         {
+          "id": "au-vic-powercor-origin-energy-origin-business-steady-dec-26-single-rate",
+          "plan": "Origin Business Steady - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
           "id": "au-vic-powercor-origin-energy-origin-business-usage-advantage-2-period-tou",
           "plan": "Origin Business Usage Advantage (2 Period TOU)",
           "verified": false
@@ -45607,6 +47462,31 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-cheap-bills-oct-26-residential-demand",
           "plan": "Origin Affinity Variable - Cheap Bills - Oct'26 (Residential Demand)",
           "verified": false
@@ -45639,6 +47519,36 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Comparable (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-residential-demand-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-comparable-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Comparable - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -45732,6 +47642,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-club-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-club-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare Club - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-club-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare Club - July'26 (Single Rate)",
           "verified": false
@@ -45792,6 +47722,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Compare the Market - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-july-26-single-rate",
           "plan": "Origin Affinity Variable - Compare the Market - July'26 (Single Rate)",
           "verified": false
@@ -45839,6 +47789,31 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-compare-the-market-single-rate-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - Compare the Market (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-electricity-monster-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-electricity-monster-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-electricity-monster-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -46047,6 +48022,26 @@
           "verified": false
         },
         {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-go-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-go-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - Go Switch - Dec'26 (Time of Use with Dedicated Circuit)",
+          "verified": false
+        },
+        {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-go-switch-july-26-single-rate",
           "plan": "Origin Affinity Variable - Go Switch - July'26 (Single Rate)",
           "verified": false
@@ -46224,6 +48219,31 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-2-period-tou-with-dedicated-circuit",
           "plan": "Origin Affinity Variable - One Click Switch (2 Period TOU with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-dec-26-residential-demand",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Residential Demand)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-dec-26-single-rate-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Single Rate with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-affinity-variable-one-click-switch-dec-26-time-of-use-with-dedicated-circuit",
+          "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use with Dedicated Circuit)",
           "verified": false
         },
         {
@@ -48049,6 +50069,11 @@
         {
           "id": "au-vic-united-energy-origin-energy-origin-business-solar-boost-tou-5-day-with-dedicated-circuit",
           "plan": "Origin Business Solar Boost (TOU 5 Day with Dedicated Circuit)",
+          "verified": false
+        },
+        {
+          "id": "au-vic-united-energy-origin-energy-origin-business-steady-dec-26-single-rate",
+          "plan": "Origin Business Steady - Dec'26 (Single Rate)",
           "verified": false
         },
         {
