@@ -290,7 +290,7 @@ Raw-JSON consumption stays fully supported; the SDK is sugar, not a gate.
   *become* community-owned without a rename or data migration. The `OWNER`
   placeholder is the only hard blocker and it's a one-line fix at publish time.
 - Consequences. Before Phase 3 publish: set schema `$id`, add `CODEOWNERS`, decide
-  account-vs-org. Tracked in NEXT-STEPS Phase 3.
+  account-vs-org.
 
 ---
 
@@ -427,4 +427,4 @@ no precision disappears silently.
 Decisions above are `DECIDED` except §6's two ToS confirmations (`DEFERRED` →
 Phase 1). The rest is mechanical: finalise the Appendix-A schema, add CI + PII
 scan, write the AU-CDR importer, the `wallbox` adapter, then the SDK + add-on
-consumer. See `NEXT-STEPS.md`.
+consumer.
