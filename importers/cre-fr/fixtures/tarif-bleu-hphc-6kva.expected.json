@@ -10,11 +10,11 @@
     "unit": "kWh",
     "timezone": "Europe/Paris",
     "source": "provider",
-    "sourceUrl": "https://www.data.gouv.fr/fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite/",
+    "sourceUrl": "https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels",
     "license": "other",
     "updated": "2026-06-20",
     "verified": false,
-    "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu), published by the CRE as open data on data.gouv.fr under Licence Ouverte / Etalab 2.0 (commercial reuse + redistribution with attribution). Attribute the CRE; recorded as license:other (Etalab 2.0 ~ CC BY).",
+    "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.",
     "coverage": {
       "national": true
     }

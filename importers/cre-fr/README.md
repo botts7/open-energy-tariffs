@@ -5,10 +5,10 @@ Maps the French **Tarif réglementé de vente** (EDF *Tarif Bleu*) — published
 
 - **Coverage:** national (Enedis network). One entry per *option × subscribed power*
   (kVA): **Base** (flat) and **HP/HC** (two-band Heures Pleines / Heures Creuses).
-- **Licence:** **Licence Ouverte / Etalab 2.0** — commercial reuse + redistribution
-  with attribution. Etalab 2.0 is CC-BY-compatible but not literally CC BY 4.0, so
-  entries are written with `meta.license: "other"` + CRE attribution in `meta.notes`.
-- **Source:** <https://www.data.gouv.fr/fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite/>
+- **Licence:** none stated. data.gouv.fr lists the dataset as `notspecified`, so
+  entries are written with `meta.license: "other"` + CRE source, date and terms in
+  `meta.notes`. See [LICENSING.md §8](../../LICENSING.md).
+- **Source:** <https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels>
 
 ## Run
 
