@@ -10,6 +10,10 @@ window.OET = window.OET || {};
 
 const WEEKDAY_DAYS = 261, WEEKEND_DAYS = 104; // ~per year
 
+// Kinds the weekly-profile engine can price; a daytype plan needs each day's
+// calendar value, so it is refused (null). Mirrors packages/sdk-js/cost.mjs.
+OET.canEstimate = function (tariff) { return !!tariff && (tariff.kind === 'flat' || tariff.kind === 'tou'); };
+
 // Canonical tariff -> { weekday:[24 rates], weekend:[24 rates], supplyDaily }.
 OET.hourlyRates = function (tariff) {
   const imp = tariff.import || {};
@@ -45,7 +49,7 @@ OET.hourlyRates = function (tariff) {
 
 // Estimate annual cost (currency major units). usage may include exportKwh.
 OET.estimateAnnualCost = function (tariff, usage) {
-  if (!tariff || !usage) return null;
+  if (!OET.canEstimate(tariff) || !usage) return null;
   const r = OET.hourlyRates(tariff);
   let energy = 0;
   for (let h = 0; h < 24; h++) {
@@ -85,7 +89,7 @@ OET.bandHours = function (tariff) {
 // export credit, and the net total. -> { total, energy, supply, exportCredit,
 // exportKwh, annualKwh, bands:[{name,rate,kwh,cost}] }.
 OET.costBreakdown = function (tariff, usage) {
-  if (!tariff || !usage) return null;
+  if (!OET.canEstimate(tariff) || !usage) return null;
   const bh = OET.bandHours(tariff);
   const WD = 261, WE = 104;
   const acc = {};
@@ -244,7 +248,7 @@ OET.parseIntervals = function (text) {
 // HISTORICAL replay: cost the user's ACTUAL intervals against a plan's bands for
 // their data's period, then annualise. -> { periodCost, annual, days }.
 OET.estimateFromIntervals = function (tariff, parsed) {
-  if (!tariff || !parsed || !parsed.intervals.length) return null;
+  if (!OET.canEstimate(tariff) || !parsed || !parsed.intervals.length) return null;
   const r = OET.hourlyRates(tariff);
   let energy = 0;
   for (const iv of parsed.intervals) energy += iv.kwh * (iv.we ? r.weekend : r.weekday)[iv.hour];

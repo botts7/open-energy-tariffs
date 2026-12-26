@@ -11,6 +11,9 @@
 // Cost engine — "which plan is cheapest for me".
 export * from './cost.mjs';
 
+// Day-type plans (kind "daytype", e.g. EDF Tempo): band at an instant from observed calendar values.
+export * from './daytype.mjs';
+
 // Set to the real Pages/Release base at publish (schema $id OWNER too).
 export const DEFAULT_BASE = 'https://botts7.github.io/open-energy-tariffs';
 
