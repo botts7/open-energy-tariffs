@@ -18,9 +18,26 @@
       "observations": { "tempo": { "2026-08-02": "blue" } },
       "expect": [
         { "at": "2026-08-03T05:59:00+02:00", "band": "blue-hc", "rate": 0.12 },
-        { "at": "2026-08-03T06:00:00+02:00", "gap": { "calendar": "tempo", "day": "2026-08-03" } },
-        { "at": "2026-08-03T23:00:00+02:00", "gap": { "calendar": "tempo", "day": "2026-08-03" } },
-        { "at": "2026-08-04T05:00:00+02:00", "gap": { "calendar": "tempo", "day": "2026-08-03" } }
+        { "at": "2026-08-03T06:00:00+02:00", "gap": { "reason": "missing-value", "calendar": "tempo", "day": "2026-08-03" } },
+        { "at": "2026-08-03T23:00:00+02:00", "gap": { "reason": "missing-value", "calendar": "tempo", "day": "2026-08-03" } },
+        { "at": "2026-08-04T05:00:00+02:00", "gap": { "reason": "missing-value", "calendar": "tempo", "day": "2026-08-03" } }
+      ]
+    },
+    {
+      "name": "a value the calendar does not declare is a gap too, never a fall-through",
+      "from": "resolved-schedule-missing-observation",
+      "observations": { "tempo": { "2027-01-12": "RED" } },
+      "expect": [
+        { "at": "2027-01-12T07:00:00+01:00", "gap": { "reason": "undeclared-value", "calendar": "tempo", "day": "2027-01-12", "value": "RED" } }
+      ]
+    },
+    {
+      "name": "before validFrom the price is unknown; validFrom is a local date, so 05:00 on that date is priced with the colour of the day before",
+      "from": "resolved-schedule-version-gap",
+      "observations": { "tempo": { "2026-01-31": "blue" } },
+      "expect": [
+        { "at": "2026-01-31T12:00:00+01:00", "gap": { "reason": "before-valid-from", "validFrom": "2026-02-01" } },
+        { "at": "2026-02-01T05:00:00+01:00", "band": "blue-hc", "rate": 0.12 }
       ]
     },
     {

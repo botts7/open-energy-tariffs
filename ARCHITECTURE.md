@@ -123,7 +123,7 @@ documented as a hand-off, never stored.
   | Geographic coverage (mapping) | ✅ | `meta.coverage` (postcodes / gsp / utilityId → boundary data) |
   | Tiered / block (stepped by kWh) | v1.1 | `band.tiers[]` `{ upTo, rate }` |
   | Demand charges (c/kW peak) | v1.1 | `tariff.demand[]` `{ window, rate }` |
-  | **Day-type / colour days** (e.g. FR EDF **Tempo**: blue/white/red) | proposed | `tariff.kind: "daytype"` + `tariff.calendars[]` `{ id, values, dayStartsAt }` + `interval.dayType` `{ calendar, values }`. A new kind, not an extra field, so a v1 client detects the plan instead of ignoring the condition. Observed colours stay out of tariff files; an unknown colour is a gap, never a default (`packages/sdk-js/daytype.mjs`) |
+  | **Day-type / colour days** (e.g. FR EDF **Tempo**: blue/white/red) | proposed | `tariff.kind: "daytype"` + `tariff.calendars[]` `{ id, values, dayStartsAt }` + `interval.dayType` `{ calendar, values }`. A new kind, not an extra field, so a v1 client detects the plan instead of ignoring the condition. Observed colours stay out of tariff files; an unknown or undeclared colour, or a date before `validFrom`, is a gap, never a default. Each value prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/daytype.mjs`) |
 
 - Rationale. Path-based major versioning lets old and new coexist on a CDN with
   zero ambiguity; strict-in/tolerant-out is the standard contract that lets the

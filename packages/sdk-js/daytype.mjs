@@ -47,18 +47,26 @@ function timeMatch(iv, minute) {
   return from < to ? minute >= from && minute < to : minute >= from || minute < to;
 }
 
+const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+
 /**
  * Band that prices `instant` for a daytype entry, given observed calendar values.
- * Returns { band, rate }, { gap: true, calendar, day } when a covering interval
- * depends on a day whose value is unknown, or null when no interval covers it.
- * Later intervals override earlier ones, as in hourlyRates. A gap is never
- * filled by another band: guessing the day's value could price a red day as blue.
+ * Returns { band, rate }, or { gap: true, reason, ... } when the price is unknown:
+ * - 'before-valid-from': the instant's local date is before tariff.validFrom;
+ * - 'missing-value': a covering interval depends on a day with no observed value;
+ * - 'undeclared-value': that day's value is not one of the calendar's values.
+ * A gap is never filled by another band: guessing the day's value could price a
+ * red day as blue. Returns null only when no interval covers the instant, which
+ * dayTypeIssues rejects for a valid plan.
  */
 export function bandAt(entry, observations, instant) {
   const { tariff, meta } = entry;
   if (tariff.kind !== 'daytype') throw new Error(`bandAt: kind "${tariff.kind}" is not daytype`);
+  // Without a zone, Intl would silently use the host's: refuse instead.
+  if (!meta?.timezone) throw new Error('bandAt: a daytype plan needs meta.timezone');
   const local = localParts(instant, meta.timezone);
-  if (!WEEK.includes(local.weekday)) throw new Error(`bandAt: unexpected weekday ${local.weekday}`);
+  if (tariff.validFrom && local.date < tariff.validFrom)
+    return { gap: true, reason: 'before-valid-from', validFrom: tariff.validFrom };
   const calendars = Object.fromEntries(tariff.calendars.map((c) => [c.id, c]));
   let band = null;
   for (const iv of tariff.import.schedule) {
@@ -67,7 +75,8 @@ export function bandAt(entry, observations, instant) {
       const cal = calendars[iv.dayType.calendar];
       const day = calendarDay(local, cal);
       const value = observations?.[cal.id]?.[day];
-      if (value === undefined) return { gap: true, calendar: cal.id, day };
+      if (value === undefined) return { gap: true, reason: 'missing-value', calendar: cal.id, day };
+      if (!cal.values.includes(value)) return { gap: true, reason: 'undeclared-value', calendar: cal.id, day, value };
       if (!iv.dayType.values.includes(value)) continue;
     }
     band = iv.band;
@@ -76,27 +85,58 @@ export function bandAt(entry, observations, instant) {
   return { band, rate: tariff.import.bands.find((b) => b.id === band).rate };
 }
 
-/** Structural rules the JSON Schema cannot express; [] when the entry is sound. */
+/**
+ * Rules the JSON Schema cannot express; [] when the entry is sound. For a daytype
+ * plan, every value of its calendar must price each minute of the week exactly
+ * once, so no value falls through to nothing or depends on interval order, and
+ * the plan carries nothing bandAt does not read (seasons, tiers, dayType outside
+ * import.schedule).
+ */
 export function dayTypeIssues(tariff) {
   const issues = [];
-  const intervals = [
-    ...(tariff.import?.schedule || []),
+  const elsewhere = [
     ...(tariff.export?.schedule || []),
     ...(tariff.controlledLoad || []).flatMap((cl) => cl.schedule || []),
   ];
-  const withDayType = intervals.filter((iv) => iv.dayType);
+  const schedule = tariff.import?.schedule || [];
   if (tariff.kind !== 'daytype') {
-    if (withDayType.length) issues.push(`interval.dayType needs kind "daytype" (kind is "${tariff.kind}")`);
+    if ([...schedule, ...elsewhere].some((iv) => iv.dayType)) issues.push(`interval.dayType needs kind "daytype" (kind is "${tariff.kind}")`);
     return issues;
+  }
+  if (elsewhere.some((iv) => iv.dayType)) issues.push('dayType is only read in import.schedule');
+  if (tariff.seasons) issues.push('a daytype plan cannot have seasons');
+  for (const b of tariff.import?.bands || []) {
+    if (b.seasonRates) issues.push(`band "${b.id}": a daytype plan cannot have seasonRates`);
+    if (b.tiers) issues.push(`band "${b.id}": a daytype plan cannot have tiers`);
   }
   const calendars = Object.fromEntries((tariff.calendars || []).map((c) => [c.id, c]));
   if (Object.keys(calendars).length !== (tariff.calendars || []).length) issues.push('duplicate calendars[].id');
+  const withDayType = schedule.filter((iv) => iv.dayType);
   if (!withDayType.length) issues.push('a daytype plan needs at least one interval with dayType');
+  let refsOk = true;
   for (const iv of withDayType) {
     const cal = calendars[iv.dayType.calendar];
-    if (!cal) { issues.push(`dayType references calendar "${iv.dayType.calendar}" not in calendars`); continue; }
+    if (!cal) { issues.push(`dayType references calendar "${iv.dayType.calendar}" not in calendars`); refsOk = false; continue; }
     for (const v of iv.dayType.values)
-      if (!cal.values.includes(v)) issues.push(`dayType value "${v}" is not a value of calendar "${cal.id}"`);
+      if (!cal.values.includes(v)) { issues.push(`dayType value "${v}" is not a value of calendar "${cal.id}"`); refsOk = false; }
+  }
+  const used = [...new Set(withDayType.map((iv) => iv.dayType.calendar).filter((id) => calendars[id]))];
+  if (used.length > 1) { issues.push(`intervals depend on ${used.length} calendars (${used.join(', ')}); one per plan is supported`); refsOk = false; }
+  if (!refsOk || !used.length) return issues;
+
+  const cal = calendars[used[0]];
+  for (const value of cal.values) {
+    const applies = schedule.filter((iv) => !iv.dayType || iv.dayType.values.includes(value));
+    let reported = false;
+    for (const weekday of WEEK) {
+      for (let m = 0; m < 24 * 60 && !reported; m++) {
+        const n = applies.filter((iv) => daysMatch(iv.days, weekday) && timeMatch(iv, m)).length;
+        if (n !== 1) {
+          issues.push(`calendar "${cal.id}" value "${value}": ${weekday} ${hhmm(m)} is covered by ${n} intervals (exactly 1 needed)`);
+          reported = true;
+        }
+      }
+    }
   }
   return issues;
 }
