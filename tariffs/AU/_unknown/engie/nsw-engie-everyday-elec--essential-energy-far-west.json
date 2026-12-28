@@ -5,14 +5,14 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
-    "plan": "NSW ENGIE - Everyday Elec",
+    "plan": "NSW -ENGIE Everyday Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -295,8 +295,8 @@
         "3707"
       ]
     },
-    "sourceId": "ENG1207101MRE2@EME",
-    "sourceUpdated": "2026-10-26T14:05:24.406Z"
+    "sourceId": "ENG1229682MRE1@EME",
+    "sourceUpdated": "2026-12-22T14:05:32.333Z"
   },
   "tariff": {
     "kind": "tou",
@@ -305,23 +305,29 @@
         {
           "id": "peak",
           "name": "Peak",
-          "rate": 0.4996,
+          "rate": 0.475,
           "role": "peak"
         },
         {
           "id": "off-peak",
           "name": "Off-Peak",
-          "rate": 0.2293,
+          "rate": 0.2205,
           "role": "offpeak"
         },
         {
           "id": "shoulder",
           "name": "Shoulder",
-          "rate": 0.3288,
+          "rate": 0.323,
           "role": "shoulder"
         }
       ],
       "schedule": [
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "09:00",
+          "band": "peak"
+        },
         {
           "days": "weekday",
           "from": "17:00",
@@ -342,7 +348,7 @@
         },
         {
           "days": "weekday",
-          "from": "07:00",
+          "from": "09:00",
           "to": "17:00",
           "band": "shoulder"
         },

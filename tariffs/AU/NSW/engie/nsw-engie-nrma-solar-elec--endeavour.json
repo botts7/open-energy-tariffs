@@ -6,14 +6,14 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ENGIE",
-    "plan": "NSW ENGIE - NRMA Solar Elec",
+    "plan": "NSW -ENGIE - NRMA Solar Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -151,8 +151,8 @@
         "2850"
       ]
     },
-    "sourceId": "ENG1208489MRE2@EME",
-    "sourceUpdated": "2026-10-26T14:05:41.521Z"
+    "sourceId": "ENG1229769MRE1@EME",
+    "sourceUpdated": "2026-12-22T14:05:32.399Z"
   },
   "tariff": {
     "kind": "tou",
@@ -211,17 +211,10 @@
       ]
     },
     "supply": {
-      "daily": 1.8092
+      "daily": 1.683
     },
     "export": {
       "flatRate": 0.1
-    },
-    "controlledLoad": [
-      {
-        "id": "single-rate-controlled-load",
-        "name": "Single Rate Controlled Load",
-        "rate": 0.2007
-      }
-    ]
+    }
   }
 }

@@ -6,14 +6,14 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "ENGIE",
-    "plan": "VIC _ ENGIE Business Movers Elec",
+    "plan": "VIC-ENGIE Business Movers Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-07-06",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -67,16 +67,55 @@
         "3207"
       ]
     },
-    "sourceId": "ENG761833MS@VEC",
-    "sourceUpdated": "2026-06-24T04:30:38Z"
+    "sourceId": "ENG819206MS@VEC",
+    "sourceUpdated": "2026-12-18T03:31:56Z"
   },
   "tariff": {
-    "kind": "flat",
+    "kind": "tou",
     "import": {
-      "flatRate": 0.2251
+      "bands": [
+        {
+          "id": "peak",
+          "name": "Peak",
+          "rate": 0.1494,
+          "role": "peak"
+        },
+        {
+          "id": "off-peak",
+          "name": "Off-Peak",
+          "rate": 0.1494,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "09:00",
+          "to": "21:00",
+          "band": "peak"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "09:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "weekday",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "off-peak"
+        }
+      ]
     },
     "supply": {
-      "daily": 1.3835
+      "daily": 4.6359
     },
     "export": {
       "flatRate": 0.01

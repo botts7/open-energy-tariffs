@@ -4660,7 +4660,7 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-business-everyday-elec",
-          "plan": "VIC ENGIE Business Everyday Elec",
+          "plan": "VIC-ENGIE Business- Everyday elec",
           "verified": false
         },
         {
@@ -4670,12 +4670,12 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-business-flyer-elec",
-          "plan": "VIC _ ENGIE Business Flyer Elec",
+          "plan": "VIC-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-business-greenpower-elec",
-          "plan": "VIC _ ENGIE Business -GreenPower Elec",
+          "plan": "VIC -ENGIE - Business GreenPower elec",
           "verified": false
         },
         {
@@ -4685,7 +4685,7 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-business-movers-elec",
-          "plan": "VIC _ ENGIE Business Movers Elec",
+          "plan": "VIC-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -4705,12 +4705,12 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-everyday-elec",
-          "plan": "VIC ENGIE _ Everyday Elec",
+          "plan": "VIC -ENGIE _ Everyday Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-greenpower-elec",
-          "plan": "VIC ENGIE_-GreenPower Elec",
+          "plan": "VIC-ENGIE-GreenPower Elec",
           "verified": false
         },
         {
@@ -4725,17 +4725,17 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-home-business-everyday-elec",
-          "plan": "VIC ENGIE Home Business Everyday Elec",
+          "plan": "VIC -ENGIE Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-home-business-flyer-elec",
-          "plan": "VIC _ ENGIE Home Business Flyer Elec",
+          "plan": "VIC-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-home-business-greenpower-elec",
-          "plan": "VIC_ENGIE Home Business GreenPower Elec",
+          "plan": "VIC-ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -4745,7 +4745,7 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-home-business-movers-elec",
-          "plan": "VIC_ ENGIE Home Business Movers Elec",
+          "plan": "VIC -ENGIE Home Business Movers Elec",
           "verified": false
         },
         {
@@ -4760,17 +4760,17 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-movie-perks-elec",
-          "plan": "VIC _ ENGIE Movie Perks Elec",
+          "plan": "VIC-ENGIE Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-perks-elec",
-          "plan": "VIC ENGIE -Perks Elec",
+          "plan": "VIC -ENGIE -Perks Elec",
           "verified": false
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-perks-plus-elec",
-          "plan": "VIC ENGIE Perks Plus Elec",
+          "plan": "VIC-ENGIE Perks Plus Elec",
           "verified": false
         },
         {
@@ -4780,7 +4780,7 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-seniors-elec",
-          "plan": "VIC- ENGIE Seniors Elec",
+          "plan": "VIC -_ENGIE Seniors Elec",
           "verified": false
         },
         {
@@ -4790,7 +4790,7 @@
         },
         {
           "id": "au-ausnet-services-electricity-engie-vic-engie-solar-elec",
-          "plan": "VIC ENGIE - Solar Elec",
+          "plan": "VIC-ENGIE - Solar Elec",
           "verified": false
         },
         {
@@ -4820,17 +4820,17 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-everyday-elec",
-          "plan": "NSW _ ENGIE - Business Everyday Elec",
+          "plan": "NSW-ENGIE - Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-flyer-elec",
-          "plan": "NSW _ ENGIE Business Flyer Elec",
+          "plan": "NSW-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-greenpower-elec",
-          "plan": "NSW_ ENGIE - Business GreenPower Elec",
+          "plan": "NSW_ -ENGIE - Business GreenPower_elec",
           "verified": false
         },
         {
@@ -4840,12 +4840,12 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-movers-elec",
-          "plan": "NSW _ ENGIE Business Movers Elec",
+          "plan": "NSW-ENGIE Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-business-nrma-elec",
-          "plan": "NSW_ ENGIE - Business NRMA Elec",
+          "plan": "NSW_ -ENGIE - Business NRMA Elec",
           "verified": false
         },
         {
@@ -4860,12 +4860,12 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-everyday-elec",
-          "plan": "NSW ENGIE - Everyday Elec",
+          "plan": "NSW -ENGIE Everyday Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-greenpower-elec",
-          "plan": "NSW_ ENGIE -GreenPower Elec",
+          "plan": "NSW -ENGIE - GreenPower Elec",
           "verified": false
         },
         {
@@ -4880,17 +4880,17 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-home-business-everyday-elec",
-          "plan": "NSW ENGIE -Home Business Everyday Elec",
+          "plan": "NSW -ENGIE -Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-home-business-flyer-elec",
-          "plan": "NSW _ ENGIE Home Business Flyer Elec",
+          "plan": "NSW-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-home-business-greenpower-elec",
-          "plan": "NSW ENGIE -Home Business GreenPower Elec",
+          "plan": "NSW -ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -4900,12 +4900,12 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-home-business-movers-elec",
-          "plan": "NSW ENGIE - Home Business Movers Elec",
+          "plan": "NSW -ENGIE - Home Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-home-business-nrma-elec",
-          "plan": "NSW ENGIE -Home Business NRMA Elec",
+          "plan": "NSW -ENGIE -Home Business NRMA Elec",
           "verified": false
         },
         {
@@ -4915,7 +4915,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-movers-elec",
-          "plan": "NSW - ENGIE - Movers Elec",
+          "plan": "NSW -ENGIE - Movers Elec",
           "verified": false
         },
         {
@@ -4930,17 +4930,17 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-nrma-greenpower-elec",
-          "plan": "NSW ENGIE - NRMA GreenPower Elec",
+          "plan": "NSW -ENGIE - NRMA GreenPower Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-nrma-solar-elec",
-          "plan": "NSW ENGIE - NRMA Solar Elec",
+          "plan": "NSW -ENGIE - NRMA Solar Elec",
           "verified": false
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-perks-elec",
-          "plan": "NSW- ENGIE - Perks Elec",
+          "plan": "NSW- -ENGIE - Perks Elec",
           "verified": false
         },
         {
@@ -4950,7 +4950,7 @@
         },
         {
           "id": "au-essential-energy-far-west-engie-nsw-engie-seniors-elec",
-          "plan": "NSW ENGIE -Seniors Elec",
+          "plan": "NSW -ENGIE -Seniors Elec",
           "verified": false
         },
         {
@@ -14424,17 +14424,17 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-everyday-elec",
-          "plan": "NSW _ ENGIE - Business Everyday Elec",
+          "plan": "NSW-ENGIE - Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-flyer-elec",
-          "plan": "NSW _ ENGIE Business Flyer Elec",
+          "plan": "NSW-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-greenpower-elec",
-          "plan": "NSW_ ENGIE - Business GreenPower Elec",
+          "plan": "NSW_ -ENGIE - Business GreenPower_elec",
           "verified": false
         },
         {
@@ -14444,12 +14444,12 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-movers-elec",
-          "plan": "NSW _ ENGIE Business Movers Elec",
+          "plan": "NSW-ENGIE Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-business-nrma-elec",
-          "plan": "NSW_ ENGIE - Business NRMA Elec",
+          "plan": "NSW_ -ENGIE - Business NRMA Elec",
           "verified": false
         },
         {
@@ -14464,12 +14464,12 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-everyday-elec",
-          "plan": "NSW ENGIE - Everyday Elec",
+          "plan": "NSW -ENGIE Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-greenpower-elec",
-          "plan": "NSW_ ENGIE -GreenPower Elec",
+          "plan": "NSW -ENGIE - GreenPower Elec",
           "verified": false
         },
         {
@@ -14484,17 +14484,17 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-home-business-everyday-elec",
-          "plan": "NSW ENGIE -Home Business Everyday Elec",
+          "plan": "NSW -ENGIE -Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-home-business-flyer-elec",
-          "plan": "NSW _ ENGIE Home Business Flyer Elec",
+          "plan": "NSW-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-home-business-greenpower-elec",
-          "plan": "NSW ENGIE -Home Business GreenPower Elec",
+          "plan": "NSW -ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -14504,12 +14504,12 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-home-business-movers-elec",
-          "plan": "NSW ENGIE - Home Business Movers Elec",
+          "plan": "NSW -ENGIE - Home Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-home-business-nrma-elec",
-          "plan": "NSW ENGIE -Home Business NRMA Elec",
+          "plan": "NSW -ENGIE -Home Business NRMA Elec",
           "verified": false
         },
         {
@@ -14519,7 +14519,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-movers-elec",
-          "plan": "NSW - ENGIE - Movers Elec",
+          "plan": "NSW -ENGIE - Movers Elec",
           "verified": false
         },
         {
@@ -14534,17 +14534,17 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-nrma-greenpower-elec",
-          "plan": "NSW ENGIE - NRMA GreenPower Elec",
+          "plan": "NSW -ENGIE - NRMA GreenPower Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-nrma-solar-elec",
-          "plan": "NSW ENGIE - NRMA Solar Elec",
+          "plan": "NSW -ENGIE - NRMA Solar Elec",
           "verified": false
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-perks-elec",
-          "plan": "NSW- ENGIE - Perks Elec",
+          "plan": "NSW- -ENGIE - Perks Elec",
           "verified": false
         },
         {
@@ -14554,7 +14554,7 @@
         },
         {
           "id": "au-nsw-ausgrid-engie-nsw-engie-seniors-elec",
-          "plan": "NSW ENGIE -Seniors Elec",
+          "plan": "NSW -ENGIE -Seniors Elec",
           "verified": false
         },
         {
@@ -14599,17 +14599,17 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-business-everyday-elec",
-          "plan": "NSW _ ENGIE - Business Everyday Elec",
+          "plan": "NSW-ENGIE - Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-business-flyer-elec",
-          "plan": "NSW _ ENGIE Business Flyer Elec",
+          "plan": "NSW-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-business-greenpower-elec",
-          "plan": "NSW_ ENGIE - Business GreenPower Elec",
+          "plan": "NSW_ -ENGIE - Business GreenPower_elec",
           "verified": false
         },
         {
@@ -14619,12 +14619,12 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-business-movers-elec",
-          "plan": "NSW _ ENGIE Business Movers Elec",
+          "plan": "NSW-ENGIE Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-business-nrma-elec",
-          "plan": "NSW_ ENGIE - Business NRMA Elec",
+          "plan": "NSW_ -ENGIE - Business NRMA Elec",
           "verified": false
         },
         {
@@ -14639,12 +14639,12 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-everyday-elec",
-          "plan": "NSW ENGIE - Everyday Elec",
+          "plan": "NSW -ENGIE Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-greenpower-elec",
-          "plan": "NSW_ ENGIE -GreenPower Elec",
+          "plan": "NSW -ENGIE - GreenPower Elec",
           "verified": false
         },
         {
@@ -14659,17 +14659,17 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-home-business-everyday-elec",
-          "plan": "NSW ENGIE -Home Business Everyday Elec",
+          "plan": "NSW -ENGIE -Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-home-business-flyer-elec",
-          "plan": "NSW _ ENGIE Home Business Flyer Elec",
+          "plan": "NSW-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-home-business-greenpower-elec",
-          "plan": "NSW ENGIE -Home Business GreenPower Elec",
+          "plan": "NSW -ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -14679,12 +14679,12 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-home-business-movers-elec",
-          "plan": "NSW ENGIE - Home Business Movers Elec",
+          "plan": "NSW -ENGIE - Home Business Movers Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-home-business-nrma-elec",
-          "plan": "NSW ENGIE -Home Business NRMA Elec",
+          "plan": "NSW -ENGIE -Home Business NRMA Elec",
           "verified": false
         },
         {
@@ -14694,7 +14694,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-movers-elec",
-          "plan": "NSW - ENGIE - Movers Elec",
+          "plan": "NSW -ENGIE - Movers Elec",
           "verified": false
         },
         {
@@ -14709,17 +14709,17 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-nrma-greenpower-elec",
-          "plan": "NSW ENGIE - NRMA GreenPower Elec",
+          "plan": "NSW -ENGIE - NRMA GreenPower Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-nrma-solar-elec",
-          "plan": "NSW ENGIE - NRMA Solar Elec",
+          "plan": "NSW -ENGIE - NRMA Solar Elec",
           "verified": false
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-perks-elec",
-          "plan": "NSW- ENGIE - Perks Elec",
+          "plan": "NSW- -ENGIE - Perks Elec",
           "verified": false
         },
         {
@@ -14729,7 +14729,7 @@
         },
         {
           "id": "au-nsw-endeavour-engie-nsw-engie-seniors-elec",
-          "plan": "NSW ENGIE -Seniors Elec",
+          "plan": "NSW -ENGIE -Seniors Elec",
           "verified": false
         },
         {
@@ -21712,7 +21712,7 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-business-everyday-elec",
-          "plan": "QLD ENGIE - Business Everyday Elec",
+          "plan": "QLD -ENGIE - Business Everyday Elec",
           "verified": false
         },
         {
@@ -21722,17 +21722,17 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-business-flyer-elec",
-          "plan": "QLD _ ENGIE Business Flyer Elec",
+          "plan": "QLD-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-business-greenpower-elec",
-          "plan": "QLD _ ENGIE Business GreenPower Elec",
+          "plan": "QLD-ENGIE Business GreenPower Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-business-movers-elec",
-          "plan": "QLD _ ENGIE Business Movers Elec",
+          "plan": "QLD-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -21752,12 +21752,12 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-everyday-elec",
-          "plan": "QLD ENGIE - Everyday Elec",
+          "plan": "QLD -ENGIE - Everyday Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-greenpower-elec",
-          "plan": "QLD ENGIE -GreenPower Elec",
+          "plan": "QLD -ENGIE -GreenPower Elec",
           "verified": false
         },
         {
@@ -21767,22 +21767,22 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-home-business-everyday-elec",
-          "plan": "QLD ENGIE - Home Business Everyday Elec",
+          "plan": "QLD -ENGIE - Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-home-business-flyer-elec",
-          "plan": "QLD _ ENGIE Home Business Flyer Elec",
+          "plan": "QLD-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-home-business-greenpower-elec",
-          "plan": "QLD ENGIE - Home Business GreenPower Elec",
+          "plan": "QLD -ENGIE - Home Business GreenPower Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-home-business-movers-elec",
-          "plan": "QLD ENGIE - Home Business Movers Elec",
+          "plan": "QLD -ENGIE - Home Business Movers Elec",
           "verified": false
         },
         {
@@ -21792,17 +21792,17 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-movers-elec",
-          "plan": "QLD ENGIE -Movers Elec",
+          "plan": "QLD -ENGIE -Movers Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-movie-perks-elec",
-          "plan": "QLD ENGIE - Movie Perks Elec",
+          "plan": "QLD -ENGIE - Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-qld-energex-engie-qld-engie-perks-elec",
-          "plan": "QLD ENGIE -Perks Elec",
+          "plan": "QLD -ENGIE -Perks Elec",
           "verified": false
         },
         {
@@ -21812,7 +21812,7 @@
         },
         {
           "id": "au-qld-energex-engie-qld-engie-seniors-elec",
-          "plan": "QLD ENGIE -Seniors Elec",
+          "plan": "QLD -ENGIE -Seniors Elec",
           "verified": false
         },
         {
@@ -25335,17 +25335,17 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-business-everyday-elec",
-          "plan": "SA ENGIE - Business Everyday Elec",
+          "plan": "SA -ENGIE - Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-business-flyer-elec",
-          "plan": "SA _ ENGIE Business Flyer Elec",
+          "plan": "SA-ENGIE Business- Flyer Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-business-greenpower-elec",
-          "plan": "SA ENGIE - Business -GreenPower Elec",
+          "plan": "SA -ENGIE - Business -GreenPower_elec",
           "verified": false
         },
         {
@@ -25355,7 +25355,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-business-movers-elec",
-          "plan": "SA _ ENGIE Business Movers Elec",
+          "plan": "SA _ -ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -25370,7 +25370,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-everyday-elec",
-          "plan": "SA ENGIE -Everyday Elec",
+          "plan": "SA -ENGIE -Everyday Elec",
           "verified": false
         },
         {
@@ -25380,7 +25380,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-greenpower-elec",
-          "plan": "SA- ENGIE - GreenPower Elec",
+          "plan": "SA -ENGIE -GreenPower Elec",
           "verified": false
         },
         {
@@ -25390,17 +25390,17 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-home-business-everyday-elec",
-          "plan": "SA ENGIE - Home Business Everyday Elec",
+          "plan": "SA -ENGIE - Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-home-business-flyer-elec",
-          "plan": "SA _ ENGIE Home Business Flyer Elec",
+          "plan": "SA-ENGIE Home Business- Flyer Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-home-business-greenpower-elec",
-          "plan": "SA ENGIE Home Business- GreenPower Elec",
+          "plan": "SA -ENGIE - Home Business -GreenPower Elec",
           "verified": false
         },
         {
@@ -25410,7 +25410,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-home-business-movers-elec",
-          "plan": "SA ENGIE - Home Business Movers Elec",
+          "plan": "SA -ENGIE - Home Business Movers Elec",
           "verified": false
         },
         {
@@ -25420,17 +25420,17 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-movers-elec",
-          "plan": "SA ENGIE -Movers Elec",
+          "plan": "SA -ENGIE -Movers Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-movie-perks-elec",
-          "plan": "SA ENGIE - Movie Perks Elec",
+          "plan": "SA -ENGIE - Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-perks-elec",
-          "plan": "SA ENGIE -Perks Elec",
+          "plan": "SA -ENGIE -Perks Elec",
           "verified": false
         },
         {
@@ -25440,7 +25440,7 @@
         },
         {
           "id": "au-sa-sa-power-networks-engie-sa-engie-seniors-elec",
-          "plan": "SA ENGIE -Seniors Elec",
+          "plan": "SA -ENGIE -Seniors Elec",
           "verified": false
         },
         {
@@ -32231,7 +32231,7 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-business-everyday-elec",
-          "plan": "VIC ENGIE Business Everyday Elec",
+          "plan": "VIC-ENGIE Business- Everyday elec",
           "verified": false
         },
         {
@@ -32241,12 +32241,12 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-business-flyer-elec",
-          "plan": "VIC _ ENGIE Business Flyer Elec",
+          "plan": "VIC-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-business-greenpower-elec",
-          "plan": "VIC _ ENGIE Business -GreenPower Elec",
+          "plan": "VIC -ENGIE - Business GreenPower elec",
           "verified": false
         },
         {
@@ -32256,7 +32256,7 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-business-movers-elec",
-          "plan": "VIC _ ENGIE Business Movers Elec",
+          "plan": "VIC-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -32276,12 +32276,12 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-everyday-elec",
-          "plan": "VIC ENGIE _ Everyday Elec",
+          "plan": "VIC -ENGIE _ Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-greenpower-elec",
-          "plan": "VIC ENGIE_-GreenPower Elec",
+          "plan": "VIC-ENGIE-GreenPower Elec",
           "verified": false
         },
         {
@@ -32296,17 +32296,17 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-home-business-everyday-elec",
-          "plan": "VIC ENGIE Home Business Everyday Elec",
+          "plan": "VIC -ENGIE Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-home-business-flyer-elec",
-          "plan": "VIC _ ENGIE Home Business Flyer Elec",
+          "plan": "VIC-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-home-business-greenpower-elec",
-          "plan": "VIC_ENGIE Home Business GreenPower Elec",
+          "plan": "VIC-ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -32316,7 +32316,7 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-home-business-movers-elec",
-          "plan": "VIC_ ENGIE Home Business Movers Elec",
+          "plan": "VIC -ENGIE Home Business Movers Elec",
           "verified": false
         },
         {
@@ -32331,17 +32331,17 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-movie-perks-elec",
-          "plan": "VIC _ ENGIE Movie Perks Elec",
+          "plan": "VIC-ENGIE Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-perks-elec",
-          "plan": "VIC ENGIE -Perks Elec",
+          "plan": "VIC -ENGIE -Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-perks-plus-elec",
-          "plan": "VIC ENGIE Perks Plus Elec",
+          "plan": "VIC-ENGIE Perks Plus Elec",
           "verified": false
         },
         {
@@ -32351,7 +32351,7 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-seniors-elec",
-          "plan": "VIC- ENGIE Seniors Elec",
+          "plan": "VIC -_ENGIE Seniors Elec",
           "verified": false
         },
         {
@@ -32361,7 +32361,7 @@
         },
         {
           "id": "au-vic-citipower-engie-vic-engie-solar-elec",
-          "plan": "VIC ENGIE - Solar Elec",
+          "plan": "VIC-ENGIE - Solar Elec",
           "verified": false
         },
         {
@@ -32391,7 +32391,7 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-business-everyday-elec",
-          "plan": "VIC ENGIE Business Everyday Elec",
+          "plan": "VIC-ENGIE Business- Everyday elec",
           "verified": false
         },
         {
@@ -32401,12 +32401,12 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-business-flyer-elec",
-          "plan": "VIC _ ENGIE Business Flyer Elec",
+          "plan": "VIC-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-business-greenpower-elec",
-          "plan": "VIC _ ENGIE Business -GreenPower Elec",
+          "plan": "VIC -ENGIE - Business GreenPower elec",
           "verified": false
         },
         {
@@ -32416,7 +32416,7 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-business-movers-elec",
-          "plan": "VIC _ ENGIE Business Movers Elec",
+          "plan": "VIC-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -32436,12 +32436,12 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-everyday-elec",
-          "plan": "VIC ENGIE _ Everyday Elec",
+          "plan": "VIC -ENGIE _ Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-greenpower-elec",
-          "plan": "VIC ENGIE_-GreenPower Elec",
+          "plan": "VIC-ENGIE-GreenPower Elec",
           "verified": false
         },
         {
@@ -32456,17 +32456,17 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-home-business-everyday-elec",
-          "plan": "VIC ENGIE Home Business Everyday Elec",
+          "plan": "VIC -ENGIE Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-home-business-flyer-elec",
-          "plan": "VIC _ ENGIE Home Business Flyer Elec",
+          "plan": "VIC-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-home-business-greenpower-elec",
-          "plan": "VIC_ENGIE Home Business GreenPower Elec",
+          "plan": "VIC-ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -32476,7 +32476,7 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-home-business-movers-elec",
-          "plan": "VIC_ ENGIE Home Business Movers Elec",
+          "plan": "VIC -ENGIE Home Business Movers Elec",
           "verified": false
         },
         {
@@ -32491,17 +32491,17 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-movie-perks-elec",
-          "plan": "VIC _ ENGIE Movie Perks Elec",
+          "plan": "VIC-ENGIE Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-perks-elec",
-          "plan": "VIC ENGIE -Perks Elec",
+          "plan": "VIC -ENGIE -Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-perks-plus-elec",
-          "plan": "VIC ENGIE Perks Plus Elec",
+          "plan": "VIC-ENGIE Perks Plus Elec",
           "verified": false
         },
         {
@@ -32511,7 +32511,7 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-seniors-elec",
-          "plan": "VIC- ENGIE Seniors Elec",
+          "plan": "VIC -_ENGIE Seniors Elec",
           "verified": false
         },
         {
@@ -32521,7 +32521,7 @@
         },
         {
           "id": "au-vic-jemena-engie-vic-engie-solar-elec",
-          "plan": "VIC ENGIE - Solar Elec",
+          "plan": "VIC-ENGIE - Solar Elec",
           "verified": false
         },
         {
@@ -32551,7 +32551,7 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-business-everyday-elec",
-          "plan": "VIC ENGIE Business Everyday Elec",
+          "plan": "VIC-ENGIE Business- Everyday elec",
           "verified": false
         },
         {
@@ -32561,12 +32561,12 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-business-flyer-elec",
-          "plan": "VIC _ ENGIE Business Flyer Elec",
+          "plan": "VIC-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-business-greenpower-elec",
-          "plan": "VIC _ ENGIE Business -GreenPower Elec",
+          "plan": "VIC -ENGIE - Business GreenPower elec",
           "verified": false
         },
         {
@@ -32576,7 +32576,7 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-business-movers-elec",
-          "plan": "VIC _ ENGIE Business Movers Elec",
+          "plan": "VIC-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -32596,12 +32596,12 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-everyday-elec",
-          "plan": "VIC ENGIE _ Everyday Elec",
+          "plan": "VIC -ENGIE _ Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-greenpower-elec",
-          "plan": "VIC ENGIE_-GreenPower Elec",
+          "plan": "VIC-ENGIE-GreenPower Elec",
           "verified": false
         },
         {
@@ -32616,17 +32616,17 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-home-business-everyday-elec",
-          "plan": "VIC ENGIE Home Business Everyday Elec",
+          "plan": "VIC -ENGIE Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-home-business-flyer-elec",
-          "plan": "VIC _ ENGIE Home Business Flyer Elec",
+          "plan": "VIC-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-home-business-greenpower-elec",
-          "plan": "VIC_ENGIE Home Business GreenPower Elec",
+          "plan": "VIC-ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -32636,7 +32636,7 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-home-business-movers-elec",
-          "plan": "VIC_ ENGIE Home Business Movers Elec",
+          "plan": "VIC -ENGIE Home Business Movers Elec",
           "verified": false
         },
         {
@@ -32651,17 +32651,17 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-movie-perks-elec",
-          "plan": "VIC _ ENGIE Movie Perks Elec",
+          "plan": "VIC-ENGIE Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-perks-elec",
-          "plan": "VIC ENGIE -Perks Elec",
+          "plan": "VIC -ENGIE -Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-perks-plus-elec",
-          "plan": "VIC ENGIE Perks Plus Elec",
+          "plan": "VIC-ENGIE Perks Plus Elec",
           "verified": false
         },
         {
@@ -32671,7 +32671,7 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-seniors-elec",
-          "plan": "VIC- ENGIE Seniors Elec",
+          "plan": "VIC -_ENGIE Seniors Elec",
           "verified": false
         },
         {
@@ -32681,7 +32681,7 @@
         },
         {
           "id": "au-vic-powercor-engie-vic-engie-solar-elec",
-          "plan": "VIC ENGIE - Solar Elec",
+          "plan": "VIC-ENGIE - Solar Elec",
           "verified": false
         },
         {
@@ -32711,7 +32711,7 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-business-everyday-elec",
-          "plan": "VIC ENGIE Business Everyday Elec",
+          "plan": "VIC-ENGIE Business- Everyday elec",
           "verified": false
         },
         {
@@ -32721,12 +32721,12 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-business-flyer-elec",
-          "plan": "VIC _ ENGIE Business Flyer Elec",
+          "plan": "VIC-ENGIE Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-business-greenpower-elec",
-          "plan": "VIC _ ENGIE Business -GreenPower Elec",
+          "plan": "VIC -ENGIE - Business GreenPower elec",
           "verified": false
         },
         {
@@ -32736,7 +32736,7 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-business-movers-elec",
-          "plan": "VIC _ ENGIE Business Movers Elec",
+          "plan": "VIC-ENGIE Business Movers Elec",
           "verified": false
         },
         {
@@ -32756,12 +32756,12 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-everyday-elec",
-          "plan": "VIC ENGIE _ Everyday Elec",
+          "plan": "VIC -ENGIE _ Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-greenpower-elec",
-          "plan": "VIC ENGIE_-GreenPower Elec",
+          "plan": "VIC-ENGIE-GreenPower Elec",
           "verified": false
         },
         {
@@ -32776,17 +32776,17 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-home-business-everyday-elec",
-          "plan": "VIC ENGIE Home Business Everyday Elec",
+          "plan": "VIC -ENGIE Home Business Everyday Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-home-business-flyer-elec",
-          "plan": "VIC _ ENGIE Home Business Flyer Elec",
+          "plan": "VIC-ENGIE Home Business Flyer Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-home-business-greenpower-elec",
-          "plan": "VIC_ENGIE Home Business GreenPower Elec",
+          "plan": "VIC-ENGIE - Home Business GreenPower elec",
           "verified": false
         },
         {
@@ -32796,7 +32796,7 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-home-business-movers-elec",
-          "plan": "VIC_ ENGIE Home Business Movers Elec",
+          "plan": "VIC -ENGIE Home Business Movers Elec",
           "verified": false
         },
         {
@@ -32811,17 +32811,17 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-movie-perks-elec",
-          "plan": "VIC _ ENGIE Movie Perks Elec",
+          "plan": "VIC-ENGIE Movie Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-perks-elec",
-          "plan": "VIC ENGIE -Perks Elec",
+          "plan": "VIC -ENGIE -Perks Elec",
           "verified": false
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-perks-plus-elec",
-          "plan": "VIC ENGIE Perks Plus Elec",
+          "plan": "VIC-ENGIE Perks Plus Elec",
           "verified": false
         },
         {
@@ -32831,7 +32831,7 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-seniors-elec",
-          "plan": "VIC- ENGIE Seniors Elec",
+          "plan": "VIC -_ENGIE Seniors Elec",
           "verified": false
         },
         {
@@ -32841,7 +32841,7 @@
         },
         {
           "id": "au-vic-united-energy-engie-vic-engie-solar-elec",
-          "plan": "VIC ENGIE - Solar Elec",
+          "plan": "VIC-ENGIE - Solar Elec",
           "verified": false
         },
         {
