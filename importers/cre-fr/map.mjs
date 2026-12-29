@@ -20,6 +20,10 @@ const SOURCE_URL =
 const NOTES =
   'Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l\'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.';
 
+// The CRE publishes a yearly fixed charge with up to 7 decimals. Ten decimals on the
+// daily value are enough to get that amount back (daily * 365, rounded to 7).
+const SUPPLY_DP = 10;
+
 const TEMPO_NOTES =
   ' Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.';
 
@@ -81,6 +85,7 @@ export function hpHcSchedule(hcWindows) {
  *                        TEMPO: partVariable{HC,HP}{Bleu,Blanc,Rouge} instead
  * @param {object} [opts] { updated:'YYYY-MM-DD' }
  * @returns {object|null} canonical entry, or null for unsupported options.
+ * @throws on a missing or zero kWh rate.
  */
 export function mapTrvRecord(rec, opts = {}) {
   const option = String(rec.option || '').toUpperCase();
@@ -96,19 +101,19 @@ export function mapTrvRecord(rec, opts = {}) {
   const tariff = { kind: isTempo ? 'daytype' : isHpHc ? 'tou' : 'flat', import: {} };
 
   const fixe = money(rec.partFixeAnnuelle);
-  if (fixe != null) tariff.supply = { daily: round(fixe / 365) };
+  if (fixe != null) tariff.supply = { daily: round(fixe / 365, SUPPLY_DP) };
 
   if (isTempo) {
     tariff.calendars = [structuredClone(TEMPO_CALENDAR)];
     tariff.import = tempoImport(rec);
   } else if (isHpHc) {
     tariff.import.bands = assignRoles([
-      { id: 'hp', name: 'Heures Pleines', rate: money(rec.partVariableHP) ?? 0 },
-      { id: 'hc', name: 'Heures Creuses', rate: money(rec.partVariableHC) ?? 0 },
+      { id: 'hp', name: 'Heures Pleines', rate: requireRate(rec.partVariableHP, `HP/HC ${puissance} kVA HP`) },
+      { id: 'hc', name: 'Heures Creuses', rate: requireRate(rec.partVariableHC, `HP/HC ${puissance} kVA HC`) },
     ]);
     tariff.import.schedule = hpHcSchedule(rec.hcWindows || [{ from: '22:00', to: '06:00' }]);
   } else {
-    tariff.import.flatRate = money(rec.partVariable) ?? 0;
+    tariff.import.flatRate = requireRate(rec.partVariable, `Base ${puissance} kVA`);
   }
 
   if (rec.dateDebut) tariff.validFrom = rec.dateDebut;
