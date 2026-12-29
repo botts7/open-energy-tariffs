@@ -78,8 +78,8 @@ window.OET = window.OET || {};
     add('Country', esc(cName) + (m.region ? ' / ' + esc(m.region) : ''));
     add('Distributor', m.distributor ? esc(m.distributor) : null);
     add('Retailer', esc(m.provider));
-    add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : esc(t.kind));
-    add('Rate', rec.rate == null ? '—' : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(cur)}/kWh`);
+    add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : OET.isDayType(t) ? 'Day type' : esc(t.kind));
+    add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(cur)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(cur)}/kWh`);
     if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${t.supply.daily} ${esc(cur)}/day`);
     add('Source', esc(sName));
     add('Updated', esc(m.updated) + (OET.freshPill ? ' ' + OET.freshPill(m.updated) : ''));
@@ -139,7 +139,9 @@ window.OET = window.OET || {};
       }
       body += `<div class="oet-note" style="margin-top:8px">Based on your usage (~${Math.round(bd.annualKwh).toLocaleString()} kWh/yr), annualised against this plan's own time-of-use bands.</div>`;
     }
-    body += `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, cur) || '—'}`;
+    body += OET.isDayType(t)
+      ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, cur)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
+      : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, cur) || '—'}`;
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
     if (blRec && blRec.tariff && blRec.id !== rec.id && blRec.meta.currency === cur) {
@@ -234,24 +236,29 @@ window.OET = window.OET || {};
       const sName = (r) => (OET.sourceName ? OET.sourceName(r.meta.source) : r.meta.source);
       const cur = (r) => esc(r.meta.currency);
       const oneCur = new Set(recs.map((r) => r.meta.currency)).size === 1; // cheapest only meaningful within one currency
-      const minRate = oneCur ? Math.min.apply(null, recs.map((r) => (r.rate == null ? Infinity : r.rate))) : null;
+      // Highlight a winner only when every plan has a value: a day-type plan has neither a
+      // single rate nor an annual cost, so "cheapest" against it would be a guess.
+      const rateComparable = oneCur && recs.every((r) => r.rate != null);
+      const minRate = rateComparable ? Math.min.apply(null, recs.map((r) => r.rate)) : null;
       const costs = recs.map((r) => (usage && OET.estimateAnnualCost) ? OET.estimateAnnualCost(r.tariff, usage) : null);
-      const minCost = (oneCur && usage) ? Math.min.apply(null, costs.map((c) => (c == null ? Infinity : c))) : null;
+      const costComparable = oneCur && usage && costs.every((c) => c != null);
+      const minCost = costComparable ? Math.min.apply(null, costs) : null;
       const row = (label, fn, best) => `<tr><th>${label}</th>${recs.map((r, i) => `<td${best && best(r, i) ? ' class="oet-best"' : ''}>${fn(r, i)}</td>`).join('')}</tr>`;
       let html = '<div style="overflow-x:auto"><table class="oet-tbl oet-cmp"><thead><tr><th></th>'
         + recs.map((r) => `<th><div>${esc(r.meta.provider)}</div><div style="font-weight:400;color:#64748b">${esc(r.meta.plan)}</div><button class="oet-rm" data-rm="${esc(r.id)}" title="Remove">×</button></th>`).join('')
         + '</tr></thead><tbody>';
       html += row('Country', (r) => esc(cName(r)) + (r.meta.region ? ' / ' + esc(r.meta.region) : ''));
-      html += row('Type', (r) => esc(r.tariff.kind));
-      html += row('Rate /kWh', (r) => r.rate == null ? '—' : `${r.rate} ${cur(r)}`, oneCur ? (r) => r.rate === minRate : null);
+      html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : esc(r.tariff.kind));
+      html += row('Rate /kWh', (r) => r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => r.rate === minRate : null);
       html += row('Daily supply', (r) => (r.tariff.supply && r.tariff.supply.daily != null) ? `${r.tariff.supply.daily} ${cur(r)}` : '—');
       html += row('Export', (r) => (r.tariff.export && r.tariff.export.flatRate != null) ? `${r.tariff.export.flatRate} ${cur(r)}` : '—');
       html += row('Coverage', (r) => { const c = r.meta.coverage || {}; return c.national ? 'National' : (c.postcodes ? c.postcodes.length + ' pc' : (c.gsp ? 'GSP ' + esc(c.gsp) : (c.utilityId ? 'utility' : '—'))); });
       html += row('Source', (r) => esc(sName(r)));
-      if (usage) html += row('~Annual cost', (r, i) => costs[i] == null ? '—' : `${Math.round(costs[i]).toLocaleString()} ${cur(r)}`, (oneCur && usage) ? (r, i) => costs[i] === minCost : null);
+      if (usage) html += row('~Annual cost', (r, i) => costs[i] == null ? '—' : `${Math.round(costs[i]).toLocaleString()} ${cur(r)}`, costComparable ? (r, i) => costs[i] === minCost : null);
       html += '</tbody></table></div>';
       if (!usage) html += '<div class="oet-note" style="margin-top:10px">Enter your usage in the sidebar (“Compare to my usage”) to add an estimated annual-cost row.</div>';
-      else if (!oneCur) html += '<div class="oet-note" style="margin-top:10px">Plans span different currencies — cheapest is not highlighted.</div>';
+      if (recs.some((r) => OET.isDayType(r.tariff))) html += '<div class="oet-note" style="margin-top:10px">A day-type plan has no yearly cost estimate, because its price depends on the type of each day. So the cheapest plan is not highlighted.</div>';
+      if (usage && !oneCur) html += '<div class="oet-note" style="margin-top:10px">Plans span different currencies — cheapest is not highlighted.</div>';
       body = html;
     }
     backdrop = document.createElement('div');

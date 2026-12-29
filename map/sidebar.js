@@ -240,7 +240,7 @@ OET.initSidebar = function () {
     }
   }
   const kindSel = h('select', { class: 'sb-input', name: 'kind', onchange: (e) => { state.kind = e.target.value; apply(); } },
-    [['', 'All rate types'], ['flat', 'Flat / single rate'], ['tou', 'Time-of-use']].map(([v, t]) => h('option', { value: v, text: t })));
+    [['', 'All rate types'], ['flat', 'Flat / single rate'], ['tou', 'Time-of-use'], ['daytype', 'Day type (e.g. Tempo)']].map(([v, t]) => h('option', { value: v, text: t })));
   const sortSel = h('select', { class: 'sb-input', name: 'sort', onchange: (e) => { state.sort = e.target.value; apply(); } },
     [['az', 'Sort: Provider A–Z'], ['rate-asc', 'Sort: Rate (low→high)'], ['rate-desc', 'Sort: Rate (high→low)'], ['cost', 'Sort: Cheapest for typical use']].map(([v, t]) => h('option', { value: v, text: t })));
 
@@ -294,7 +294,7 @@ OET.initSidebar = function () {
     if (state.sources.size) chips.push(['source', (OET.sourceName ? OET.sourceName([...state.sources][0]) : [...state.sources][0])]);
     if (state.provider) chips.push(['provider', state.provider]);
     if (state.distributor) chips.push(['distributor', 'Network: ' + state.distributor]);
-    if (state.kind) chips.push(['kind', state.kind === 'tou' ? 'Time-of-use' : 'Flat']);
+    if (state.kind) chips.push(['kind', { tou: 'Time-of-use', daytype: 'Day type' }[state.kind] || 'Flat']);
     if (state.min !== '' || state.max !== '') chips.push(['price', `${state.min || '0'}–${state.max || '∞'}/kWh`]);
     if (state.sort && state.sort !== 'az') chips.push(['sort', 'Sorted']);
     if (!chips.length) { activeBar.style.display = 'none'; return; }
@@ -520,6 +520,10 @@ OET.initSidebar = function () {
     if (usage && baseline != null) {
       list.appendChild(h('div', { class: 'sb-baseline', text: `Your current (${baselineKind}): ~${Math.round(baseline).toLocaleString()}/yr — candidates show savings vs this` }));
     }
+    const mine = usage && baseline == null && state.currentPlanId ? plans.find((p) => p.id === state.currentPlanId) : null;
+    if (mine && OET.isDayType(mine.tariff)) {
+      list.appendChild(h('div', { class: 'sb-baseline', text: 'No savings shown: your current plan’s price depends on the type of each day, so it has no yearly estimate. Enter your actual yearly cost to compare.' }));
+    }
     const cap = 400;
     for (const r of arr.slice(0, cap)) {
       const m = r.meta;
@@ -529,8 +533,8 @@ OET.initSidebar = function () {
       const kids = [h('strong', { text: m.provider }), h('span', { text: ' · ' + m.plan })];
       if (isCurrent) kids.push(h('span', { class: 'sb-cur', text: 'current' }));
       if (best && !isCurrent) kids.push(h('span', { class: 'sb-best', text: 'cheapest' }));
-      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''} · ${OET.sourceName(m.source)} · ${r.rate == null ? '—' : r.rate.toFixed(3) + ' ' + m.currency}${r.located ? '' : ' · (no map area)'}`;
-      if (usage) sub += r._cost == null ? ' · cost n/a' : ` · ~${Math.round(r._cost).toLocaleString()} ${m.currency}/yr`;
+      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + m.currency}${r.located ? '' : ' · (no map area)'}`;
+      if (usage) sub += r._cost == null ? (OET.isDayType(r.tariff) ? ' · no yearly estimate' : ' · cost n/a') : ` · ~${Math.round(r._cost).toLocaleString()} ${m.currency}/yr`;
       const subEl = h('div', { class: 'sb-sub', text: sub });
       if (usage && baseline != null && r._cost != null && !isCurrent) {
         const d = r._cost - baseline;

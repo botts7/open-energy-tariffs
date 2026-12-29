@@ -86,7 +86,12 @@ window.OET = window.OET || {};
       supply: (r) => { const s = r.tariff.supply && r.tariff.supply.daily; return s == null ? Infinity : usd(s, r.meta.currency); },
       provider: (r) => (r.meta.provider + ' ' + r.meta.plan).toLowerCase(),
     }[sortCol] || (() => 0);
-    return rows.slice().sort((a, b) => { const ka = key(a), kb = key(b); return ka < kb ? -sortDir : ka > kb ? sortDir : 0; });
+    return rows.slice().sort((a, b) => {
+      const ka = key(a), kb = key(b);
+      // No value (e.g. a day-type plan has no annual cost): last in both directions.
+      if ((ka === Infinity) !== (kb === Infinity)) return ka === Infinity ? 1 : -1;
+      return ka < kb ? -sortDir : ka > kb ? sortDir : 0;
+    });
   }
 
   OET.renderTable = function () {
@@ -132,13 +137,13 @@ window.OET = window.OET || {};
         + `<td class="tv-name" title="${esc(m.provider + ' · ' + m.plan)}">${r.id === cheapestId ? '<span class="tv-badge">Cheapest</span> ' : ''}<b>${esc(m.provider)}</b> · ${esc(m.plan)}`
         + `<div class="tv-sub">${esc(OET.countryName ? OET.countryName(m.country) : m.country)}${m.region ? '/' + esc(m.region) : ''} `
         + `${OET.maturityPill ? OET.maturityPill(OET.countryMaturity(m.country)) : ''} ${OET.freshPill ? OET.freshPill(m.updated) : ''}</div></td>`
-        + `<td class="tv-cost" data-label="Est. cost">${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(cur)}</td>`
+        + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(cur)}</td>`
         + (hasBaseline() ? savingsCell(r) : '')
         + refCell(r)
-        + `<td data-label="Rate /kWh">${r.rate == null ? '—' : r.rate.toFixed(3) + ' ' + esc(cur)}</td>`
+        + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(cur)}</td>`
         + `<td data-label="Supply /day">${sup == null ? '—' : sup.toFixed(3) + ' ' + esc(cur)}</td>`
         + `<td data-label="Feed-in">${fin == null ? '—' : fin.toFixed(3) + ' ' + esc(cur)}</td>`
-        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}</td>`
+        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}</td>`
         + `<td data-label="Compare"><input type="checkbox" data-cmp="${esc(r.id)}"${inCmp ? ' checked' : ''} aria-label="Add to compare"></td>`
         + '</tr>';
     }
