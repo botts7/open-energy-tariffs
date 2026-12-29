@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "id": "fr-enedis-edf-tarif-bleu-tempo-15-kva",
+    "schemaVersion": "1",
+    "country": "FR",
+    "distributor": "Enedis",
+    "provider": "EDF",
+    "plan": "Tarif Bleu Tempo 15 kVA",
+    "currency": "EUR",
+    "unit": "kWh",
+    "timezone": "Europe/Paris",
+    "source": "provider",
+    "sourceUrl": "https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels",
+    "license": "other",
+    "updated": "2026-12-29",
+    "verified": false,
+    "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs. Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "daytype",
+    "import": {
+      "bands": [
+        {
+          "id": "blue-hc",
+          "name": "Bleu Heures Creuses",
+          "rate": 0.1356,
+          "role": "offpeak"
+        },
+        {
+          "id": "blue-hp",
+          "name": "Bleu Heures Pleines",
+          "rate": 0.1654,
+          "role": "peak"
+        },
+        {
+          "id": "white-hc",
+          "name": "Blanc Heures Creuses",
+          "rate": 0.1536,
+          "role": "offpeak"
+        },
+        {
+          "id": "white-hp",
+          "name": "Blanc Heures Pleines",
+          "rate": 0.1921,
+          "role": "peak"
+        },
+        {
+          "id": "red-hc",
+          "name": "Rouge Heures Creuses",
+          "rate": 0.1615,
+          "role": "offpeak"
+        },
+        {
+          "id": "red-hp",
+          "name": "Rouge Heures Pleines",
+          "rate": 0.7295,
+          "role": "peak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "06:00",
+          "band": "blue-hc",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "days": "all",
+          "from": "06:00",
+          "to": "22:00",
+          "band": "blue-hp",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "06:00",
+          "band": "white-hc",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "white"
+            ]
+          }
+        },
+        {
+          "days": "all",
+          "from": "06:00",
+          "to": "22:00",
+          "band": "white-hp",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "white"
+            ]
+          }
+        },
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "06:00",
+          "band": "red-hc",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "red"
+            ]
+          }
+        },
+        {
+          "days": "all",
+          "from": "06:00",
+          "to": "22:00",
+          "band": "red-hp",
+          "dayType": {
+            "calendar": "tempo",
+            "values": [
+              "red"
+            ]
+          }
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.89118
+    },
+    "calendars": [
+      {
+        "id": "tempo",
+        "name": "Tempo (RTE)",
+        "values": [
+          "blue",
+          "white",
+          "red"
+        ],
+        "dayStartsAt": "06:00",
+        "sourceUrl": "https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html"
+      }
+    ],
+    "validFrom": "2026-08-01"
+  }
+}
