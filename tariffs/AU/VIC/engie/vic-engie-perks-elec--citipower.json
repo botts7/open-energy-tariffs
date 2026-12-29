@@ -6,14 +6,14 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "ENGIE",
-    "plan": "VIC ENGIE -Perks Elec",
+    "plan": "VIC -ENGIE -Perks Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -67,26 +67,64 @@
         "3207"
       ]
     },
-    "sourceId": "ENG814200MR@VEC",
-    "sourceUpdated": "2026-11-05T04:46:13Z"
+    "sourceId": "ENG819346MR@VEC",
+    "sourceUpdated": "2026-12-18T03:32:08Z"
   },
   "tariff": {
-    "kind": "flat",
+    "kind": "tou",
     "import": {
-      "flatRate": 0.236
+      "bands": [
+        {
+          "id": "peak",
+          "name": "Peak",
+          "rate": 0.3482,
+          "role": "peak"
+        },
+        {
+          "id": "off-peak",
+          "name": "Off-Peak",
+          "rate": 0.1924,
+          "role": "offpeak"
+        },
+        {
+          "id": "saver",
+          "name": "Saver",
+          "rate": 0.1508,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "16:00",
+          "to": "21:00",
+          "band": "peak"
+        },
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "11:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "all",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "all",
+          "from": "11:00",
+          "to": "16:00",
+          "band": "saver"
+        }
+      ]
     },
     "supply": {
       "daily": 1.1012
     },
     "export": {
       "flatRate": 0.01
-    },
-    "controlledLoad": [
-      {
-        "id": "controlled-load",
-        "name": "Controlled Load",
-        "rate": 0.1508
-      }
-    ]
+    }
   }
 }

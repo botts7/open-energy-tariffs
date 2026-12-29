@@ -6,14 +6,14 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "ENGIE",
-    "plan": "SA ENGIE -Everyday Elec",
+    "plan": "SA -ENGIE -Everyday Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -352,8 +352,8 @@
         "5950"
       ]
     },
-    "sourceId": "ENG1208156MRE2@EME",
-    "sourceUpdated": "2026-10-26T14:05:31.996Z"
+    "sourceId": "ENG1229091MRE1@EME",
+    "sourceUpdated": "2026-12-22T14:05:38.156Z"
   },
   "tariff": {
     "kind": "tou",

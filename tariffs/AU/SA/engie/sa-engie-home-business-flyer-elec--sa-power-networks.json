@@ -6,14 +6,14 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "ENGIE",
-    "plan": "SA _ ENGIE Home Business Flyer Elec",
+    "plan": "SA-ENGIE Home Business- Flyer Elec",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-07-06",
+    "updated": "2026-12-28",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -352,8 +352,8 @@
         "5950"
       ]
     },
-    "sourceId": "ENG1111703MRE1@EME",
-    "sourceUpdated": "2026-06-30T14:08:43.947Z"
+    "sourceId": "ENG1229146MRE1@EME",
+    "sourceUpdated": "2026-12-22T14:05:44.335Z"
   },
   "tariff": {
     "kind": "flat",
