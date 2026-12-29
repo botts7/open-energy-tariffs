@@ -34,7 +34,7 @@ function popupHtml(meta, tariff, rate) {
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
     + `<span style="color:#555">${esc(cName)}${meta.region ? ' / ' + esc(meta.region) : ''} · ${esc(sName)}</span><br>`
-    + `Rate: <strong>${rate == null ? '—' : rate.toFixed(3)} ${esc(meta.currency)}/kWh</strong> (${esc(tariff.kind)}${supply})<br>`
+    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(meta.currency)}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply})<br>`
     + `Coverage: ${where}`
     // data-id (HTML-attribute, esc'd) + delegated handler — NOT an inline onclick
     // built from data (esc() can't safely place data inside a JS-string-in-attribute).
@@ -183,6 +183,13 @@ OET.renderMap = function (plans, meta) {
       hay: [m.country, m.region, m.provider, m.plan, m.source, cov.gsp, cov.utilityId, (cov.postcodes || []).join(' ')].join(' ').toLowerCase(),
     });
   }
+
+  // Plans without a single rate have no rate colour: keep their (grey) area under the
+  // coloured ones, whatever order the filters re-add layers in.
+  function sinkUnrated() {
+    for (const r of planRecs) if (r.rate == null) for (const l of r.layers) if (l.bringToBack && map.hasLayer(l)) l.bringToBack();
+  }
+  sinkUnrated();
 
   OET._map = map;
   OET.PLANS = planRecs;
@@ -360,6 +367,7 @@ OET.renderMap = function (plans, meta) {
       for (const l of r.layers) { if (on) r.group.addLayer(l); else r.group.removeLayer(l); }
       if (on) shown++;
     }
+    sinkUnrated();
     recolor(visibleRecs);
     // Per-country overview shade: show it only when that country has visible plans
     // AND its detailed hulls are suppressed (so it's not blank), and hide it once
@@ -405,16 +413,17 @@ OET.renderMap = function (plans, meta) {
 
 OET.main = async function () {
   const { entries, source } = await OET.loadPlans();
-  let all = entries;
+  const dayType = await OET.loadDayTypePlans(source);
+  let all = entries.concat(dayType);
   if (OET.extendedEnabled && OET.extendedEnabled() && OET.loadExtended) {
     const ext = await OET.loadExtended();
     // Drop any extended entry whose id collides with a core entry (a colliding id
     // would make PLANS.find() return the wrong record in modal/compare/focus).
-    const haveIds = new Set(entries.map((e) => e && e.meta && e.meta.id));
+    const haveIds = new Set(all.map((e) => e && e.meta && e.meta.id));
     const fresh = ext.filter((e) => !haveIds.has(e.meta.id));
     OET._extendedRequested = true;
     OET._extendedCount = fresh.length; // 0 = feed empty/unreachable (see _extendedError)
-    if (fresh.length) all = entries.concat(fresh);
+    if (fresh.length) all = all.concat(fresh);
   }
   if (OET.loadBoundaries) await OET.loadBoundaries(); // exact polygons if bundled
   OET.renderMap(all, { source });

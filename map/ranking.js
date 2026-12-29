@@ -29,6 +29,7 @@ window.OET = window.OET || {};
     const P = OET.PLANS || [];
     const by = {};
     for (const r of P) {
+      if (r.rate == null) continue; // day-type plan: no single rate to rank
       const cc = r.meta.country;
       (by[cc] = by[cc] || { rates: [], cur: r.meta.currency, srcs: new Set() }).rates.push(r.rate);
       by[cc].srcs.add(r.meta.source);

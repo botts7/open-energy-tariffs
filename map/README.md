@@ -31,6 +31,7 @@ just open it or serve the folder.
 | `render.js` | draw **areas** (exact polygon if bundled, else Voronoi-from-postcodes, else circle) coloured by rate; canvas renderer; exposes `PLANS`/`focusPlan`/`applyPlanFilter` |
 | `sidebar.js` | browse + filter plans (country / source / provider / price / text); list drives the map; click a plan to zoom; **"compare to my usage"** ranks plans by estimated annual cost |
 | `cost.js` | cost engine (browser mirror of `packages/sdk-js/cost.mjs`): `hourlyRates`, `usageFromAnnual`, `parseUsageCsv`, `estimateAnnualCost` |
+| `daytype.js` | day-type plans (e.g. EDF Tempo): loads their separate bundle, prices per day type; no annual estimate |
 | `bill-pdf.js` | best-effort bill-PDF parser (lazy-loads pdf.js) → extracts total kWh to pre-fill usage |
 | `world-countries.js` / `provinces.js` | country + province polygons (Natural Earth, public domain) for national plans |
 | `au-postcodes.js` / `au-suburbs.js` | G-NAF postcode centroids + suburb→postcode (suburbs lazy-loaded) |
@@ -73,4 +74,6 @@ sample. Enable it once in **Settings → Pages → Source: GitHub Actions**.
 
 - Markers are coloured by a representative rate (ToU peak, else flat) in the
   plan's **local currency** — cross-currency colours aren't directly comparable.
+- Day-type plans have no single rate, so their area is grey, sits under the coloured
+  areas, and they are left out of rate medians and the country ranking.
 - Popups HTML-escape all plan/provider text (community data is untrusted).
