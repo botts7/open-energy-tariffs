@@ -145,6 +145,11 @@ documented as a hand-off, never stored.
   (`dist/wallbox/tariffs.AU.json`). A consumer fetches the manifest, then only the
   country it needs. A single combined `tariffs.json` is also emitted for small
   consumers.
+- **New kinds are opt-in:** the files above carry `flat` and `tou` plans only.
+  Plans of any other `tariff.kind` go to `dist/canonical/<kind>/` (same file names,
+  plus their own `index.json`), so only clients that ask for that kind get them.
+  Released SDK and map copies price an unknown kind as `tou`, so `kind` alone
+  doesn't protect them. Clients that read raw `tariffs/**` must check `kind`.
 - **Caching:** HTTP `ETag` / `If-None-Match`; consumers cache and revalidate.
 - **Offline:** consumers **bundle a snapshot** at app build/release as the
   offline fallback; the network copy upgrades it.

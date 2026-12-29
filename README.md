@@ -53,6 +53,7 @@ schema/adapters/wallbox.schema.json  # shape the wallbox adapter EMITS (not the 
 tariffs/<COUNTRY>/<REGION>/<provider>/<plan>.json
 dist/canonical/tariffs.json       # CI-compiled canonical bundle (generated, gitignored)
 dist/canonical/tariffs.<CC>.json  # per-country chunks (generated)
+dist/canonical/<kind>/            # opt-in: plans of kinds other than flat/tou (generated)
 index.json                        # country -> region -> provider -> [{id,plan,verified}] (generated)
 scripts/validate.mjs              # ajv-validate tariffs/** + unique id + compliance
 scripts/build.mjs                 # compiles tariffs/** -> dist/ + index.json
