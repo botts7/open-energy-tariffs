@@ -55,6 +55,26 @@ test('loads the separate bundle beside the main one, and survives without it', a
   assert.equal((await ok.loadDayTypePlans('embedded sample')).length, 0);
 });
 
+test('no plan is called cheapest while a day-type plan could cost less', () => {
+  const OET = load();
+  const usage = OET.usageFromAnnual(5000);
+  const costOf = (t) => OET.estimateAnnualCost(t, usage);
+  const flat = (id, rate, plan = id) => ({ id, meta: { currency: 'EUR', provider: 'P', plan }, tariff: { kind: 'flat', import: { flatRate: rate }, supply: tempo.tariff.supply } });
+  const rec = { ...tempo, id: 'tempo' };
+  const pick = (...recs) => { const r = OET.cheapestPlan(recs, costOf); return [r.id, plain(r.rivals).map((x) => x.id)]; };
+
+  // Best case = every day blue: 8 h off-peak and 16 h peak of an even load.
+  const blue = (band('blue-hc') * 8 + band('blue-hp') * 16) / 24;
+  const floor = 5000 * blue + tempo.tariff.supply.daily * 365;
+  assert.ok(Math.abs(costOf(OET.dayTypeFloor(tempo.tariff)) - floor) < 1);
+
+  assert.deepEqual(pick(flat('b', 0.21), flat('a', 0.2)), ['a', []]);
+  assert.deepEqual(pick(flat('a', blue + 0.001), rec), [null, ['tempo']]);
+  assert.deepEqual(pick(flat('a', blue - 0.001), rec), ['a', []]);   // beats even the best case
+  assert.deepEqual(pick(flat('spot', 0.01, 'Spot price'), flat('a', 0.2)), ['a', []]);
+  assert.deepEqual(pick(rec), [null, []]);
+});
+
 test('labels from tariff data are escaped', () => {
   const t = plain(tempo.tariff);
   t.calendars[0].name = '<img src=x>';

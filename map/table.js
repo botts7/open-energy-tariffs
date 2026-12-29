@@ -101,12 +101,8 @@ window.OET = window.OET || {};
     const real = OET._tableUsageReal;
     // cheapest FIXED plan (by estimated cost, USD-normalised) gets a badge —
     // wholesale/spot plans are excluded (their rate isn't fixed/comparable).
-    let cheapestId = null, minC = Infinity;
-    for (const r of rows) {
-      if (OET.isDynamic && OET.isDynamic(r)) continue;
-      const c = annualCost(r), cu = c == null ? Infinity : usd(c, r.meta.currency);
-      if (cu < minC) { minC = cu; cheapestId = r.id; }
-    }
+    // Nor is it given while a day-type plan, which has no estimate, could cost less.
+    const { id: cheapestId, rivals } = OET.cheapestPlan(all, (t) => OET.estimateAnnualCost(t, OET._tableUsage));
     const plbl = PERIODS[period].lbl, div = PERIODS[period].div;
     const arrow = (c) => sortCol === c ? (sortDir > 0 ? ' ▲' : ' ▼') : '';
     const th = (c, label) => `<th data-col="${c}" class="${sortCol === c ? 'sorted' : ''}">${label}${arrow(c)}</th>`;
@@ -121,6 +117,7 @@ window.OET = window.OET || {};
         return (ccs.length === 1 && OET.dataWarningHtml)
           ? OET.dataWarningHtml(ccs[0], OET.countryName ? OET.countryName(ccs[0]) : ccs[0]) : '';
       })()
+      + (rivals.length ? `<div class="tv-baseline">${esc(OET.rivalsText(rivals.length))}</div>` : '')
       + (hasBaseline() ? `<div class="tv-baseline">Comparing against <b>${esc(OET._baseline.label || 'your current plan')}</b> (~${Math.round(OET._baseline.cost).toLocaleString()}/yr) — <span style="color:#16a34a">green = you save</span>, red = costs more</div>` : '')
       + '<div class="tv-scroll"><table class="tv-table"><thead><tr>'
       + th('provider', 'Provider · plan') + th('cost', 'Est. cost' + plbl)

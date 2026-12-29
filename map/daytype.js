@@ -76,6 +76,45 @@ window.OET = window.OET || {};
     }).join('');
   };
 
+  // Best case for a day-type plan, as an ordinary ToU tariff the cost engine can price:
+  // every hour at its cheapest day type. The real cost can never be lower than this.
+  OET.dayTypeFloor = function (tariff) {
+    const perValue = [];
+    for (const { calendar } of OET.dayTypePrices(tariff)) {
+      for (const value of calendar.values) {
+        const schedule = tariff.import.schedule.filter((iv) => !iv.dayType || (iv.dayType.calendar === calendar.id && iv.dayType.values.indexOf(value) !== -1));
+        perValue.push(OET.hourlyRates({ kind: 'tou', import: { bands: bandsOf(tariff), schedule } }));
+      }
+    }
+    const bands = [], schedule = [];
+    const hh = (n) => String(n).padStart(2, '0') + ':00';
+    for (const days of ['weekday', 'weekend']) for (let h = 0; h < 24; h++) {
+      const id = days + h;
+      bands.push({ id, rate: Math.min(...perValue.map((r) => r[days][h])) });
+      schedule.push({ days, from: hh(h), to: hh(h + 1), band: id });
+    }
+    return Object.assign({}, tariff, { kind: 'tou', import: { bands, schedule } });
+  };
+
+  // The plan that may be called "cheapest", given costOf(tariff) -> annual cost or null.
+  // Wholesale plans never qualify. Nobody does while a day-type plan could still cost
+  // less in its best case; those plans come back in `rivals`.
+  OET.cheapestPlan = function (recs, costOf) {
+    const usdCost = (r, tariff) => {
+      const c = costOf(tariff);
+      return typeof c === 'number' && isFinite(c) ? OET.toUsd(c, r.meta.currency) : Infinity;
+    };
+    let id = null, min = Infinity;
+    for (const r of recs) {
+      if (OET.isDynamic(r) || OET.isDayType(r.tariff)) continue;
+      const c = usdCost(r, r.tariff);
+      if (c < min) { min = c; id = r.id; }
+    }
+    const rivals = id == null ? [] : recs.filter((r) => OET.isDayType(r.tariff) && usdCost(r, OET.dayTypeFloor(r.tariff)) < min);
+    return { id: rivals.length ? null : id, rivals };
+  };
+  OET.rivalsText = (n) => `No plan is marked cheapest: ${n} day-type plan${n === 1 ? '' : 's'} (such as Tempo) could cost less, depending on the type of each day.`;
+
   // Why there is no annual cost, with a link to the official calendar when known.
   OET.dayTypeNoteHtml = function (tariff) {
     const links = (tariff.calendars || []).filter((c) => /^https?:\/\//i.test(c.sourceUrl || ''))

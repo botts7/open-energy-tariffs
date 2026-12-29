@@ -495,10 +495,11 @@ OET.initSidebar = function () {
     // Cost basis: the user's usage if entered, else a typical household profile so
     // "cheapest for typical use" works out of the box.
     const costUsage = usage || typicalUsage;
+    const costOf = (tariff) => (usage && state.intervals)
+      ? ((OET.estimateFromIntervals(tariff, state.intervals) || {}).annual ?? null)  // historical replay
+      : OET.estimateAnnualCost(tariff, costUsage);
     if ((usage || state.sort === 'cost') && costUsage && OET.estimateAnnualCost) {
-      for (const r of arr) r._cost = (usage && state.intervals)
-        ? ((OET.estimateFromIntervals(r.tariff, state.intervals) || {}).annual ?? null)  // historical replay
-        : OET.estimateAnnualCost(r.tariff, costUsage);
+      for (const r of arr) r._cost = costOf(r.tariff);
     }
     // USD-normalise the sort key so cross-currency ordering is fair (display stays local).
     const usd = (v, cur) => (OET.toUsd ? OET.toUsd(v, cur) : v);
@@ -510,7 +511,7 @@ OET.initSidebar = function () {
       if (state.sort === 'cost') return costKey(a) - costKey(b);
       return (a.meta.country + a.meta.provider + a.meta.plan).localeCompare(b.meta.country + b.meta.provider + b.meta.plan);
     });
-    const cheapest = usage && arr.length && arr[0]._cost != null ? arr[0]._cost : null;
+    const { id: cheapestId, rivals } = usage ? OET.cheapestPlan(arr, costOf) : { id: null, rivals: [] };
     // Baseline for savings: your ACTUAL annual $ (ground truth) if entered, else
     // an estimate of your selected current plan.
     let baseline = null, baselineKind = '';
@@ -520,6 +521,7 @@ OET.initSidebar = function () {
     if (usage && baseline != null) {
       list.appendChild(h('div', { class: 'sb-baseline', text: `Your current (${baselineKind}): ~${Math.round(baseline).toLocaleString()}/yr — candidates show savings vs this` }));
     }
+    if (rivals.length) list.appendChild(h('div', { class: 'sb-baseline', text: OET.rivalsText(rivals.length) }));
     const mine = usage && baseline == null && state.currentPlanId ? plans.find((p) => p.id === state.currentPlanId) : null;
     if (mine && OET.isDayType(mine.tariff)) {
       list.appendChild(h('div', { class: 'sb-baseline', text: 'No savings shown: your current plan’s price depends on the type of each day, so it has no yearly estimate. Enter your actual yearly cost to compare.' }));
@@ -528,7 +530,7 @@ OET.initSidebar = function () {
     for (const r of arr.slice(0, cap)) {
       const m = r.meta;
       const sw = h('span', { class: 'sb-sw' }); sw.style.background = (OET._rateColorNow || OET.rateColorFor || OET.rateColor)(r.rate, m.currency);
-      const best = usage && r._cost != null && r._cost === cheapest;
+      const best = r.id === cheapestId;
       const isCurrent = r.id === state.currentPlanId;
       const kids = [h('strong', { text: m.provider }), h('span', { text: ' · ' + m.plan })];
       if (isCurrent) kids.push(h('span', { class: 'sb-cur', text: 'current' }));
