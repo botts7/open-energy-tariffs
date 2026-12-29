@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { mapTrvRecord, hpHcSchedule } from './map.mjs';
+import { parseCsv, normaliseRows } from './fetch.mjs';
+import { bandAt, dayTypeIssues } from '../../packages/sdk-js/daytype.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(here, p), 'utf8'));
@@ -27,8 +29,37 @@ test('Base option maps to a flat plan', () => {
   assert.equal(got.meta.id, 'fr-enedis-edf-tarif-bleu-base-6-kva');
 });
 
-test('Tempo (day-colour) is intentionally skipped (null)', () => {
-  assert.equal(mapTrvRecord({ option: 'TEMPO', puissance: 6 }), null);
+// Real CRE column names, invented prices. The first row is a superseded tariff.
+const TEMPO_CSV = `DATE_DEBUT;DATE_FIN;P_SOUSCRITE;PART_FIXE_HT;PART_FIXE_TTC;PART_VARIABLE_HCBleu_HT;PART_VARIABLE_HCBleu_TTC;PART_VARIABLE_HPBleu_HT;PART_VARIABLE_HPBleu_TTC;PART_VARIABLE_HCBlanc_HT;PART_VARIABLE_HCBlanc_TTC;PART_VARIABLE_HPBlanc_HT;PART_VARIABLE_HPBlanc_TTC;PART_VARIABLE_HCRouge_HT;PART_VARIABLE_HCRouge_TTC;PART_VARIABLE_HPRouge_HT;PART_VARIABLE_HPRouge_TTC
+01/02/2026;31/07/2026;6;1;2;9;9;9;9;9;9;9;9;9;9;9;9
+01/08/2026;;6;100;182,5;0,01;0,11;0,02;0,12;0,03;0,13;0,04;0,14;0,05;0,15;0,06;0,76
+`;
+
+test('Tempo: CSV row -> valid daytype plan with tax-included rates per colour', () => {
+  const recs = normaliseRows(parseCsv(TEMPO_CSV), 'TEMPO');
+  assert.equal(recs.length, 1);
+  const got = mapTrvRecord(recs[0], { updated: '2026-12-29' });
+  assert.equal(got.meta.id, 'fr-enedis-edf-tarif-bleu-tempo-6-kva');
+  assert.equal(got.tariff.kind, 'daytype');
+  assert.equal(got.tariff.validFrom, '2026-08-01');
+  assert.equal(got.tariff.supply.daily, 0.5);
+  assert.deepEqual(
+    Object.fromEntries(got.tariff.import.bands.map((b) => [b.id, b.rate])),
+    { 'blue-hc': 0.11, 'blue-hp': 0.12, 'white-hc': 0.13, 'white-hp': 0.14, 'red-hc': 0.15, 'red-hp': 0.76 },
+  );
+  assert.deepEqual(dayTypeIssues(got.tariff), []);
+  const colours = { tempo: { '2027-01-12': 'red', '2027-01-13': 'blue' } };
+  assert.equal(bandAt(got, colours, '2027-01-13T05:59:00+01:00').band, 'red-hc');
+  assert.equal(bandAt(got, colours, '2027-01-13T06:00:00+01:00').band, 'blue-hp');
+});
+
+test('Tempo: a missing rate fails loudly instead of becoming 0', () => {
+  const [rec] = normaliseRows(parseCsv(TEMPO_CSV.replace('0,76', '')), 'TEMPO');
+  assert.throws(() => mapTrvRecord(rec), /Tempo 6 kVA HP Rouge/);
+});
+
+test('an unknown option is skipped (null)', () => {
+  assert.equal(mapTrvRecord({ option: 'EJP', puissance: 9 }), null);
 });
 
 test('hpHcSchedule: wrapping HC window -> one HC + one HP block', () => {
@@ -55,6 +86,8 @@ test('output validates against schema/v1', () => {
   const ajv = new Ajv({ allErrors: true, strict: false });
   addFormats(ajv);
   const validate = ajv.compile(schema);
-  const got = mapTrvRecord(read('fixtures/tarif-bleu-hphc-6kva.sample.json'), { updated: '2026-06-20' });
-  assert.ok(validate(got), JSON.stringify(validate.errors, null, 2));
+  const hphc = read('fixtures/tarif-bleu-hphc-6kva.sample.json');
+  const [tempo] = normaliseRows(parseCsv(TEMPO_CSV), 'TEMPO');
+  for (const rec of [hphc, tempo])
+    assert.ok(validate(mapTrvRecord(rec, { updated: '2026-06-20' })), JSON.stringify(validate.errors, null, 2));
 });

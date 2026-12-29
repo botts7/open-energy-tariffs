@@ -46,7 +46,7 @@ const seen = new Set();
 let written = 0, skipped = 0;
 for (const rec of work) {
   const entry = mapTrvRecord(rec, updated ? { updated } : {});
-  if (!entry) { skipped++; continue; } // e.g. Tempo
+  if (!entry) { skipped++; continue; }
   if (seen.has(entry.meta.id)) { skipped++; continue; }
   seen.add(entry.meta.id);
 

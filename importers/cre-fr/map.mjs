@@ -11,7 +11,7 @@
 // entries are license:"other". Reuse rests on the CRE legal notice; see
 // LICENSING.md §8. Do not record this as Etalab 2.0 unless the CRE confirms it.
 
-import { slug, money, round, dayComplement, assignRoles } from '../_lib/canonical.mjs';
+import { slug, money, round, dayComplement, assignRoles, requireRate } from '../_lib/canonical.mjs';
 
 export { slug, money };
 
@@ -19,6 +19,40 @@ const SOURCE_URL =
   'https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels';
 const NOTES =
   'Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l\'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.';
+
+const TEMPO_NOTES =
+  ' Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.';
+
+const TEMPO_CALENDAR = {
+  id: 'tempo',
+  name: 'Tempo (RTE)',
+  values: ['blue', 'white', 'red'],
+  dayStartsAt: '06:00',
+  sourceUrl: 'https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html',
+};
+// Calendar value -> the colour name used in the CRE column headers.
+const TEMPO_COLOURS = { blue: 'Bleu', white: 'Blanc', red: 'Rouge' };
+
+/**
+ * Bands + schedule for a Tempo record: HC (22:00-06:00) and HP (06:00-22:00) for
+ * each colour. Throws on a missing rate rather than writing a free kWh.
+ */
+export function tempoImport(rec) {
+  const bands = [], schedule = [];
+  for (const [value, colour] of Object.entries(TEMPO_COLOURS)) {
+    const rate = (period) => requireRate(rec[`partVariable${period}${colour}`], `Tempo ${rec.puissance} kVA ${period} ${colour}`);
+    const dayType = { calendar: TEMPO_CALENDAR.id, values: [value] };
+    bands.push(
+      { id: `${value}-hc`, name: `${colour} Heures Creuses`, rate: rate('HC') },
+      { id: `${value}-hp`, name: `${colour} Heures Pleines`, rate: rate('HP') },
+    );
+    schedule.push(
+      { days: 'all', from: '22:00', to: '06:00', band: `${value}-hc`, dayType },
+      { days: 'all', from: '06:00', to: '22:00', band: `${value}-hp`, dayType },
+    );
+  }
+  return { bands: assignRoles(bands), schedule };
+}
 
 /**
  * Build the import schedule for an Heures Pleines / Heures Creuses plan from the
@@ -43,28 +77,31 @@ export function hpHcSchedule(hcWindows) {
 /**
  * Map one normalised CRE TRV record into a canonical v1 entry.
  * @param {object} rec  { option:'BASE'|'HPHC'|'TEMPO', puissance, partFixeAnnuelle,
- *                        partVariable, partVariableHP, partVariableHC, hcWindows, dateDebut }
+ *                        partVariable, partVariableHP, partVariableHC, hcWindows, dateDebut };
+ *                        TEMPO: partVariable{HC,HP}{Bleu,Blanc,Rouge} instead
  * @param {object} [opts] { updated:'YYYY-MM-DD' }
- * @returns {object|null} canonical entry, or null for unsupported options (Tempo).
+ * @returns {object|null} canonical entry, or null for unsupported options.
  */
 export function mapTrvRecord(rec, opts = {}) {
   const option = String(rec.option || '').toUpperCase();
-  // Tempo prices by day COLOUR (Bleu/Blanc/Rouge) x HP/HC — a day-type scheme v1
-  // does not model. Skip until v1.1 day-type seasons.
-  if (option === 'TEMPO') return null;
+  if (!['BASE', 'HPHC', 'TEMPO'].includes(option)) return null;
 
   const puissance = rec.puissance;
   const provider = 'EDF';
   const distributor = 'Enedis';
   const isHpHc = option === 'HPHC';
-  const planName = `Tarif Bleu ${isHpHc ? 'HP/HC' : 'Base'} ${puissance} kVA`;
+  const isTempo = option === 'TEMPO';
+  const planName = `Tarif Bleu ${isTempo ? 'Tempo' : isHpHc ? 'HP/HC' : 'Base'} ${puissance} kVA`;
 
-  const tariff = { kind: isHpHc ? 'tou' : 'flat', import: {} };
+  const tariff = { kind: isTempo ? 'daytype' : isHpHc ? 'tou' : 'flat', import: {} };
 
   const fixe = money(rec.partFixeAnnuelle);
   if (fixe != null) tariff.supply = { daily: round(fixe / 365) };
 
-  if (isHpHc) {
+  if (isTempo) {
+    tariff.calendars = [structuredClone(TEMPO_CALENDAR)];
+    tariff.import = tempoImport(rec);
+  } else if (isHpHc) {
     tariff.import.bands = assignRoles([
       { id: 'hp', name: 'Heures Pleines', rate: money(rec.partVariableHP) ?? 0 },
       { id: 'hc', name: 'Heures Creuses', rate: money(rec.partVariableHC) ?? 0 },
@@ -93,7 +130,7 @@ export function mapTrvRecord(rec, opts = {}) {
     license: 'other',
     updated: opts.updated || rec.dateDebut || '1970-01-01',
     verified: false,
-    notes: NOTES,
+    notes: isTempo ? NOTES + TEMPO_NOTES : NOTES,
     coverage: { national: true },
   };
 
