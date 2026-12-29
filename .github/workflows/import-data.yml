@@ -10,7 +10,7 @@ on:
       sources:
         description: "Which importer(s) to run"
         type: choice
-        options: [denmark, france, taiwan, netherlands, eurostat, all]
+        options: [denmark, france, france-tempo, taiwan, netherlands, eurostat, all]
         default: denmark
       updated:
         description: "meta.updated stamp (YYYY-MM-DD)"
@@ -88,6 +88,12 @@ jobs:
           node importers/cre-fr/run.mjs --base "$FR_CSV_URL" --option BASE --updated "$UPDATED"
           node importers/cre-fr/run.mjs --base "$FR_CSV_URL" --option HPHC --updated "$UPDATED"
 
+      - name: France Tempo (CRE TRV — built-in CSV URL)
+        if: ${{ inputs.sources == 'france-tempo' || inputs.sources == 'all' }}
+        env:
+          UPDATED: ${{ inputs.updated }}
+        run: node importers/cre-fr/run.mjs --option TEMPO --updated "$UPDATED"
+
       - name: Taiwan (record-driven)
         if: ${{ (inputs.sources == 'taiwan' || inputs.sources == 'all') && inputs.tw_record_path != '' }}
         env:
@@ -127,6 +133,10 @@ jobs:
           git add -A tariffs/ index.json
           git commit -m "data: import ${SOURCES} via CI (updated ${UPDATED})"
           git push -u origin "$BR"
+          # Dispatched from a development branch: leave the data on "$BR" to be merged there.
+          if [ "$GITHUB_REF_NAME" != "main" ]; then
+            echo "Run from $GITHUB_REF_NAME, not main: pushed $BR without a PR."; exit 0
+          fi
           gh pr create --base main --head "$BR" \
             --reviewer botts7 \
             --title "data: importer run — ${SOURCES}" \

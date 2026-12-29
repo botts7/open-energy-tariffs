@@ -44,6 +44,7 @@ jobs:
         run: |
           node importers/cre-fr/run.mjs --option BASE --updated "$UPDATED"
           node importers/cre-fr/run.mjs --option HPHC --updated "$UPDATED"
+          node importers/cre-fr/run.mjs --option TEMPO --updated "$UPDATED"
 
       # --- Dev-lane stats offices: public APIs, CI-reachability unproven. Don't let
       #     one unreachable source fail the whole monthly refresh. ---

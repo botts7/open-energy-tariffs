@@ -6,6 +6,7 @@
 //         PART_VARIABLE_HT;PART_VARIABLE_TTC
 //   HPHC: …;PART_VARIABLE_HC_HT;PART_VARIABLE_HC_TTC;
 //         PART_VARIABLE_HP_HT;PART_VARIABLE_HP_TTC
+//   Tempo: …;PART_VARIABLE_{HC,HP}{Bleu,Blanc,Rouge}_{HT,TTC}
 //   - dates are DD/MM/YYYY; prices are €/kWh (TTC = incl. tax); fixed part €/year.
 //   - current rows have an empty DATE_FIN; we keep those (latest per power level).
 //
@@ -19,6 +20,7 @@
 export const CSV = {
   BASE: 'https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv',
   HPHC: 'https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv',
+  TEMPO: 'https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv',
 };
 
 /** Parse a French ';'-delimited CSV (decimal comma) into row objects. */
@@ -50,7 +52,7 @@ function frDate(s) {
  * Normalise parsed CSV rows for one option into map.mjs records. Keeps only the
  * CURRENT tariff (empty DATE_FIN), one per subscribed power (latest DATE_DEBUT).
  * @param {object[]} rows parsed rows
- * @param {'BASE'|'HPHC'} option
+ * @param {'BASE'|'HPHC'|'TEMPO'} option
  * @param {object} [hcWindowsByPower] optional { [kVA]: [{from,to}] } HC windows
  */
 export function normaliseRows(rows, option, hcWindowsByPower = {}) {
@@ -74,6 +76,10 @@ export function normaliseRows(rows, option, hcWindowsByPower = {}) {
       rec.partVariableHP = num(r.PART_VARIABLE_HP_TTC);
       rec.partVariableHC = num(r.PART_VARIABLE_HC_TTC);
       rec.hcWindows = hcWindowsByPower[rec.puissance] || [{ from: '22:00', to: '06:00' }];
+    } else if (option === 'TEMPO') {
+      for (const colour of ['Bleu', 'Blanc', 'Rouge'])
+        for (const period of ['HC', 'HP'])
+          rec[`partVariable${period}${colour}`] = num(r[`PART_VARIABLE_${period}${colour}_TTC`]);
     } else {
       rec.partVariable = num(r.PART_VARIABLE_TTC);
     }

@@ -4,7 +4,8 @@ Maps the French **Tarif réglementé de vente** (EDF *Tarif Bleu*) — published
 **CRE** as open data on **data.gouv.fr** — into canonical v1 entries.
 
 - **Coverage:** national (Enedis network). One entry per *option × subscribed power*
-  (kVA): **Base** (flat) and **HP/HC** (two-band Heures Pleines / Heures Creuses).
+  (kVA): **Base** (flat), **HP/HC** (two-band Heures Pleines / Heures Creuses) and
+  **Tempo** (`kind: "daytype"`: HP/HC rates for blue, white and red days).
 - **Licence:** none stated. data.gouv.fr lists the dataset as `notspecified`, so
   entries are written with `meta.license: "other"` + CRE source, date and terms in
   `meta.notes`. See [LICENSING.md §8](../../LICENSING.md).
@@ -15,6 +16,7 @@ Maps the French **Tarif réglementé de vente** (EDF *Tarif Bleu*) — published
 ```
 node importers/cre-fr/run.mjs --option BASE --updated 2026-06-22
 node importers/cre-fr/run.mjs --option HPHC --updated 2026-06-22
+node importers/cre-fr/run.mjs --option TEMPO --updated 2026-06-22
 ```
 
 The CRE CSV URLs are built in, so `--base` is optional (override only if they move).
@@ -34,5 +36,6 @@ kVA + HP/HC 6-36 kVA).
 - **Heures Creuses windows** aren't in the CRE file (Enedis sets them per
   connection) → the national default `22:00–06:00` is used. Pass real windows via
   `normaliseRows(rows, 'HPHC', { 6: [{from,to}] })` if known.
-- **Tempo** (day-colour Bleu/Blanc/Rouge × HP/HC) is **skipped** — a day-type
-  scheme v1 can't model yet (needs v1.1 day-type seasons).
+- **Tempo** off-peak hours are 22:00–06:00 nationwide, so no per-connection caveat
+  applies. The entries hold no day colours: clients get those from RTE. They are
+  published in `dist/canonical/daytype/`, not in the default bundles.

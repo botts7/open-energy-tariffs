@@ -79,7 +79,7 @@ landscape so we scale on solid ground:
 ### Tier 2 — regulator-published structures → hand-curate as CC0 facts
 These publish the *structure* (no open API), so curate community entries:
 - **France** — EDF **Tarif Bleu** (Base flat / HC-HP two-rate) ✅ curated, and
-  **Tempo** (blue/white/red days — day-type, see schema gap). ✅ curated.
+  **Tempo** (blue/white/red days, `kind: "daytype"`) ✅ importer (`importers/cre-fr`).
 - **Canada** — **Ontario OEB** TOU / Tiered / ULO (seasonal, published); other
   provinces (BC Hydro, Hydro-Québec) similar.
 - **South Africa** — **Eskom** Homelight / Homepower / **Homeflex** (TOU),

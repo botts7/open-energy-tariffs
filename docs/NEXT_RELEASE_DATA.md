@@ -109,7 +109,7 @@ exact licence wording; WAF blocks automation). Track 🇳🇿 **"Open Electricit
 
 | Source | Region | Licence | Gives | Effort |
 |--------|--------|---------|-------|--------|
-| **CRE Regulated Tariffs (TRV)** data.gouv.fr CSV | 🇫🇷 FR | Etalab 2.0 (→`other`) | Base / **HP-HC** / Tempo per-kWh + fixed supply | Low — **building now** |
+| **CRE Regulated Tariffs (TRV)** data.gouv.fr CSV | 🇫🇷 FR | none stated (`other`) | Base / **HP-HC** / Tempo per-kWh + fixed supply | Low — **building now** |
 | **Energi Data Service `DatahubPricelist`** REST | 🇩🇰 DK | CC-BY 4.0 (Energinet) | DSO/TSO network charges, **full hourly ToU** (Price1–24) | Low — **building now** |
 | **Taipower rate tables** data.gov.tw 17060/17052 CSV | 🇹🇼 TW | OGDL TW (→`other`) | residential tiers + **summer/ToU** bands | Low-Med — **building now** (ToU variant) |
 | **VREG V-test** XLSX | 🇧🇪 BE-VL | Modellicentie Gratis Hergebruik (CC-BY-compat) | per-supplier/product per-kWh, fixed vs dynamic | Low |
