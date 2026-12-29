@@ -21,6 +21,6 @@
     "abonnement_mensuel_ttc_eur": 12.03,
     "prix_kwh_base_ttc_eur": 0.1907
   },
-  "contact": "@juherr",
+  "contact": "@Amrit-Gill",
   "notes": "Market offers of French suppliers (residential, 3 to 36 kVA, prices incl. tax), surveyed every Friday; the residential file starts on 2026-11-06. Boncourant is a comparison service, not a supplier. Its data package says the data is reused with the Médiateur's agreement; that agreement was not seen, so please confirm it covers redistribution. Suggested first scope: option=base, latest date_releve only. The supply charge is monthly and needs converting to daily. Caveats: off-peak hours are not in the file, so hp_hc rows cannot be scheduled as published; type_prix was empty in the rows checked, so fixed and indexed offers cannot be told apart reliably; some rows have no price; Tempo and multi-period offers are excluded; suppliers list their offers voluntarily, so coverage may be incomplete."
 }
