@@ -12,6 +12,12 @@ const WEEKDAY_DAYS = 261, WEEKEND_DAYS = 104; // ~per year
 const WD = ['mon', 'tue', 'wed', 'thu', 'fri'];
 const WE = ['sat', 'sun'];
 
+// The kinds this weekly-profile engine can price. A daytype plan needs each day's
+// calendar value, which an averaged profile does not have: refuse it (null)
+// rather than price every day with one band.
+const PRICED_KINDS = new Set(['flat', 'tou']);
+export const canEstimate = (tariff) => Boolean(tariff) && PRICED_KINDS.has(tariff.kind);
+
 /** Canonical tariff -> { weekday:[24 rates], weekend:[24 rates], supplyDaily }. */
 export function hourlyRates(tariff) {
   const imp = (tariff && tariff.import) || {};
@@ -47,7 +53,7 @@ export function hourlyRates(tariff) {
 
 /** Estimate annual cost (currency major units). usage may include exportKwh. */
 export function estimateAnnualCost(tariff, usage) {
-  if (!tariff || !usage) return null;
+  if (!canEstimate(tariff) || !usage) return null;
   const r = hourlyRates(tariff);
   let energy = 0;
   for (let h = 0; h < 24; h++) {
@@ -84,7 +90,7 @@ export function bandHours(tariff) {
 
 /** Detailed annual cost breakdown: per-band {kWh,cost}, supply, export credit, total. */
 export function costBreakdown(tariff, usage) {
-  if (!tariff || !usage) return null;
+  if (!canEstimate(tariff) || !usage) return null;
   const bh = bandHours(tariff);
   const WD = 261, WE = 104;
   const acc = {}; let energy = 0;
@@ -211,7 +217,7 @@ export function parseIntervals(text) {
  * profile (real magnitudes + real day count). -> { periodCost, annual, days }.
  */
 export function estimateFromIntervals(tariff, parsed) {
-  if (!tariff || !parsed || !parsed.intervals.length) return null;
+  if (!canEstimate(tariff) || !parsed || !parsed.intervals.length) return null;
   const r = hourlyRates(tariff);
   let energy = 0;
   for (const iv of parsed.intervals) energy += iv.kwh * (iv.we ? r.weekend : r.weekday)[iv.hour];
