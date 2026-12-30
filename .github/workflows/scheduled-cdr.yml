@@ -3,7 +3,8 @@ name: scheduled-cdr
 # WEEKLY AU CDR refresh: re-pull every AER retailer's electricity plans and open (or
 # update) ONE data PR. AER CDR Product Reference Data is a public API — no key. The
 # importer is deterministic + handles per-retailer failures itself, so a run with no
-# upstream change yields no diff and the PR action no-ops. PR is REVIEWED, not
+# upstream change yields no diff and the PR action no-ops. Plans no longer on offer are
+# removed (--prune), unless a retailer's list failed. PR is REVIEWED, not
 # auto-merged. GitHub disables cron after 60 days of repo inactivity — merging these
 # PRs counts as activity, so an active repo stays scheduled.
 on:
@@ -41,7 +42,7 @@ jobs:
         run: |
           echo "$LIMIT" | grep -qE '^[0-9]+$' || { echo "::error::limit must be an integer"; exit 1; }
           UPDATED="$(date -u +%F)"
-          node importers/cdr/run-au.mjs --updated "$UPDATED" --limit "$LIMIT"
+          node importers/cdr/run-au.mjs --updated "$UPDATED" --limit "$LIMIT" --prune
 
       - name: Validate + PII + build
         run: npm run validate && npm run pii && npm run build
