@@ -86,7 +86,7 @@ export function hpHcSchedule(hcWindows) {
  * Map one normalised CRE TRV record into a canonical v1 entry.
  * @param {object} rec  { option:'BASE'|'HPHC'|'TEMPO', puissance, partFixeAnnuelle,
  *                        partVariable, partVariableHP, partVariableHC, hcWindows, dateDebut };
- *                        HPHC without hcWindows: 22:00-06:00, and meta.notes says it is a default;
+ *                        HPHC without hcWindows: 22:00-06:00, marked as a default;
  *                        TEMPO: partVariable{HC,HP}{Bleu,Blanc,Rouge} instead
  * @param {object} [opts] { updated:'YYYY-MM-DD' }
  * @returns {object|null} canonical entry, or null for unsupported options.
@@ -118,6 +118,7 @@ export function mapTrvRecord(rec, opts = {}) {
       { id: 'hc', name: 'Heures Creuses', rate: requireRate(rec.partVariableHC, `HP/HC ${puissance} kVA HC`) },
     ]);
     tariff.import.schedule = hpHcSchedule(rec.hcWindows || DEFAULT_HC_WINDOWS);
+    if (isDefaultHc) tariff.import.scheduleIsDefault = true;
   } else {
     tariff.import.flatRate = requireRate(rec.partVariable, `Base ${puissance} kVA`);
   }

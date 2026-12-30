@@ -74,14 +74,16 @@ test('HP/HC: a missing, zero or renamed rate column fails loudly', () => {
   }
 });
 
-test('HP/HC: the notes say when the off-peak hours are a default', () => {
+test('HP/HC: the entry says when the off-peak hours are a default', () => {
   const map = (windows) => mapTrvRecord(normaliseRows(parseCsv(HPHC_CSV), 'HPHC', windows)[0]);
   const byDefault = map();
   assert.deepEqual(byDefault.tariff.import.schedule[0], { days: 'all', from: '22:00', to: '06:00', band: 'hc' });
   assert.match(byDefault.meta.notes, /22:00-06:00, are a default/);
+  assert.equal(byDefault.tariff.import.scheduleIsDefault, true);
   const known = map({ 6: [{ from: '02:00', to: '07:00' }] });
   assert.equal(known.tariff.import.schedule[0].from, '02:00');
   assert.doesNotMatch(known.meta.notes, /are a default/);
+  assert.equal('scheduleIsDefault' in known.tariff.import, false);
   const base = mapTrvRecord({ option: 'BASE', puissance: 6, partVariable: 0.2 });
   assert.doesNotMatch(base.meta.notes, /are a default/);
 });
@@ -127,6 +129,17 @@ test('output validates against schema/v1', () => {
   const validate = ajv.compile(schema);
   const hphc = read('fixtures/tarif-bleu-hphc-6kva.sample.json');
   const [tempo] = normaliseRows(parseCsv(TEMPO_CSV), 'TEMPO');
-  for (const rec of [hphc, tempo])
+  const [hphcDefault] = normaliseRows(parseCsv(HPHC_CSV), 'HPHC');
+  for (const rec of [hphc, hphcDefault, tempo])
     assert.ok(validate(mapTrvRecord(rec, { updated: '2026-06-20' })), JSON.stringify(validate.errors, null, 2));
+});
+
+test('scheduleIsDefault without a schedule is rejected by schema/v1', () => {
+  const ajv = new Ajv({ allErrors: true, strict: false });
+  addFormats(ajv);
+  const validate = ajv.compile(read('../../schema/v1/tariff.schema.json'));
+  const flat = mapTrvRecord({ option: 'BASE', puissance: 6, partVariable: 0.2 }, { updated: '2026-06-20' });
+  assert.ok(validate(flat));
+  flat.tariff.import.scheduleIsDefault = true;
+  assert.equal(validate(flat), false);
 });
