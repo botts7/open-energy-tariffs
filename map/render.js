@@ -29,7 +29,7 @@ function popupHtml(meta, tariff, rate) {
   const where = cov.gsp ? `GSP ${esc(cov.gsp)}`
     : cov.postcodes ? `${cov.postcodes.length} postcode(s)`
     : cov.utilityId ? `utility ${esc(cov.utilityId)}` : '—';
-  const supply = tariff.supply && num(tariff.supply.daily) != null ? `, supply ${num(tariff.supply.daily)}/day` : '';
+  const supply = tariff.supply && num(tariff.supply.daily) != null ? `, supply ${OET.supplyText(tariff.supply.daily)}/day` : '';
   const cName = OET.countryName ? OET.countryName(meta.country) : meta.country;
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
