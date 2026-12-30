@@ -86,6 +86,9 @@ OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr'
 // Currency label for a displayed price: "AUD ex GST" or just "EUR". Not escaped.
 // The no-break space keeps "ex GST" together where a cell wraps.
 OET.priceUnit = (meta) => meta.currency + (OET.isExGst(meta) ? ' ex\u00a0GST' : '');
+// Daily supply charge for display, at most 5 decimals: importers keep more so that a
+// yearly charge can be recovered (0.5227758414 -> "0.52278"). Costs use the full value.
+OET.supplyText = (daily) => (typeof daily === 'number' && isFinite(daily) ? String(Number(daily.toFixed(5))) : null);
 // Caveat for comparing ex-GST plans with a bill or rates the user typed in (which
 // normally include GST). Empty when the baseline is a listed plan, or no plan is ex GST.
 OET.gstBaselineNote = function (recs) {
