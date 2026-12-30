@@ -27,6 +27,10 @@ const SUPPLY_DP = 10;
 const TEMPO_NOTES =
   ' Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.';
 
+const DEFAULT_HC_WINDOWS = [{ from: '22:00', to: '06:00' }];
+const DEFAULT_HC_NOTES =
+  ' Off-peak hours (heures creuses) here, 22:00-06:00, are a default: the grid operator sets them for each connection, so they can differ, and a reform is moving them for many customers until the end of 2027. Check your bill or your supplier before relying on them.';
+
 const TEMPO_CALENDAR = {
   id: 'tempo',
   name: 'Tempo (RTE)',
@@ -82,6 +86,7 @@ export function hpHcSchedule(hcWindows) {
  * Map one normalised CRE TRV record into a canonical v1 entry.
  * @param {object} rec  { option:'BASE'|'HPHC'|'TEMPO', puissance, partFixeAnnuelle,
  *                        partVariable, partVariableHP, partVariableHC, hcWindows, dateDebut };
+ *                        HPHC without hcWindows: 22:00-06:00, and meta.notes says it is a default;
  *                        TEMPO: partVariable{HC,HP}{Bleu,Blanc,Rouge} instead
  * @param {object} [opts] { updated:'YYYY-MM-DD' }
  * @returns {object|null} canonical entry, or null for unsupported options.
@@ -96,6 +101,7 @@ export function mapTrvRecord(rec, opts = {}) {
   const distributor = 'Enedis';
   const isHpHc = option === 'HPHC';
   const isTempo = option === 'TEMPO';
+  const isDefaultHc = isHpHc && !rec.hcWindows;
   const planName = `Tarif Bleu ${isTempo ? 'Tempo' : isHpHc ? 'HP/HC' : 'Base'} ${puissance} kVA`;
 
   const tariff = { kind: isTempo ? 'daytype' : isHpHc ? 'tou' : 'flat', import: {} };
@@ -111,7 +117,7 @@ export function mapTrvRecord(rec, opts = {}) {
       { id: 'hp', name: 'Heures Pleines', rate: requireRate(rec.partVariableHP, `HP/HC ${puissance} kVA HP`) },
       { id: 'hc', name: 'Heures Creuses', rate: requireRate(rec.partVariableHC, `HP/HC ${puissance} kVA HC`) },
     ]);
-    tariff.import.schedule = hpHcSchedule(rec.hcWindows || [{ from: '22:00', to: '06:00' }]);
+    tariff.import.schedule = hpHcSchedule(rec.hcWindows || DEFAULT_HC_WINDOWS);
   } else {
     tariff.import.flatRate = requireRate(rec.partVariable, `Base ${puissance} kVA`);
   }
@@ -135,7 +141,7 @@ export function mapTrvRecord(rec, opts = {}) {
     license: 'other',
     updated: opts.updated || rec.dateDebut || '1970-01-01',
     verified: false,
-    notes: isTempo ? NOTES + TEMPO_NOTES : NOTES,
+    notes: NOTES + (isTempo ? TEMPO_NOTES : isDefaultHc ? DEFAULT_HC_NOTES : ''),
     coverage: { national: true },
   };
 
