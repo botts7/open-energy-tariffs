@@ -92,12 +92,14 @@ function mapTimeOfUse(timeOfUseRates = []) {
 }
 
 // CDR endTime is INCLUSIVE (e.g. "20:59" means up to 21:00). Canonical `to` is
-// exclusive, so a trailing :59 rounds up to the next hour; "00:00" -> "24:00".
+// exclusive, so a trailing :59 rounds up to the next hour and a trailing :29 to
+// the half hour ("06:29" -> "06:30"); "00:00" -> "24:00".
 function endExclusive(v) {
   const t = toHHMM(v, { isEnd: true });
   if (!t) return t;
   const [hh, mm] = t.split(':').map(Number);
   if (mm === 59) return hh >= 23 ? '24:00' : `${String(hh + 1).padStart(2, '0')}:00`;
+  if (mm === 29) return `${String(hh).padStart(2, '0')}:30`;
   return t;
 }
 

@@ -26,6 +26,19 @@ test('CDR inclusive end times become exclusive (20:59 -> 21:00, wrap kept)', () 
   assert.equal(shoulder.to, '11:00');        // wraps midnight (from > to)
 });
 
+test('CDR inclusive end times on the half hour leave no gap (06:29 -> 06:30)', () => {
+  const window = (startTime, endTime) => ({ days: ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'], startTime, endTime });
+  const d = read('fixtures/ergon-tariff12d.detail.json');
+  const period = (d.data || d).electricityContract.tariffPeriod[0];
+  const [peak, offPeak] = period.timeOfUseRates;
+  period.timeOfUseRates = [
+    { ...peak, timeOfUse: [window('06:30', '20:29')] },
+    { ...offPeak, timeOfUse: [window('20:30', '06:29')] },
+  ];
+  const { schedule } = mapPlanDetail(d, { updated: '2026-06-20' }).tariff.import;
+  assert.deepEqual(schedule.map(({ from, to }) => [from, to]), [['06:30', '20:30'], ['20:30', '06:30']]);
+});
+
 test('mapped output validates against schema/v1', () => {
   const schema = read('../../schema/v1/tariff.schema.json');
   const ajv = new Ajv({ allErrors: true, strict: false });
