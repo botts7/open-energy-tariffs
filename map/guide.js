@@ -48,7 +48,7 @@ window.OET = window.OET || {};
       + '<div class="oet-gbody">'
       + '<p>A free, community map of <b>electricity plans</b> you can browse, filter and compare against your own usage — no account, nothing leaves your browser.</p>'
 
-      + '<div class="oet-gwarn">⚠️ <b>How complete is the data?</b> Australia has <b>thousands of real plans</b> (from the AER open-data feed). Most other countries currently have only <b>1–3 example plans</b> with <b>approximate, unverified rates</b> — they show the shape, not the exact price. Every plan lists its <b>source &amp; date</b>; treat anything marked <i>verified: no</i> as a guide and <b>always check your own bill.</b></div>'
+      + '<div class="oet-gwarn">⚠️ <b>How complete is the data?</b> Australia has <b>thousands of real plans</b> (from the AER open-data feed), with prices shown <b>excluding GST</b>. Most other countries currently have only <b>1–3 example plans</b> with <b>approximate, unverified rates</b> — they show the shape, not the exact price. Every plan lists its <b>source &amp; date</b>; treat anything marked <i>verified: no</i> as a guide and <b>always check your own bill.</b></div>'
 
       + '<div class="oet-gsec">1 · Compare against your usage</div>'
       + '<p>Open the sidebar and tell it what you use — any one of:</p>'

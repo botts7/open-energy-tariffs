@@ -34,7 +34,7 @@ function popupHtml(meta, tariff, rate) {
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
     + `<span style="color:#555">${esc(cName)}${meta.region ? ' / ' + esc(meta.region) : ''} · ${esc(sName)}</span><br>`
-    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(meta.currency)}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply})<br>`
+    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply})<br>`
     + `Coverage: ${where}`
     // data-id (HTML-attribute, esc'd) + delegated handler — NOT an inline onclick
     // built from data (esc() can't safely place data inside a JS-string-in-attribute).
@@ -214,7 +214,7 @@ OET.renderMap = function (plans, meta) {
       const ng = OET.nationalGeometry && OET.nationalGeometry(c);
       if (!ng) continue;
       const style = { renderer, color: '#333', weight: 1, fillColor: OET.rateColor(medUsd), fillOpacity: 0.4 };
-      const cur = recs[0].meta.currency;
+      const cur = OET.priceUnit(recs[0].meta);
       const pop = `<strong>${esc(OET.countryName ? OET.countryName(c) : c)}</strong><br>`
         + `${recs.length.toLocaleString()} plans · median ~${medLocal.toFixed(3)} ${esc(cur)}/kWh<br>`
         + `<span style="color:#777">filter by postcode / provider for plan detail</span>`;
@@ -339,7 +339,7 @@ OET.renderMap = function (plans, meta) {
     if (mode === colorMode) return; // colours already correct for this mode
     colorMode = mode; OET._colorMode = mode;
     restyleAll();
-    if (OET._updateLegend) OET._updateLegend(cur);
+    if (OET._updateLegend) OET._updateLegend(cur && visibleRecs.every((r) => OET.isExGst(r.meta)) ? cur + ' ex GST' : cur);
   }
   // Toggle filled <-> outline (sidebar checkbox). Restyles every layer.
   OET.setOutline = function (on) { OET._outline = !!on; restyleAll(); };
