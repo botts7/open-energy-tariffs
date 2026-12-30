@@ -83,6 +83,15 @@ OET.loadPlans = async function () {
 // Australian CDR prices exclude GST: the Consumer Data Standards define every plan
 // price that way, and the importer copies them unchanged. Say so beside each price.
 OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr';
+// What tells same-named Australian plans apart: a retailer sells one plan name as several
+// offers, e.g. per customer type, or with and without controlled load. '' elsewhere.
+OET.variantText = function (rec) {
+  const m = rec.meta, t = rec.tariff;
+  if (m.source !== 'cdr') return '';
+  return [m.customerType === 'business' ? 'Business' : m.customerType === 'residential' ? 'Residential' : '',
+    t.kind === 'tou' ? 'time of use' : t.kind === 'flat' ? 'single rate' : '',
+    t.controlledLoad ? 'controlled load' : ''].filter(Boolean).join(', ');
+};
 // Currency label for a displayed price: "AUD ex GST" or just "EUR". Not escaped.
 // The no-break space keeps "ex GST" together where a cell wraps.
 OET.priceUnit = (meta) => meta.currency + (OET.isExGst(meta) ? ' ex\u00a0GST' : '');

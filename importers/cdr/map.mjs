@@ -10,6 +10,7 @@
 // could not exercise the live API (the x-v header isn't settable from its fetch).
 
 import { slug, money, toHHMM, assignRoles } from '../_lib/canonical.mjs';
+import { auDate, nameId } from './identity.mjs';
 
 // Re-export the shared helpers so existing importers/tests can keep importing
 // them from this module.
@@ -18,6 +19,7 @@ export { slug, money, toHHMM };
 const DAY_MAP = {
   MON: 'mon', TUE: 'tue', WED: 'wed', THU: 'thu', FRI: 'fri', SAT: 'sat', SUN: 'sun',
 };
+export const CUSTOMER_TYPE = { RESIDENTIAL: 'residential', BUSINESS: 'business' };
 const WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri'];
 const WEEKEND = ['sat', 'sun'];
 const ALL7 = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
@@ -171,8 +173,10 @@ export function mapPlanDetail(detail, opts = {}) {
   const cl = mapControlledLoad(contract?.controlledLoad);
   if (cl) tariff.controlledLoad = cl;
 
-  const idParts = ['au', region, distributor, provider, planName].filter(Boolean).map(slug).filter(Boolean);
-  const id = idParts.join('-');
+  const validFrom = auDate(plan.effectiveFrom);
+  if (validFrom) tariff.validFrom = validFrom;
+
+  const id = nameId({ region, distributor, provider, plan: planName });
 
   const geo = plan.geography || {};
   const coverage = {};
@@ -187,6 +191,7 @@ export function mapPlanDetail(detail, opts = {}) {
     ...(distributor ? { distributor } : {}),
     provider,
     plan: planName,
+    ...(CUSTOMER_TYPE[plan.customerType] ? { customerType: CUSTOMER_TYPE[plan.customerType] } : {}),
     currency: 'AUD',
     unit: 'kWh',
     timezone: stateTz(region),

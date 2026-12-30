@@ -22,7 +22,8 @@ import { writeFile, mkdir, readdir, readFile, rm } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
-import { mapPlanDetail, slug } from './map.mjs';
+import { mapPlanDetail, slug, CUSTOMER_TYPE } from './map.mjs';
+import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors } from './identity.mjs';
 import { planPrune } from './prune.mjs';
 import { pool } from '../_lib/pool.mjs';
 import { stampRefresh } from '../_lib/write.mjs';
@@ -53,6 +54,14 @@ const pruneOnly = Boolean(arg('prune-only', false)); // delete withdrawn plans, 
 const prune = pruneOnly || Boolean(arg('prune', false)); // delete withdrawn plans
 const allowEmpty = String(arg('allow-empty', '')).split(',').map((s) => s.trim()).filter(Boolean);
 const dry = Boolean(arg('dry', false));
+const today = typeof updated === 'string' ? updated : auDate(Date.now());
+
+// Add a key to an object at a fixed place, so patched and freshly mapped files match.
+function insertAfter(obj, after, key, value) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) { if (k !== key) out[k] = v; if (k === after) out[key] = value; }
+  return out;
+}
 
 async function walk(dir) {
   let out = [];
@@ -66,32 +75,53 @@ async function walk(dir) {
   return out;
 }
 
-// Index existing AU entries by their CDR planId (meta.sourceId) so unchanged plans
-// can be reused without re-fetching detail. Files predating this feature have no
-// sourceId -> they fall through to a (one-time) full fetch that seeds the markers.
-const existing = new Map(); // planId -> { id, file, sourceUpdated }
-const onDisk = new Map();   // file -> { file, sourceId, provider }, kept current as we write
-for (const f of await walk(join(root, 'tariffs', 'AU'))) {
+// Index the committed AU entries by OFFER (see ./identity.mjs), so a plan keeps its id
+// and file when a price change gives it a new planId.
+const stored = new Map();   // offer -> { offer, planId, file, entry }
+const onDisk = new Map();   // file -> { file, sourceId: offer, provider }, kept current as we write
+const usedIds = new Map();  // meta.id -> file
+for (const file of await walk(join(root, 'tariffs', 'AU'))) {
   try {
-    const m = JSON.parse(await readFile(f, 'utf8')).meta || {};
-    onDisk.set(f, { file: f, sourceId: m.sourceId, provider: m.provider });
-    if (m.sourceId) existing.set(m.sourceId, { id: m.id, file: f, sourceUpdated: m.sourceUpdated });
+    const entry = JSON.parse(await readFile(file, 'utf8'));
+    const planId = entry.meta.sourceId;
+    const { offer, version } = planId ? parsePlanId(planId) : {};
+    onDisk.set(file, { file, sourceId: offer, provider: entry.meta.provider });
+    usedIds.set(entry.meta.id, file);
+    // An offer that was renamed can have two files: continue the newest version.
+    if (offer && !(stored.has(offer) && parsePlanId(stored.get(offer).planId).version > version))
+      stored.set(offer, { offer, planId, file, entry });
   } catch { /* skip unreadable */ }
 }
 
-const seen = new Set();        // meta.id dedup
-const listedIds = new Set();   // every planId on offer, fetched or not (for prune)
-const currentFile = new Map(); // planId -> file written this run (for prune)
+const listedIds = new Set();   // every offer on sale, fetched or not (for prune)
+const currentFile = new Map(); // offer -> its file this run (for prune)
 const confirmed = new Set();   // files written or reused this run (for prune)
-let written = 0, reused = 0, skipped = 0, failed = 0, detailFailed = 0;
+let written = 0, added = 0, reused = 0, skipped = 0, failed = 0, detailFailed = 0;
+
+async function save(offer, file, entry) {
+  if (!dry) { await mkdir(dirname(file), { recursive: true }); await writeFile(file, JSON.stringify(entry, null, 2) + '\n'); }
+  onDisk.set(file, { file, sourceId: offer, provider: entry.meta.provider });
+  usedIds.set(entry.meta.id, file);
+}
+function confirm(offer, file) { currentFile.set(offer, file); confirmed.add(file); }
+
+const onOffer = [];  // every plan on sale, to spot shared names
+const fresh = [];    // fetched plans whose offer is not stored yet
+let ended = 0;
 
 for (const code of RETAILERS) {
   const base = `${HOST}/${code}`;
   let plans = [];
   try {
-    plans = await fetchPlans(base, { fuelType: 'ELECTRICITY' });
+    const list = await fetchPlans(base, { fuelType: 'ELECTRICITY' });
+    plans = currentOffers(list, today);
+    ended += list.length - plans.length;
   } catch (e) { console.warn(`! ${code}: list failed — ${e.message}`); failed++; continue; }
-  for (const p of plans) listedIds.add(p.planId);
+  for (const p of plans) {
+    const { offer } = parsePlanId(p.planId);
+    listedIds.add(offer);
+    onOffer.push({ offer, provider: p.brandName || p.brand, plan: p.displayName || p.planId, distributors: p.geography?.distributors });
+  }
   if (pruneOnly) { console.log(`${code}: ${plans.length} plan(s) on offer`); continue; }
   const work = limit ? plans.slice(0, limit) : plans;
 
@@ -99,9 +129,17 @@ for (const code of RETAILERS) {
   const toFetch = [];
   let reusedThis = 0;
   for (const p of work) {
-    const ex = existing.get(p.planId);
-    if (!full && ex && ex.sourceUpdated && p.lastUpdated && ex.sourceUpdated === p.lastUpdated) {
-      seen.add(ex.id); confirmed.add(ex.file); reused++; reusedThis++;
+    const { offer } = parsePlanId(p.planId);
+    const ex = stored.get(offer);
+    if (!full && ex && ex.planId === p.planId && p.lastUpdated && ex.entry.meta.sourceUpdated === p.lastUpdated) {
+      // The list carries these two, so files written before them need no detail fetch.
+      const validFrom = auDate(p.effectiveFrom), customerType = CUSTOMER_TYPE[p.customerType];
+      if ((validFrom && ex.entry.tariff.validFrom !== validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
+        if (validFrom) ex.entry.tariff.validFrom = validFrom;
+        if (customerType) ex.entry.meta = insertAfter(ex.entry.meta, 'plan', 'customerType', customerType);
+        await save(offer, ex.file, ex.entry);
+      }
+      confirm(offer, ex.file); reused++; reusedThis++;
     } else {
       toFetch.push(p);
     }
@@ -109,7 +147,7 @@ for (const code of RETAILERS) {
   console.log(`${code}: ${plans.length} plan(s) — ${reusedThis} unchanged, ${toFetch.length} to fetch`);
 
   // Fetch the changed/new plan DETAILS concurrently (the slow I/O), bounded to stay
-  // polite. The map + dedup + write stays SEQUENTIAL so `seen` + writes can't race.
+  // polite. Mapping + writing stays SEQUENTIAL so writes can't race.
   const fetched = await pool(toFetch, concurrency, async (p) => {
     try { return { p, detail: await fetchPlanDetail(base, p.planId) }; }
     catch (e) { return { p, error: e }; }
@@ -119,26 +157,38 @@ for (const code of RETAILERS) {
     if (!d || d.error || !d.detail) { skipped++; detailFailed++; continue; }
     try {
       const entry = mapPlanDetail(d.detail, updated ? { updated } : {});
-      if (seen.has(entry.meta.id)) { skipped++; continue; }
-      seen.add(entry.meta.id);
       // Store the change markers so the NEXT run can skip this plan when unchanged.
       entry.meta.sourceId = d.p.planId;
       if (d.p.lastUpdated) entry.meta.sourceUpdated = d.p.lastUpdated;
-      const region = entry.meta.region || '_unknown';
-      // Include the distributor in the FILENAME: a retailer offers the same plan
-      // name across multiple distribution zones; those share region/provider/plan
-      // but differ by distributor (which IS in meta.id). Without it, ~1/3 of plans
-      // overwrite each other on disk. Suffix keeps every unique meta.id a file.
-      const distSlug = slug(entry.meta.distributor || '');
-      const planFile = distSlug ? `${slug(entry.meta.plan)}--${distSlug}` : slug(entry.meta.plan);
-      const file = join(root, 'tariffs', 'AU', region, slug(entry.meta.provider), `${planFile}.json`);
-      if (dry) { console.log(`  [dry] ${entry.meta.id}`); }
-      else { await mkdir(dirname(file), { recursive: true }); await writeFile(file, JSON.stringify(entry, null, 2) + '\n'); }
-      onDisk.set(file, { file, sourceId: d.p.planId, provider: entry.meta.provider });
-      currentFile.set(d.p.planId, file); confirmed.add(file);
-      written++;
+      const { offer } = parsePlanId(d.p.planId);
+      const ex = stored.get(offer);
+      if (!ex) { fresh.push({ offer, planId: d.p.planId, entry }); continue; }
+      entry.meta.id = ex.entry.meta.id; // the id outlives new versions and new names
+      await save(offer, ex.file, entry);
+      confirm(offer, ex.file); written++;
     } catch (e) { skipped++; detailFailed++; }
   }
+}
+
+// Plans under a new number: continue the stored plan they clearly replace, else add
+// them. Linking needs the complete lists: a missing one makes live plans look gone.
+const links = failed || limit ? new Map() : linkSuccessors([...stored.values()], fresh, onOffer);
+for (const { offer, planId, entry } of fresh) {
+  const from = links.get(offer);
+  let file;
+  if (from) {
+    entry.meta.id = from.entry.meta.id;
+    file = from.file;
+  } else {
+    entry.meta.id = newPlanId(entry.meta, planId);
+    const m = entry.meta;
+    file = join(root, 'tariffs', 'AU', m.region || '_unknown', slug(m.provider),
+      `${[slug(m.plan), slug(m.distributor || ''), slug(offer)].filter(Boolean).join('--')}.json`);
+    if (usedIds.has(m.id) && usedIds.get(m.id) !== file) { console.warn(`! ${m.id}: id already in use, skipped ${planId}`); skipped++; continue; }
+    added++;
+  }
+  await save(offer, file, entry);
+  confirm(offer, file); written++;
 }
 
 // Prune withdrawn plans (opt-in). Only when EVERY retailer list succeeded — never
@@ -156,5 +206,5 @@ if (prune && failed === 0) {
 // isn't mistaken for stale (incremental keeps old per-plan dates by design).
 if (!dry && !pruneOnly) await stampRefresh(root, 'cdr', updated);
 
-console.log(`\n${dry ? '[dry] ' : ''}wrote ${written}, reused ${reused} unchanged, skipped ${skipped}, pruned ${pruned}, ${failed} retailer(s) failed.`);
+console.log(`\n${dry ? '[dry] ' : ''}wrote ${written} (${added} new, ${links.size} continued under a new number), ignored ${ended} ended or replaced, reused ${reused} unchanged, skipped ${skipped}, pruned ${pruned}, ${failed} retailer(s) failed.`);
 console.log("Next: npm run validate && npm run build  (then review the diff before committing).");

@@ -133,7 +133,7 @@ window.OET = window.OET || {};
       const inCmp = OET.compareSet && OET.compareSet.indexOf(r.id) !== -1;
       html += `<tr data-id="${esc(r.id)}" class="${r.id === cheapestId ? 'tv-best ' : ''}${OET.isExGst(m) ? 'tv-exgst' : ''}">`
         + `<td class="tv-name" title="${esc(m.provider + ' · ' + m.plan)}">${r.id === cheapestId ? '<span class="tv-badge">Cheapest</span> ' : ''}<b>${esc(m.provider)}</b> · ${esc(m.plan)}`
-        + `<div class="tv-sub">${esc(OET.countryName ? OET.countryName(m.country) : m.country)}${m.region ? '/' + esc(m.region) : ''} `
+        + `<div class="tv-sub">${esc(OET.countryName ? OET.countryName(m.country) : m.country)}${m.region ? '/' + esc(m.region) : ''}${OET.variantText(r) ? ' · ' + esc(OET.variantText(r)) : ''} `
         + `${OET.maturityPill ? OET.maturityPill(OET.countryMaturity(m.country)) : ''} ${OET.freshPill ? OET.freshPill(m.updated) : ''}</div></td>`
         + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(unit)}</td>`
         + (hasBaseline() ? savingsCell(r) : '')

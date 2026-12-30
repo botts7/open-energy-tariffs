@@ -76,7 +76,8 @@ documented as a hand-off, never stored.
 - **Identity key:** `country / region / distributor / provider / planSlug`,
   surfaced as a single canonical `meta.id`
   (e.g. `au-nsw-ausgrid-agl-night-saver-ev`). File path mirrors it. Dedup is on
-  `meta.id`; CI fails on collision.
+  `meta.id`; CI fails on collision. Australian CDR plans add the retailer's offer
+  number, since one name covers several offers (rules: `importers/cdr/README.md`).
 - **Time-versioning:** a plan file holds the **current** tariff at top level plus
   an optional `history[]` of prior `{ validFrom, validTo, tariff }` snapshots.
   Consumers pick the version effective at the billing date; simple consumers read

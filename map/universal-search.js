@@ -20,7 +20,7 @@ window.OET = window.OET || {};
     providers.forEach((p) => items.push({ type: 'provider', label: p, sub: 'Retailer', provider: p, key: p.toLowerCase() }));
     distributors.forEach((d) => items.push({ type: 'distributor', label: d, sub: 'Network', distributor: d, key: d.toLowerCase() }));
     // Plans: index by provider · plan · country (cap kept reasonable via match-time slice)
-    for (const r of P) items.push({ type: 'plan', label: `${r.meta.provider} · ${r.meta.plan}`, sub: OET.countryName ? OET.countryName(r.meta.country) : r.meta.country, id: r.id, key: r.hay || (r.meta.provider + ' ' + r.meta.plan).toLowerCase() });
+    for (const r of P) items.push({ type: 'plan', label: `${r.meta.provider} · ${r.meta.plan}`, sub: (OET.countryName ? OET.countryName(r.meta.country) : r.meta.country) + (OET.variantText(r) ? ' · ' + OET.variantText(r) : ''), id: r.id, key: r.hay || (r.meta.provider + ' ' + r.meta.plan).toLowerCase() });
     return items;
   }
 

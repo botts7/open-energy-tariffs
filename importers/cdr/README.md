@@ -37,6 +37,23 @@ npm run validate    # schema + unique-id + compliance
 npm run build       # regenerate dist/ + index.json
 ```
 
+## Which plan is which
+
+Rules in `identity.mjs`, used by `run-au.mjs`:
+- Outside Victoria a planId is an offer number plus a version (`RED552800MRE` + `22`).
+  The offer number is the plan's identity: a new version or a new name updates the same
+  file and keeps its `meta.id`.
+- Victoria issues a new number for every change. A renumbered plan continues the stored
+  one only if nothing else could be meant: one stored plan and one plan on sale with that
+  name and network, the same customer type, and the same kind of tariff. Otherwise it is
+  one plan withdrawn and another added.
+- A new plan's id is its name plus its offer number, because retailers sell one name as
+  several offers (customer type, controlled load, tariff type). Ids given out before this
+  rule are kept.
+- The retailers' "current" lists also hold ended plans and replaced versions. Those are
+  not imported.
+- `tariff.validFrom` is the retailer's `effectiveFrom`, as an Australian date.
+
 ## Removing withdrawn plans
 
 `run-au.mjs --prune` (used by the weekly workflow) deletes files for plans that are no
