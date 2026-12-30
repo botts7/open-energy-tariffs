@@ -34,7 +34,8 @@ kVA + HP/HC 6-36 kVA).
 ## Caveats
 
 - **Heures Creuses windows** aren't in the CRE file (Enedis sets them per
-  connection) → the default `22:00–06:00` is used, and `meta.notes` says so. The hours
+  connection) → the default `22:00–06:00` is used, and the entry says so
+  (`import.scheduleIsDefault` and `meta.notes`). The hours
   are also changing for many customers until the end of 2027
   ([CRE FAQ](https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250206_FAQ_HP-HC.pdf)). Pass real windows via
   `normaliseRows(rows, 'HPHC', { 6: [{from,to}] })` if known.

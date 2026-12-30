@@ -246,8 +246,13 @@
           "type": "array",
           "description": "Interval-based painting of bands across the week. Lossless (sub-hour boundaries allowed).",
           "items": { "$ref": "#/$defs/interval" }
+        },
+        "scheduleIsDefault": {
+          "type": "boolean",
+          "description": "true: the hours in schedule are a default, not this customer's (e.g. FR off-peak hours, set per connection). A client should let the user replace them. Omit or false = nothing is said about it."
         }
-      }
+      },
+      "dependencies": { "scheduleIsDefault": ["schedule"] }
     },
     "interval": {
       "type": "object",
