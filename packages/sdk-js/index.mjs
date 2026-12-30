@@ -32,18 +32,19 @@ export function countryOf(id) {
 /**
  * Pick the tariff version effective on `at` (Date | 'YYYY-MM-DD' | undefined=today).
  * Top-level entry.tariff is "current"; entry.history[] holds prior versions with
- * validFrom/validTo.
+ * validFrom/validTo (both inclusive). Returns null when no version covers the day:
+ * another period's prices are never used in its place.
  */
 export function resolveEffective(entry, at) {
   const day = dayString(at) || dayString(new Date());
   const curFrom = entry.tariff?.validFrom || '0000-01-01';
-  if (day >= curFrom || !entry.history?.length) return entry.tariff;
-  for (const h of entry.history) {
+  if (day >= curFrom) return entry.tariff;
+  for (const h of entry.history || []) {
     const from = h.validFrom || '0000-01-01';
     const to = h.validTo || '9999-12-31';
     if (day >= from && day <= to) return h.tariff;
   }
-  return entry.tariff; // fall back to current if nothing matches
+  return null;
 }
 
 // ---- built-in adapters: (entry, effectiveTariff) -> output ----
@@ -123,14 +124,16 @@ export function createClient(opts = {}) {
      * Resolve a plan and run an adapter on its effective tariff.
      * @param {string|object} idOrEntry  plan id or a full entry.
      * @param {string} [adapter='generic']
-     * @param {object} [o] { at } effective date.
+     * @param {object} [o] { at } effective date (default: today).
+     * @returns adapter output, or null when the plan is unknown or has no price on that date.
      */
     async apply(idOrEntry, adapter = 'generic', o = {}) {
       const entry = typeof idOrEntry === 'string' ? await this.getPlan(idOrEntry) : idOrEntry;
       if (!entry) return null;
       const fn = adapters[adapter];
       if (!fn) throw new Error(`unknown adapter "${adapter}" (have: ${Object.keys(adapters).join(', ')})`);
-      return fn(entry, resolveEffective(entry, o.at));
+      const tariff = resolveEffective(entry, o.at);
+      return tariff ? fn(entry, tariff) : null;
     },
   };
 }

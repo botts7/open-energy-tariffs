@@ -194,6 +194,22 @@
           "then": { "properties": { "kind": { "const": "daytype" } } }
         }
       ]
+    },
+
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Prior versions of tariff. Both dates are inclusive. Versions must not overlap each other or the current tariff; a day none of them covers has no known price.",
+      "items": {
+        "type": "object",
+        "required": ["validFrom", "validTo", "tariff"],
+        "additionalProperties": false,
+        "properties": {
+          "validFrom": { "type": "string", "format": "date", "description": "First day these rates applied." },
+          "validTo": { "type": "string", "format": "date", "description": "Last day these rates applied." },
+          "tariff": { "$ref": "#/properties/tariff" }
+        }
+      }
     }
   },
 

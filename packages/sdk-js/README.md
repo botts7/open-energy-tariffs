@@ -26,7 +26,18 @@ const generic = await client.apply(entry, 'generic'); // { ...entry, tariff: <ef
 
 // historical billing: resolve the version effective on a date
 const lastYear = await client.apply(entry.meta.id, 'raw', { at: '2025-06-01' });
+if (!lastYear) { /* no known price on that date */ }
 ```
+
+### Dates without a price
+
+`resolveEffective(entry, at)` and `apply(..., { at })` return `null` when neither the
+current tariff nor `history[]` covers the date (default: today). This also applies to a
+plan whose `validFrom` is still in the future.
+
+**Changed:** they used to return the current tariff in that case. Check for `null`
+before you use the result. To read the published tariff whatever the date, use
+`entry.tariff`.
 
 ## Adapters
 
@@ -48,7 +59,7 @@ const wb = await client.apply(id, 'wallbox');
 | `fetchIndex()` | the index manifest (bundled fallback) |
 | `fetchCountry(cc)` | `{ schemaMajor, count, entries }` for a country |
 | `getPlan(id)` | full canonical entry, or `null` |
-| `apply(idOrEntry, adapter='generic', { at })` | adapter output, or `null` |
+| `apply(idOrEntry, adapter='generic', { at })` | adapter output, or `null` (unknown plan, or no price on that date) |
 | `registerAdapter(name, fn)` | `this` (chainable) |
 
 Also exported: `resolveEffective(entry, at)`, `countryOf(id)`, `dayString(d)`.

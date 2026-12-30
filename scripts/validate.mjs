@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { dayTypeIssues } from '../packages/sdk-js/daytype.mjs';
+import { historyIssues } from './history-issues.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -72,7 +73,8 @@ for (const f of files) {
 
   // Referential integrity: every schedule / controlled-load band reference must
   // resolve to a defined band id (a dangling ref ships a structurally-broken plan).
-  for (const struct of [entry.tariff.import, entry.tariff.export]) {
+  const tariffs = [entry.tariff, ...(entry.history || []).map((h) => h.tariff)];
+  for (const struct of tariffs.flatMap((t) => [t.import, t.export])) {
     if (struct && Array.isArray(struct.schedule) && Array.isArray(struct.bands)) {
       const bandIds = new Set(struct.bands.map((b) => b.id));
       for (const iv of struct.schedule)
@@ -81,9 +83,11 @@ for (const f of files) {
     }
   }
   // Day-type plans: calendar references the schema cannot check.
-  for (const issue of dayTypeIssues(entry.tariff)) errors.push(`${rel}: ${issue}`);
+  for (const t of tariffs)
+    for (const issue of dayTypeIssues(t)) errors.push(`${rel}: ${issue}`);
+  for (const issue of historyIssues(entry)) errors.push(`${rel}: ${issue}`);
 
-  for (const cl of entry.tariff.controlledLoad || []) {
+  for (const cl of tariffs.flatMap((t) => t.controlledLoad || [])) {
     if (Array.isArray(cl.schedule))
       for (const iv of cl.schedule)
         if (iv.band && iv.band !== cl.id)

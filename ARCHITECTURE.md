@@ -80,7 +80,8 @@ documented as a hand-off, never stored.
 - **Time-versioning:** a plan file holds the **current** tariff at top level plus
   an optional `history[]` of prior `{ validFrom, validTo, tariff }` snapshots.
   Consumers pick the version effective at the billing date; simple consumers read
-  the top-level current tariff and ignore history.
+  the top-level current tariff and ignore history. A date no version covers has no
+  known price: the SDK returns `null`, never another period's tariff.
 - **Multiple regions:** if rates are identical across regions, list them in
   `meta.regions[]`. If they differ by region/network, **separate files** keyed by
   region. The importer decides per source.
