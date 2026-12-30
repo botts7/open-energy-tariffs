@@ -34,7 +34,9 @@ kVA + HP/HC 6-36 kVA).
 ## Caveats
 
 - **Heures Creuses windows** aren't in the CRE file (Enedis sets them per
-  connection) → the national default `22:00–06:00` is used. Pass real windows via
+  connection) → the default `22:00–06:00` is used, and `meta.notes` says so. The hours
+  are also changing for many customers until the end of 2027
+  ([CRE FAQ](https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250206_FAQ_HP-HC.pdf)). Pass real windows via
   `normaliseRows(rows, 'HPHC', { 6: [{from,to}] })` if known.
 - **Tempo** off-peak hours are 22:00–06:00 nationwide, so no per-connection caveat
   applies. The entries hold no day colours: clients get those from RTE. They are

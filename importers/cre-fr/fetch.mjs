@@ -75,7 +75,8 @@ export function normaliseRows(rows, option, hcWindowsByPower = {}) {
     if (option === 'HPHC') {
       rec.partVariableHP = num(r.PART_VARIABLE_HP_TTC);
       rec.partVariableHC = num(r.PART_VARIABLE_HC_TTC);
-      rec.hcWindows = hcWindowsByPower[rec.puissance] || [{ from: '22:00', to: '06:00' }];
+      // Not in the CRE file: map.mjs applies its default when none is given.
+      if (hcWindowsByPower[rec.puissance]) rec.hcWindows = hcWindowsByPower[rec.puissance];
     } else if (option === 'TEMPO') {
       for (const colour of ['Bleu', 'Blanc', 'Rouge'])
         for (const period of ['HC', 'HP'])
