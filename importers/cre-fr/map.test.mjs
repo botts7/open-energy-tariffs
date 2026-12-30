@@ -25,7 +25,7 @@ test('Base option maps to a flat plan', () => {
   );
   assert.equal(got.tariff.kind, 'flat');
   assert.equal(got.tariff.import.flatRate, 0.2516);
-  assert.equal(got.tariff.supply.daily, 0.41425);
+  assert.equal(got.tariff.supply.daily, 0.4142465753);
   assert.equal(got.meta.id, 'fr-enedis-edf-tarif-bleu-base-6-kva');
 });
 
@@ -56,6 +56,33 @@ test('Tempo: CSV row -> valid daytype plan with tax-included rates per colour', 
 test('Tempo: a missing rate fails loudly instead of becoming 0', () => {
   const [rec] = normaliseRows(parseCsv(TEMPO_CSV.replace('0,76', '')), 'TEMPO');
   assert.throws(() => mapTrvRecord(rec), /Tempo 6 kVA HP Rouge/);
+});
+
+// Prices below are the CRE's own for 2026-08-01, HP/HC 6 kVA.
+const HPHC_CSV = `DATE_DEBUT;DATE_FIN;P_SOUSCRITE;PART_FIXE_HT;PART_FIXE_TTC;PART_VARIABLE_HC_HT;PART_VARIABLE_HC_TTC;PART_VARIABLE_HP_HT;PART_VARIABLE_HP_TTC
+01/08/2026;;6;143,28;190,8131821;0,1018;0,1589;0,1479;0,2142
+`;
+
+test('HP/HC: a missing, zero or renamed rate column fails loudly', () => {
+  for (const [csv, band] of [
+    [HPHC_CSV.replace('0,2142', ''), 'HP'],
+    [HPHC_CSV.replace('0,1589', '0'), 'HC'],
+    [HPHC_CSV.replace('PART_VARIABLE_HP_TTC', 'RENAMED'), 'HP'],
+  ]) {
+    const [rec] = normaliseRows(parseCsv(csv), 'HPHC');
+    assert.throws(() => mapTrvRecord(rec), new RegExp(`HP/HC 6 kVA ${band}:`));
+  }
+});
+
+test('Base: a missing or zero rate fails loudly', () => {
+  for (const partVariable of [undefined, 0])
+    assert.throws(() => mapTrvRecord({ option: 'BASE', puissance: 6, partVariable }), /Base 6 kVA:/);
+});
+
+test('the yearly fixed charge can be recovered from supply.daily', () => {
+  const [rec] = normaliseRows(parseCsv(HPHC_CSV), 'HPHC');
+  const { daily } = mapTrvRecord(rec).tariff.supply;
+  assert.equal(Number((daily * 365).toFixed(7)), 190.8131821);
 });
 
 test('an unknown option is skipped (null)', () => {
