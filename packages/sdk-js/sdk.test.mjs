@@ -38,6 +38,24 @@ test('resolveEffective picks current vs history by date', () => {
   assert.equal(resolveEffective(AGL, '2025-06-01').import.flatRate, 0.30);
 });
 
+test('resolveEffective returns null when no version covers the date', () => {
+  assert.equal(resolveEffective(AGL, '2024-12-31'), null);         // before the first version
+  assert.equal(resolveEffective(AGL, '2025-01-01').kind, 'flat');  // both bounds are inclusive
+  assert.equal(resolveEffective(AGL, '2025-12-31').kind, 'flat');
+  assert.equal(resolveEffective(AGL, '2026-01-01').kind, 'tou');
+  const { history, ...noHistory } = AGL;
+  assert.equal(resolveEffective(noHistory, '2025-06-01'), null);
+  const undated = { tariff: { kind: 'flat', import: { flatRate: 0.2 } } };
+  assert.equal(resolveEffective(undated, '1999-01-01'), undated.tariff); // no validFrom = always
+});
+
+test('apply returns null, without calling the adapter, when there is no price', async () => {
+  const c = createClient({ base: 'https://x', fetch: makeFetch({}) });
+  c.registerAdapter('boom', () => { throw new Error('called'); });
+  for (const adapter of ['generic', 'raw', 'boom'])
+    assert.equal(await c.apply(AGL, adapter, { at: '2024-12-31' }), null);
+});
+
 test('getPlan + apply(generic|raw)', async () => {
   const f = makeFetch({ 'https://x/dist/canonical/tariffs.AU.json': { etag: '"a"', body: AU_BUNDLE } });
   const c = createClient({ base: 'https://x', fetch: f });
