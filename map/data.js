@@ -80,6 +80,20 @@ OET.loadPlans = async function () {
   return { entries: (OET.SAMPLE || {}).entries || [], source: 'embedded sample' };
 };
 
+// Australian CDR prices exclude GST: the Consumer Data Standards define every plan
+// price that way, and the importer copies them unchanged. Say so beside each price.
+OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr';
+// Currency label for a displayed price: "AUD ex GST" or just "EUR". Not escaped.
+// The no-break space keeps "ex GST" together where a cell wraps.
+OET.priceUnit = (meta) => meta.currency + (OET.isExGst(meta) ? ' ex\u00a0GST' : '');
+// Caveat for comparing ex-GST plans with a bill or rates the user typed in (which
+// normally include GST). Empty when the baseline is a listed plan, or no plan is ex GST.
+OET.gstBaselineNote = function (recs) {
+  const b = OET._baseline;
+  if (!b || (b.rec && b.rec.id !== '__myplan__') || !recs.some((r) => OET.isExGst(r.meta))) return '';
+  return 'Australian prices here exclude GST. If the bill or rates you entered include GST, savings will look bigger than they are. Enter ex GST amounts for a fair comparison.';
+};
+
 // Representative per-unit rate for colouring: peak (max band) for ToU, else flat.
 OET.planRate = function (tariff) {
   if (!tariff) return null;

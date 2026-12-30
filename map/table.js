@@ -107,6 +107,7 @@ window.OET = window.OET || {};
     const arrow = (c) => sortCol === c ? (sortDir > 0 ? ' ▲' : ' ▼') : '';
     const th = (c, label) => `<th data-col="${c}" class="${sortCol === c ? 'sorted' : ''}">${label}${arrow(c)}</th>`;
 
+    const gstNote = OET.gstBaselineNote(all);
     let html = '<div class="tv-bar">'
       + `<div class="tv-count">${all.length.toLocaleString()} plan${all.length === 1 ? '' : 's'}${all.length > CAP ? ` · showing cheapest ${CAP}` : ''}`
       + `${real ? '' : ' · <span class="tv-warn">estimates use a typical profile — enter your usage for accurate costs</span>'}</div>`
@@ -118,7 +119,7 @@ window.OET = window.OET || {};
           ? OET.dataWarningHtml(ccs[0], OET.countryName ? OET.countryName(ccs[0]) : ccs[0]) : '';
       })()
       + (rivals.length ? `<div class="tv-baseline">${esc(OET.rivalsText(rivals.length))}</div>` : '')
-      + (hasBaseline() ? `<div class="tv-baseline">Comparing against <b>${esc(OET._baseline.label || 'your current plan')}</b> (~${Math.round(OET._baseline.cost).toLocaleString()}/yr) — <span style="color:#16a34a">green = you save</span>, red = costs more</div>` : '')
+      + (hasBaseline() ? `<div class="tv-baseline">Comparing against <b>${esc(OET._baseline.label || 'your current plan')}</b> (~${Math.round(OET._baseline.cost).toLocaleString()}/yr) — <span style="color:#16a34a">green = you save</span>, red = costs more${gstNote ? '<br>' + esc(gstNote) : ''}</div>` : '')
       + '<div class="tv-scroll"><table class="tv-table"><thead><tr>'
       + th('provider', 'Provider · plan') + th('cost', 'Est. cost' + plbl)
       + (hasBaseline() ? '<th class="tv-savehdr" title="vs your current plan / actual bill">Savings/yr</th>' : '')
@@ -127,19 +128,19 @@ window.OET = window.OET || {};
       + '</tr></thead><tbody>';
 
     for (const r of rows) {
-      const m = r.meta, cur = m.currency, c = annualCost(r), cv = c == null ? null : c / div;
+      const m = r.meta, unit = OET.priceUnit(m), c = annualCost(r), cv = c == null ? null : c / div;
       const sup = r.tariff.supply && r.tariff.supply.daily, fin = r.tariff.export && r.tariff.export.flatRate;
       const inCmp = OET.compareSet && OET.compareSet.indexOf(r.id) !== -1;
-      html += `<tr data-id="${esc(r.id)}"${r.id === cheapestId ? ' class="tv-best"' : ''}>`
+      html += `<tr data-id="${esc(r.id)}" class="${r.id === cheapestId ? 'tv-best ' : ''}${OET.isExGst(m) ? 'tv-exgst' : ''}">`
         + `<td class="tv-name" title="${esc(m.provider + ' · ' + m.plan)}">${r.id === cheapestId ? '<span class="tv-badge">Cheapest</span> ' : ''}<b>${esc(m.provider)}</b> · ${esc(m.plan)}`
         + `<div class="tv-sub">${esc(OET.countryName ? OET.countryName(m.country) : m.country)}${m.region ? '/' + esc(m.region) : ''} `
         + `${OET.maturityPill ? OET.maturityPill(OET.countryMaturity(m.country)) : ''} ${OET.freshPill ? OET.freshPill(m.updated) : ''}</div></td>`
-        + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(cur)}</td>`
+        + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(unit)}</td>`
         + (hasBaseline() ? savingsCell(r) : '')
         + refCell(r)
-        + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(cur)}</td>`
-        + `<td data-label="Supply /day">${sup == null ? '—' : sup.toFixed(3) + ' ' + esc(cur)}</td>`
-        + `<td data-label="Feed-in">${fin == null ? '—' : fin.toFixed(3) + ' ' + esc(cur)}</td>`
+        + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(unit)}</td>`
+        + `<td data-label="Supply /day">${sup == null ? '—' : sup.toFixed(3) + ' ' + esc(unit)}</td>`
+        + `<td data-label="Feed-in">${fin == null ? '—' : fin.toFixed(3) + ' ' + esc(unit)}</td>`
         + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}</td>`
         + `<td data-label="Compare"><input type="checkbox" data-cmp="${esc(r.id)}"${inCmp ? ' checked' : ''} aria-label="Add to compare"></td>`
         + '</tr>';

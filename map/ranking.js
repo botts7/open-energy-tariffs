@@ -31,7 +31,7 @@ window.OET = window.OET || {};
     for (const r of P) {
       if (r.rate == null) continue; // day-type plan: no single rate to rank
       const cc = r.meta.country;
-      (by[cc] = by[cc] || { rates: [], cur: r.meta.currency, srcs: new Set() }).rates.push(r.rate);
+      (by[cc] = by[cc] || { rates: [], cur: r.meta.currency, unit: OET.priceUnit(r.meta), srcs: new Set() }).rates.push(r.rate);
       by[cc].srcs.add(r.meta.source);
     }
     const rows = [];
@@ -40,7 +40,7 @@ window.OET = window.OET || {};
       const vals = g.rates.map((rt) => valueOf(metric, rt, g.cur, cc)).filter((v) => v != null && isFinite(v));
       if (!vals.length) continue; // e.g. PPP/afford with no income row
       rows.push({
-        cc, name: (OET.countryName ? OET.countryName(cc) : cc), n: g.rates.length, currency: g.cur,
+        cc, name: (OET.countryName ? OET.countryName(cc) : cc), n: g.rates.length, currency: g.cur, unit: g.unit,
         value: median(vals), min: Math.min(...vals), max: Math.max(...vals),
         thin: g.rates.length < 5, hasIncome: !!(OET.INCOME && OET.INCOME[cc]), srcs: [...g.srcs],
       });
@@ -136,7 +136,7 @@ window.OET = window.OET || {};
       return `<div class="oet-rrow${mine ? ' oet-rmine' : ''}">`
         + `<div class="oet-rnum">${i + 1}</div>`
         + `<div><div class="oet-rname">${mine ? '<span class="oet-ryou">You</span> ' : ''}${r.name} ${OET.maturityPill ? OET.maturityPill(OET.countryMaturity(r.cc)) : ''}${xcChip(r.cc)}</div>`
-        + `<div class="oet-rmeta">${r.n} plan${r.n > 1 ? 's' : ''} · ${r.currency}${!r.hasIncome && curMetric !== 'nominal' ? ' · no income data' : ''}</div>`
+        + `<div class="oet-rmeta">${r.n} plan${r.n > 1 ? 's' : ''} · ${esc(r.unit)}${!r.hasIncome && curMetric !== 'nominal' ? ' · no income data' : ''}</div>`
         + `<div class="oet-rbar"><i style="left:${wMin}%;width:${wSpan}%"></i></div></div>`
         + `<div><div class="oet-rval">${m.fmt(r.value)}</div><div class="oet-rband">${m.fmt(r.min)}–${m.fmt(r.max)}</div></div>`
         + '</div>';

@@ -66,7 +66,7 @@ window.OET = window.OET || {};
     if (!rec) return;
     injectCss();
     close();
-    const m = rec.meta, t = rec.tariff, cur = m.currency, cov = m.coverage || {};
+    const m = rec.meta, t = rec.tariff, cur = m.currency, unit = OET.priceUnit(m), cov = m.coverage || {};
     const pcCount = (cov.postcodes || []).length;
     const heavy = pcCount >= 120; // big networks lag when drawn as real boundaries
     const swatch = (OET._rateColorNow || OET.rateColorFor || OET.rateColor || (() => '#999'))(rec.rate, cur);
@@ -79,8 +79,8 @@ window.OET = window.OET || {};
     add('Distributor', m.distributor ? esc(m.distributor) : null);
     add('Retailer', esc(m.provider));
     add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : OET.isDayType(t) ? 'Day type' : esc(t.kind));
-    add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(cur)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(cur)}/kWh`);
-    if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${t.supply.daily} ${esc(cur)}/day`);
+    add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(unit)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(unit)}/kWh`);
+    if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${t.supply.daily} ${esc(unit)}/day`);
     add('Source', esc(sName));
     add('Updated', esc(m.updated) + (OET.freshPill ? ' ' + OET.freshPill(m.updated) : ''));
     add('Verified', (m.verified ? 'yes' : 'no') + (OET.maturityPill ? ' ' + OET.maturityPill(OET.countryMaturity(m.country)) : ''));
@@ -121,10 +121,10 @@ window.OET = window.OET || {};
     if (bd) {
       body += `<div class="oet-sec">Your estimated annual cost</div>`;
       body += '<table class="oet-tbl"><tbody>'
-        + bd.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name)} <span style="color:#94a3b8">${Math.round(b.kwh).toLocaleString()} kWh @ ${b.rate} ${esc(cur)}</span></td><td>${Math.round(b.cost).toLocaleString()} ${esc(cur)}</td></tr>`).join('')
-        + `<tr><td>Daily supply × 365</td><td>${Math.round(bd.supply).toLocaleString()} ${esc(cur)}</td></tr>`
-        + (bd.exportCredit ? `<tr><td>Solar export credit <span style="color:#94a3b8">${Math.round(bd.exportKwh).toLocaleString()} kWh</span></td><td>−${Math.round(bd.exportCredit).toLocaleString()} ${esc(cur)}</td></tr>` : '')
-        + `<tr style="font-weight:700;border-top:2px solid #e2e8f0"><td>Total / year</td><td>${Math.round(bd.total).toLocaleString()} ${esc(cur)}</td></tr>`
+        + bd.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name)} <span style="color:#94a3b8">${Math.round(b.kwh).toLocaleString()} kWh @ ${b.rate} ${esc(unit)}</span></td><td>${Math.round(b.cost).toLocaleString()} ${esc(unit)}</td></tr>`).join('')
+        + `<tr><td>Daily supply × 365</td><td>${Math.round(bd.supply).toLocaleString()} ${esc(unit)}</td></tr>`
+        + (bd.exportCredit ? `<tr><td>Solar export credit <span style="color:#94a3b8">${Math.round(bd.exportKwh).toLocaleString()} kWh</span></td><td>−${Math.round(bd.exportCredit).toLocaleString()} ${esc(unit)}</td></tr>` : '')
+        + `<tr style="font-weight:700;border-top:2px solid #e2e8f0"><td>Total / year</td><td>${Math.round(bd.total).toLocaleString()} ${esc(unit)}</td></tr>`
         + '</tbody></table>';
       // History (your current) vs proposed (this plan) — the saving.
       const bl = OET._baseline;
@@ -134,14 +134,16 @@ window.OET = window.OET || {};
       if (bl && typeof bl.cost === 'number' && (!bl.rec || bl.rec.meta.currency === cur)) {
         const diff = bd.total - bl.cost, save = diff < 0;
         body += `<div class="oet-note" style="margin-top:8px;background:${save ? 'rgba(22,163,74,.12)' : 'rgba(220,38,38,.1)'};border-color:${save ? 'rgba(22,163,74,.45)' : 'rgba(220,38,38,.45)'}">`
-          + `Your current (${esc(bl.label)}): ~${Math.round(bl.cost).toLocaleString()} ${esc(cur)}/yr · `
+          + `Your current (${esc(bl.label)}): ~${Math.round(bl.cost).toLocaleString()} ${esc(bl.rec ? OET.priceUnit(bl.rec.meta) : cur)}/yr · `
           + `on this plan <b style="color:${save ? '#16a34a' : '#dc2626'}">${save ? 'save ' : '+'}${Math.round(Math.abs(diff)).toLocaleString()} ${esc(cur)}/yr</b></div>`;
+        const gstNote = OET.gstBaselineNote([rec]);
+        if (gstNote) body += `<div class="oet-note" style="margin-top:8px">${esc(gstNote)}</div>`;
       }
       body += `<div class="oet-note" style="margin-top:8px">Based on your usage (~${Math.round(bd.annualKwh).toLocaleString()} kWh/yr), annualised against this plan's own time-of-use bands.</div>`;
     }
     body += OET.isDayType(t)
-      ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, cur)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
-      : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, cur) || '—'}`;
+      ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, unit)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
+      : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, unit) || '—'}`;
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
     if (blRec && blRec.tariff && blRec.id !== rec.id && blRec.meta.currency === cur) {
@@ -170,10 +172,10 @@ window.OET = window.OET || {};
       body += `<table class="oet-tbl"><thead><tr><th></th><th>This plan</th><th>Current</th><th>Diff</th></tr></thead><tbody>`
         + rows.map((r) => cellRow.apply(null, r)).join('') + '</tbody></table>';
     }
-    if (t.export) body += `<div class="oet-sec">Export (feed-in)</div>${rateStructHtml(t.export, cur)}`;
+    if (t.export) body += `<div class="oet-sec">Export (feed-in)</div>${rateStructHtml(t.export, unit)}`;
     if (Array.isArray(t.controlledLoad) && t.controlledLoad.length) {
       body += '<div class="oet-sec">Controlled load</div><table class="oet-tbl"><tbody>'
-        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(cur) : '—'}</td></tr>`).join('')
+        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(unit) : '—'}</td></tr>`).join('')
         + '</tbody></table>';
     }
     if (pcCount) body += `<div class="oet-sec">Coverage on map</div><div class="oet-note">The map shows an approximate coverage outline. <b>Exact boundary</b> fetches the real ABS postcode shapes${heavy ? ` — this plan serves <b>${pcCount}</b> postcodes, so it can take a few seconds and briefly lag the map.` : '.'}</div>`;
@@ -234,7 +236,7 @@ window.OET = window.OET || {};
       const usage = OET._usage;
       const cName = (r) => (OET.countryName ? OET.countryName(r.meta.country) : r.meta.country);
       const sName = (r) => (OET.sourceName ? OET.sourceName(r.meta.source) : r.meta.source);
-      const cur = (r) => esc(r.meta.currency);
+      const cur = (r) => esc(OET.priceUnit(r.meta));
       const oneCur = new Set(recs.map((r) => r.meta.currency)).size === 1; // cheapest only meaningful within one currency
       // Highlight a winner only when every plan has a value: a day-type plan has neither a
       // single rate nor an annual cost, so "cheapest" against it would be a guess.
