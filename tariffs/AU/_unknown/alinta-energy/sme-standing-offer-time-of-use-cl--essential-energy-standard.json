@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
     "plan": "SME Standing Offer - Time of Use + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -366,6 +367,7 @@
         "name": "Controlled load",
         "rate": 0.218
       }
-    ]
+    ],
+    "validFrom": "2026-07-14"
   }
 }

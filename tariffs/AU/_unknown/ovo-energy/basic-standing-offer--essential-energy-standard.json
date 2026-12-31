@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "OVO Energy",
     "plan": "Basic Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -295,6 +296,7 @@
         "name": "Controlled Load 1",
         "rate": 0.180805
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

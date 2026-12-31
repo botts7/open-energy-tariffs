@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Dodo",
     "plan": "Residential Standing",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -285,6 +286,7 @@
         "name": "TOU Rate Controlled Load 2",
         "rate": 0.152228
       }
-    ]
+    ],
+    "validFrom": "2026-09-08"
   }
 }

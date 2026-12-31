@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "ENGIE",
     "plan": "VIC -ENGIE Home Business Movers Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -346,6 +347,7 @@
         "name": "Controlled Load",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "Business Saver time-of-use",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -104,6 +105,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-11-09"
   }
 }

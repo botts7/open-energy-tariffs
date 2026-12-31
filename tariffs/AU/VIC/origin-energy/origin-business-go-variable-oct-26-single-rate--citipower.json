@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Origin Energy",
     "plan": "Origin Business Go Variable - Oct'26 (Single Rate)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -80,6 +81,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

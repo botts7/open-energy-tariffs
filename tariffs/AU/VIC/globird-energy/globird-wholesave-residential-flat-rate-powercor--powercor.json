@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flat Rate) - Powercor",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -347,6 +348,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

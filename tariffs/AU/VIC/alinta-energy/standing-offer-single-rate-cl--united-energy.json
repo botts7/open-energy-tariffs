@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Alinta Energy",
     "plan": "Standing Offer - Single Rate + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -139,6 +140,7 @@
         "name": "Controlled load",
         "rate": 0.1915
       }
-    ]
+    ],
+    "validFrom": "2025-07-02"
   }
 }

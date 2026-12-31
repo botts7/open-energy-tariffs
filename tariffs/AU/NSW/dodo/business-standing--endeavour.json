@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Dodo",
     "plan": "Business Standing",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -200,6 +201,7 @@
         "name": "Single Rate Controlled Load 2",
         "rate": 0.200783
       }
-    ]
+    ],
+    "validFrom": "2026-10-13"
   }
 }

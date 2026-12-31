@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Ready - Time of Use (Interval) + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -181,6 +182,7 @@
         "name": "Controlled Load",
         "rate": 0.1412
       }
-    ]
+    ],
+    "validFrom": "2026-11-21"
   }
 }

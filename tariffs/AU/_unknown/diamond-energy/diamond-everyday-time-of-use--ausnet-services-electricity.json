@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Diamond Energy",
     "plan": "Diamond Everyday - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -346,6 +347,7 @@
         "name": "controlled load",
         "rate": 0.19698
       }
-    ]
+    ],
+    "validFrom": "2026-08-01"
   }
 }

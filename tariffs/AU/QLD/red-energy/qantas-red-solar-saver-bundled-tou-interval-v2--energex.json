@@ -6,14 +6,15 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Red Energy",
-    "plan": "Qantas Red Solar Saver (Bundled)(TOU Interval V2)",
+    "plan": "Red Qantas Solar (Bundled)(TOU Interval V2)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,8 +222,8 @@
         "4581"
       ]
     },
-    "sourceId": "RED689602MRE13@EME",
-    "sourceUpdated": "2026-12-08T06:46:21.705Z"
+    "sourceId": "RED689602MRE14@EME",
+    "sourceUpdated": "2026-12-23T02:56:58.382Z"
   },
   "tariff": {
     "kind": "tou",
@@ -280,6 +281,7 @@
         "name": "Controlled Load 1",
         "rate": 0.14938
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

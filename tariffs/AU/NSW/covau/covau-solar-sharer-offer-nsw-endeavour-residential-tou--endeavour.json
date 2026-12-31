@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "CovaU",
     "plan": "CovaU Solar Sharer Offer NSW Endeavour Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -251,6 +252,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-09-09"
   }
 }

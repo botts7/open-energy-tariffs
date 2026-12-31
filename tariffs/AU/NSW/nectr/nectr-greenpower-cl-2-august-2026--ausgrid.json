@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Nectr",
     "plan": "Nectr GreenPower + CL 2 - August 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -266,6 +267,7 @@
         "name": "Controlled Load 2",
         "rate": 0.207045
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

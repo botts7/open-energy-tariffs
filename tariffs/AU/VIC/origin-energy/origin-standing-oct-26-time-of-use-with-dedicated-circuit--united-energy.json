@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Origin Energy",
     "plan": "Origin Standing - Oct'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -184,6 +185,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1569
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

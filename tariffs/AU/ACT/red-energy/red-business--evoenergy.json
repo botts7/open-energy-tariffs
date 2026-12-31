@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Red Energy",
     "plan": "Red Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -71,6 +72,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1788
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

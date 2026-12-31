@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Kogan Energy",
     "plan": "Kogan Shift",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled Load Usage",
         "rate": 0.150818
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

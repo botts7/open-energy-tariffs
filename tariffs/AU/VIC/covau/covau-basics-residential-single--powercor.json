@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential Single",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -347,6 +348,7 @@
     },
     "export": {
       "flatRate": 0.049
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

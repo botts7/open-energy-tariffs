@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
     "plan": "Busy Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -333,6 +334,7 @@
     },
     "export": {
       "flatRate": 0.009
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "EnergyAustralia",
     "plan": "Solar Max",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -271,6 +272,7 @@
         "name": "Controlled Load 2",
         "rate": 0.209136
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

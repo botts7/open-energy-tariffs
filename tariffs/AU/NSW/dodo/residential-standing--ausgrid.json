@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Dodo",
     "plan": "Residential Standing",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -271,6 +272,7 @@
         "name": "Single Rate Controlled Load 2",
         "rate": 0.209136
       }
-    ]
+    ],
+    "validFrom": "2026-10-20"
   }
 }

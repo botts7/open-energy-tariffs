@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Origin Energy",
     "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -377,6 +378,7 @@
     },
     "supply": {
       "daily": 1.136
-    }
+    },
+    "validFrom": "2026-10-21"
   }
 }

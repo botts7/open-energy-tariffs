@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Momentum Energy",
     "plan": "Busy Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -299,6 +300,7 @@
         "name": "Controlled Load 1",
         "rate": 0.189
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

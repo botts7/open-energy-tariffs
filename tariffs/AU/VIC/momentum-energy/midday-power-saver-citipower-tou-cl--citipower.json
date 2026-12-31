@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Momentum Energy",
     "plan": "Midday Power Saver - Citipower TOU + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled Load",
         "rate": 0.150818
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Nectr",
     "plan": "Nectr Business GreenPower TOU Demand+CL1-August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -299,6 +300,7 @@
         "name": "Controlled Load 1",
         "rate": 0.218456
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

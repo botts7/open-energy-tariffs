@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Red Energy",
     "plan": "Red Power5",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -399,6 +400,7 @@
         "name": "Controlled Load",
         "rate": 0.1736
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

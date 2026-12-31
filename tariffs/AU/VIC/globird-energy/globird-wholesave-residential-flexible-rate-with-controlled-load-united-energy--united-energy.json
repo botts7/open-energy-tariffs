@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -184,6 +185,7 @@
         "name": "Controlled Load",
         "rate": 0.076834
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

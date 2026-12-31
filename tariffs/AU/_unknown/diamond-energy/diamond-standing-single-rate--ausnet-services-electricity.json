@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Single Rate",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -291,6 +292,7 @@
     },
     "supply": {
       "daily": 1.17627273
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

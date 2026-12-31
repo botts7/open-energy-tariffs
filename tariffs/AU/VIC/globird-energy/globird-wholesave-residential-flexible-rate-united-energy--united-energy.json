@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flexible Rate) - United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -177,6 +178,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

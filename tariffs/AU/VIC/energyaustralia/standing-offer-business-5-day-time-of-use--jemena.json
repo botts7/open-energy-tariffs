@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - 5 Day Time of Use",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -134,6 +135,7 @@
     },
     "export": {
       "flatRate": 0.015
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

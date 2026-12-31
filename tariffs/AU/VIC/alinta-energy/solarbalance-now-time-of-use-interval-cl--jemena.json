@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Now - Time of Use (Interval) + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Controlled Load",
         "rate": 0.181
       }
-    ]
+    ],
+    "validFrom": "2026-07-02"
   }
 }

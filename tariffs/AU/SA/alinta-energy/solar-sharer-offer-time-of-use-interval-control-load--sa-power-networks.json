@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Alinta Energy",
     "plan": "Solar Sharer Offer-Time of Use (Interval)+Control Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -446,6 +447,7 @@
         "name": "Controlled Load Peak",
         "rate": 0.38324
       }
-    ]
+    ],
+    "validFrom": "2026-07-09"
   }
 }

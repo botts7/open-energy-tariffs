@@ -7,13 +7,14 @@
     "distributor": "Evoenergy",
     "provider": "Amber Electric",
     "plan": "Battery + Solar: Variable Wholesale Prices (estimate)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -46,19 +47,20 @@
         "2914"
       ]
     },
-    "sourceId": "AMB1202042MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:18.699Z"
+    "sourceId": "AMB1202042MRE3@EME",
+    "sourceUpdated": "2026-12-11T06:55:33.810Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.18809
+      "flatRate": 0.1922
     },
     "supply": {
       "daily": 0.972368
     },
     "export": {
-      "flatRate": 0.1064
-    }
+      "flatRate": 0.1295
+    },
+    "validFrom": "2026-12-11"
   }
 }

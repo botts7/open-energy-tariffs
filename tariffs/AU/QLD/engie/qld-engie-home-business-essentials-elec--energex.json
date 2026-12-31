@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "ENGIE",
     "plan": "QLD _ ENGIE Home Business Essentials Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -241,6 +242,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.1493
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Origin Energy",
     "plan": "Origin Business Day Shift",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -347,6 +348,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

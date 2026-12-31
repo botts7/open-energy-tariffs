@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "AGL",
     "plan": "Residential Smart Saver (No Exit Fee)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -418,6 +419,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1918
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

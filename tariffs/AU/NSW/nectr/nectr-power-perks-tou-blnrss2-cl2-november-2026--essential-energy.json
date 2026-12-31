@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Nectr",
     "plan": "Nectr Power Perks TOU (BLNRSS2) + CL2 - November 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -379,6 +380,7 @@
         "name": "Controlled Load 2",
         "rate": 0.234159
       }
-    ]
+    ],
+    "validFrom": "2026-11-11"
   }
 }

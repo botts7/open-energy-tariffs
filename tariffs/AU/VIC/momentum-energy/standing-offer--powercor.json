@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Momentum Energy",
     "plan": "Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -393,6 +394,7 @@
         "name": "Controlled Load",
         "rate": 0.156909
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

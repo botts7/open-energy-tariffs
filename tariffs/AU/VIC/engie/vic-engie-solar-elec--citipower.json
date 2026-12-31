@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "ENGIE",
     "plan": "VIC-ENGIE - Solar Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -132,6 +133,7 @@
         "name": "Controlled Load",
         "rate": 0.1508
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

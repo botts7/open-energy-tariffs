@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Origin Energy",
     "plan": "Origin Business Day Shift",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -99,6 +100,7 @@
         "name": "Controlled load 2",
         "rate": 0.2531
       }
-    ]
+    ],
+    "validFrom": "2026-12-17"
   }
 }

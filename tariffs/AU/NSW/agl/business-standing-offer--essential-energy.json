@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "AGL",
     "plan": "Business Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -300,6 +301,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-12-09"
   }
 }

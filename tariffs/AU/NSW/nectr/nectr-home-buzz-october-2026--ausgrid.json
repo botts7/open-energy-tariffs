@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Nectr",
     "plan": "Nectr Home Buzz - October 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -259,6 +260,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-10-16"
   }
 }

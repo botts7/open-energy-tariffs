@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Nectr",
     "plan": "Nectr Business Spark + CL - United Energy - October 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -139,6 +140,7 @@
         "name": "Controlled Load",
         "rate": 0.11359636
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

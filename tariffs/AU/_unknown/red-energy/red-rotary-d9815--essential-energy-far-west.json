@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Red Energy",
     "plan": "Red Rotary D9815",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -396,6 +397,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1675
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

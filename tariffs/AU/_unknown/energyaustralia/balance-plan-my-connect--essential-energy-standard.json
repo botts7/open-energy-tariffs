@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Balance Plan - My Connect",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
         "name": "Controlled Load 1",
         "rate": 0.180805
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

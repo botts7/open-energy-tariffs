@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable Ongoing - Field Sales",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -304,6 +305,7 @@
         "name": "Controlled Load 2",
         "rate": 0.146
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

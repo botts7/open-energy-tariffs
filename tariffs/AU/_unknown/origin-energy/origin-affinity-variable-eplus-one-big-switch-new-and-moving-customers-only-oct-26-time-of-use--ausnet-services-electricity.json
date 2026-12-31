@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable ePlus - One Big Switch - New and Moving Customers Only - Oct'26 (Time of Use)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

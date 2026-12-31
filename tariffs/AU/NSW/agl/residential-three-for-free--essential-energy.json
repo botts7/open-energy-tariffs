@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "AGL",
     "plan": "Residential Three for Free",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -355,6 +356,7 @@
     },
     "supply": {
       "daily": 2.4499
-    }
+    },
+    "validFrom": "2026-12-09"
   }
 }

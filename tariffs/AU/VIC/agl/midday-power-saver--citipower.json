@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "AGL",
     "plan": "Midday Power Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled load",
         "rate": 0.15081818
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

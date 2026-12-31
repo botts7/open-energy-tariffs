@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
     "plan": "NSW- -ENGIE - Perks Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -366,6 +367,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.1808
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

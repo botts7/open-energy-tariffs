@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Nectr",
     "plan": "Nectr Business Spark Demand - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -188,6 +189,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

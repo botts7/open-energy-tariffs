@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable - Comparable - Dec'26 (Single Rate with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1869
       }
-    ]
+    ],
+    "validFrom": "2026-12-17"
   }
 }

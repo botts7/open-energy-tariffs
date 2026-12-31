@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "OVO Energy",
     "plan": "The One Plan - NOV2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -399,6 +400,7 @@
         "name": "Controlled Load",
         "rate": 0.1223
       }
-    ]
+    ],
+    "validFrom": "2026-10-30"
   }
 }

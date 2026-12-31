@@ -7,13 +7,14 @@
     "distributor": "Endeavour",
     "provider": "Amber Electric",
     "plan": "No Feed-In + CBA Yello Gold: Variable Prices (estimate)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -175,16 +176,17 @@
         "2850"
       ]
     },
-    "sourceId": "AMB1202093MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:19.921Z"
+    "sourceId": "AMB1202093MRE3@EME",
+    "sourceUpdated": "2026-12-11T06:55:31.752Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.21267
+      "flatRate": 0.22524
     },
     "supply": {
       "daily": 1.087257
-    }
+    },
+    "validFrom": "2026-12-11"
   }
 }

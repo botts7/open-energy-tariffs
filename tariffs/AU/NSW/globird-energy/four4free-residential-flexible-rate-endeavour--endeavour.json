@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "FOUR4FREE Residential (Flexible Rate)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -236,6 +237,7 @@
     },
     "supply": {
       "daily": 2
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Red Energy",
     "plan": "Red Wildlife (SunSoak Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -93,6 +94,7 @@
         "name": "Controlled Load 1",
         "rate": 0.188
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

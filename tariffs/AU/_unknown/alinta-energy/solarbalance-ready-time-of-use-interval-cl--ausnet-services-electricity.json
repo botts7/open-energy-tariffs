@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Ready - Time of Use (Interval) + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -343,6 +344,7 @@
         "name": "Controlled Load",
         "rate": 0.1809
       }
-    ]
+    ],
+    "validFrom": "2026-11-21"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
     "plan": "SolarMax VIC Ausnet Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -354,6 +355,7 @@
     },
     "supply": {
       "daily": 1.2591
-    }
+    },
+    "validFrom": "2026-08-13"
   }
 }

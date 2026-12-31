@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "iO Energy",
     "plan": "Smart Home | Free weekend energy | Controlled load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -446,6 +447,7 @@
         "name": "Controlled Load",
         "rate": 0.0909
       }
-    ]
+    ],
+    "validFrom": "2026-11-18"
   }
 }

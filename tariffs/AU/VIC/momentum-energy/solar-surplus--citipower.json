@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Momentum Energy",
     "plan": "Solar Surplus",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -122,6 +123,7 @@
     },
     "supply": {
       "daily": 1.101272
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

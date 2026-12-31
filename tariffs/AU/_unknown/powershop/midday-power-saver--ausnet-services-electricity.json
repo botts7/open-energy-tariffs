@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Powershop",
     "plan": "Midday Power Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -348,6 +349,7 @@
     },
     "supply": {
       "daily": 1.165818
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

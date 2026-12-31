@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Tango Energy",
     "plan": "Business Select",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -373,6 +374,7 @@
         "name": "Controlled Load",
         "rate": 0.22182
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

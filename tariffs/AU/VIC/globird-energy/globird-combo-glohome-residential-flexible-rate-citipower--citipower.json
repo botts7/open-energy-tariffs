@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "GloBird Energy",
     "plan": "GloBird  Combo GLOHOME Residential (Flexible Rate ) Citipower",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -122,6 +123,7 @@
     },
     "supply": {
       "daily": 0.99
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

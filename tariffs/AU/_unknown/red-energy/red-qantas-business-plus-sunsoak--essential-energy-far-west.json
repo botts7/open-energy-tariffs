@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Red Energy",
     "plan": "Red Qantas Business Plus (SunSoak)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -380,6 +381,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2179
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

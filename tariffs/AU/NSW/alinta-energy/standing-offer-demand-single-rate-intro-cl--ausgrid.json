@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
     "plan": "Standing Offer - Demand Single Rate Intro + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -271,6 +272,7 @@
         "name": "Controlled load",
         "rate": 0.20914
       }
-    ]
+    ],
+    "validFrom": "2026-07-14"
   }
 }

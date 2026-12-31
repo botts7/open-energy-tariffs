@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "AGL",
     "plan": "Residential Smart Saver (Velocity) - New To AGL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -327,6 +328,7 @@
     },
     "export": {
       "flatRate": 0.005
-    }
+    },
+    "validFrom": "2026-11-10"
   }
 }

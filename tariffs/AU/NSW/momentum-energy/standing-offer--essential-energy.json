@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Momentum Energy",
     "plan": "Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -397,6 +398,7 @@
         "name": "Controlled Load 1",
         "rate": 0.27273
       }
-    ]
+    ],
+    "validFrom": "2026-07-15"
   }
 }

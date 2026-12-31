@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable Ongoing - My Connect",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -280,6 +281,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1431
       }
-    ]
+    ],
+    "validFrom": "2026-10-15"
   }
 }

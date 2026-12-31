@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - Peak with CL 1 & 2",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -200,6 +201,7 @@
         "name": "Controlled Load 2",
         "rate": 0.200782
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

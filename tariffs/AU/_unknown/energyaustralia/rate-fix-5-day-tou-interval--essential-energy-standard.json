@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Rate Fix (5 day TOU Interval)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -383,6 +384,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-22"
   }
 }

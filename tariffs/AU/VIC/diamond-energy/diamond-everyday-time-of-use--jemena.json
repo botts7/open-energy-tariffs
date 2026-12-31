@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Diamond Energy",
     "plan": "Diamond Everyday - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "controlled load",
         "rate": 0.190744
       }
-    ]
+    ],
+    "validFrom": "2026-08-01"
   }
 }

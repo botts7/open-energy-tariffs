@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
     "plan": "Bill Boss Electricity",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Controlled Load",
         "rate": 0.18
       }
-    ]
+    ],
+    "validFrom": "2026-11-02"
   }
 }

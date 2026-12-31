@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
     "plan": "Super Saver Residential Two Rate",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -333,6 +334,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-08-01"
   }
 }

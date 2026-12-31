@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "EnergyAustralia",
     "plan": "Business Balance Plan 12 -  EA302 Demand with CL 1 & 2",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -322,6 +323,7 @@
         "name": "Controlled Load 2",
         "rate": 0.209136
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

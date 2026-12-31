@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird STANDING OFFER Small Business (Two Rate With CL 5 days) AusNet Services (electricity)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -337,6 +338,7 @@
         "name": "Controlled Load",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

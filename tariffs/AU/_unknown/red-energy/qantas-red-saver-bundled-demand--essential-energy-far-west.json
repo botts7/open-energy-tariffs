@@ -5,14 +5,15 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Red Energy",
-    "plan": "Qantas Red Saver (Bundled)(Demand)",
+    "plan": "Red Qantas Plan (Bundled)(Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -319,8 +320,8 @@
         "4498"
       ]
     },
-    "sourceId": "RED552428MRE21@EME",
-    "sourceUpdated": "2026-12-08T06:48:40.936Z"
+    "sourceId": "RED552428MRE23@EME",
+    "sourceUpdated": "2026-12-14T20:01:27.266Z"
   },
   "tariff": {
     "kind": "tou",
@@ -395,6 +396,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2046
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

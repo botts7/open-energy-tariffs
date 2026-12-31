@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Single Rate",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -231,6 +232,7 @@
     },
     "supply": {
       "daily": 2.37841545
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

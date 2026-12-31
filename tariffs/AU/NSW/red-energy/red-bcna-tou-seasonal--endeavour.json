@@ -7,13 +7,14 @@
     "distributor": "Endeavour",
     "provider": "Red Energy",
     "plan": "Red BCNA (TOU Seasonal)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -175,8 +176,8 @@
         "2850"
       ]
     },
-    "sourceId": "RED552725MRE23@EME",
-    "sourceUpdated": "2026-12-03T04:42:04.190Z"
+    "sourceId": "RED552725MRE24@EME",
+    "sourceUpdated": "2026-12-14T14:06:17.254Z"
   },
   "tariff": {
     "kind": "tou",
@@ -233,6 +234,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1958
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

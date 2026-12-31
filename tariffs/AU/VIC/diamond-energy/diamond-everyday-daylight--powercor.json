@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Diamond Energy",
     "plan": "Diamond Everyday - Daylight",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -411,6 +412,7 @@
         "name": "Controlled load",
         "rate": 0.156909
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

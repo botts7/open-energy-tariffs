@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Balance Plan - Third Party Offer (7 day TOU)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -371,6 +372,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-11-25"
   }
 }

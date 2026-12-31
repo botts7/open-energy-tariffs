@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flat Rate With Controlled Load) - Powercor",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -354,6 +355,7 @@
         "name": "Controlled Load",
         "rate": 0.077899
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

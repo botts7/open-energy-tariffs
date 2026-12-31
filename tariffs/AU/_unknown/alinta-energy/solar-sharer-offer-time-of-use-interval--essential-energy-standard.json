@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
     "plan": "Solar Sharer Offer - Time of Use (Interval)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -354,6 +355,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-07-04"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "ENGIE",
     "plan": "VIC -ENGIE - Business GreenPower elec",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -393,6 +394,7 @@
         "name": "Controlled Load",
         "rate": 0.1569
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

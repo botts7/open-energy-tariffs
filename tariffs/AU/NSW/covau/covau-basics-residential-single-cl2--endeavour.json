@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential Single + CL2",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -195,6 +196,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2007
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "CovaU",
     "plan": "CovaU Basics Business TOU + CL1",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -305,6 +306,7 @@
         "name": "Controlled Load 1",
         "rate": 0.181
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

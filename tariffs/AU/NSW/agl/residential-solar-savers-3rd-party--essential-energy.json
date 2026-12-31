@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "AGL",
     "plan": "Residential Solar Savers - 3rd Party",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -312,6 +313,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2179
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

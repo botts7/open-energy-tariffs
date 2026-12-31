@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Smart (MyAccount Offer) - Single Rate",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -132,6 +133,7 @@
     },
     "export": {
       "flatRate": 0.0004
-    }
+    },
+    "validFrom": "2026-11-24"
   }
 }

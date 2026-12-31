@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  ZEROHERO Residential (Flexible Rate) AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -345,6 +346,7 @@
     },
     "export": {
       "flatRate": 1e-7
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Kogan Energy",
     "plan": "Kogan Shift",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -348,6 +349,7 @@
     },
     "supply": {
       "daily": 1.116004
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

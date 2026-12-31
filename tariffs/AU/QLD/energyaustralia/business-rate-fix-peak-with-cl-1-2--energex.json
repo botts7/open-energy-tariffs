@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "EnergyAustralia",
     "plan": "Business Rate Fix  - Peak with CL 1 & 2",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -246,6 +247,7 @@
         "name": "Economy Tariff 33",
         "rate": 0.15205
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

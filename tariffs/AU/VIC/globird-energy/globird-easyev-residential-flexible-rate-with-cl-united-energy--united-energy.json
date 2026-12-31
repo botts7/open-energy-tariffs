@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  EASYEV Residential (Flexible Rate With CL) United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -199,6 +200,7 @@
         "name": "Controlled Load",
         "rate": 0.25
       }
-    ]
+    ],
+    "validFrom": "2026-12-22"
   }
 }

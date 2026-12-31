@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "AGL",
     "plan": "Residential Solar Sharer Offer - No Exit Fee",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -433,6 +434,7 @@
         "name": "Controlled Load 1",
         "rate": 0.201967
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

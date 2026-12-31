@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy for current FIRST members",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -346,6 +347,7 @@
         "name": "Controlled Load Usage",
         "rate": 0.166158
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

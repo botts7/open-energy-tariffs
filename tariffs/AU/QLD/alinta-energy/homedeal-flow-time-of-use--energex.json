@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Flow - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -279,6 +280,7 @@
     },
     "export": {
       "flatRate": 0.02
-    }
+    },
+    "validFrom": "2026-09-08"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Powershop",
     "plan": "Victorian Default Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled Load Usage",
         "rate": 0.194636
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

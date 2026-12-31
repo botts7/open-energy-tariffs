@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Alinta Energy",
     "plan": "BusinessDeal Flex - Demand Time of Use 5 Day Medium Opt Out",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -386,6 +387,7 @@
     },
     "export": {
       "flatRate": 0.0004
-    }
+    },
+    "validFrom": "2026-09-11"
   }
 }

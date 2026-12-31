@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Amber Electric",
     "plan": "Standing Offer: TOU + Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -123,6 +124,7 @@
         "name": "Controlled load 1",
         "rate": 0.254789
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

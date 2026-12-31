@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "CovaU",
     "plan": "Freedom Residential Flex 1600-2000",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -221,6 +222,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

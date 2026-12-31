@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  Combo GLOHOME Residential (Flexible Rate) AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -336,6 +337,7 @@
     },
     "supply": {
       "daily": 1.09
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

@@ -6,14 +6,15 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Red Energy",
-    "plan": "Living Energy Saver",
+    "plan": "Red Living Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -353,8 +354,8 @@
         "5960"
       ]
     },
-    "sourceId": "RED552132MRE15@EME",
-    "sourceUpdated": "2026-12-08T06:46:41.336Z"
+    "sourceId": "RED552132MRE16@EME",
+    "sourceUpdated": "2026-12-14T14:06:02.865Z"
   },
   "tariff": {
     "kind": "tou",
@@ -428,6 +429,7 @@
         "name": "Controlled Load TOU",
         "rate": 0.173
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

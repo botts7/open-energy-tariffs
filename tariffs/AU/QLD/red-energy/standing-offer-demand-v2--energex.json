@@ -7,13 +7,14 @@
     "distributor": "Energex",
     "provider": "Red Energy",
     "plan": "Standing Offer (Demand V2)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,8 +222,8 @@
         "4581"
       ]
     },
-    "sourceId": "RED1005187SRE2@EME",
-    "sourceUpdated": "2026-12-03T04:35:11.321Z"
+    "sourceId": "RED1005187SRE3@EME",
+    "sourceUpdated": "2026-12-14T14:06:14.116Z"
   },
   "tariff": {
     "kind": "tou",
@@ -280,6 +281,7 @@
         "name": "Controlled Load 1",
         "rate": 0.14938
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

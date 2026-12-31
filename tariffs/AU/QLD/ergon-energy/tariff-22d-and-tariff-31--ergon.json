@@ -7,6 +7,7 @@
     "distributor": "Ergon",
     "provider": "Ergon Energy",
     "plan": "Tariff 22D and Tariff 31",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -330,6 +331,7 @@
         "name": "Tariff 31",
         "rate": 0.15148
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

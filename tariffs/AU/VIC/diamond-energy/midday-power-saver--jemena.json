@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Diamond Energy",
     "plan": "Midday Power Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -149,6 +150,7 @@
     },
     "supply": {
       "daily": 1.1556
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

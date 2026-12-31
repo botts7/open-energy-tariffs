@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Alinta Energy",
     "plan": "Business Standing Offer - Demand Single Rate + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -102,6 +103,7 @@
         "name": "Controlled load",
         "rate": 0.2104
       }
-    ]
+    ],
+    "validFrom": "2026-07-02"
   }
 }

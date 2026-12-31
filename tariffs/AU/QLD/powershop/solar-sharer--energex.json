@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Powershop",
     "plan": "Solar Sharer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -298,6 +299,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.149384
       }
-    ]
+    ],
+    "validFrom": "2026-12-10"
   }
 }

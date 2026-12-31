@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "GloBird Energy",
     "plan": "GloBird  FOUR4FREE Residential (Flexible Rate) Jemena",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -143,6 +144,7 @@
     },
     "supply": {
       "daily": 1.25
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

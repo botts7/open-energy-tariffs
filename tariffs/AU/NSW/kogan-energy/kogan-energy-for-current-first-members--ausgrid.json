@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy for current FIRST members",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -266,6 +267,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.175256
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

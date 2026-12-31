@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Globird Energy",
     "plan": "WHOLESAVE Resi (Two Rate) estimate-Energex",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -267,6 +268,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

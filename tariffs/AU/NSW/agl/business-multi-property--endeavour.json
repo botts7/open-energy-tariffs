@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "AGL",
     "plan": "Business Multi Property",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -195,6 +196,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1766
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

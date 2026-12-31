@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Tango Energy",
     "plan": "Business Select",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -390,6 +391,7 @@
         "name": "Controlled Load",
         "rate": 0.17
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "CovaU",
     "plan": "CovaU Basics Business TOU 5-Day",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -119,6 +120,7 @@
     },
     "export": {
       "flatRate": 0.049
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

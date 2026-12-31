@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "AGL",
     "plan": "Residential Seniors (No Exit Fee)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -428,6 +429,7 @@
         "name": "Shoulder CL",
         "rate": 0.1153
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

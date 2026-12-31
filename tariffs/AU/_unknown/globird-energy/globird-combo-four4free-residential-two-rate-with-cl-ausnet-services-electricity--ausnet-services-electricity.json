@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  Combo FOUR4FREE Residential (Two Rate With CL) AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -331,6 +332,7 @@
         "name": "Controlled Load",
         "rate": 0.23
       }
-    ]
+    ],
+    "validFrom": "2026-12-20"
   }
 }

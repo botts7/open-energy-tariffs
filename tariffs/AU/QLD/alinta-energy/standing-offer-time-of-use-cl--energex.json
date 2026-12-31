@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Alinta Energy",
     "plan": "Standing Offer - Time of Use + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -291,6 +292,7 @@
         "name": "Controlled load",
         "rate": 0.15223
       }
-    ]
+    ],
+    "validFrom": "2026-07-14"
   }
 }

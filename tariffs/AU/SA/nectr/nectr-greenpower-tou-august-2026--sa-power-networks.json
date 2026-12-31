@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Nectr",
     "plan": "Nectr GreenPower TOU - August 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -411,6 +412,7 @@
     },
     "export": {
       "flatRate": 0.44
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

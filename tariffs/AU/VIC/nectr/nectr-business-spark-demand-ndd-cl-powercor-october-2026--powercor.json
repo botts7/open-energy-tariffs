@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Nectr",
     "plan": "Nectr Business Spark Demand (NDD) + CL - Powercor - October 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -354,6 +355,7 @@
         "name": "Controlled Load",
         "rate": 0.115388
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

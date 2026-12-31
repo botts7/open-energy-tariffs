@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Dodo Power & Gas",
     "plan": "Business Standing - Single Rate with Controlled Load",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -102,6 +103,7 @@
         "name": "Controlled Load",
         "rate": 0.194636
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

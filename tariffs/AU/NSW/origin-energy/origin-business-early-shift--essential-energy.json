@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Origin Energy",
     "plan": "Origin Business Early Shift",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -354,6 +355,7 @@
         "name": "Controlled load 1",
         "rate": 0.16597
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

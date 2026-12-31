@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "ENGIE",
     "plan": "NSW-ENGIE Business Flyer Elec",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -292,6 +293,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-23"
   }
 }

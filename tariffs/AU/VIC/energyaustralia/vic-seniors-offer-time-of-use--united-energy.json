@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "EnergyAustralia",
     "plan": "VIC Seniors Offer - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -177,6 +178,7 @@
     },
     "export": {
       "flatRate": 0.015
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

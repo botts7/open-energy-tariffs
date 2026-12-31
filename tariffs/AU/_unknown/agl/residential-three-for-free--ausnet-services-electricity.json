@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "AGL",
     "plan": "Residential Three for Free",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -355,6 +356,7 @@
         "name": "Controlled load",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

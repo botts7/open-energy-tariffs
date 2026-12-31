@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ActewAGL",
     "plan": "Energy Rewards - seasonal TOU 6% off supply & usage",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -99,6 +100,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-11-03"
   }
 }

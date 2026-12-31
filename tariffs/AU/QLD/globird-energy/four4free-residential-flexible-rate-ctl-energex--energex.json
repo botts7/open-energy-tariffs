@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Globird Energy",
     "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Energex",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -289,6 +290,7 @@
         "name": "Controlled Load",
         "rate": 0.25
       }
-    ]
+    ],
+    "validFrom": "2026-11-30"
   }
 }

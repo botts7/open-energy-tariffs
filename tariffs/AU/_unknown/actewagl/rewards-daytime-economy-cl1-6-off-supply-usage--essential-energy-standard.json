@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "Rewards - daytime economy + CL1 6% off supply & usage",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -118,6 +119,7 @@
         "name": "Controlled Load 1",
         "rate": 0.180806
       }
-    ]
+    ],
+    "validFrom": "2026-11-05"
   }
 }

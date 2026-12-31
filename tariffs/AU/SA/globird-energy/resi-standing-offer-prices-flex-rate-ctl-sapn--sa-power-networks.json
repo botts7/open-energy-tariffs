@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer Prices (Flex Rate CTL)-SAPN",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -418,6 +419,7 @@
         "name": "Controlled Load",
         "rate": 0.20227
       }
-    ]
+    ],
+    "validFrom": "2026-07-03"
   }
 }

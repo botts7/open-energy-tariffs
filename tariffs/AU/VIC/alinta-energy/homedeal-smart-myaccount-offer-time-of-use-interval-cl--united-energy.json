@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Smart (MyAccount Offer) - Time of Use (Interval) + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -184,6 +185,7 @@
         "name": "Controlled Load",
         "rate": 0.1224
       }
-    ]
+    ],
+    "validFrom": "2026-11-24"
   }
 }

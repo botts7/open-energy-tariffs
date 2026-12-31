@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Origin Energy",
     "plan": "Origin Solar Boost - Oct'26 (Single Rate)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -132,6 +133,7 @@
     },
     "export": {
       "flatRate": 0.05
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

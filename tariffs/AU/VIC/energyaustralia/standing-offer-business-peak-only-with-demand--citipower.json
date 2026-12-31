@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - Peak Only with Demand",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -80,6 +81,7 @@
     },
     "export": {
       "flatRate": 0.015
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

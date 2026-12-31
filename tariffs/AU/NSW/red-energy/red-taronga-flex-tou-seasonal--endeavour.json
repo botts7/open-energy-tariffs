@@ -7,13 +7,14 @@
     "distributor": "Endeavour",
     "provider": "Red Energy",
     "plan": "Red Taronga Flex (TOU Seasonal)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -175,8 +176,8 @@
         "2850"
       ]
     },
-    "sourceId": "RED552826MRE22@EME",
-    "sourceUpdated": "2026-12-03T04:41:55.053Z"
+    "sourceId": "RED552826MRE23@EME",
+    "sourceUpdated": "2026-12-14T14:05:40.874Z"
   },
   "tariff": {
     "kind": "tou",
@@ -221,6 +222,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

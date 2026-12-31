@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Momentum Energy",
     "plan": "Bill Boss Electricity",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -227,6 +228,7 @@
         "name": "Controlled Load 2",
         "rate": 0.179
       }
-    ]
+    ],
+    "validFrom": "2026-11-02"
   }
 }

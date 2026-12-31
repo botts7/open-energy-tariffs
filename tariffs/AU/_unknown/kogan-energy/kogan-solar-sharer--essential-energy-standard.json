@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Kogan Energy",
     "plan": "Kogan Solar Sharer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -402,6 +403,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-12-10"
   }
 }

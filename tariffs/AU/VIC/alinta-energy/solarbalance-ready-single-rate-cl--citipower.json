@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Ready - Single Rate + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -84,6 +85,7 @@
         "name": "Controlled load",
         "rate": 0.1357
       }
-    ]
+    ],
+    "validFrom": "2026-11-21"
   }
 }

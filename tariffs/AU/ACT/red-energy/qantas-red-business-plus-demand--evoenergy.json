@@ -6,14 +6,15 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Red Energy",
-    "plan": "Qantas Red Business Plus (Demand)",
+    "plan": "Red Qantas Business Plus (Demand)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -46,8 +47,8 @@
         "2914"
       ]
     },
-    "sourceId": "RED758392MBE11@EME",
-    "sourceUpdated": "2026-12-08T06:45:25.144Z"
+    "sourceId": "RED758392MBE13@EME",
+    "sourceUpdated": "2026-12-14T19:58:58.393Z"
   },
   "tariff": {
     "kind": "flat",
@@ -66,6 +67,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1788
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

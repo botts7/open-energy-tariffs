@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Red Energy",
     "plan": "Red Wildlife (Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -268,6 +269,7 @@
         "name": "Controlled Load 1",
         "rate": 0.14938
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Red Energy",
     "plan": "Red Qantas Solar (Demand V2)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -280,6 +281,7 @@
         "name": "Controlled Load 2",
         "rate": 0.15222
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

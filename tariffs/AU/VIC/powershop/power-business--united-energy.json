@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Powershop",
     "plan": "Power Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -178,6 +179,7 @@
         "name": "Controlled Load Usage",
         "rate": 0.127253
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Nectr",
     "plan": "Battery Evening Export TOU - November 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -236,6 +237,7 @@
     },
     "supply": {
       "daily": 0.942776
-    }
+    },
+    "validFrom": "2026-11-09"
   }
 }

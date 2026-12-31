@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Connect - Demand Single Rate + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -200,6 +201,7 @@
         "name": "Controlled load",
         "rate": 0.1727
       }
-    ]
+    ],
+    "validFrom": "2026-12-04"
   }
 }

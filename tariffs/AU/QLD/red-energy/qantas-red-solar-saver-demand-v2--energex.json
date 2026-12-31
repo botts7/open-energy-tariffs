@@ -6,14 +6,15 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Red Energy",
-    "plan": "Qantas Red Solar Saver (Demand V2)",
+    "plan": "Red Qantas Solar (Demand V2)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,8 +222,8 @@
         "4581"
       ]
     },
-    "sourceId": "RED1005179MRE2@EME",
-    "sourceUpdated": "2026-12-08T06:46:39.339Z"
+    "sourceId": "RED1005179MRE3@EME",
+    "sourceUpdated": "2026-12-23T02:57:06.049Z"
   },
   "tariff": {
     "kind": "tou",
@@ -280,6 +281,7 @@
         "name": "Controlled Load 1",
         "rate": 0.14938
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

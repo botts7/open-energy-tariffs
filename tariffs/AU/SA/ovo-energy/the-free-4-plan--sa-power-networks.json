@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "OVO Energy",
     "plan": "The Free 4 Plan",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -399,6 +400,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

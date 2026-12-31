@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
     "plan": "Power 365 - Time of Use - Connect Now",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -140,6 +141,7 @@
     },
     "export": {
       "flatRate": 0.015
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

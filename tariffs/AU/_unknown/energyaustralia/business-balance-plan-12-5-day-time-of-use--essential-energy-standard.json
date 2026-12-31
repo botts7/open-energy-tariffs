@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Business Balance Plan 12 - 5 Day Time of Use",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -389,6 +390,7 @@
     },
     "export": {
       "flatRate": 0.033
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "AGL",
     "plan": "Residential Smart Saver (Velocity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -102,6 +103,7 @@
         "name": "Applicable to customers that have controlled load consumption",
         "rate": 0.17517272
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

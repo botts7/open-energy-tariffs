@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Nectr",
     "plan": "Nectr GreenPower TOU + CL 2 - August 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -418,6 +419,7 @@
         "name": "Controlled Load 2",
         "rate": 0.200247
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

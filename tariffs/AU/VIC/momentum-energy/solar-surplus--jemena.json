@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Momentum Energy",
     "plan": "Solar Surplus",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -137,6 +138,7 @@
     },
     "supply": {
       "daily": 1.155636
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

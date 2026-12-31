@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Powershop",
     "plan": "Switch Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -299,6 +300,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.147102
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

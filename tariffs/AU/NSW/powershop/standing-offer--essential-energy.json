@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Powershop",
     "plan": "Standing Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -340,6 +341,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

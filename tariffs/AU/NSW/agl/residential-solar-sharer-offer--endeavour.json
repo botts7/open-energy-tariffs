@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "AGL",
     "plan": "Residential Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -246,6 +247,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-12-09"
   }
 }

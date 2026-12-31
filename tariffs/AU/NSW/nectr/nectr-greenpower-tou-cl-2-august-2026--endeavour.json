@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Nectr",
     "plan": "Nectr GreenPower TOU + CL 2 - August 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -246,6 +247,7 @@
         "name": "Controlled Load 2",
         "rate": 0.198774
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

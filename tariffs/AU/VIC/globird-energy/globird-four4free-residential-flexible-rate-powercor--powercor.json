@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird  FOUR4FREE Residential (Flexible Rate) Powercor",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -395,6 +396,7 @@
     },
     "supply": {
       "daily": 1.32
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

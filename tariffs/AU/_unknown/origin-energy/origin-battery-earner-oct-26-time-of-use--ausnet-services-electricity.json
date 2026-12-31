@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Battery Earner - Oct'26 (Time of Use)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -324,6 +325,7 @@
     },
     "supply": {
       "daily": 1.118
-    }
+    },
+    "validFrom": "2026-10-21"
   }
 }

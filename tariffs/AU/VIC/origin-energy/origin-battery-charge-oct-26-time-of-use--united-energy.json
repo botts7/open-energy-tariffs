@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Origin Energy",
     "plan": "Origin Battery Charge - Oct'26 (Time of Use)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -198,6 +199,7 @@
     },
     "supply": {
       "daily": 1.0829091
-    }
+    },
+    "validFrom": "2026-10-26"
   }
 }

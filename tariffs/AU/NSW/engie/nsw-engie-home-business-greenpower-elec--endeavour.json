@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ENGIE",
     "plan": "NSW -ENGIE - Home Business GreenPower elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -215,6 +216,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-23"
   }
 }

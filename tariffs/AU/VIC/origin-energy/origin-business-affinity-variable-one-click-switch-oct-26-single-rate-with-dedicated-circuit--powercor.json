@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable - One Click Switch- Oct'26 (Single Rate with Dedicated Circuit)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -354,6 +355,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1459
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

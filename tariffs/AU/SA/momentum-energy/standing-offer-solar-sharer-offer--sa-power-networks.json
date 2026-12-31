@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Momentum Energy",
     "plan": "Standing Offer - Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -429,6 +430,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-08-01"
   }
 }

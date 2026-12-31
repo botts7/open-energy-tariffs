@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Smart - Single Rate + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Controlled load",
         "rate": 0.1568
       }
-    ]
+    ],
+    "validFrom": "2026-11-06"
   }
 }

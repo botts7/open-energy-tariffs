@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy for current FIRST members",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -286,6 +287,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.132319
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

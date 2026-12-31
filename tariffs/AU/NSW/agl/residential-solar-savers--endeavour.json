@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "AGL",
     "plan": "Residential Solar Savers",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -246,6 +247,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2006
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

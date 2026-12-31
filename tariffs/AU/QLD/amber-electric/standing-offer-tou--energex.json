@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Amber Electric",
     "plan": "Standing Offer: TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -273,6 +274,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

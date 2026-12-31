@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ENGIE",
     "plan": "NSW ENGIE -Solar Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -222,6 +223,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.1876
       }
-    ]
+    ],
+    "validFrom": "2026-10-27"
   }
 }

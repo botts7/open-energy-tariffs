@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "AGL",
     "plan": "Business Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -95,6 +96,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-24"
   }
 }

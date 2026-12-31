@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "CovaU",
     "plan": "CovaU Basics Business TOU 5-Day + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -406,6 +407,7 @@
         "name": "Controlled Load",
         "rate": 0.202
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

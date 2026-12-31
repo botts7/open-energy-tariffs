@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Momentum Energy",
     "plan": "NAB Goodies",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -401,6 +402,7 @@
         "name": "Controlled Load 2",
         "rate": 0.191
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

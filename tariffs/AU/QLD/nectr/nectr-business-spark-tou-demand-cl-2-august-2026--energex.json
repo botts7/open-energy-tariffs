@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Nectr",
     "plan": "Nectr Business Spark TOU Demand + CL 2 - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -292,6 +293,7 @@
         "name": "Controlled Load 2",
         "rate": 0.139038
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

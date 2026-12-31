@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -298,6 +299,7 @@
         "name": "Controlled Load",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-12-20"
   }
 }

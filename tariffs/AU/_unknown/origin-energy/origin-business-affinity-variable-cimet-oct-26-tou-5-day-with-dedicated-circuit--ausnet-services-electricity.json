@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable - CIMET - Oct'26 (TOU 5 Day with Dedicated Circuit)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -340,6 +341,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1869
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

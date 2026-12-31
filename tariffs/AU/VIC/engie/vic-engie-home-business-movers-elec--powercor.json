@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "ENGIE",
     "plan": "VIC -ENGIE Home Business Movers Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -392,6 +393,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-12-23"
   }
 }

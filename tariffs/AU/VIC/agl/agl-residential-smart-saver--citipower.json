@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "AGL",
     "plan": "AGL Residential Smart Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -87,6 +88,7 @@
         "name": "Applicable to customers that have controlled load consumption",
         "rate": 0.1297
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

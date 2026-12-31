@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "Business Saver time-of-use with controlled load",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -111,6 +112,7 @@
         "name": "Controlled Load Night",
         "rate": 0.22725
       }
-    ]
+    ],
+    "validFrom": "2026-11-09"
   }
 }

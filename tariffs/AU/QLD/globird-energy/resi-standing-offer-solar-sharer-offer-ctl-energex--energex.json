@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer (Solar Sharer Offer CTL)-Energex",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -298,6 +299,7 @@
         "name": "Controlled Load",
         "rate": 0.149385
       }
-    ]
+    ],
+    "validFrom": "2026-07-03"
   }
 }

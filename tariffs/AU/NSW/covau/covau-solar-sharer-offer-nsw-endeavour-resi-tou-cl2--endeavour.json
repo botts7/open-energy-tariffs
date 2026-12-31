@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "CovaU",
     "plan": "CovaU Solar Sharer Offer NSW Endeavour Resi TOU CL2",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -258,6 +259,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2007
       }
-    ]
+    ],
+    "validFrom": "2026-09-09"
   }
 }

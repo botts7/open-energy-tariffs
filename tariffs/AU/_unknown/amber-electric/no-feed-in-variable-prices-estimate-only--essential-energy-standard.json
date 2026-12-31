@@ -6,13 +6,14 @@
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
     "plan": "No Feed-In: Variable Prices (estimate only)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -278,16 +279,17 @@
         "2877"
       ]
     },
-    "sourceId": "AMB1202077MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:20.409Z"
+    "sourceId": "AMB1202077MRE3@EME",
+    "sourceUpdated": "2026-12-11T06:55:34.596Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.23838
+      "flatRate": 0.2505
     },
     "supply": {
       "daily": 1.844611
-    }
+    },
+    "validFrom": "2026-12-11"
   }
 }

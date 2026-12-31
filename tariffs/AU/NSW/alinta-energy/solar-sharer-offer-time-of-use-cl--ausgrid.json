@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
     "plan": "Solar Sharer Offer - Time of Use + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -322,6 +323,7 @@
         "name": "Controlled load",
         "rate": 0.20914
       }
-    ]
+    ],
+    "validFrom": "2026-07-04"
   }
 }

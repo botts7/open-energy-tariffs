@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "GLOHOME Residential (Two Rate CTL Load)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -234,6 +235,7 @@
         "name": "Controlled Load",
         "rate": 0.204
       }
-    ]
+    ],
+    "validFrom": "2026-11-30"
   }
 }

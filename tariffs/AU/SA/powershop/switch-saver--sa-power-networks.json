@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Powershop",
     "plan": "Switch Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -428,6 +429,7 @@
         "name": "TOU Rate Controlled Load",
         "rate": 0.311544
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

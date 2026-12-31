@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Origin Energy",
     "plan": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -168,6 +169,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.2091368
       }
-    ]
+    ],
+    "validFrom": "2026-10-26"
   }
 }
