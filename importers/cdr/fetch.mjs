@@ -31,27 +31,33 @@ async function getJson(url, xv, attempt = 0) {
   return res.json();
 }
 
-/** List generic plans. Returns the full array across pages. */
-export async function fetchPlans(baseUri, { fuelType = 'ELECTRICITY', effective = 'CURRENT', pageSize = 1000 } = {}) {
+/**
+ * List generic plans. Returns every plan once, across pages.
+ *
+ * The order can shift between page requests, so one read may repeat some plans and
+ * miss others while the row count still looks right. Read again and combine until
+ * every plan is there; otherwise throw, because a missing plan would look withdrawn.
+ * Each read uses a smaller page, because a plan can be lost at the same page edge
+ * every time.
+ */
+export async function fetchPlans(baseUri, { fuelType = 'ELECTRICITY', effective = 'CURRENT', pageSize = 1000, reads = 5 } = {}) {
   const base = baseUri.replace(/\/$/, '');
-  const plans = [];
-  let page = 1;
-  for (;;) {
-    const u = `${base}/cds-au/v1/energy/plans?fuelType=${fuelType}&effective=${effective}&page=${page}&page-size=${pageSize}`;
-    const body = await getJson(u, 1);
-    const batch = body?.data?.plans ?? [];
-    plans.push(...batch);
-    const total = body?.meta?.totalPages ?? 1;
-    if (page >= total) {
-      // A short list must fail loudly: a plan missing from it would look withdrawn.
-      const expected = body?.meta?.totalRecords;
-      if (Number.isFinite(expected) && plans.length < expected) throw new Error(`incomplete plan list: ${plans.length} of ${expected}`);
-      break;
+  const plans = new Map(); // planId -> plan
+  let expected;
+  for (let read = 0; read < reads; read++) {
+    const size = Math.max(1, Math.round(pageSize * (1 - read * 0.1)));
+    for (let page = 1, total = 1; page <= total; page++) {
+      const u = `${base}/cds-au/v1/energy/plans?fuelType=${fuelType}&effective=${effective}&page=${page}&page-size=${size}`;
+      const body = await getJson(u, 1);
+      const batch = body?.data?.plans ?? [];
+      for (const p of batch) plans.set(p.planId, p);
+      total = body?.meta?.totalPages ?? 1;
+      expected = body?.meta?.totalRecords;
+      if (page < total && batch.length === 0) throw new Error(`incomplete plan list: page ${page} of ${total} is empty`);
     }
-    if (batch.length === 0) throw new Error(`incomplete plan list: page ${page} of ${total} is empty`);
-    page += 1;
+    if (!Number.isFinite(expected) || plans.size >= expected) return [...plans.values()];
   }
-  return plans;
+  throw new Error(`incomplete plan list: ${plans.size} of ${expected}`);
 }
 
 /** Fetch one plan's full detail (rate structure). */

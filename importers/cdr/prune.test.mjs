@@ -43,3 +43,16 @@ test('fetchPlans rejects a list that ends early instead of returning part of it'
   });
   await assert.rejects(fetchPlans('https://example.test/x'), /incomplete/);
 });
+
+test('fetchPlans reads again when a shifting order repeats one plan and misses another', async (t) => {
+  const real = globalThis.fetch;
+  t.after(() => { globalThis.fetch = real; });
+  const pages = [['a', 'b'], ['b', 'd'], ['a', 'b'], ['c', 'd']]; // first read misses c
+  let calls = 0;
+  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({
+    data: { plans: pages[calls++].map((planId) => ({ planId })) }, meta: { totalPages: 2, totalRecords: 4 },
+  }) });
+  const plans = await fetchPlans('https://example.test/x');
+  assert.deepEqual(plans.map((p) => p.planId).sort(), ['a', 'b', 'c', 'd']);
+  assert.equal(calls, 4);
+});
