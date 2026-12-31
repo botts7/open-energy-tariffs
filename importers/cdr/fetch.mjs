@@ -42,7 +42,13 @@ export async function fetchPlans(baseUri, { fuelType = 'ELECTRICITY', effective 
     const batch = body?.data?.plans ?? [];
     plans.push(...batch);
     const total = body?.meta?.totalPages ?? 1;
-    if (page >= total || batch.length === 0) break;
+    if (page >= total) {
+      // A short list must fail loudly: a plan missing from it would look withdrawn.
+      const expected = body?.meta?.totalRecords;
+      if (Number.isFinite(expected) && plans.length < expected) throw new Error(`incomplete plan list: ${plans.length} of ${expected}`);
+      break;
+    }
+    if (batch.length === 0) throw new Error(`incomplete plan list: page ${page} of ${total} is empty`);
     page += 1;
   }
   return plans;

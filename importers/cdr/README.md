@@ -37,6 +37,17 @@ npm run validate    # schema + unique-id + compliance
 npm run build       # regenerate dist/ + index.json
 ```
 
+## Removing withdrawn plans
+
+`run-au.mjs --prune` (used by the weekly workflow) deletes files for plans that are no
+longer in the retailers' current lists; `--prune-only` does that without importing.
+The rules are in `prune.mjs`:
+- nothing is deleted if any retailer's list failed or came back incomplete;
+- a listed plan is kept even if its detail was skipped or failed;
+- a provider with nothing left on offer is kept and reported, because the AER host
+  answers an unknown retailer code with an empty list. Check it, then pass
+  `--allow-empty "<provider>"`.
+
 ## Verified against a real capture (2026-06-20)
 
 Tested against a live Ergon plan detail. Real-shape fixes already folded in:

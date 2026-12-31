@@ -3,13 +3,17 @@
 // AER attribution + meta.coverage (postcodes) so the map fills out nationally.
 //
 //   node importers/cdr/run-au.mjs [--updated 2026-06-20] [--limit 100] [--dry]
-//                                 [--concurrency 8] [--full] [--prune]
+//                                 [--concurrency 8] [--full] [--prune | --prune-only]
+//                                 [--allow-empty "Provider A,Provider B"]
 //
 // INCREMENTAL by default: each plan's CDR `lastUpdated` is stored as meta.sourceUpdated
 // (+ planId as meta.sourceId); on re-run, plans whose lastUpdated is unchanged REUSE
 // the committed file (no detail fetch, no rewrite) — so a weekly run only pulls the
 // handful that changed and the diff is tiny. --full forces a complete re-fetch;
-// --prune deletes files for plans no longer offered (only when no retailer list failed).
+// --prune deletes files for plans no longer offered (only when no retailer list failed);
+// --prune-only does just that, without fetching any plan. A provider with nothing left on
+// offer is kept and reported, because a renamed retailer code also returns an empty list:
+// check it, then name it in --allow-empty. Rules: ./prune.mjs.
 //
 // Covers NSW/VIC/SA/ACT/TAS/QLD (the AER generic-plans scheme). WA & NT are NOT
 // in CDR. NOTE: the assistant can't run node — run in CI / locally, then
@@ -19,6 +23,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
 import { mapPlanDetail, slug } from './map.mjs';
+import { planPrune } from './prune.mjs';
 import { pool } from '../_lib/pool.mjs';
 import { stampRefresh } from '../_lib/write.mjs';
 
@@ -44,7 +49,9 @@ const updated = arg('updated');
 const limit = Number(arg('limit', '0')) || 0; // 0 = all plans per retailer
 const concurrency = Number(arg('concurrency', '8')) || 8; // parallel detail fetches
 const full = Boolean(arg('full', false));     // re-fetch everything (ignore incremental)
-const prune = Boolean(arg('prune', false));   // delete withdrawn plans
+const pruneOnly = Boolean(arg('prune-only', false)); // delete withdrawn plans, fetch nothing
+const prune = pruneOnly || Boolean(arg('prune', false)); // delete withdrawn plans
+const allowEmpty = String(arg('allow-empty', '')).split(',').map((s) => s.trim()).filter(Boolean);
 const dry = Boolean(arg('dry', false));
 
 async function walk(dir) {
@@ -63,18 +70,20 @@ async function walk(dir) {
 // can be reused without re-fetching detail. Files predating this feature have no
 // sourceId -> they fall through to a (one-time) full fetch that seeds the markers.
 const existing = new Map(); // planId -> { id, file, sourceUpdated }
-const existingFiles = [];
+const onDisk = new Map();   // file -> { file, sourceId, provider }, kept current as we write
 for (const f of await walk(join(root, 'tariffs', 'AU'))) {
   try {
     const m = JSON.parse(await readFile(f, 'utf8')).meta || {};
-    existingFiles.push({ file: f, sourceId: m.sourceId });
+    onDisk.set(f, { file: f, sourceId: m.sourceId, provider: m.provider });
     if (m.sourceId) existing.set(m.sourceId, { id: m.id, file: f, sourceUpdated: m.sourceUpdated });
   } catch { /* skip unreadable */ }
 }
 
 const seen = new Set();        // meta.id dedup
-const liveIds = new Set();     // planIds still on offer (for prune)
-let written = 0, reused = 0, skipped = 0, failed = 0;
+const listedIds = new Set();   // every planId on offer, fetched or not (for prune)
+const currentFile = new Map(); // planId -> file written this run (for prune)
+const confirmed = new Set();   // files written or reused this run (for prune)
+let written = 0, reused = 0, skipped = 0, failed = 0, detailFailed = 0;
 
 for (const code of RETAILERS) {
   const base = `${HOST}/${code}`;
@@ -82,6 +91,8 @@ for (const code of RETAILERS) {
   try {
     plans = await fetchPlans(base, { fuelType: 'ELECTRICITY' });
   } catch (e) { console.warn(`! ${code}: list failed — ${e.message}`); failed++; continue; }
+  for (const p of plans) listedIds.add(p.planId);
+  if (pruneOnly) { console.log(`${code}: ${plans.length} plan(s) on offer`); continue; }
   const work = limit ? plans.slice(0, limit) : plans;
 
   // Incremental split: unchanged (reuse committed file) vs changed/new (fetch detail).
@@ -90,7 +101,7 @@ for (const code of RETAILERS) {
   for (const p of work) {
     const ex = existing.get(p.planId);
     if (!full && ex && ex.sourceUpdated && p.lastUpdated && ex.sourceUpdated === p.lastUpdated) {
-      seen.add(ex.id); liveIds.add(p.planId); reused++; reusedThis++;
+      seen.add(ex.id); confirmed.add(ex.file); reused++; reusedThis++;
     } else {
       toFetch.push(p);
     }
@@ -105,12 +116,11 @@ for (const code of RETAILERS) {
   });
 
   for (const d of fetched) {
-    if (!d || d.error || !d.detail) { skipped++; continue; }
+    if (!d || d.error || !d.detail) { skipped++; detailFailed++; continue; }
     try {
       const entry = mapPlanDetail(d.detail, updated ? { updated } : {});
       if (seen.has(entry.meta.id)) { skipped++; continue; }
       seen.add(entry.meta.id);
-      liveIds.add(d.p.planId);
       // Store the change markers so the NEXT run can skip this plan when unchanged.
       entry.meta.sourceId = d.p.planId;
       if (d.p.lastUpdated) entry.meta.sourceUpdated = d.p.lastUpdated;
@@ -124,23 +134,27 @@ for (const code of RETAILERS) {
       const file = join(root, 'tariffs', 'AU', region, slug(entry.meta.provider), `${planFile}.json`);
       if (dry) { console.log(`  [dry] ${entry.meta.id}`); }
       else { await mkdir(dirname(file), { recursive: true }); await writeFile(file, JSON.stringify(entry, null, 2) + '\n'); }
+      onDisk.set(file, { file, sourceId: d.p.planId, provider: entry.meta.provider });
+      currentFile.set(d.p.planId, file); confirmed.add(file);
       written++;
-    } catch (e) { skipped++; }
+    } catch (e) { skipped++; detailFailed++; }
   }
 }
 
-// Prune withdrawn plans (opt-in): files whose planId no longer appears on offer.
-// Only when EVERY retailer list succeeded — never delete on a partial run.
+// Prune withdrawn plans (opt-in). Only when EVERY retailer list succeeded — never
+// delete on a partial run.
 let pruned = 0;
-if (prune && !dry && failed === 0) {
-  for (const ef of existingFiles) {
-    if (ef.sourceId && !liveIds.has(ef.sourceId)) { await rm(ef.file); pruned++; }
-  }
+if (prune && failed > 0) console.warn(`! nothing pruned: ${failed} retailer list(s) failed`);
+if (prune && failed === 0) {
+  const pruneUnmarked = !pruneOnly && !limit && detailFailed === 0;
+  const { remove, held } = planPrune({ files: [...onDisk.values()], listedIds, currentFile, confirmed, pruneUnmarked, allowEmpty });
+  for (const f of remove) { if (!dry) await rm(f); pruned++; }
+  for (const [p, n] of Object.entries(held)) console.warn(`! ${p}: nothing on offer, kept ${n} file(s). If it has really stopped selling, rerun with --allow-empty "${p}"`);
 }
 
 // Stamp "last refreshed" for the freshness panel, so an unchanged-but-checked run
 // isn't mistaken for stale (incremental keeps old per-plan dates by design).
-if (!dry) await stampRefresh(root, 'cdr', updated);
+if (!dry && !pruneOnly) await stampRefresh(root, 'cdr', updated);
 
 console.log(`\n${dry ? '[dry] ' : ''}wrote ${written}, reused ${reused} unchanged, skipped ${skipped}, pruned ${pruned}, ${failed} retailer(s) failed.`);
 console.log("Next: npm run validate && npm run build  (then review the diff before committing).");
