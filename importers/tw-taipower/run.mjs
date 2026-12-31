@@ -7,7 +7,8 @@
 //   node importers/tw-taipower/run.mjs --record path/to/record.json   # offline override
 //
 // Then `npm run validate`.
-import { writeFile, mkdir, readFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
+import { writeEntryIfChanged } from '../_lib/write.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mapTaipowerTou, slug } from './map.mjs';
@@ -38,8 +39,7 @@ for (const rec of records) {
   if (dry) {
     console.log(`[dry] ${entry.meta.id} -> ${file}`);
   } else {
-    await mkdir(dirname(file), { recursive: true });
-    await writeFile(file, JSON.stringify(entry, null, 2) + '\n');
+    await writeEntryIfChanged(file, entry);
   }
   written++;
 }

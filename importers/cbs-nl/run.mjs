@@ -27,7 +27,7 @@ if (dry) {
   console.log(`[dry] ${entry.meta.id}`);
   console.log(JSON.stringify(entry, null, 2));
 } else {
-  const st = await writeEntryIfChanged(file, entry);
+  const st = await writeEntryIfChanged(file, entry, { periodMonths: 1 });
   await stampRefresh(root, 'provider', updated);
   console.log(`${st} ${entry.meta.id}. Run 'npm run validate && npm run build' next.`);
 }

@@ -23,10 +23,11 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
 import { mapPlanDetail, slug, CUSTOMER_TYPE, zeroPlaceholderRates } from './map.mjs';
-import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors } from './identity.mjs';
+import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors, isNextVersion } from './identity.mjs';
 import { planPrune } from './prune.mjs';
 import { pool } from '../_lib/pool.mjs';
 import { stampRefresh } from '../_lib/write.mjs';
+import { withHistory } from '../_lib/history.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const HOST = 'https://cdr.energymadeeasy.gov.au';
@@ -80,6 +81,7 @@ async function walk(dir) {
 const stored = new Map();   // offer -> { offer, planId, file, entry }
 const onDisk = new Map();   // file -> { file, sourceId: offer, provider }, kept current as we write
 const usedIds = new Map();  // meta.id -> file
+let lastRun = '';           // newest meta.updated: every stored plan was still on offer then
 for (const file of await walk(join(root, 'tariffs', 'AU'))) {
   try {
     const entry = JSON.parse(await readFile(file, 'utf8'));
@@ -87,6 +89,7 @@ for (const file of await walk(join(root, 'tariffs', 'AU'))) {
     const { offer, version } = planId ? parsePlanId(planId) : {};
     onDisk.set(file, { file, sourceId: offer, provider: entry.meta.provider });
     usedIds.set(entry.meta.id, file);
+    if (entry.meta.updated > lastRun) lastRun = entry.meta.updated;
     // An offer that was renamed can have two files: continue the newest version.
     if (offer && !(stored.has(offer) && parsePlanId(stored.get(offer).planId).version > version))
       stored.set(offer, { offer, planId, file, entry });
@@ -102,6 +105,15 @@ async function save(offer, file, entry) {
   if (!dry) { await mkdir(dirname(file), { recursive: true }); await writeFile(file, JSON.stringify(entry, null, 2) + '\n'); }
   onDisk.set(file, { file, sourceId: offer, provider: entry.meta.provider });
   usedIds.set(entry.meta.id, file);
+}
+// The fetched entry with the prices it replaces kept in history[] (rules: ../_lib/history.mjs).
+function continued(ex, planId, entry) {
+  zeroPlaceholderRates(ex.entry.tariff); // so a token rate that became 0 is no price change
+  // Unless this is the very next version, others may have come and gone since the last run.
+  return withHistory(ex.entry, entry, {
+    correction: planId === ex.planId,
+    knownUntil: isNextVersion(ex.planId, planId) ? undefined : lastRun,
+  });
 }
 function confirm(offer, file) { currentFile.set(offer, file); confirmed.add(file); }
 
@@ -136,8 +148,10 @@ for (const code of RETAILERS) {
       const validFrom = auDate(p.effectiveFrom), customerType = CUSTOMER_TYPE[p.customerType];
       // Files written before placeholder rates became 0 are corrected here too.
       const zeroed = zeroPlaceholderRates(ex.entry.tariff);
-      if (zeroed || (validFrom && ex.entry.tariff.validFrom !== validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
-        if (validFrom) ex.entry.tariff.validFrom = validFrom;
+      // A start date already stored stays: it can be earlier than this version's, because
+      // it says since when the PRICE applies.
+      if (zeroed || (validFrom && !ex.entry.tariff.validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
+        if (validFrom) ex.entry.tariff.validFrom ??= validFrom;
         if (customerType) ex.entry.meta = insertAfter(ex.entry.meta, 'plan', 'customerType', customerType);
         await save(offer, ex.file, ex.entry);
       }
@@ -166,7 +180,7 @@ for (const code of RETAILERS) {
       const ex = stored.get(offer);
       if (!ex) { fresh.push({ offer, planId: d.p.planId, entry }); continue; }
       entry.meta.id = ex.entry.meta.id; // the id outlives new versions and new names
-      await save(offer, ex.file, entry);
+      await save(offer, ex.file, continued(ex, d.p.planId, entry));
       confirm(offer, ex.file); written++;
     } catch (e) { skipped++; detailFailed++; }
   }
@@ -189,7 +203,7 @@ for (const { offer, planId, entry } of fresh) {
     if (usedIds.has(m.id) && usedIds.get(m.id) !== file) { console.warn(`! ${m.id}: id already in use, skipped ${planId}`); skipped++; continue; }
     added++;
   }
-  await save(offer, file, entry);
+  await save(offer, file, from ? continued(from, planId, entry) : entry);
   confirm(offer, file); written++;
 }
 

@@ -86,6 +86,8 @@ size/time limits, every gate green before merge.
    offices have a key-less one (PxWeb, OData, SPARQL, CKAN, Socrata, REST/JSON, CSV).
 2. **Build** `importers/<name>/{fetch,map,run}.mjs` + `map.test.mjs`, mirroring an
    existing importer. Keep `map` pure and unit-tested; `fetch` does the I/O.
+   Write files with `writeEntryIfChanged` (`importers/_lib/write.mjs`), which keeps old
+   prices in `history[]`; for statistics, pass the length of a period as `periodMonths`.
 3. **Pick where it runs:**
    - *Reachable from your machine* → run
      `node importers/<name>/run.mjs --updated YYYY-MM-DD`, then `npm run check`, and

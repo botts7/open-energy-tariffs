@@ -59,7 +59,7 @@ for (const rec of records) {
   const entry = mapEurostat(rec, updated ? { updated } : {});
   const file = join(root, 'tariffs', rec.country, 'national', 'eurostat', `${slug(entry.meta.plan)}.json`);
   if (dry) { console.log(`[dry] ${entry.meta.id} | ${entry.tariff.import.flatRate} EUR/kWh | ${entry.tariff.validFrom}`); written++; }
-  else if ((await writeEntryIfChanged(file, entry)) === 'unchanged') unchanged++;
+  else if ((await writeEntryIfChanged(file, entry, { periodMonths: 6 })) === 'unchanged') unchanged++;
   else written++;
 }
 if (!dry) await stampRefresh(root, 'provider', updated);

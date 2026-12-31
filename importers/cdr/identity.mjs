@@ -14,6 +14,12 @@ export function parsePlanId(planId) {
   return { offer: planId.replace(/@.*$/, ''), version: 0, type: other ? other[1] : '' };
 }
 
+/** Is `b` the version straight after `a`? Never true in Victoria, whose ids have no version. */
+export function isNextVersion(a, b) {
+  const x = parsePlanId(a), y = parsePlanId(b);
+  return x.version > 0 && x.offer === y.offer && y.version === x.version + 1;
+}
+
 const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Melbourne', year: 'numeric', month: '2-digit', day: '2-digit' });
 /** CDR timestamp -> Australian calendar date. Victoria sends local midnight as UTC. */
 export function auDate(ts) {
