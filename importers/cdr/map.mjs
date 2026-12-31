@@ -105,6 +105,24 @@ function endExclusive(v) {
   return t;
 }
 
+// Some retailers can't publish a rate of 0, so they enter a token amount for free
+// hours (GloBird 0.000001, Momentum 0.00000001). Below this, a rate means "free".
+// The smallest genuine rate seen is a 0.0004 feed-in.
+const PLACEHOLDER_BELOW = 0.00001;
+
+/** Set token per-kWh rates in a mapped tariff to 0 (mutates). Returns true if any changed. */
+export function zeroPlaceholderRates(tariff) {
+  let changed = false;
+  const fix = (obj, key) => {
+    if (obj?.[key] > 0 && obj[key] < PLACEHOLDER_BELOW) { obj[key] = 0; changed = true; }
+  };
+  fix(tariff.import, 'flatRate');
+  fix(tariff.export, 'flatRate');
+  for (const band of tariff.import?.bands ?? []) fix(band, 'rate');
+  for (const load of tariff.controlledLoad ?? []) fix(load, 'rate');
+  return changed;
+}
+
 function mapSupply(tp) {
   // Field is singular `dailySupplyCharge` in current CDR; tolerate the plural too.
   const daily = money(tp?.dailySupplyCharge ?? tp?.dailySupplyCharges);
@@ -174,6 +192,7 @@ export function mapPlanDetail(detail, opts = {}) {
   if (exp) tariff.export = exp;
   const cl = mapControlledLoad(contract?.controlledLoad);
   if (cl) tariff.controlledLoad = cl;
+  zeroPlaceholderRates(tariff);
 
   const validFrom = auDate(plan.effectiveFrom);
   if (validFrom) tariff.validFrom = validFrom;
