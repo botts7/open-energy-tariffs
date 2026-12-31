@@ -22,7 +22,7 @@ import { writeFile, mkdir, readdir, readFile, rm } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
-import { mapPlanDetail, slug, CUSTOMER_TYPE } from './map.mjs';
+import { mapPlanDetail, slug, CUSTOMER_TYPE, zeroPlaceholderRates } from './map.mjs';
 import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors } from './identity.mjs';
 import { planPrune } from './prune.mjs';
 import { pool } from '../_lib/pool.mjs';
@@ -134,7 +134,9 @@ for (const code of RETAILERS) {
     if (!full && ex && ex.planId === p.planId && p.lastUpdated && ex.entry.meta.sourceUpdated === p.lastUpdated) {
       // The list carries these two, so files written before them need no detail fetch.
       const validFrom = auDate(p.effectiveFrom), customerType = CUSTOMER_TYPE[p.customerType];
-      if ((validFrom && ex.entry.tariff.validFrom !== validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
+      // Files written before placeholder rates became 0 are corrected here too.
+      const zeroed = zeroPlaceholderRates(ex.entry.tariff);
+      if (zeroed || (validFrom && ex.entry.tariff.validFrom !== validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
         if (validFrom) ex.entry.tariff.validFrom = validFrom;
         if (customerType) ex.entry.meta = insertAfter(ex.entry.meta, 'plan', 'customerType', customerType);
         await save(offer, ex.file, ex.entry);

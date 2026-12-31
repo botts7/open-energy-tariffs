@@ -5,7 +5,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
-import { mapPlanDetail, toHHMM, mapDays, slug, money } from './map.mjs';
+import { mapPlanDetail, zeroPlaceholderRates, toHHMM, mapDays, slug, money } from './map.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const read = (p) => JSON.parse(readFileSync(join(here, p), 'utf8'));
@@ -37,6 +37,25 @@ test('CDR inclusive end times on the half hour leave no gap (06:29 -> 06:30)', (
   ];
   const { schedule } = mapPlanDetail(d, { updated: '2026-06-20' }).tariff.import;
   assert.deepEqual(schedule.map(({ from, to }) => [from, to]), [['06:30', '20:30'], ['20:30', '06:30']]);
+});
+
+test('token rates for free hours become 0, genuine small rates stay', () => {
+  const d = read('fixtures/ergon-tariff12d.detail.json');
+  const contract = (d.data || d).electricityContract;
+  const [peak, offPeak] = contract.tariffPeriod[0].timeOfUseRates;
+  contract.tariffPeriod[0].timeOfUseRates = [peak, { ...offPeak, rates: [{ unitPrice: '0.00000100' }] }];
+  contract.solarFeedInTariff = [{ tariffUType: 'singleTariff', singleTariff: { rates: [{ unitPrice: '0.0004' }] } }];
+  const { tariff } = mapPlanDetail(d, { updated: '2026-06-20' });
+  assert.ok(tariff.import.bands[0].rate > 0.01);
+  assert.equal(tariff.import.bands[1].rate, 0);
+  assert.equal(tariff.export.flatRate, 0.0004);
+});
+
+test('zeroPlaceholderRates corrects a stored tariff once', () => {
+  const tariff = { import: { bands: [{ rate: 0.3 }, { rate: 1e-8 }] }, export: { flatRate: 1e-7 }, controlledLoad: [{ rate: 0.000001 }] };
+  assert.equal(zeroPlaceholderRates(tariff), true);
+  assert.deepEqual(tariff, { import: { bands: [{ rate: 0.3 }, { rate: 0 }] }, export: { flatRate: 0 }, controlledLoad: [{ rate: 0 }] });
+  assert.equal(zeroPlaceholderRates(tariff), false);
 });
 
 test('mapped output validates against schema/v1', () => {
