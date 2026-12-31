@@ -99,7 +99,7 @@
         {
           "id": "flexible-2",
           "name": "Flexible",
-          "rate": 0.000001,
+          "rate": 0,
           "role": "offpeak"
         },
         {
