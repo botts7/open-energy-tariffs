@@ -52,7 +52,18 @@ Rules in `identity.mjs`, used by `run-au.mjs`:
   rule are kept.
 - The retailers' "current" lists also hold ended plans and replaced versions. Those are
   not imported.
-- `tariff.validFrom` is the retailer's `effectiveFrom`, as an Australian date.
+- `tariff.validFrom` is the retailer's `effectiveFrom`, as an Australian date. It stays the
+  same when a new version keeps the price, because it says since when the price applies.
+
+## Old prices
+
+When a new version changes the price, the old price moves to `history[]`
+(rules: `../_lib/history.mjs`):
+- it ends the day before the new price starts if the new version directly follows the old
+  one (`...MRE22`, then `...MRE23`);
+- otherwise a version may have been missed, so it ends no later than the last import that
+  saw it on sale. The days in between have no known price;
+- a difference within the same planId is a correction and is not recorded.
 
 ## Removing withdrawn plans
 

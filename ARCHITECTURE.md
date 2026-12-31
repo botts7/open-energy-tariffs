@@ -83,6 +83,10 @@ documented as a hand-off, never stored.
   Consumers pick the version effective at the billing date; simple consumers read
   the top-level current tariff and ignore history. A date no version covers has no
   known price: the SDK returns `null`, never another period's tariff.
+  Importers fill `history[]` when a source brings a new price
+  (`importers/_lib/history.mjs`). A price is only recorded for days it is known to have
+  applied, and a corrected price replaces the wrong one without being recorded. URDB
+  (US) entries have no start date, so their old prices are not recorded yet.
 - **Multiple regions:** if rates are identical across regions, list them in
   `meta.regions[]`. If they differ by region/network, **separate files** keyed by
   region. The importer decides per source.

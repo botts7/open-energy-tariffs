@@ -11,4 +11,4 @@ const updated = arg('updated'); const dry = Boolean(arg('dry', false));
 const entry = mapNorway(await fetchNorway(), updated ? { updated } : {});
 const file = join(root, 'tariffs', 'NO', 'national', 'national-average', `${slug(entry.meta.plan)}.json`);
 if (dry) { console.log(`[dry] ${entry.meta.id} | ${entry.tariff.import.flatRate} NOK/kWh | ${entry.tariff.validFrom}`); }
-else { const st = await writeEntryIfChanged(file, entry); await stampRefresh(root, 'provider', updated); console.log(`${st} ${entry.meta.id}.`); }
+else { const st = await writeEntryIfChanged(file, entry, { periodMonths: 3 }); await stampRefresh(root, 'provider', updated); console.log(`${st} ${entry.meta.id}.`); }

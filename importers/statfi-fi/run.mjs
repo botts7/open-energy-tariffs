@@ -19,7 +19,7 @@ for (const rec of records) {
   seen.add(entry.meta.id);
   const file = join(root, 'tariffs', 'FI', 'national', 'household-average', `${slug(entry.meta.plan)}.json`);
   if (dry) { console.log(`[dry] ${entry.meta.id} | ${entry.tariff.import.flatRate} EUR/kWh`); written++; }
-  else if ((await writeEntryIfChanged(file, entry)) === 'unchanged') unchanged++;
+  else if ((await writeEntryIfChanged(file, entry, { periodMonths: 1 })) === 'unchanged') unchanged++;
   else written++;
 }
 if (!dry) await stampRefresh(root, 'provider', updated);

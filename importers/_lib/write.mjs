@@ -3,6 +3,7 @@
 // hundreds of files with a date-only diff on every scheduled run.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
+import { withHistory } from './history.mjs';
 
 // Stable comparison of two entries IGNORING the run-stamp meta.updated, so a re-run
 // with identical rates produces no rewrite (and no git diff).
@@ -14,11 +15,13 @@ function canon(entry) {
 
 /**
  * Write `entry` to `file` only if its data differs from what's already committed
- * (meta.updated ignored). Returns 'added' | 'changed' | 'unchanged'.
+ * (meta.updated ignored). A price that `entry` replaces moves into history[]; `opts` are
+ * the withHistory options. Returns 'added' | 'changed' | 'unchanged'.
  */
-export async function writeEntryIfChanged(file, entry) {
+export async function writeEntryIfChanged(file, entry, opts) {
   let old = null;
   try { old = JSON.parse(await readFile(file, 'utf8')); } catch { /* new file */ }
+  entry = withHistory(old, entry, opts);
   if (old && canon(old) === canon(entry)) return 'unchanged';
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(entry, null, 2) + '\n');

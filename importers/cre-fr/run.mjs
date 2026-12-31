@@ -6,7 +6,7 @@
 //
 // NOTE: the assistant cannot run this (no-node constraint). Run it yourself / in
 // CI after confirming the CSV headers (see README), then `npm run validate`.
-import { writeFile, mkdir } from 'node:fs/promises';
+import { writeEntryIfChanged } from '../_lib/write.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchTrvCsv } from './fetch.mjs';
@@ -54,8 +54,7 @@ for (const rec of work) {
   if (dry) {
     console.log(`[dry] ${entry.meta.id} -> ${file}`);
   } else {
-    await mkdir(dirname(file), { recursive: true });
-    await writeFile(file, JSON.stringify(entry, null, 2) + '\n');
+    await writeEntryIfChanged(file, entry);
   }
   written++;
 }

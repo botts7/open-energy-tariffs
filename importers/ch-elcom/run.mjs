@@ -37,7 +37,7 @@ for (const rec of work) {
   seen.add(entry.meta.id);
   const file = join(root, 'tariffs', 'CH', 'national', slug(entry.meta.provider), `${slug(entry.meta.plan)}.json`);
   if (dry) { console.log(`[dry] ${entry.meta.id}`); written++; }
-  else { (await writeEntryIfChanged(file, entry)) === 'unchanged' ? unchanged++ : written++; }
+  else { (await writeEntryIfChanged(file, entry, { periodMonths: 12 })) === 'unchanged' ? unchanged++ : written++; }
 }
 if (!dry) await stampRefresh(root, 'provider', updated);
 console.log(`${dry ? '[dry] ' : ''}wrote/changed ${written}, unchanged ${unchanged}, skipped ${skipped}. Run 'npm run validate && npm run build' next.`);

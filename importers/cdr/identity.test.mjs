@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePlanId, auDate, currentOffers, nameId, newPlanId, linkSuccessors } from './identity.mjs';
+import { parsePlanId, auDate, currentOffers, nameId, newPlanId, linkSuccessors, isNextVersion } from './identity.mjs';
 
 test('a planId splits into offer and version; Victorian ids have no version', () => {
   assert.deepEqual(parsePlanId('RED552800MRE22@EME'), { offer: 'RED552800MRE', version: 22, type: 'MRE' });
@@ -55,4 +55,11 @@ test('no link when it could be another plan', () => {
 test('the same name on another network does not block a link', () => {
   const links = linkSuccessors([plan('P1MR@VEC')], [plan('P2MR@VEC')], [sale('P2MR@VEC'), sale('P3MR@VEC', ['Jemena'])]);
   assert.equal(links.size, 1);
+});
+
+test('isNextVersion: only the version straight after, and never without versions', () => {
+  assert.ok(isNextVersion('RED552800MRE19@EME', 'RED552800MRE20@EME'));
+  assert.ok(!isNextVersion('RED552800MRE19@EME', 'RED552800MRE22@EME'));
+  assert.ok(!isNextVersion('RED552800MRE19@EME', 'RED552801MRE20@EME'));
+  assert.ok(!isNextVersion('OR2801692SS@VEC', 'OR2801693SS@VEC'));
 });
