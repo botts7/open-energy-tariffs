@@ -189,7 +189,8 @@ window.OET = window.OET || {};
     backdrop.className = 'oet-mback';
     backdrop.innerHTML =
       `<div class="oet-modal" role="dialog" aria-modal="true">`
-      + `<div class="oet-mhead"><div><h2>${esc(m.provider)}</h2><div class="sub">${esc(m.plan)}</div></div>`
+      + `<div class="oet-mhead"><div><h2>${esc(m.provider)}</h2><div class="sub">${esc(m.plan)}</div>`
+      + (OET.variantText(rec) ? `<div class="sub">${esc(OET.variantText(rec))}${m.sourceId ? ' · plan number ' + esc(m.sourceId) : ''}</div>` : '') + `</div>`
       + `<button class="oet-mx" title="Close">×</button></div>`
       + `<div class="oet-mbody">${body}</div>`
       + `<div class="oet-mfoot">`
@@ -247,7 +248,7 @@ window.OET = window.OET || {};
       const minCost = costComparable ? Math.min.apply(null, costs) : null;
       const row = (label, fn, best) => `<tr><th>${label}</th>${recs.map((r, i) => `<td${best && best(r, i) ? ' class="oet-best"' : ''}>${fn(r, i)}</td>`).join('')}</tr>`;
       let html = '<div style="overflow-x:auto"><table class="oet-tbl oet-cmp"><thead><tr><th></th>'
-        + recs.map((r) => `<th><div>${esc(r.meta.provider)}</div><div style="font-weight:400;color:#64748b">${esc(r.meta.plan)}</div><button class="oet-rm" data-rm="${esc(r.id)}" title="Remove">×</button></th>`).join('')
+        + recs.map((r) => `<th><div>${esc(r.meta.provider)}</div><div style="font-weight:400;color:#64748b">${esc(r.meta.plan)}${OET.variantText(r) ? '<br>' + esc(OET.variantText(r)) : ''}</div><button class="oet-rm" data-rm="${esc(r.id)}" title="Remove">×</button></th>`).join('')
         + '</tr></thead><tbody>';
       html += row('Country', (r) => esc(cName(r)) + (r.meta.region ? ' / ' + esc(r.meta.region) : ''));
       html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : esc(r.tariff.kind));

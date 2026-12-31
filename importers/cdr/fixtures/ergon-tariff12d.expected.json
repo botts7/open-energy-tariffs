@@ -75,6 +75,7 @@
     },
     "export": {
       "flatRate": 0.0866
-    }
+    },
+    "validFrom": "2025-07-01"
   }
 }

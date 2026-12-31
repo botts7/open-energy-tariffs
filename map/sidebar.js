@@ -234,7 +234,7 @@ OET.initSidebar = function () {
     providerCombo.setOptions([{ value: '', label: 'All providers' }].concat(provs.map((p) => ({ value: p, label: p })))); providerCombo.setValue(state.provider);
     distributorCombo.setOptions([{ value: '', label: 'All networks (distributors)' }].concat(dists.map((d) => ({ value: d, label: d })))); distributorCombo.setValue(state.distributor);
     if (currentCombo) {
-      const cps = base.slice().sort((a, b) => (a.meta.provider + a.meta.plan).localeCompare(b.meta.provider + b.meta.plan)).map((r) => ({ value: r.id, label: `${r.meta.provider} · ${r.meta.plan} (${OET.countryName(r.meta.country)})` }));
+      const cps = base.slice().sort((a, b) => (a.meta.provider + a.meta.plan).localeCompare(b.meta.provider + b.meta.plan)).map((r) => ({ value: r.id, label: `${r.meta.provider} · ${r.meta.plan} (${OET.variantText(r) ? OET.variantText(r) + ', ' : ''}${OET.countryName(r.meta.country)})` }));
       if (state.currentPlanId && !base.some((r) => r.id === state.currentPlanId)) state.currentPlanId = '';
       currentCombo.setOptions([{ value: '', label: 'My current plan (optional)…' }].concat(cps)); currentCombo.setValue(state.currentPlanId);
     }
@@ -405,7 +405,7 @@ OET.initSidebar = function () {
   const currentCombo = makeCombo(
     [{ value: '', label: 'My current plan (optional)…' }].concat(
       plans.slice().sort((a, b) => (a.meta.provider + a.meta.plan).localeCompare(b.meta.provider + b.meta.plan))
-        .map((p) => ({ value: p.id, label: `${p.meta.provider} · ${p.meta.plan} (${OET.countryName(p.meta.country)})` }))),
+        .map((p) => ({ value: p.id, label: `${p.meta.provider} · ${p.meta.plan} (${OET.variantText(p) ? OET.variantText(p) + ', ' : ''}${OET.countryName(p.meta.country)})` }))),
     'My current plan (search)', (v) => { state.currentPlanId = v; apply(); });
   // Or compare against what you ACTUALLY pay (annual) — the ground truth even if
   // your exact plan isn't in the DB. Auto-filled from a bill PDF's total.
@@ -537,7 +537,8 @@ OET.initSidebar = function () {
       const kids = [h('strong', { text: m.provider }), h('span', { text: ' · ' + m.plan })];
       if (isCurrent) kids.push(h('span', { class: 'sb-cur', text: 'current' }));
       if (best && !isCurrent) kids.push(h('span', { class: 'sb-best', text: 'cheapest' }));
-      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + OET.priceUnit(m)}${r.located ? '' : ' · (no map area)'}`;
+      const variant = OET.variantText(r);
+      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''}${variant ? ' · ' + variant : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + OET.priceUnit(m)}${r.located ? '' : ' · (no map area)'}`;
       if (usage) sub += r._cost == null ? (OET.isDayType(r.tariff) ? ' · no yearly estimate' : ' · cost n/a') : ` · ~${Math.round(r._cost).toLocaleString()} ${OET.priceUnit(m)}/yr`;
       const subEl = h('div', { class: 'sb-sub', text: sub });
       if (usage && baseline != null && r._cost != null && !isCurrent) {
