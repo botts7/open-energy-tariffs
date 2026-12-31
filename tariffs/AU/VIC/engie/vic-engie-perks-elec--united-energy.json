@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "ENGIE",
     "plan": "VIC -ENGIE -Perks Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -184,6 +185,7 @@
         "name": "Controlled Load",
         "rate": 0.1569
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

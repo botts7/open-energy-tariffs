@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
     },
     "export": {
       "flatRate": 0.049
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

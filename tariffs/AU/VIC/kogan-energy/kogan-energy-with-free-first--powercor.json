@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy with free FIRST",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -392,6 +393,7 @@
     },
     "export": {
       "flatRate": 0.02
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

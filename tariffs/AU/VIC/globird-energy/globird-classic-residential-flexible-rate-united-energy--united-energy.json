@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  CLASSIC Residential (Flexible Rate) United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -174,6 +175,7 @@
     },
     "supply": {
       "daily": 1.082909
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
     "plan": "CommBank Yello",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -291,6 +292,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

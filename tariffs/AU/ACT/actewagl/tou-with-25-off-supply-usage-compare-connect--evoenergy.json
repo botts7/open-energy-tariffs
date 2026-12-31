@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "TOU with 25% off supply & usage - Compare & Connect",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -110,6 +111,7 @@
     },
     "export": {
       "flatRate": 0.027
-    }
+    },
+    "validFrom": "2026-11-11"
   }
 }

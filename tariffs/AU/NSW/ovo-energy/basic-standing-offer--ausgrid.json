@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "OVO Energy",
     "plan": "Basic Standing Offer",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -256,6 +257,7 @@
     },
     "supply": {
       "daily": 3.387391
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

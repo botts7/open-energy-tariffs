@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "CovaU",
     "plan": "SolarMax NSW Essential Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -392,6 +393,7 @@
     },
     "supply": {
       "daily": 2.0909
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Origin Energy",
     "plan": "Origin Solar Partner Plus",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -360,6 +361,7 @@
         "name": "Controlled load 1",
         "rate": 0.1808
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
     "plan": "Power 365 - Time of Use with Controlled Load -Third Party Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -399,6 +400,7 @@
         "name": "Controlled load",
         "rate": 0.156909
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

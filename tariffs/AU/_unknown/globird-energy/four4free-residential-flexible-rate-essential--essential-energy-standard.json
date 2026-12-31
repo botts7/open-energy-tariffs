@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "FOUR4FREE Residential (Flexible Rate)-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
     },
     "supply": {
       "daily": 2.7
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

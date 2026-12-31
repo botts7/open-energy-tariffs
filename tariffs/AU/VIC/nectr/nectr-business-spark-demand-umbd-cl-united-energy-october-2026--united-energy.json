@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Nectr",
     "plan": "Nectr Business Spark Demand (UMBD) + CL - United Energy - October 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -139,6 +140,7 @@
         "name": "Controlled Load",
         "rate": 0.113596
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

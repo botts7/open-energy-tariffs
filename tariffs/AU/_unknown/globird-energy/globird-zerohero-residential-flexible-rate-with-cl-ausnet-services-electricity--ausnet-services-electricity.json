@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  ZEROHERO Residential (Flexible Rate With CL) AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -352,6 +353,7 @@
         "name": "Controlled Load",
         "rate": 0.25
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

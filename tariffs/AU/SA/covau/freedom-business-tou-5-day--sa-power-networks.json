@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "CovaU",
     "plan": "Freedom Business TOU 5-Day",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -399,6 +400,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

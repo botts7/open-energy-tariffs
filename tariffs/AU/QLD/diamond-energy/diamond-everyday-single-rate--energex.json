@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Diamond Energy",
     "plan": "Diamond Everyday - Single Rate",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -246,6 +247,7 @@
         "name": "Controlled Load  2 - Tariff 33",
         "rate": 0.15222818
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "CovaU",
     "plan": "EVMax SA Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -420,6 +421,7 @@
     },
     "supply": {
       "daily": 1.4754
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

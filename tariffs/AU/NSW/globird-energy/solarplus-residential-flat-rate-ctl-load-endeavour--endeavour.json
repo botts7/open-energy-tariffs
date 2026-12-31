@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "SOLARPLUS Residential (Flat Rate CTL Load)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -195,6 +196,7 @@
         "name": "Controlled Load",
         "rate": 0.264
       }
-    ]
+    ],
+    "validFrom": "2026-11-30"
   }
 }

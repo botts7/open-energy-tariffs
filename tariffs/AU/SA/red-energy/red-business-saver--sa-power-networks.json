@@ -6,14 +6,15 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Red Energy",
-    "plan": "Red Business Saver",
+    "plan": "Red Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -353,8 +354,8 @@
         "5960"
       ]
     },
-    "sourceId": "RED552217MBE15@EME",
-    "sourceUpdated": "2026-12-08T06:46:41.328Z"
+    "sourceId": "RED552217MBE16@EME",
+    "sourceUpdated": "2026-12-14T14:06:20.194Z"
   },
   "tariff": {
     "kind": "tou",
@@ -399,6 +400,7 @@
     },
     "export": {
       "flatRate": 0.02
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "Home plan",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -72,6 +73,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-11-05"
   }
 }

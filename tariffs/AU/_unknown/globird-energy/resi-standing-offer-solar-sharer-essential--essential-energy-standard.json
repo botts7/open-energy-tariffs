@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer (Solar Sharer)-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -354,6 +355,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-07-03"
   }
 }

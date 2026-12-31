@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "EnergyAustralia",
     "plan": "Balance Plan - Third Party Offer - 7 Day TOU + CL 2",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -280,6 +281,7 @@
         "name": "Economy Tariff 33",
         "rate": 0.15205
       }
-    ]
+    ],
+    "validFrom": "2026-11-05"
   }
 }

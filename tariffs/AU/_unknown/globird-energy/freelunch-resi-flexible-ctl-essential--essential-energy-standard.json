@@ -6,13 +6,14 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "FREELUNCH Resi (Flexible CTL)-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -278,8 +279,8 @@
         "2877"
       ]
     },
-    "sourceId": "GLO1176087MRE2@EME",
-    "sourceUpdated": "2026-09-30T14:05:49.057Z"
+    "sourceId": "GLO1176087MRE3@EME",
+    "sourceUpdated": "2026-12-14T23:32:48.472Z"
   },
   "tariff": {
     "kind": "tou",
@@ -361,6 +362,7 @@
         "name": "Controlled Load",
         "rate": 0.180806
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

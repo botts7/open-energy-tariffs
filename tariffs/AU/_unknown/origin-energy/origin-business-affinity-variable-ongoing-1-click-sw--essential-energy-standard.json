@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable Ongoing - 1 Click Sw",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -320,6 +321,7 @@
         "name": "Controlled load 2",
         "rate": 0.2006
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

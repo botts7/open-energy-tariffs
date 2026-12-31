@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Origin Energy",
     "plan": "Origin Battery Charge",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -131,6 +132,7 @@
         "name": "Controlled load 2",
         "rate": 0.2530435
       }
-    ]
+    ],
+    "validFrom": "2026-12-03"
   }
 }

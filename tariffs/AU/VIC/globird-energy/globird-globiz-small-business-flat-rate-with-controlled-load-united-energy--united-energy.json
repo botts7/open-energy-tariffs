@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  GLOBIZ Small Business (Flat Rate With Controlled Load)-United Energy",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -136,6 +137,7 @@
         "name": "Controlled Load",
         "rate": 0.23
       }
-    ]
+    ],
+    "validFrom": "2026-09-07"
   }
 }

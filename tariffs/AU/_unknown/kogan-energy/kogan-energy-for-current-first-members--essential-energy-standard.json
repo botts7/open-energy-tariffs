@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy for current FIRST members",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -389,6 +390,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

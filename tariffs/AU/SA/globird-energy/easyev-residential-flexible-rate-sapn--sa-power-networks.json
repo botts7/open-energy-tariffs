@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Globird Energy",
     "plan": "EASYEV Residential (Flexible Rate)-SAPN",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -420,6 +421,7 @@
     },
     "supply": {
       "daily": 1.8
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

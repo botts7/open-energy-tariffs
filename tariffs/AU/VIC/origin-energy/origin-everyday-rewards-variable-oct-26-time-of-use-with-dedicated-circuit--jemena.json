@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Origin Energy",
     "plan": "Origin Everyday Rewards Variable - Oct'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1888
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

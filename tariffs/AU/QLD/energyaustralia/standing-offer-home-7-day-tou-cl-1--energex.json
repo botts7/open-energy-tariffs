@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer (Home) - 7 Day TOU + CL 1",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -280,6 +281,7 @@
         "name": "Super Economy Tariff 31",
         "rate": 0.149384
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

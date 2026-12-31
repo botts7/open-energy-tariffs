@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "CovaU",
     "plan": "EVMax VIC Powercor Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -401,6 +402,7 @@
     },
     "supply": {
       "daily": 1.209
-    }
+    },
+    "validFrom": "2026-08-13"
   }
 }

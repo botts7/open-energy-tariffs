@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "OVO Energy",
     "plan": "The Free 4 Plan - OCT2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -380,6 +381,7 @@
     },
     "export": {
       "flatRate": 0.005
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

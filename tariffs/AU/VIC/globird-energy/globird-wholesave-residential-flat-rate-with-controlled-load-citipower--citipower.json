@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flat Rate With Controlled Load) - Citipower",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -87,6 +88,7 @@
         "name": "Controlled Load",
         "rate": 0.076547
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

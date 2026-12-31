@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "AGL",
     "plan": "Residential Netflix Plan - 3rd Party",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -298,6 +299,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1882
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

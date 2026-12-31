@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Nectr",
     "plan": "Nectr Business Spark TOU + CL 1 - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -299,6 +300,7 @@
         "name": "Controlled Load 1",
         "rate": 0.162557
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

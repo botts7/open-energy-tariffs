@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Powershop",
     "plan": "Power Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -424,6 +425,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.169097
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Dodo",
     "plan": "Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -407,6 +408,7 @@
         "name": "TOU Rate Controlled Load 2",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-10-20"
   }
 }

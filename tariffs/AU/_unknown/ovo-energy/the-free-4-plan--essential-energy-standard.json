@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "OVO Energy",
     "plan": "The Free 4 Plan",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -355,6 +356,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1808
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

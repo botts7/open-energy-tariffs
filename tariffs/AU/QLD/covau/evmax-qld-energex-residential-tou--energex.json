@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "CovaU",
     "plan": "EVMax QLD Energex Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -288,6 +289,7 @@
     },
     "supply": {
       "daily": 1.3954
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

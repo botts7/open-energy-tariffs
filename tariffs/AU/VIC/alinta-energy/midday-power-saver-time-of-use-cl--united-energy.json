@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Alinta Energy",
     "plan": "Midday Power Saver - Time of Use + CL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -196,6 +197,7 @@
         "name": "Controlled Load",
         "rate": 0.1569
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

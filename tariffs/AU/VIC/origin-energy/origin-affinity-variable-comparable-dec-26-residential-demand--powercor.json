@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -347,6 +348,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-12-17"
   }
 }

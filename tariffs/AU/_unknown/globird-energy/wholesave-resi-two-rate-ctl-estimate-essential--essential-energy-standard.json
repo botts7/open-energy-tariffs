@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "WHOLESAVE Resi (Two Rate CTL) estimate-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -331,6 +332,7 @@
         "name": "Controlled Load",
         "rate": 0.1238
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

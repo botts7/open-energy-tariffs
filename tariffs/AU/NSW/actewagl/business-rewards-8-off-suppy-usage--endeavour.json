@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ActewAGL",
     "plan": "Business Rewards - 8% off suppy & usage",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -42,6 +43,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-11-02"
   }
 }

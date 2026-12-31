@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Momentum Energy",
     "plan": "Strictly Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -222,6 +223,7 @@
         "name": "Controlled Load 2",
         "rate": 0.207
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

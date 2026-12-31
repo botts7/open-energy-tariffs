@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "AGL",
     "plan": "Residential Three for Free",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -294,6 +295,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1521
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

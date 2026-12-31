@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ActewAGL",
     "plan": "My Connect-seasonal TOU + CL 1&2 15% off supply & usage",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -111,6 +112,7 @@
         "name": "Controlled Load 2",
         "rate": 0.200783
       }
-    ]
+    ],
+    "validFrom": "2026-11-03"
   }
 }

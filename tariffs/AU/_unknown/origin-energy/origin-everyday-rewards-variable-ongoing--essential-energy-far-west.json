@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Origin Energy",
     "plan": "Origin Everyday Rewards Variable Ongoing",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -320,6 +321,7 @@
         "name": "Controlled load 1",
         "rate": 0.1736
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

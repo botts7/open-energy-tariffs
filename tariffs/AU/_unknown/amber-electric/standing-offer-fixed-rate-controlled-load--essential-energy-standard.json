@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
     "plan": "Standing Offer: Fixed Rate + Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -298,6 +299,7 @@
         "name": "Controlled load 1",
         "rate": 0.180806
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

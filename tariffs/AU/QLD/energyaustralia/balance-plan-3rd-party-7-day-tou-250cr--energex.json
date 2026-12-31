@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "EnergyAustralia",
     "plan": "Balance Plan - 3rd Party - 7 Day TOU - $250CR",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -273,6 +274,7 @@
     },
     "export": {
       "flatRate": 0.04
-    }
+    },
+    "validFrom": "2026-11-13"
   }
 }

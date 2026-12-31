@@ -6,14 +6,15 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Red Energy",
-    "plan": "Qantas Red Saver (Bundled)",
+    "plan": "Red Qantas Plan (Bundled)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -46,8 +47,8 @@
         "2914"
       ]
     },
-    "sourceId": "RED552449MRE19@EME",
-    "sourceUpdated": "2026-12-08T06:45:25.140Z"
+    "sourceId": "RED552449MRE21@EME",
+    "sourceUpdated": "2026-12-14T19:58:58.949Z"
   },
   "tariff": {
     "kind": "tou",
@@ -117,6 +118,7 @@
         "name": "Controlled Load 2",
         "rate": 0.188
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

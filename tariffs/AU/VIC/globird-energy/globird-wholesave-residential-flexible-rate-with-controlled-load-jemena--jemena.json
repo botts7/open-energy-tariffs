@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - Jemena",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Controlled Load",
         "rate": 0.110324
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

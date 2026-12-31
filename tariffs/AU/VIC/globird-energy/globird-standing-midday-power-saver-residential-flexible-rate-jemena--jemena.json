@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "GloBird Energy",
     "plan": "GloBird  STANDING Midday Power Saver Residential (Flexible Rate) Jemena",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -149,6 +150,7 @@
     },
     "supply": {
       "daily": 1.155636
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - 5 Day Time of Use Demand",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -333,6 +334,7 @@
     },
     "export": {
       "flatRate": 0.015
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

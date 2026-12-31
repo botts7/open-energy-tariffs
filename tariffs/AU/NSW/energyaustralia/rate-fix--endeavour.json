@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
     "plan": "Rate Fix",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -257,6 +258,7 @@
         "name": "Controlled Load 2",
         "rate": 0.200782
       }
-    ]
+    ],
+    "validFrom": "2026-12-22"
   }
 }

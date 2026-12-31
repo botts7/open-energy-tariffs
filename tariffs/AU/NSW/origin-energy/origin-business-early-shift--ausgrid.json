@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Origin Energy",
     "plan": "Origin Business Early Shift",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -292,6 +293,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

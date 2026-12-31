@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "iO Energy",
     "plan": "Sustainable Home",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -417,6 +418,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-18"
   }
 }

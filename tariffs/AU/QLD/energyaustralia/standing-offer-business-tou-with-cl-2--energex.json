@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - TOU with CL 2",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -292,6 +293,7 @@
         "name": "Economy Tariff 33",
         "rate": 0.15205
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

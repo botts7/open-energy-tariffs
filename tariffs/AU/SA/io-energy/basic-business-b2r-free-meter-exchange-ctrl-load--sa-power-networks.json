@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "iO Energy",
     "plan": "Basic Business (B2R) | Free meter exchange | Ctrl. Load",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -412,6 +413,7 @@
         "name": "Controlled Load",
         "rate": 0.2182
       }
-    ]
+    ],
+    "validFrom": "2026-11-18"
   }
 }

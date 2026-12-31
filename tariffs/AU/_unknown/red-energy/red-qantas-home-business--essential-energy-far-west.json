@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Red Energy",
     "plan": "Red Qantas Home Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1808
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

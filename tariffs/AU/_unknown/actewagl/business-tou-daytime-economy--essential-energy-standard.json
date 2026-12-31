@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "Business TOU daytime economy",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -111,6 +112,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-11-04"
   }
 }

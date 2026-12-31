@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Momentum Energy",
     "plan": "Suit Yourself Electricity",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Controlled Load",
         "rate": 0.195
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

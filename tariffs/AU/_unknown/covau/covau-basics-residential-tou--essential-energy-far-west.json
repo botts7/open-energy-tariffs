@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -377,6 +378,7 @@
     },
     "export": {
       "flatRate": 0.055
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

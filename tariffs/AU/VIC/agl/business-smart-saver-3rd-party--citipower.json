@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "AGL",
     "plan": "Business Smart Saver - 3rd Party",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -87,6 +88,7 @@
         "name": "Applicable to customers that have controlled load consumption",
         "rate": 0.1357
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

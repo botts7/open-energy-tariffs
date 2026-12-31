@@ -7,13 +7,14 @@
     "distributor": "SA Power Networks",
     "provider": "Lumo Energy (SA)",
     "plan": "Lumo Basic (TOUCL)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -353,8 +354,8 @@
         "5960"
       ]
     },
-    "sourceId": "LUM203107MRE24@EME",
-    "sourceUpdated": "2026-12-03T04:32:18.513Z"
+    "sourceId": "LUM203107MRE25@EME",
+    "sourceUpdated": "2026-12-14T14:05:27.285Z"
   },
   "tariff": {
     "kind": "flat",
@@ -383,6 +384,7 @@
         "name": "Controlled Load TOU",
         "rate": 0.173
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

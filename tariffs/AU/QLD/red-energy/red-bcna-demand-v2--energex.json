@@ -7,13 +7,14 @@
     "distributor": "Energex",
     "provider": "Red Energy",
     "plan": "Red BCNA (Demand V2)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,8 +222,8 @@
         "4581"
       ]
     },
-    "sourceId": "RED1005172MRE3@EME",
-    "sourceUpdated": "2026-12-03T04:35:11.351Z"
+    "sourceId": "RED1005172MRE4@EME",
+    "sourceUpdated": "2026-12-14T14:05:36.498Z"
   },
   "tariff": {
     "kind": "tou",
@@ -285,6 +286,7 @@
         "name": "Controlled Load 2",
         "rate": 0.15222
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

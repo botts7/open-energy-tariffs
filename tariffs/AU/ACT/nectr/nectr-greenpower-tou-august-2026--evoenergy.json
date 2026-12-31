@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Nectr",
     "plan": "Nectr GreenPower TOU - August 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -110,6 +111,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

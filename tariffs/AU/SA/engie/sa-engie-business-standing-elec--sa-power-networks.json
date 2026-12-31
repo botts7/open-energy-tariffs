@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "ENGIE",
     "plan": "SA ENGIE Business Standing elec",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -365,6 +366,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

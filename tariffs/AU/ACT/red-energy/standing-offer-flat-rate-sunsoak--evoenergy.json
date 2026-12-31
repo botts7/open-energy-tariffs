@@ -7,13 +7,14 @@
     "distributor": "Evoenergy",
     "provider": "Red Energy",
     "plan": "Standing Offer Flat Rate (SunSoak)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -46,8 +47,8 @@
         "2914"
       ]
     },
-    "sourceId": "RED1038217SRE6@EME",
-    "sourceUpdated": "2026-12-03T04:30:01.145Z"
+    "sourceId": "RED1038217SRE7@EME",
+    "sourceUpdated": "2026-12-14T14:06:13.582Z"
   },
   "tariff": {
     "kind": "tou",
@@ -122,6 +123,7 @@
         "name": "Controlled Load 1",
         "rate": 0.25
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

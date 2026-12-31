@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird STANDING OFFER Small Business (Two Rate 5 days) United Energy",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -168,6 +169,7 @@
     },
     "supply": {
       "daily": 1.4
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable - One Click Switch - Oct'26 (TOU 5 Day)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -171,6 +172,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

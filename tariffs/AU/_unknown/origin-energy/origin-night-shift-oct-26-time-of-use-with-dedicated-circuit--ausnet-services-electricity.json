@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -328,6 +329,7 @@
         "name": "Controlled load",
         "rate": 0.20189
       }
-    ]
+    ],
+    "validFrom": "2026-10-30"
   }
 }

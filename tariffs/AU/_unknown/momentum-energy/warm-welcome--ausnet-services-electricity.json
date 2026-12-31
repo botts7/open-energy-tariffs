@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
     "plan": "Warm Welcome",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -346,6 +347,7 @@
         "name": "Controlled Load",
         "rate": 0.178
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

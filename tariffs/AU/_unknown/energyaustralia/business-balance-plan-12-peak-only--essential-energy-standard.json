@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Business Balance Plan 12 - Peak Only",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -332,6 +333,7 @@
     },
     "export": {
       "flatRate": 0.033
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

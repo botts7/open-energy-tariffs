@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Dodo Power & Gas",
     "plan": "Real Deal - Single Rate with Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -102,6 +103,7 @@
         "name": "Controlled Load",
         "rate": 0.201654
       }
-    ]
+    ],
+    "validFrom": "2026-07-27"
   }
 }

@@ -7,13 +7,14 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "ZEROHERO VPP Residential (Flexible Rate)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-07-06",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -176,7 +177,7 @@
       ]
     },
     "sourceId": "GLO1127662MRE2@EME",
-    "sourceUpdated": "2026-07-03T07:57:10.548Z"
+    "sourceUpdated": "2026-12-30T05:33:05.694Z"
   },
   "tariff": {
     "kind": "tou",
@@ -236,6 +237,7 @@
     },
     "supply": {
       "daily": 1.85
-    }
+    },
+    "validFrom": "2026-07-03"
   }
 }

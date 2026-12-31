@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -129,6 +130,7 @@
         "name": "controlled load",
         "rate": 0.15081818
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

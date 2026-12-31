@@ -7,6 +7,7 @@
     "distributor": "Ergon",
     "provider": "Origin Energy",
     "plan": "Origin Go Variable Ongoing",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -275,6 +276,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird STANDING OFFER Small Business (Two Rate 5 days) AusNet Services (electricity)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -330,6 +331,7 @@
     },
     "supply": {
       "daily": 1.176273
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

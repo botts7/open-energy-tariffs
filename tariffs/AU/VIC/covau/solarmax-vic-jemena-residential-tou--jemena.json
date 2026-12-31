@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "CovaU",
     "plan": "SolarMax VIC Jemena Residential TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -155,6 +156,7 @@
     },
     "supply": {
       "daily": 1.2391
-    }
+    },
+    "validFrom": "2026-08-13"
   }
 }

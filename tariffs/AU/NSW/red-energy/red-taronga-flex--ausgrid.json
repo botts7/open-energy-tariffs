@@ -7,13 +7,14 @@
     "distributor": "Ausgrid",
     "provider": "Red Energy",
     "plan": "Red Taronga Flex",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-08",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +247,8 @@
         "2775"
       ]
     },
-    "sourceId": "RED552801MRE20@EME",
-    "sourceUpdated": "2026-12-03T04:40:41.126Z"
+    "sourceId": "RED552801MRE21@EME",
+    "sourceUpdated": "2026-12-14T14:05:34.699Z"
   },
   "tariff": {
     "kind": "flat",
@@ -266,6 +267,7 @@
         "name": "Controlled Load 2",
         "rate": 0.18
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

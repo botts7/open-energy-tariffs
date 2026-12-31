@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "GloBird Energy",
     "plan": "GloBird WHOLESAVE Residential (Flat Rate) - Citipower",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -80,6 +81,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

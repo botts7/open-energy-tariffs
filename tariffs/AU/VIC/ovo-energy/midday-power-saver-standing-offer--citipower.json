@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "OVO Energy",
     "plan": "Midday Power Saver Standing Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -144,6 +145,7 @@
         "name": "Controlled Load",
         "rate": 0.150818
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

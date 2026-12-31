@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
     "plan": "Business 365 - Peak with Dedicated Circuit",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Controlled load",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

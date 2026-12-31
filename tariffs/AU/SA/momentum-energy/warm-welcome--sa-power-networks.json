@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Momentum Energy",
     "plan": "Warm Welcome",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -411,6 +412,7 @@
     },
     "export": {
       "flatRate": 0.008
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

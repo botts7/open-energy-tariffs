@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Momentum Energy",
     "plan": "Standing Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Controlled Load",
         "rate": 0.194636
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

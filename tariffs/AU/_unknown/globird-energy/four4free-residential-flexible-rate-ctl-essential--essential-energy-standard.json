@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "FOUR4FREE Residential (Flexible Rate CTL)-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -346,6 +347,7 @@
         "name": "Controlled Load",
         "rate": 0.28
       }
-    ]
+    ],
+    "validFrom": "2026-11-30"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Red Energy",
     "plan": "Red Business ($150 Sign Up Credit)(WIFT)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -241,6 +242,7 @@
         "name": "Controlled Load 2",
         "rate": 0.15222
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

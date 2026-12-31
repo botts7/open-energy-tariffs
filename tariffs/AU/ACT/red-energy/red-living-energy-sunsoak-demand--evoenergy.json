@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Red Energy",
     "plan": "Red Living Energy (SunSoak Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -86,6 +87,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

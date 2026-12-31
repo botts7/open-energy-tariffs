@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ActewAGL",
     "plan": "Battery Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -42,6 +43,7 @@
     },
     "export": {
       "flatRate": 0.06
-    }
+    },
+    "validFrom": "2026-11-03"
   }
 }

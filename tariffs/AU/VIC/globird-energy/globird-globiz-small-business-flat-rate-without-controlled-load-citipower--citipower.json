@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "GloBird Energy",
     "plan": "GloBird  GLOBIZ Small Business (Flat Rate  Without Controlled Load)-Citipower",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -77,6 +78,7 @@
     },
     "supply": {
       "daily": 1.31
-    }
+    },
+    "validFrom": "2026-09-07"
   }
 }

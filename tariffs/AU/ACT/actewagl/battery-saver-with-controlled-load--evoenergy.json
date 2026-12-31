@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "Battery Saver with controlled load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -71,6 +72,7 @@
         "name": "Controlled Load Day & Night",
         "rate": 0.2525
       }
-    ]
+    ],
+    "validFrom": "2026-11-11"
   }
 }

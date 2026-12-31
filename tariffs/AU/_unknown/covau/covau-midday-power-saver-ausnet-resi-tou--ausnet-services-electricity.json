@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
     "plan": "CovaU Midday Power Saver Ausnet Resi TOU",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -351,6 +352,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

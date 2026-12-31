@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
     "plan": "Solar Surplus",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -336,6 +337,7 @@
     },
     "supply": {
       "daily": 1.165818
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

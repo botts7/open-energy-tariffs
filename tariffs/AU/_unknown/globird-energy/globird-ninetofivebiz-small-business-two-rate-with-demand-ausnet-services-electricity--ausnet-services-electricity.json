@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  NINETOFIVEBIZ Small Business (Two Rate With Demand) AusNet Services (electricity)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -324,6 +325,7 @@
     },
     "supply": {
       "daily": 1.2
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential TOU Demand (EA116) CL1",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -293,6 +294,7 @@
         "name": "Controlled Load 1",
         "rate": 0.175
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Powershop",
     "plan": "Powershop Solar Sharer Standing Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -291,6 +292,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-12-10"
   }
 }

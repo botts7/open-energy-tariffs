@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy with free FIRST",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -147,6 +148,7 @@
         "name": "Controlled Load Usage",
         "rate": 0.159395
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

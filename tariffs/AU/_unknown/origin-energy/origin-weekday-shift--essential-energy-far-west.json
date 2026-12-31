@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Origin Energy",
     "plan": "Origin Weekday Shift",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -359,6 +360,7 @@
         "name": "Controlled load 1",
         "rate": 0.15954
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

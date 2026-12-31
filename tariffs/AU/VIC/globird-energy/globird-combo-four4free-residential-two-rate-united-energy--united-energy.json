@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  Combo FOUR4FREE Residential (Two Rate) United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -162,6 +163,7 @@
     },
     "supply": {
       "daily": 1.2
-    }
+    },
+    "validFrom": "2026-12-20"
   }
 }

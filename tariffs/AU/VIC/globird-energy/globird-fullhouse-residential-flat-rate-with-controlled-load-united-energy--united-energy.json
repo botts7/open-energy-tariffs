@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  FULLHOUSE Residential (Flat Rate With Controlled Load)-United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -136,6 +137,7 @@
         "name": "Controlled Load",
         "rate": 0.162
       }
-    ]
+    ],
+    "validFrom": "2026-12-20"
   }
 }

@@ -6,14 +6,15 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Red Energy",
-    "plan": "Qantas Red Business Saver (TOU Transitional)",
+    "plan": "Red Qantas Home Business (TOU Transitional)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +247,8 @@
         "2775"
       ]
     },
-    "sourceId": "RED552625MBE15@EME",
-    "sourceUpdated": "2026-12-08T06:48:14.483Z"
+    "sourceId": "RED552625MBE17@EME",
+    "sourceUpdated": "2026-12-14T20:01:10.968Z"
   },
   "tariff": {
     "kind": "tou",
@@ -317,6 +318,7 @@
         "name": "Controlled Load 2",
         "rate": 0.20913
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

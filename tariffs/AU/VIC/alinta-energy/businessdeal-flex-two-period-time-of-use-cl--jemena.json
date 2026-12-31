@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Alinta Energy",
     "plan": "BusinessDeal Flex - Two Period Time of Use + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled Load",
         "rate": 0.1767
       }
-    ]
+    ],
+    "validFrom": "2026-09-11"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ergon",
     "provider": "Origin Energy",
     "plan": "Origin Everyday Rewards Variable Ongoing",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -282,6 +283,7 @@
         "name": "Controlled load 1",
         "rate": 0.15148
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

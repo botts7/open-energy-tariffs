@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Alinta Energy",
     "plan": "Solar Sharer Offer - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -257,6 +258,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-04"
   }
 }

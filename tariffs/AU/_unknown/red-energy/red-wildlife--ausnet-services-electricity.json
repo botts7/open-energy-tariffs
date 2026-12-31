@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Red Energy",
     "plan": "Red Wildlife",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Controlled Load",
         "rate": 0.1961
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

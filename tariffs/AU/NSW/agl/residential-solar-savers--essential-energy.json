@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "AGL",
     "plan": "Residential Solar Savers",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -300,6 +301,7 @@
     },
     "export": {
       "flatRate": 0.08
-    }
+    },
+    "validFrom": "2026-12-09"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Origin Energy",
     "plan": "Origin Weekday Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -126,6 +127,7 @@
         "name": "Controlled load",
         "rate": 0.14143
       }
-    ]
+    ],
+    "validFrom": "2026-10-30"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "AGL",
     "plan": "AGL Residential Smart Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -139,6 +140,7 @@
         "name": "Controlled Load",
         "rate": 0.1349
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

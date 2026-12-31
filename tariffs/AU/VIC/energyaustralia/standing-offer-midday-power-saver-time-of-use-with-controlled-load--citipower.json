@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Midday Power Saver - Time of Use with Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -144,6 +145,7 @@
         "name": "Controlled load",
         "rate": 0.150818
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

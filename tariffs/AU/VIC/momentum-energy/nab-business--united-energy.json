@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Momentum Energy",
     "plan": "NAB Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -178,6 +179,7 @@
         "name": "Controlled Load",
         "rate": 0.139
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

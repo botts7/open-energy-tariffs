@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable Ongoing - Comparable",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -66,6 +67,7 @@
         "name": "Controlled Load 1",
         "rate": 0.1924
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

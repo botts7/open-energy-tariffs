@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "GloBird Energy",
     "plan": "GloBird  STANDING OFFER Small Business (Flat Rate Without Controlled Load)-Jemena",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -92,6 +93,7 @@
     },
     "supply": {
       "daily": 1.519
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

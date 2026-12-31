@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - 7 Day Interval",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -371,6 +372,7 @@
     },
     "export": {
       "flatRate": 0.033
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
     "plan": "SME Standing Offer - Demand Time of Use 5 Day",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -316,6 +317,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-07-14"
   }
 }

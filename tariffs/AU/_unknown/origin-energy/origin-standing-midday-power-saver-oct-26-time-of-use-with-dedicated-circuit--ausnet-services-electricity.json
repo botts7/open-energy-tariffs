@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Standing Midday Power Saver - Oct'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -358,6 +359,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

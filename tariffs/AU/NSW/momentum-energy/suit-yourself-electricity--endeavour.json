@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Momentum Energy",
     "plan": "Suit Yourself Electricity",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -200,6 +201,7 @@
         "name": "Controlled Load 2",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

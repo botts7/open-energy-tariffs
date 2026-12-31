@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Dodo",
     "plan": "Business Standing",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -332,6 +333,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-19"
   }
 }

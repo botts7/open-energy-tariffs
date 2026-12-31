@@ -7,13 +7,14 @@
     "distributor": "Ausgrid",
     "provider": "Amber Electric",
     "plan": "Solar + CBA Yello Plus: Variable Prices (estimate only)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,19 +247,20 @@
         "2775"
       ]
     },
-    "sourceId": "AMB1202056MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:22.038Z"
+    "sourceId": "AMB1202056MRE3@EME",
+    "sourceUpdated": "2026-12-11T06:55:32.493Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.24782
+      "flatRate": 0.2413
     },
     "supply": {
       "daily": 1.061856
     },
     "export": {
-      "flatRate": 0.0324
-    }
+      "flatRate": 0.0421
+    },
+    "validFrom": "2026-12-11"
   }
 }

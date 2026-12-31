@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "AGL",
     "plan": "Residential Smart Saver - Velocity New To AGL",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -369,6 +370,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2049
       }
-    ]
+    ],
+    "validFrom": "2026-12-09"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
     "plan": "Amber Small Business Plan",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -291,6 +292,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-12-16"
   }
 }

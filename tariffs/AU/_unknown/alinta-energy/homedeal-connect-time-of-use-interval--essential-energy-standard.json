@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
     "plan": "HomeDeal Connect - Time of Use (Interval)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -377,6 +378,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-11-23"
   }
 }

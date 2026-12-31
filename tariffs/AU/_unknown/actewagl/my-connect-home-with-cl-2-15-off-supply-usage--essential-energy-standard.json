@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "My Connect - home with CL 2 15% off supply & usage",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -79,6 +80,7 @@
         "name": "Controlled Load 2",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-11-05"
   }
 }

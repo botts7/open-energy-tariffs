@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "OVO Energy",
     "plan": "The EV Plan - OCT2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -152,6 +153,7 @@
     },
     "export": {
       "flatRate": 0.005
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

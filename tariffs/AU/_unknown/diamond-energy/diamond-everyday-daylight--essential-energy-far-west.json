@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Diamond Energy",
     "plan": "Diamond Everyday - Daylight",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -389,6 +390,7 @@
     },
     "export": {
       "flatRate": 0.031
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

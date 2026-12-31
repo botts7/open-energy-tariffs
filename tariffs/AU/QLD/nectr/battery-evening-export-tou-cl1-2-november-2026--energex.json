@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Nectr",
     "plan": "Battery Evening Export TOU + CL1&2 - November 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -277,6 +278,7 @@
         "name": "Controlled Load 1&2",
         "rate": 0.158942
       }
-    ]
+    ],
+    "validFrom": "2026-11-25"
   }
 }

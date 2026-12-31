@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Nectr",
     "plan": "Nectr Business Spark Time of Use (NAST12) - AusNet - October 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -333,6 +334,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

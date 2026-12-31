@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer Prices (Flat Rate CTL)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -195,6 +196,7 @@
         "name": "Controlled Load",
         "rate": 0.187671
       }
-    ]
+    ],
+    "validFrom": "2026-07-03"
   }
 }

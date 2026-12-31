@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Nectr",
     "plan": "Nectr Business Spark TOU Demand - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -292,6 +293,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

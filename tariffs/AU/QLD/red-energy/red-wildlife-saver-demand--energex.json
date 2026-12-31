@@ -6,14 +6,15 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Red Energy",
-    "plan": "Red Wildlife Saver (Demand)",
+    "plan": "Red Wildlife (Demand)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-12-15",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,8 +222,8 @@
         "4581"
       ]
     },
-    "sourceId": "RED552632MRE17@EME",
-    "sourceUpdated": "2026-12-08T06:46:39.282Z"
+    "sourceId": "RED552632MRE18@EME",
+    "sourceUpdated": "2026-12-14T14:06:12.019Z"
   },
   "tariff": {
     "kind": "tou",
@@ -268,6 +269,7 @@
         "name": "Controlled Load 2",
         "rate": 0.15222
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

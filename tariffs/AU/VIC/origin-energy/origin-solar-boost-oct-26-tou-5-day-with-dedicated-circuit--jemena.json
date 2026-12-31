@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Origin Energy",
     "plan": "Origin Solar Boost - Oct'26 (TOU 5 Day with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.19463
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

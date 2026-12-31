@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Alinta Energy",
     "plan": "BusinessDeal Flex - Time of Use",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -291,6 +292,7 @@
     },
     "export": {
       "flatRate": 0.02
-    }
+    },
+    "validFrom": "2026-07-14"
   }
 }

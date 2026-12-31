@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -236,6 +237,7 @@
     },
     "supply": {
       "daily": 1.68304545
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "TasNetworks",
     "provider": "CovaU",
     "plan": "CovaU Basics Business Anytime",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
@@ -145,6 +146,7 @@
     },
     "export": {
       "flatRate": 0.10869
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

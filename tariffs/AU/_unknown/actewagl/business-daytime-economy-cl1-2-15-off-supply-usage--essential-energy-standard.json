@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "Business daytime economy + CL1&2-15% off supply & usage",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -123,6 +124,7 @@
         "name": "Controlled Load 2",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-11-04"
   }
 }

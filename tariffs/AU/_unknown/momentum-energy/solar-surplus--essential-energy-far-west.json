@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Momentum Energy",
     "plan": "Solar Surplus",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -396,6 +397,7 @@
         "name": "Controlled Load 2",
         "rate": 0.218
       }
-    ]
+    ],
+    "validFrom": "2026-11-30"
   }
 }

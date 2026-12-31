@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "Nectr",
     "plan": "Nectr Business Spark TOU - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -104,6 +105,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-16"
   }
 }

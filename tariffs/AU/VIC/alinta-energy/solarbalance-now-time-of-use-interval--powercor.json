@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Now - Time of Use (Interval)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -392,6 +393,7 @@
     },
     "export": {
       "flatRate": 0.0004
-    }
+    },
+    "validFrom": "2026-07-02"
   }
 }

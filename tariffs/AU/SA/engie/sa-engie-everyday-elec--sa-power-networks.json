@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "ENGIE",
     "plan": "SA -ENGIE -Everyday Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -427,6 +428,7 @@
         "name": "TOU Rate Controlled Load",
         "rate": 0.1189
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

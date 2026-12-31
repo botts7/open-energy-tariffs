@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Nectr",
     "plan": "Nectr Business Spark T Demand + CL 2- August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -195,6 +196,7 @@
         "name": "Controlled Load 2",
         "rate": 0.20935
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

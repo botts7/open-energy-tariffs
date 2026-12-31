@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Ready - Single Rate",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -77,6 +78,7 @@
     },
     "supply": {
       "daily": 0.9911
-    }
+    },
+    "validFrom": "2026-11-21"
   }
 }

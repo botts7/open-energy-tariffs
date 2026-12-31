@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
     "plan": "SolarBalance Ready - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -330,6 +331,7 @@
     },
     "supply": {
       "daily": 0.9444
-    }
+    },
+    "validFrom": "2026-11-21"
   }
 }

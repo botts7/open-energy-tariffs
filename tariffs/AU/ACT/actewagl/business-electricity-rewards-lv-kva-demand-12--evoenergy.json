@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "Business Electricity Rewards LV KVA demand 12%",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -104,6 +105,7 @@
     },
     "export": {
       "flatRate": 0.027
-    }
+    },
+    "validFrom": "2026-11-09"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
     "plan": "Home 365 - Peak with Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -354,6 +355,7 @@
         "name": "Controlled load",
         "rate": 0.156909
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

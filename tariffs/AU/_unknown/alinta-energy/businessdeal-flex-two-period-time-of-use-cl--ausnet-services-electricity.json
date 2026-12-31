@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
     "plan": "BusinessDeal Flex - Two Period Time of Use + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -340,6 +341,7 @@
         "name": "Controlled Load",
         "rate": 0.1832
       }
-    ]
+    ],
+    "validFrom": "2026-09-11"
   }
 }

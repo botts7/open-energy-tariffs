@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "Red Energy",
     "plan": "Red Qantas Home Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -132,6 +133,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

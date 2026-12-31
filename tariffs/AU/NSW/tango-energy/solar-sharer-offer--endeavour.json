@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Tango Energy",
     "plan": "Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -258,6 +259,7 @@
         "name": "Controlled Load 1",
         "rate": 0.18767
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

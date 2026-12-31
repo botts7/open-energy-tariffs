@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Red Energy",
     "plan": "Red Qantas Plan",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -428,6 +429,7 @@
         "name": "Controlled Load TOU",
         "rate": 0.173
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

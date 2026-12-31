@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "WHOLESAVE Small Business (Flat Rate)-Endeavour",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -188,6 +189,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

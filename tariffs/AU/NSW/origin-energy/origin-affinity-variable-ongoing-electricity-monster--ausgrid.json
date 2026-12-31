@@ -7,13 +7,14 @@
     "distributor": "Ausgrid",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -246,8 +247,8 @@
         "2775"
       ]
     },
-    "sourceId": "ORI1165425MRE1@EME",
-    "sourceUpdated": "2026-10-05T00:28:43.515Z"
+    "sourceId": "ORI1165425MRE2@EME",
+    "sourceUpdated": "2026-12-16T21:32:58.563Z"
   },
   "tariff": {
     "kind": "tou",
@@ -286,6 +287,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-12-17"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
     "plan": "WHOLESAVE Resi (Two Rate) estimate-Essential",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -324,6 +325,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-11-20"
   }
 }

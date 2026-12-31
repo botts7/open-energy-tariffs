@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable Ongoing - Compare the Market",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -200,6 +201,7 @@
         "name": "Controlled load 2",
         "rate": 0.1847
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

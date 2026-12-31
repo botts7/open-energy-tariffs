@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
     "plan": "NSW Seniors Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -344,6 +345,7 @@
         "name": "Controlled Load 2",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-12-22"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "Alinta Energy",
     "plan": "Business Standing Offer - Demand Time of Use 5 Day Medium Opt Out + CL",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -141,6 +142,7 @@
         "name": "Controlled Load",
         "rate": 0.2104
       }
-    ]
+    ],
+    "validFrom": "2026-07-02"
   }
 }

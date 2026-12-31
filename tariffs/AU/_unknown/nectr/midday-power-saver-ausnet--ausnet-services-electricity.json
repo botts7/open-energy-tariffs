@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Nectr",
     "plan": "Midday Power Saver - Ausnet",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -351,6 +352,7 @@
     },
     "export": {
       "flatRate": 0.01
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Red Energy",
     "plan": "Red Qantas Business Plus",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -389,6 +390,7 @@
     },
     "export": {
       "flatRate": 0.025
-    }
+    },
+    "validFrom": "2026-12-15"
   }
 }

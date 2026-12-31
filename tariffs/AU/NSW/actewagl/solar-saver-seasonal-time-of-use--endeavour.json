@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "ActewAGL",
     "plan": "Solar Saver - seasonal time-of-use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -99,6 +100,7 @@
     },
     "export": {
       "flatRate": 0.05
-    }
+    },
+    "validFrom": "2026-11-03"
   }
 }

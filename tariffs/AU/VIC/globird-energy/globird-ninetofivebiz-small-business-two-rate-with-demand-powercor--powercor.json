@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird  NINETOFIVEBIZ Small Business (Two Rate With Demand) Powercor",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -377,6 +378,7 @@
     },
     "supply": {
       "daily": 1.42
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

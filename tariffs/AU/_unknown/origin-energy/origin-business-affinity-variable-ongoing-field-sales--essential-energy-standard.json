@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable Ongoing - Field Sales",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -313,6 +314,7 @@
     },
     "export": {
       "flatRate": 0.03
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

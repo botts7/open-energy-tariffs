@@ -7,6 +7,7 @@
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
     "plan": "Home time-of-use daytime economy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -122,6 +123,7 @@
     },
     "export": {
       "flatRate": 0.027
-    }
+    },
+    "validFrom": "2026-11-11"
   }
 }

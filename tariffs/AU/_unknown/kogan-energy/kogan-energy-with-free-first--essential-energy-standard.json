@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Kogan Energy",
     "plan": "Kogan Energy with free FIRST",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -384,6 +385,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.157482
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

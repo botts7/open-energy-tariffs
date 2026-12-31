@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Momentum Energy",
     "plan": "Suit Yourself Electricity",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -397,6 +398,7 @@
         "name": "Controlled Load 1",
         "rate": 0.181
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

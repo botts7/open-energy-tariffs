@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "ENGIE",
     "plan": "NSW -ENGIE Everyday Elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -293,6 +294,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.2091
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

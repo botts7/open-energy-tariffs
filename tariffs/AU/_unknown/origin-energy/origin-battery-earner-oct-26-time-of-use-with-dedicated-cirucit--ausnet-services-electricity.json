@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
     "plan": "Origin Battery Earner - Oct'26 (Time of Use with Dedicated Cirucit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -331,6 +332,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.201
       }
-    ]
+    ],
+    "validFrom": "2026-10-21"
   }
 }

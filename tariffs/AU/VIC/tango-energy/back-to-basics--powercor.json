@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Tango Energy",
     "plan": "Back to Basics",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -354,6 +355,7 @@
         "name": "Controlled Load",
         "rate": 0.153
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

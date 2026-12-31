@@ -7,6 +7,7 @@
     "distributor": "United Energy",
     "provider": "GloBird Energy",
     "plan": "GloBird  ZEROHERO Residential (Flexible Rate) United Energy",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -183,6 +184,7 @@
     },
     "export": {
       "flatRate": 1e-7
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

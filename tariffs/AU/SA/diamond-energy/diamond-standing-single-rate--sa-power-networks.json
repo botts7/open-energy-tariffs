@@ -7,6 +7,7 @@
     "distributor": "SA Power Networks",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Single Rate",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
@@ -363,6 +364,7 @@
     },
     "supply": {
       "daily": 1.63682909
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Dodo Power & Gas",
     "plan": "Real Deal - Single Rate with Controlled Load",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -301,6 +302,7 @@
         "name": "Controlled Load",
         "rate": 0.210904
       }
-    ]
+    ],
+    "validFrom": "2026-10-17"
   }
 }

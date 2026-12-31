@@ -7,6 +7,7 @@
     "distributor": "Ausgrid",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer (Two rate CTL)-Ausgrid",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -299,6 +300,7 @@
         "name": "Controlled Load",
         "rate": 0.17554
       }
-    ]
+    ],
+    "validFrom": "2026-07-03"
   }
 }

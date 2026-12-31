@@ -7,13 +7,14 @@
     "distributor": "Energex",
     "provider": "Amber Electric",
     "plan": "No Feed-In + Yello Diamond: Variable Prices (estimate)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,16 +222,17 @@
         "4581"
       ]
     },
-    "sourceId": "AMB1202100MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:20.191Z"
+    "sourceId": "AMB1202100MRE3@EME",
+    "sourceUpdated": "2026-12-11T06:55:32.769Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.16852
+      "flatRate": 0.17877
     },
     "supply": {
       "daily": 1.116606
-    }
+    },
+    "validFrom": "2026-12-11"
   }
 }

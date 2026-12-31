@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "Diamond Energy",
     "plan": "Diamond Standing - Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -398,6 +399,7 @@
         "name": "Controlled Load 2",
         "rate": 0.2179991
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Nectr",
     "plan": "Nectr Business GreenPower - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -333,6 +334,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-08-07"
   }
 }

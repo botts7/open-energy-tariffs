@@ -7,6 +7,7 @@
     "distributor": "Essential Energy",
     "provider": "Nectr",
     "plan": "Nectr Business Spark TOU + CL 2 - August 2026",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -391,6 +392,7 @@
         "name": "Controlled Load 2",
         "rate": 0.203529
       }
-    ]
+    ],
+    "validFrom": "2026-08-07"
   }
 }

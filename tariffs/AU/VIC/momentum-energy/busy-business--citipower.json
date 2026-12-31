@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Momentum Energy",
     "plan": "Busy Business",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -119,6 +120,7 @@
     },
     "export": {
       "flatRate": 0.009
-    }
+    },
+    "validFrom": "2026-10-01"
   }
 }

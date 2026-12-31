@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "Dodo Power & Gas",
     "plan": "Residential Standing - Time of Use",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -339,6 +340,7 @@
     },
     "export": {
       "flatRate": 0.0004
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

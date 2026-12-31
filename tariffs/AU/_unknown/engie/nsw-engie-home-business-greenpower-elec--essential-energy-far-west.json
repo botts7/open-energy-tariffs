@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
     "plan": "NSW -ENGIE - Home Business GreenPower elec",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -372,6 +373,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.2179
       }
-    ]
+    ],
+    "validFrom": "2026-12-23"
   }
 }

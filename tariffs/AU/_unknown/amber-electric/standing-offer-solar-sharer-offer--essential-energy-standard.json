@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
     "plan": "Standing Offer: Solar Sharer Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -348,6 +349,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-07-02"
   }
 }

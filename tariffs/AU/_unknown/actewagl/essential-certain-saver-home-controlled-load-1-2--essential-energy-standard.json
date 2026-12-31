@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
     "plan": "Essential Certain Saver - home + controlled load 1&2",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -84,6 +85,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1874
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "Globird Energy",
     "plan": "Resi Standing Offer (Flexible Rate Energy)-Energex",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -279,6 +280,7 @@
     },
     "export": {
       "flatRate": 0
-    }
+    },
+    "validFrom": "2026-07-03"
   }
 }

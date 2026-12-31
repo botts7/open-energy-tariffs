@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird  Combo FOUR4FREE Residential (Two Rate With CL) Powercor",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -384,6 +385,7 @@
         "name": "Controlled Load",
         "rate": 0.2
       }
-    ]
+    ],
+    "validFrom": "2026-12-20"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Energex",
     "provider": "CovaU",
     "plan": "CovaU Basics Residential Single + Demand + CL2",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
@@ -241,6 +242,7 @@
         "name": "Controlled Load 2",
         "rate": 0.1522
       }
-    ]
+    ],
+    "validFrom": "2026-07-01"
   }
 }

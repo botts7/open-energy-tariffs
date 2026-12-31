@@ -7,6 +7,7 @@
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
     "plan": "Standing Offer Business - Peak with Dedicated Circuit",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -102,6 +103,7 @@
         "name": "Controlled load",
         "rate": 0.194636
       }
-    ]
+    ],
+    "validFrom": "2026-11-20"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "GloBird Energy",
     "plan": "GloBird  STANDING Midday Power Saver Residential (Flexible RateWith CL) Powercor",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -408,6 +409,7 @@
         "name": "Controlled Load",
         "rate": 0.156909
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

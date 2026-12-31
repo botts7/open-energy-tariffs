@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Origin Energy",
     "plan": "Origin Business Affinity Variable - Zembl - Oct'26 (2 Period TOU with Dedicated Circuit)",
+    "customerType": "business",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -393,6 +394,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1459
       }
-    ]
+    ],
+    "validFrom": "2026-10-01"
   }
 }

@@ -7,6 +7,7 @@
     "distributor": "Powercor",
     "provider": "Origin Energy",
     "plan": "Origin Affinity Variable - Cheap Bills - Dec'26 (Time of Use with Dedicated Circuit)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -399,6 +400,7 @@
         "name": "Dedicated Circuit",
         "rate": 0.1459
       }
-    ]
+    ],
+    "validFrom": "2026-12-17"
   }
 }

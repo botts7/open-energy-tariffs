@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Nectr",
     "plan": "Nectr Home Buzz TOU + CL 2 - October 2026",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -246,6 +247,7 @@
         "name": "Controlled Load 2",
         "rate": 0.240575
       }
-    ]
+    ],
+    "validFrom": "2026-10-16"
   }
 }

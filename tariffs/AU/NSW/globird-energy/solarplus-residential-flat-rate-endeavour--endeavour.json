@@ -7,6 +7,7 @@
     "distributor": "Endeavour",
     "provider": "Globird Energy",
     "plan": "SOLARPLUS Residential (Flat Rate)-Endeavour",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -188,6 +189,7 @@
     },
     "export": {
       "flatRate": 0.1
-    }
+    },
+    "validFrom": "2026-11-30"
   }
 }

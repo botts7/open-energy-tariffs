@@ -7,6 +7,7 @@
     "distributor": "Citipower",
     "provider": "Red Energy",
     "plan": "Midday Power Saver",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
@@ -144,6 +145,7 @@
         "name": "Controlled Load",
         "rate": 0.15081
       }
-    ]
+    ],
+    "validFrom": "2026-12-15"
   }
 }

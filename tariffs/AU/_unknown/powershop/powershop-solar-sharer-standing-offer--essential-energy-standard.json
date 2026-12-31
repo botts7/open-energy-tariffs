@@ -6,6 +6,7 @@
     "distributor": "Essential Energy Standard",
     "provider": "Powershop",
     "plan": "Powershop Solar Sharer Standing Offer",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -407,6 +408,7 @@
         "name": "Single Rate Controlled Load",
         "rate": 0.217999
       }
-    ]
+    ],
+    "validFrom": "2026-12-10"
   }
 }

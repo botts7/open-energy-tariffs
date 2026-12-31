@@ -6,6 +6,7 @@
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
     "plan": "GloBird  STANDING OFFER Residential (Flat Rate Without Controlled Load)-AusNet Services (electricity)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
@@ -291,6 +292,7 @@
     },
     "supply": {
       "daily": 1.165818
-    }
+    },
+    "validFrom": "2026-07-01"
   }
 }

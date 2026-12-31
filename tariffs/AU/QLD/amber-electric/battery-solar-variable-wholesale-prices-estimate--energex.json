@@ -7,13 +7,14 @@
     "distributor": "Energex",
     "provider": "Amber Electric",
     "plan": "Battery + Solar: Variable Wholesale Prices (estimate)",
+    "customerType": "residential",
     "currency": "AUD",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
     "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
     "license": "other",
-    "updated": "2026-11-20",
+    "updated": "2026-12-31",
     "verified": false,
     "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
     "coverage": {
@@ -221,19 +222,20 @@
         "4581"
       ]
     },
-    "sourceId": "AMB1202040MRE1@EME",
-    "sourceUpdated": "2026-10-01T07:36:20.960Z"
+    "sourceId": "AMB1202040MRE4@EME",
+    "sourceUpdated": "2026-12-11T07:29:26.511Z"
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.09436
+      "flatRate": 0.1427
     },
     "supply": {
       "daily": 1.116606
     },
     "export": {
-      "flatRate": 0.0665
-    }
+      "flatRate": 0.057
+    },
+    "validFrom": "2026-12-11"
   }
 }
