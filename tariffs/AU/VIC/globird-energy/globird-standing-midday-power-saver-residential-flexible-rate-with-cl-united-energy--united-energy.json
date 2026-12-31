@@ -142,7 +142,7 @@
         {
           "id": "free-usage-period",
           "name": "Free usage period",
-          "rate": 0.000001,
+          "rate": 0,
           "role": "offpeak"
         },
         {

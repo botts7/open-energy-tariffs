@@ -10022,16 +10022,6 @@
           "id": "au-ausnet-services-electricity-globird-energy-globird-wholesave-residential-flexible-rate-with-controlled-load-ausnet-services-electricity",
           "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
           "verified": false
-        },
-        {
-          "id": "au-ausnet-services-electricity-globird-energy-globird-zerohero-residential-flexible-rate-ausnet-services-electricity",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate) AusNet Services (electricity)",
-          "verified": false
-        },
-        {
-          "id": "au-ausnet-services-electricity-globird-energy-globird-zerohero-residential-flexible-rate-with-cl-ausnet-services-electricity",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate With CL) AusNet Services (electricity)",
-          "verified": false
         }
       ],
       "Kogan Energy": [
@@ -59288,16 +59278,6 @@
           "verified": false
         },
         {
-          "id": "au-vic-citipower-globird-energy-globird-zerohero-residential-flexible-rate-citipower",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate ) Citipower",
-          "verified": false
-        },
-        {
-          "id": "au-vic-citipower-globird-energy-globird-zerohero-residential-flexible-rate-with-cl-citipower",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate  With CL) Citipower",
-          "verified": false
-        },
-        {
           "id": "au-vic-jemena-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-jemena",
           "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-Jemena",
           "verified": false
@@ -59550,16 +59530,6 @@
         {
           "id": "au-vic-jemena-globird-energy-globird-wholesave-residential-flexible-rate-with-controlled-load-jemena",
           "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - Jemena",
-          "verified": false
-        },
-        {
-          "id": "au-vic-jemena-globird-energy-globird-zerohero-residential-flexible-rate-jemena",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate) Jemena",
-          "verified": false
-        },
-        {
-          "id": "au-vic-jemena-globird-energy-globird-zerohero-residential-flexible-rate-with-cl-jemena",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate With CL) Jemena",
           "verified": false
         },
         {
@@ -59818,16 +59788,6 @@
           "verified": false
         },
         {
-          "id": "au-vic-powercor-globird-energy-globird-zerohero-residential-flexible-rate-powercor",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate) Powercor",
-          "verified": false
-        },
-        {
-          "id": "au-vic-powercor-globird-energy-globird-zerohero-residential-flexible-rate-with-cl-powercor",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate With CL) Powercor",
-          "verified": false
-        },
-        {
           "id": "au-vic-united-energy-globird-energy-globird-classic-residential-flat-rate-with-controlled-load-united-energy",
           "plan": "GloBird  CLASSIC Residential (Flat Rate With Controlled Load)-United Energy",
           "verified": false
@@ -60080,16 +60040,6 @@
         {
           "id": "au-vic-united-energy-globird-energy-globird-wholesave-residential-flexible-rate-with-controlled-load-united-energy",
           "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - United Energy",
-          "verified": false
-        },
-        {
-          "id": "au-vic-united-energy-globird-energy-globird-zerohero-residential-flexible-rate-united-energy",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate) United Energy",
-          "verified": false
-        },
-        {
-          "id": "au-vic-united-energy-globird-energy-globird-zerohero-residential-flexible-rate-with-cl-united-energy",
-          "plan": "GloBird  ZEROHERO Residential (Flexible Rate With CL) United Energy",
           "verified": false
         }
       ],

@@ -99,7 +99,7 @@
         {
           "id": "time-of-use-2",
           "name": "Time of Use",
-          "rate": 0.000001,
+          "rate": 0,
           "role": "offpeak"
         }
       ],

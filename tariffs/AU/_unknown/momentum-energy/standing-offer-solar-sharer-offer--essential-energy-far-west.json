@@ -342,7 +342,7 @@
         {
           "id": "off-peak",
           "name": "Off-Peak",
-          "rate": 1e-8,
+          "rate": 0,
           "role": "offpeak"
         }
       ],
