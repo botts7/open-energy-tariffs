@@ -376,13 +376,13 @@
         {
           "days": "weekday",
           "from": "06:30",
-          "to": "20:29",
+          "to": "20:30",
           "band": "peak"
         },
         {
           "days": "weekday",
           "from": "20:30",
-          "to": "06:29",
+          "to": "06:30",
           "band": "off-peak"
         },
         {
