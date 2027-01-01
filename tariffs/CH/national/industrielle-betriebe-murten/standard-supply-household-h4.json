@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Industrielle Betriebe Murten",
     "provider": "Industrielle Betriebe Murten",
+    "providerId": "ch-industrielle-betriebe-murten",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

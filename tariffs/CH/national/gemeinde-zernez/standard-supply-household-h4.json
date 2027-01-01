@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Zernez",
     "provider": "Gemeinde Zernez",
+    "providerId": "ch-gemeinde-zernez",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

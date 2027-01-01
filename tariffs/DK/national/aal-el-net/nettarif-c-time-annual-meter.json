@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Aal El-Net A M B A",
     "provider": "Aal El-Net",
+    "providerId": "dk-aal-el-net",
     "plan": "Nettarif C time (annual meter)",
     "currency": "DKK",
     "unit": "kWh",

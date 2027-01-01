@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Extra Small Residential Service (Lite Choice) R-XS",
     "currency": "USD",
     "unit": "kWh",

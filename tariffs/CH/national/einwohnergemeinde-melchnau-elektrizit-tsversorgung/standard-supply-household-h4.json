@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Melchnau, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Melchnau, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-melchnau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

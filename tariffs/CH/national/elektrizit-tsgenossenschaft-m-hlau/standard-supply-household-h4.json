@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Mühlau",
     "provider": "Elektrizitätsgenossenschaft Mühlau",
+    "providerId": "ch-elektrizitatsgenossenschaft-muhlau",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

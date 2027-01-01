@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Untervaz, Elektroversorgung",
     "provider": "Gemeinde Untervaz, Elektroversorgung",
+    "providerId": "ch-gemeinde-untervaz-elektroversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

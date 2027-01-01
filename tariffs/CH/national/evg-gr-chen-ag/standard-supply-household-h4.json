@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVG Grächen AG",
     "provider": "EVG Grächen AG",
+    "providerId": "ch-evg-grachen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

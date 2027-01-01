@@ -5,6 +5,7 @@
     "country": "US",
     "region": "CA",
     "provider": "San Diego Gas & Electric Co",
+    "providerId": "us-san-diego-gas-electric-co",
     "plan": "TOU-DR Mountain Baseline Region",
     "currency": "USD",
     "unit": "kWh",

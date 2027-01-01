@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "IBB Strom AG",
     "provider": "IBB Strom AG",
+    "providerId": "ch-ibb-strom-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

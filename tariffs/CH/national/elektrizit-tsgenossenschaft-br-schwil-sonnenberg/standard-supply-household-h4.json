@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Brüschwil-Sonnenberg",
     "provider": "Elektrizitätsgenossenschaft Brüschwil-Sonnenberg",
+    "providerId": "ch-elektrizitatsgenossenschaft-bruschwil-sonnenberg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

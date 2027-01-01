@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Regionalwerke AG Baden",
     "provider": "Regionalwerke AG Baden",
+    "providerId": "ch-regionalwerke-ag-baden",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

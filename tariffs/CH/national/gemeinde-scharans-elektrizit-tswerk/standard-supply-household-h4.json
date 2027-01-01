@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Scharans, Elektrizitätswerk",
     "provider": "Gemeinde Scharans, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-scharans-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

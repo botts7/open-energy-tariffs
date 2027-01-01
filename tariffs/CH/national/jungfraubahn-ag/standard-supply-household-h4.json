@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Jungfraubahn AG",
     "provider": "Jungfraubahn AG",
+    "providerId": "ch-jungfraubahn-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

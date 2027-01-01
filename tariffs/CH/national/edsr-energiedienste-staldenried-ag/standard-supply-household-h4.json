@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EDSR Energiedienste Staldenried AG",
     "provider": "EDSR Energiedienste Staldenried AG",
+    "providerId": "ch-edsr-energiedienste-staldenried-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

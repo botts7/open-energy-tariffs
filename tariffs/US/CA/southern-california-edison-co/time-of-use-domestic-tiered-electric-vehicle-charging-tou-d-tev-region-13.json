@@ -5,6 +5,7 @@
     "country": "US",
     "region": "CA",
     "provider": "Southern California Edison Co",
+    "providerId": "us-southern-california-edison-co",
     "plan": "Time-Of-Use Domestic Tiered Electric Vehicle Charging -TOU-D-TEV, Region 13",
     "currency": "USD",
     "unit": "kWh",

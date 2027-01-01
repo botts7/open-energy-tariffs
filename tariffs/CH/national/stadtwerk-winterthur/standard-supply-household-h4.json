@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Stadtwerk Winterthur",
     "provider": "Stadtwerk Winterthur",
+    "providerId": "ch-stadtwerk-winterthur",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Stadtwerke Gossau",
     "provider": "Stadtwerke Gossau",
+    "providerId": "ch-stadtwerke-gossau",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

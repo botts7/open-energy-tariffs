@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindewerke Erstfeld",
     "provider": "Gemeindewerke Erstfeld",
+    "providerId": "ch-gemeindewerke-erstfeld",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

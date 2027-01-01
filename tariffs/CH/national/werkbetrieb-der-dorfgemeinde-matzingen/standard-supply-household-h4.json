@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Werkbetrieb der Dorfgemeinde Matzingen",
     "provider": "Werkbetrieb der Dorfgemeinde Matzingen",
+    "providerId": "ch-werkbetrieb-der-dorfgemeinde-matzingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

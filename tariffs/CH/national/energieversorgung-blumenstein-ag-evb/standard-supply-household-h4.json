@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energieversorgung Blumenstein AG (EVB)",
     "provider": "Energieversorgung Blumenstein AG (EVB)",
+    "providerId": "ch-energieversorgung-blumenstein-ag-evb",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

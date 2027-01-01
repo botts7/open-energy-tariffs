@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Hammel Elforsyning Net A/S",
     "provider": "Hammel Elforsyning Net",
+    "providerId": "dk-hammel-elforsyning-net",
     "plan": "Nettarif C skabelon",
     "currency": "DKK",
     "unit": "kWh",

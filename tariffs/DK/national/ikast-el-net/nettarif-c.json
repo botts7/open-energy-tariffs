@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Ikast El Net A/S",
     "provider": "Ikast El Net",
+    "providerId": "dk-ikast-el-net",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

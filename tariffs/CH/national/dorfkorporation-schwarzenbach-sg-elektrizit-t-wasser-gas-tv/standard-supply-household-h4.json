@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Dorfkorporation Schwarzenbach SG, Elektrizität Wasser Gas TV",
     "provider": "Dorfkorporation Schwarzenbach SG, Elektrizität Wasser Gas TV",
+    "providerId": "ch-dorfkorporation-schwarzenbach-sg-elektrizitat-wasser-gas-tv",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

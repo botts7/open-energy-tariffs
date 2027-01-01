@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einheitsgemeinde Ermatingen, Elektrizitätsversorgung",
     "provider": "Einheitsgemeinde Ermatingen, Elektrizitätsversorgung",
+    "providerId": "ch-einheitsgemeinde-ermatingen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

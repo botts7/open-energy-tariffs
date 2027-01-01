@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OR",
     "provider": "Portland General Electric Co",
+    "providerId": "us-portland-general-electric-co",
     "plan": "Residential Service (Rate 7)",
     "currency": "USD",
     "unit": "kWh",

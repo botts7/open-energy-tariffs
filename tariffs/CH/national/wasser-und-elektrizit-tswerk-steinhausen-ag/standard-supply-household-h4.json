@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Wasser- und Elektrizitätswerk Steinhausen AG",
     "provider": "Wasser- und Elektrizitätswerk Steinhausen AG",
+    "providerId": "ch-wasser-und-elektrizitatswerk-steinhausen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

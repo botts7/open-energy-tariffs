@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NV",
     "provider": "Nevada Power Co",
+    "providerId": "us-nevada-power-co",
     "plan": "ORS-TOU Optional Residential Service Time of Use (Option B)",
     "currency": "USD",
     "unit": "kWh",

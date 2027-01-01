@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Villigen, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Villigen, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-villigen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

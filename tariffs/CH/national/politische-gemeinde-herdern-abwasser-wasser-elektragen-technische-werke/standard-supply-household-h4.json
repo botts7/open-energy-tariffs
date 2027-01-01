@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Herdern Abwasser, Wasser- & Elektragen. Technische Werke",
     "provider": "Politische Gemeinde Herdern Abwasser, Wasser- & Elektragen. Technische Werke",
+    "providerId": "ch-politische-gemeinde-herdern-abwasser-wasser-elektragen-technische-werke",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

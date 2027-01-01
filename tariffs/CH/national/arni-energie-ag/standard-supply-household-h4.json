@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Arni Energie AG",
     "provider": "Arni Energie AG",
+    "providerId": "ch-arni-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

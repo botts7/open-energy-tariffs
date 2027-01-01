@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Localnet AG",
     "provider": "Localnet AG",
+    "providerId": "ch-localnet-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

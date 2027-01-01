@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Rheinwald, Elektrizitätsversorgung",
     "provider": "Gemeinde Rheinwald, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-rheinwald-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

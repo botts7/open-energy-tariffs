@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektrizitätswerk Räterschen EWR",
     "provider": "Genossenschaft Elektrizitätswerk Räterschen EWR",
+    "providerId": "ch-genossenschaft-elektrizitatswerk-raterschen-ewr",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

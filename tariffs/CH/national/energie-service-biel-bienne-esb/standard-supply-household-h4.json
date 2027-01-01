@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Service Biel/Bienne (ESB)",
     "provider": "Energie Service Biel/Bienne (ESB)",
+    "providerId": "ch-energie-service-biel-bienne-esb",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

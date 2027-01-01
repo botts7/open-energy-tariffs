@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk des Kantons Schaffhausen AG",
     "provider": "Elektrizitätswerk des Kantons Schaffhausen AG",
+    "providerId": "ch-elektrizitatswerk-des-kantons-schaffhausen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

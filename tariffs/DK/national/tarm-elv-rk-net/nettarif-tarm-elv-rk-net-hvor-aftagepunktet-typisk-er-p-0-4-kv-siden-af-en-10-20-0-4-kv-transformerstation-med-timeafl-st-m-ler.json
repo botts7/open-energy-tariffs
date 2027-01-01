@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Tarm Elværk Net A/S",
     "provider": "Tarm Elværk Net",
+    "providerId": "dk-tarm-elvaerk-net",
     "plan": "Nettarif Tarm elværk net, hvor aftagepunktet typisk er på 0,4 kV-siden af en 10-20/0,4 kV transformerstation med timeaflæst måler",
     "currency": "DKK",
     "unit": "kWh",

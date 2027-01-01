@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Zihlschlacht-Riet",
     "provider": "Elektra Zihlschlacht-Riet",
+    "providerId": "ch-elektra-zihlschlacht-riet",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

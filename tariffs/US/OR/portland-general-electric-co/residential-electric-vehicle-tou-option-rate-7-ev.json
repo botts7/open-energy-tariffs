@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OR",
     "provider": "Portland General Electric Co",
+    "providerId": "us-portland-general-electric-co",
     "plan": "Residential Electric Vehicle TOU Option (Rate 7-EV)",
     "currency": "USD",
     "unit": "kWh",

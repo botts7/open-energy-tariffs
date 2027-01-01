@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Energie Fischingen",
     "provider": "Genossenschaft Energie Fischingen",
+    "providerId": "ch-genossenschaft-energie-fischingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

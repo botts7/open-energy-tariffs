@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Wagenhausen, Elektrizitätsversorgung",
     "provider": "Gemeinde Wagenhausen, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-wagenhausen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

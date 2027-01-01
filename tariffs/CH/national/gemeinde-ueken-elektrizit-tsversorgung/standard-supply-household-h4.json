@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Ueken, Elektrizitätsversorgung",
     "provider": "Gemeinde Ueken, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-ueken-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

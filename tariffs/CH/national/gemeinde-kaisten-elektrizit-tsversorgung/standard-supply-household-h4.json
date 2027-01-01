@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Kaisten, Elektrizitätsversorgung",
     "provider": "Gemeinde Kaisten, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-kaisten-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

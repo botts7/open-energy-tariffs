@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Gemeindebetriebe Berg, Gas-Strom-Und Wasserverteilung",
     "provider": "Technische Gemeindebetriebe Berg, Gas-Strom-Und Wasserverteilung",
+    "providerId": "ch-technische-gemeindebetriebe-berg-gas-strom-und-wasserverteilung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

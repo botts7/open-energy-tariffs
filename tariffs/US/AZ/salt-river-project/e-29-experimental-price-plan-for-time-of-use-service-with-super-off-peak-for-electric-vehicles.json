@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
     "plan": "E-29 EXPERIMENTAL PRICE PLAN FOR TIME-OF-USE SERVICE WITH SUPER OFF PEAK FOR ELECTRIC VEHICLES",
     "currency": "USD",
     "unit": "kWh",

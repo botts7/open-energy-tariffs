@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Azienda Elettrica Grevasalvas",
     "provider": "Azienda Elettrica Grevasalvas",
+    "providerId": "ch-azienda-elettrica-grevasalvas",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

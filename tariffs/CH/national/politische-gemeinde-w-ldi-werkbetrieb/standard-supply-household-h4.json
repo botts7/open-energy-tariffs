@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Wäldi, Werkbetrieb",
     "provider": "Politische Gemeinde Wäldi, Werkbetrieb",
+    "providerId": "ch-politische-gemeinde-waldi-werkbetrieb",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

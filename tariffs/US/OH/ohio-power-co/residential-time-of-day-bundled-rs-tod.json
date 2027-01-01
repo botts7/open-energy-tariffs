@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OH",
     "provider": "Ohio Power Co",
+    "providerId": "us-ohio-power-co",
     "plan": "Residential Time-of-Day Bundled (RS-TOD)",
     "currency": "USD",
     "unit": "kWh",

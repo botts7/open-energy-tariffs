@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Niederbipp, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Niederbipp, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-niederbipp-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

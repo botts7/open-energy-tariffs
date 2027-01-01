@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Schöftland, Elektrizitätsversorgung",
     "provider": "Gemeinde Schöftland, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-schoftland-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Stalden, Elektrizitätsversorgung",
     "provider": "Gemeinde Stalden, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-stalden-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

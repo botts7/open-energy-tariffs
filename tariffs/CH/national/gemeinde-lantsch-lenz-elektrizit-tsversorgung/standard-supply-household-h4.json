@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",
     "provider": "Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-lantsch-lenz-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "genossenschaft elektra busslingen",
     "provider": "genossenschaft elektra busslingen",
+    "providerId": "ch-genossenschaft-elektra-busslingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

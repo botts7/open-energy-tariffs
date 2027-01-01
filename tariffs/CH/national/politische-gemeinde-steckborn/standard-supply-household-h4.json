@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Steckborn",
     "provider": "Politische Gemeinde Steckborn",
+    "providerId": "ch-politische-gemeinde-steckborn",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

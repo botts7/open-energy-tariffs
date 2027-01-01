@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ELEKTRA Genossenschaft Abtwil",
     "provider": "ELEKTRA Genossenschaft Abtwil",
+    "providerId": "ch-elektra-genossenschaft-abtwil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

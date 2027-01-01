@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Licht- und Wasserwerk AG Kandersteg",
     "provider": "Licht- und Wasserwerk AG Kandersteg",
+    "providerId": "ch-licht-und-wasserwerk-ag-kandersteg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

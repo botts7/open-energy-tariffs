@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Hjerting Transformatorforening",
     "provider": "Hjerting Transformatorforening",
+    "providerId": "dk-hjerting-transformatorforening",
     "plan": "C-Kunde Nettarif",
     "currency": "DKK",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NV",
     "provider": "Nevada Power Co",
+    "providerId": "us-nevada-power-co",
     "plan": "ORM-TOU Optional Multi-Family Residential Service Time of Use (Option A)",
     "currency": "USD",
     "unit": "kWh",

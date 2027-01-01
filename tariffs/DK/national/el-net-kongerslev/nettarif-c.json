@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "El-net Kongerslev A/S",
     "provider": "El-net Kongerslev",
+    "providerId": "dk-el-net-kongerslev",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

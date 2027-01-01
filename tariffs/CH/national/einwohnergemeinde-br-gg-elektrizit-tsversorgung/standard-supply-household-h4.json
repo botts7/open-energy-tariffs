@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Brügg, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Brügg, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-brugg-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

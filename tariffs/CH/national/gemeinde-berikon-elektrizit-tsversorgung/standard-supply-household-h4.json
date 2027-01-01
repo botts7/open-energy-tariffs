@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Berikon, Elektrizitätsversorgung",
     "provider": "Gemeinde Berikon, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-berikon-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

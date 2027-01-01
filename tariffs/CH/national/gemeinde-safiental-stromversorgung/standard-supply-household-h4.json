@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Safiental, Stromversorgung",
     "provider": "Gemeinde Safiental, Stromversorgung",
+    "providerId": "ch-gemeinde-safiental-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

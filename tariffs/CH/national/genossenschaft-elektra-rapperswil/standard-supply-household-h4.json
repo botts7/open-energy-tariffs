@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Rapperswil",
     "provider": "Genossenschaft Elektra Rapperswil",
+    "providerId": "ch-genossenschaft-elektra-rapperswil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "die werke versorgung wallisellen ag",
     "provider": "die werke versorgung wallisellen ag",
+    "providerId": "ch-die-werke-versorgung-wallisellen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

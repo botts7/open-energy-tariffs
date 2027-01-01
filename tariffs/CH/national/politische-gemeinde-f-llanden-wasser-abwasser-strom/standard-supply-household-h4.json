@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Fällanden, Wasser, Abwasser, Strom",
     "provider": "Politische Gemeinde Fällanden, Wasser, Abwasser, Strom",
+    "providerId": "ch-politische-gemeinde-fallanden-wasser-abwasser-strom",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

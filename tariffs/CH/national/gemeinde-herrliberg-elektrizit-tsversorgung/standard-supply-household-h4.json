@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Herrliberg, Elektrizitätsversorgung",
     "provider": "Gemeinde Herrliberg, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-herrliberg-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

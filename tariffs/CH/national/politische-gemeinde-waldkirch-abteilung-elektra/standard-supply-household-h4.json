@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Waldkirch, Abteilung Elektra",
     "provider": "Politische Gemeinde Waldkirch, Abteilung Elektra",
+    "providerId": "ch-politische-gemeinde-waldkirch-abteilung-elektra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

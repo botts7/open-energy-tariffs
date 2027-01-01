@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NC",
     "provider": "Duke Energy Carolinas, LLC",
+    "providerId": "us-duke-energy-carolinas-llc",
     "plan": "RET (Residential All-Electric Time-of-Use Pilot)",
     "currency": "USD",
     "unit": "kWh",

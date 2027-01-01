@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Randa AG",
     "provider": "Elektrizitätswerk Randa AG",
+    "providerId": "ch-elektrizitatswerk-randa-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

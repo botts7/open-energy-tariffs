@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EWS AG",
     "provider": "EWS AG",
+    "providerId": "ch-ews-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

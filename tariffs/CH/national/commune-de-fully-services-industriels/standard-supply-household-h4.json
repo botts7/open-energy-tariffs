@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Fully, Services industriels",
     "provider": "Commune de Fully, Services industriels",
+    "providerId": "ch-commune-de-fully-services-industriels",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

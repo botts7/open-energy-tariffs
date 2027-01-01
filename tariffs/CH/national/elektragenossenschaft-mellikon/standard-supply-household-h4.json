@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektragenossenschaft Mellikon",
     "provider": "Elektragenossenschaft Mellikon",
+    "providerId": "ch-elektragenossenschaft-mellikon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

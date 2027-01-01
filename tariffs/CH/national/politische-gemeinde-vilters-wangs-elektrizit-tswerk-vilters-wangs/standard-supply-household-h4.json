@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Vilters-Wangs, Elektrizitätswerk Vilters-Wangs",
     "provider": "Politische Gemeinde Vilters-Wangs, Elektrizitätswerk Vilters-Wangs",
+    "providerId": "ch-politische-gemeinde-vilters-wangs-elektrizitatswerk-vilters-wangs",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

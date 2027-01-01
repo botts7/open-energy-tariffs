@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Berneck, Stromversorgung",
     "provider": "Elektra Berneck, Stromversorgung",
+    "providerId": "ch-elektra-berneck-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

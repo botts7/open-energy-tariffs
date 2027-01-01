@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Service Industriel de la Commune, Pully",
     "provider": "Service Industriel de la Commune, Pully",
+    "providerId": "ch-service-industriel-de-la-commune-pully",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

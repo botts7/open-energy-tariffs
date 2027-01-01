@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio",
     "provider": "Società Semplice Tra I Comuni, Concedenti Elin, Prestazioni di Servizio",
+    "providerId": "ch-societa-semplice-tra-i-comuni-concedenti-elin-prestazioni-di-servizio",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

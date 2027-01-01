@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Thal",
     "provider": "Genossenschaft Elektra Thal",
+    "providerId": "ch-genossenschaft-elektra-thal",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

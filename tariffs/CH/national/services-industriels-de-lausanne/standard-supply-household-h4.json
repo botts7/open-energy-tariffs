@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Services Industriels de Lausanne",
     "provider": "Services Industriels de Lausanne",
+    "providerId": "ch-services-industriels-de-lausanne",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

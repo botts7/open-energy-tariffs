@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "RTB Regionale Technische Betriebe",
     "provider": "RTB Regionale Technische Betriebe",
+    "providerId": "ch-rtb-regionale-technische-betriebe",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

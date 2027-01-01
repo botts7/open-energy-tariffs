@@ -5,6 +5,7 @@
     "country": "US",
     "region": "PA",
     "provider": "PECO Energy Co",
+    "providerId": "us-peco-energy-co",
     "plan": "Residential Heating Service (RH)",
     "currency": "USD",
     "unit": "kWh",

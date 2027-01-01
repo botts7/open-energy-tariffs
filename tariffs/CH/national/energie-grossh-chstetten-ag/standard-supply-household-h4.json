@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Grosshöchstetten AG",
     "provider": "Energie Grosshöchstetten AG",
+    "providerId": "ch-energie-grosshochstetten-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

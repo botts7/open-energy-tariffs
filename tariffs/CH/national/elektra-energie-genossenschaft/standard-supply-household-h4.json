@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ELEKTRA ENERGIE Genossenschaft",
     "provider": "ELEKTRA ENERGIE Genossenschaft",
+    "providerId": "ch-elektra-energie-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

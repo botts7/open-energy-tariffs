@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "AE",
     "provider": "DEWA",
+    "providerId": "ae-dewa",
     "plan": "Residential (slab, base)",
     "currency": "AED",
     "unit": "kWh",

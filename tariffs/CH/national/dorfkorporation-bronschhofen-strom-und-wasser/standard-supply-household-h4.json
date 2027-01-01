@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Dorfkorporation Bronschhofen Strom und Wasser",
     "provider": "Dorfkorporation Bronschhofen Strom und Wasser",
+    "providerId": "ch-dorfkorporation-bronschhofen-strom-und-wasser",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

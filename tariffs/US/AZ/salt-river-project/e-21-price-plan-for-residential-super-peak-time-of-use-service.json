@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
     "plan": "E-21 PRICE PLAN FOR RESIDENTIAL SUPER PEAK TIME-OF-USE SERVICE",
     "currency": "USD",
     "unit": "kWh",

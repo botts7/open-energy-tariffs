@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Forsyning Elnet A/S",
     "provider": "Forsyning Elnet",
+    "providerId": "dk-forsyning-elnet",
     "plan": "Regional nettarif C",
     "currency": "DKK",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "IL",
     "provider": "Commonwealth Edison Co",
+    "providerId": "us-commonwealth-edison-co",
     "plan": "BES - Residential Single Family with Electric Space Heating",
     "currency": "USD",
     "unit": "kWh",

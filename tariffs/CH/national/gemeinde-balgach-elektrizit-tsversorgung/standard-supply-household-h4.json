@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Balgach, Elektrizitätsversorgung",
     "provider": "Gemeinde Balgach, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-balgach-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

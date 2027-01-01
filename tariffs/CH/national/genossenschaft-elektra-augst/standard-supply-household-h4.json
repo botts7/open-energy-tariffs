@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Augst",
     "provider": "Genossenschaft Elektra Augst",
+    "providerId": "ch-genossenschaft-elektra-augst",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

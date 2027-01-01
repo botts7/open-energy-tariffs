@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AL",
     "provider": "Alabama Power Co",
+    "providerId": "us-alabama-power-co",
     "plan": "Rate PAE - Option B - Single Phase TOU Customers",
     "currency": "USD",
     "unit": "kWh",

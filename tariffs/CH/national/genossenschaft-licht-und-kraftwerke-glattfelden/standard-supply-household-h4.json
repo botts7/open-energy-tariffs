@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Licht- und Kraftwerke Glattfelden",
     "provider": "Genossenschaft Licht- und Kraftwerke Glattfelden",
+    "providerId": "ch-genossenschaft-licht-und-kraftwerke-glattfelden",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

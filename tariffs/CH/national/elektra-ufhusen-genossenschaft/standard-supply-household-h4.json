@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ELEKTRA UFHUSEN Genossenschaft",
     "provider": "ELEKTRA UFHUSEN Genossenschaft",
+    "providerId": "ch-elektra-ufhusen-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

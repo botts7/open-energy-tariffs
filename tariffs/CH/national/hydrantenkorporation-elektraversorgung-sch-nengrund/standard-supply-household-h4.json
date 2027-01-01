@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Hydrantenkorporation & Elektraversorgung Schönengrund",
     "provider": "Hydrantenkorporation & Elektraversorgung Schönengrund",
+    "providerId": "ch-hydrantenkorporation-elektraversorgung-schonengrund",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

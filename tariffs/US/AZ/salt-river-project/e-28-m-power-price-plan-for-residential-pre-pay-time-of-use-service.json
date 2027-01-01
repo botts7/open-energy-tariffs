@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
     "plan": "E-28 M-POWER PRICE PLAN FOR RESIDENTIAL PRE-PAY TIME-OF-USE SERVICE",
     "currency": "USD",
     "unit": "kWh",

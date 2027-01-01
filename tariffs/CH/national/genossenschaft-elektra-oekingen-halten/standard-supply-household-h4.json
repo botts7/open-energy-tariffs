@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft ELEKTRA OEKINGEN HALTEN",
     "provider": "Genossenschaft ELEKTRA OEKINGEN HALTEN",
+    "providerId": "ch-genossenschaft-elektra-oekingen-halten",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVTL Energieversorgung Talschaft Lötschen AG",
     "provider": "EVTL Energieversorgung Talschaft Lötschen AG",
+    "providerId": "ch-evtl-energieversorgung-talschaft-lotschen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

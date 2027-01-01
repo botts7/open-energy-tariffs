@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Felben-Wellhausen, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Felben-Wellhausen, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-felben-wellhausen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

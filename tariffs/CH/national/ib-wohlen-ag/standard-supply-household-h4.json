@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "IB Wohlen AG",
     "provider": "IB Wohlen AG",
+    "providerId": "ch-ib-wohlen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

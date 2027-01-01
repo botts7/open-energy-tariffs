@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Gachnang, Elektrizitätversorgung",
     "provider": "Politische Gemeinde Gachnang, Elektrizitätversorgung",
+    "providerId": "ch-politische-gemeinde-gachnang-elektrizitatversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Monthey Energies SA",
     "provider": "Monthey Energies SA",
+    "providerId": "ch-monthey-energies-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

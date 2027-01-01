@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "St.Galler Stadtwerke",
     "provider": "St.Galler Stadtwerke",
+    "providerId": "ch-st-galler-stadtwerke",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

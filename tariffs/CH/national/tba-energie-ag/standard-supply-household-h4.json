@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "tba energie ag",
     "provider": "tba energie ag",
+    "providerId": "ch-tba-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NC",
     "provider": "Duke Energy Carolinas, LLC",
+    "providerId": "us-duke-energy-carolinas-llc",
     "plan": "ES (Residential Service Energy Star, All-Electric)",
     "currency": "USD",
     "unit": "kWh",

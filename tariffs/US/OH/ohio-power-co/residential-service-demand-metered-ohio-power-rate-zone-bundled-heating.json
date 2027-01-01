@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OH",
     "provider": "Ohio Power Co",
+    "providerId": "us-ohio-power-co",
     "plan": "Residential Service Demand Metered Ohio Power Rate Zone, Bundled-Heating",
     "currency": "USD",
     "unit": "kWh",

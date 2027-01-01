@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Opfikon AG",
     "provider": "Energie Opfikon AG",
+    "providerId": "ch-energie-opfikon-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

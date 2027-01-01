@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Laufenburg, Städt. Elektrizitätsversorung",
     "provider": "Einwohnergemeinde Laufenburg, Städt. Elektrizitätsversorung",
+    "providerId": "ch-einwohnergemeinde-laufenburg-stadt-elektrizitatsversorung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

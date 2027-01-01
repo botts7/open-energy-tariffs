@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "IBC Energie Wasser Chur (IBC)",
     "provider": "IBC Energie Wasser Chur (IBC)",
+    "providerId": "ch-ibc-energie-wasser-chur-ibc",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

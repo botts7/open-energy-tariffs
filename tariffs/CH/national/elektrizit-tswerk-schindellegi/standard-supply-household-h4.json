@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Schindellegi",
     "provider": "Elektrizitätswerk Schindellegi",
+    "providerId": "ch-elektrizitatswerk-schindellegi",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

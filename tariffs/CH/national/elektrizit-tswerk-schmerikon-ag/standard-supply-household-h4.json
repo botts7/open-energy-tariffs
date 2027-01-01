@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Schmerikon AG",
     "provider": "Elektrizitätswerk Schmerikon AG",
+    "providerId": "ch-elektrizitatswerk-schmerikon-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

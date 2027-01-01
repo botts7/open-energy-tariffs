@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Eggersriet, Elektra",
     "provider": "Politische Gemeinde Eggersriet, Elektra",
+    "providerId": "ch-politische-gemeinde-eggersriet-elektra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

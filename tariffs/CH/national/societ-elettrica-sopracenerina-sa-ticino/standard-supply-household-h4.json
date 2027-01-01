@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Società Elettrica Sopracenerina SA (Ticino)",
     "provider": "Società Elettrica Sopracenerina SA (Ticino)",
+    "providerId": "ch-societa-elettrica-sopracenerina-sa-ticino",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

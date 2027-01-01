@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW Oftringen AG",
     "provider": "EW Oftringen AG",
+    "providerId": "ch-ew-oftringen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

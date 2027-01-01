@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Gsteig",
     "provider": "Elektrizitätsgenossenschaft Gsteig",
+    "providerId": "ch-elektrizitatsgenossenschaft-gsteig",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

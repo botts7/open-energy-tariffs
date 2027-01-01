@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Viteos SA",
     "provider": "Viteos SA",
+    "providerId": "ch-viteos-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

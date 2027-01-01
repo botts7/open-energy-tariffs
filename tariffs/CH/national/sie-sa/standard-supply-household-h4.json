@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "SIE SA",
     "provider": "SIE SA",
+    "providerId": "ch-sie-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Thurwerke AG",
     "provider": "Thurwerke AG",
+    "providerId": "ch-thurwerke-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

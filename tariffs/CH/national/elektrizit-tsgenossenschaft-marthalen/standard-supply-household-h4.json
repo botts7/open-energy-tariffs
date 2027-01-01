@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Marthalen",
     "provider": "Elektrizitätsgenossenschaft Marthalen",
+    "providerId": "ch-elektrizitatsgenossenschaft-marthalen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

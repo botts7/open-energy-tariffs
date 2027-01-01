@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Schüpbach",
     "provider": "Elektrizitätsgenossenschaft Schüpbach",
+    "providerId": "ch-elektrizitatsgenossenschaft-schupbach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft ELEKTRA Oberrohrdorf",
     "provider": "Genossenschaft ELEKTRA Oberrohrdorf",
+    "providerId": "ch-genossenschaft-elektra-oberrohrdorf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

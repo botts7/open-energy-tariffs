@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft EW Romanshorn",
     "provider": "Genossenschaft EW Romanshorn",
+    "providerId": "ch-genossenschaft-ew-romanshorn",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

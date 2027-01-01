@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genedis SA",
     "provider": "Genedis SA",
+    "providerId": "ch-genedis-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

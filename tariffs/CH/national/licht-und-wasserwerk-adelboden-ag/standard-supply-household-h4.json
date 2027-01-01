@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Licht- und Wasserwerk Adelboden AG",
     "provider": "Licht- und Wasserwerk Adelboden AG",
+    "providerId": "ch-licht-und-wasserwerk-adelboden-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

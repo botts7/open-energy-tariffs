@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Obergoms AG",
     "provider": "Elektrizitätswerk Obergoms AG",
+    "providerId": "ch-elektrizitatswerk-obergoms-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

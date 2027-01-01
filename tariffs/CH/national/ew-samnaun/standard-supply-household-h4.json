@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW - Samnaun",
     "provider": "EW - Samnaun",
+    "providerId": "ch-ew-samnaun",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

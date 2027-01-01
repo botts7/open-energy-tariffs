@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "CN",
     "provider": "State Grid",
+    "providerId": "cn-state-grid",
     "plan": "Residential (tier, base step)",
     "currency": "CNY",
     "unit": "kWh",

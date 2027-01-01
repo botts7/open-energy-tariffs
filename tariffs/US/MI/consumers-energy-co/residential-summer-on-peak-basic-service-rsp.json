@@ -5,6 +5,7 @@
     "country": "US",
     "region": "MI",
     "provider": "Consumers Energy Co",
+    "providerId": "us-consumers-energy-co",
     "plan": "Residential Summer On-Peak Basic Service (RSP)",
     "currency": "USD",
     "unit": "kWh",

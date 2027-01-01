@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Large Residential Service (Premier Choice Large) R-Basic L [Frozen]",
     "currency": "USD",
     "unit": "kWh",

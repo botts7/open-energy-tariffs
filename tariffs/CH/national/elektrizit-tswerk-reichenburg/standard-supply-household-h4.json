@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Reichenburg",
     "provider": "Elektrizitätswerk Reichenburg",
+    "providerId": "ch-elektrizitatswerk-reichenburg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "FL",
     "provider": "Tampa Electric Co",
+    "providerId": "us-tampa-electric-co",
     "plan": "SCHEDULE RSVP-1 RESIDENTIAL SERVICE VARIABLE PRICING PROGRAM",
     "currency": "USD",
     "unit": "kWh",

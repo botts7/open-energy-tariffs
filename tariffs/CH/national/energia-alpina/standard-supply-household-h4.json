@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "energia alpina",
     "provider": "energia alpina",
+    "providerId": "ch-energia-alpina",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

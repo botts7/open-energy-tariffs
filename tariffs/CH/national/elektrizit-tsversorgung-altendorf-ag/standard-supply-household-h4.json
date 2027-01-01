@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsversorgung Altendorf AG",
     "provider": "Elektrizitätsversorgung Altendorf AG",
+    "providerId": "ch-elektrizitatsversorgung-altendorf-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

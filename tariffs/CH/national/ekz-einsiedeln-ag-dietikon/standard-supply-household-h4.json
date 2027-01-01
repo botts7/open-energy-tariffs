@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EKZ Einsiedeln AG, Dietikon",
     "provider": "EKZ Einsiedeln AG, Dietikon",
+    "providerId": "ch-ekz-einsiedeln-ag-dietikon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

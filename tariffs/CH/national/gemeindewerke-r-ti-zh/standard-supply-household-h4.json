@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindewerke Rüti (ZH)",
     "provider": "Gemeindewerke Rüti (ZH)",
+    "providerId": "ch-gemeindewerke-ruti-zh",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

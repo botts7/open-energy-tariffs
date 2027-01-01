@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Eschlikon, Elektrizitätswerk",
     "provider": "Gemeinde Eschlikon, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-eschlikon-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

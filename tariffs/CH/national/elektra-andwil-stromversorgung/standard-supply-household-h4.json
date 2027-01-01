@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Andwil Stromversorgung",
     "provider": "Elektra Andwil Stromversorgung",
+    "providerId": "ch-elektra-andwil-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Seon AG",
     "provider": "Technische Betriebe Seon AG",
+    "providerId": "ch-technische-betriebe-seon-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "IB Langenthal AG",
     "provider": "IB Langenthal AG",
+    "providerId": "ch-ib-langenthal-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

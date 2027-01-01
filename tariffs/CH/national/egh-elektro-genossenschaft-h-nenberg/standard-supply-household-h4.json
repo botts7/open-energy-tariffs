@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EGH Elektro-Genossenschaft Hünenberg",
     "provider": "EGH Elektro-Genossenschaft Hünenberg",
+    "providerId": "ch-egh-elektro-genossenschaft-hunenberg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

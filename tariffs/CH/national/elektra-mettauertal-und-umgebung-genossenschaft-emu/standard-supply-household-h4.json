@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Mettauertal und Umgebung Genossenschaft (EMU)",
     "provider": "Elektra Mettauertal und Umgebung Genossenschaft (EMU)",
+    "providerId": "ch-elektra-mettauertal-und-umgebung-genossenschaft-emu",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

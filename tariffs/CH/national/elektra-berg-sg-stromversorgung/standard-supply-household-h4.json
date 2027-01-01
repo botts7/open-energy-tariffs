@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Berg SG, Stromversorgung",
     "provider": "Elektra Berg SG, Stromversorgung",
+    "providerId": "ch-elektra-berg-sg-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk der Stadt Zürich",
     "provider": "Elektrizitätswerk der Stadt Zürich",
+    "providerId": "ch-elektrizitatswerk-der-stadt-zurich",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

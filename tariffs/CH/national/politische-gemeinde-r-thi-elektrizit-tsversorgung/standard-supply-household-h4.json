@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Rüthi, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Rüthi, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-ruthi-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

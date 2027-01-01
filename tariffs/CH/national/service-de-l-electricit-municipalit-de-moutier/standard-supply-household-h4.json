@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Service de l'Electricité, Municipalité de Moutier",
     "provider": "Service de l'Electricité, Municipalité de Moutier",
+    "providerId": "ch-service-de-l-electricite-municipalite-de-moutier",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

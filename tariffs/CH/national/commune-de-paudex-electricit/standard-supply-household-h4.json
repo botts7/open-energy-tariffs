@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Paudex, Electricité",
     "provider": "Commune de Paudex, Electricité",
+    "providerId": "ch-commune-de-paudex-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

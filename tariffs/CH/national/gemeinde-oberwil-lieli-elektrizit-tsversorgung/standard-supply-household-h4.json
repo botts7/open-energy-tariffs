@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Oberwil-Lieli, Elektrizitätsversorgung",
     "provider": "Gemeinde Oberwil-Lieli, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-oberwil-lieli-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Elinord A/S",
     "provider": "Elinord",
+    "providerId": "dk-elinord",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

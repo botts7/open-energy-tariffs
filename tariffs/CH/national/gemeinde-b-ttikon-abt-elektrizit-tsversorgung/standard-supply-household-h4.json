@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Büttikon, Abt. Elektrizitätsversorgung",
     "provider": "Gemeinde Büttikon, Abt. Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-buttikon-abt-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ENERGIE USTER AG",
     "provider": "ENERGIE USTER AG",
+    "providerId": "ch-energie-uster-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

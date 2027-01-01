@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "PH",
     "provider": "Meralco",
+    "providerId": "ph-meralco",
     "plan": "Residential",
     "currency": "PHP",
     "unit": "kWh",

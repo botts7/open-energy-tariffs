@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "IWB Industrielle Werke Basel",
     "provider": "IWB Industrielle Werke Basel",
+    "providerId": "ch-iwb-industrielle-werke-basel",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

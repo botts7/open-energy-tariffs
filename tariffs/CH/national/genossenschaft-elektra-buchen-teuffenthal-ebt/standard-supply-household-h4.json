@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft \"Elektra\" Buchen-Teuffenthal (EBT)",
     "provider": "Genossenschaft \"Elektra\" Buchen-Teuffenthal (EBT)",
+    "providerId": "ch-genossenschaft-elektra-buchen-teuffenthal-ebt",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

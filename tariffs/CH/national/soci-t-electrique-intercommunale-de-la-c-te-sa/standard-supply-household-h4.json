@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Société Electrique Intercommunale de la Côte SA",
     "provider": "Société Electrique Intercommunale de la Côte SA",
+    "providerId": "ch-societe-electrique-intercommunale-de-la-cote-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

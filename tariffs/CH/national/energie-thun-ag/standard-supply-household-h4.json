@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Thun AG",
     "provider": "Energie Thun AG",
+    "providerId": "ch-energie-thun-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

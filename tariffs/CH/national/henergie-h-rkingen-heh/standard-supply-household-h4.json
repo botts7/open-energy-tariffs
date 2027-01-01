@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "HEnergie Härkingen HEH",
     "provider": "HEnergie Härkingen HEH",
+    "providerId": "ch-henergie-harkingen-heh",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

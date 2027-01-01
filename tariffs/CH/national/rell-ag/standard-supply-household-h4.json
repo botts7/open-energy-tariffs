@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "RELL AG",
     "provider": "RELL AG",
+    "providerId": "ch-rell-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

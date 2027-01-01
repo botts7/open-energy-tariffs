@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Saint-Imier",
     "provider": "Commune de Saint-Imier",
+    "providerId": "ch-commune-de-saint-imier",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Roggwil-Freidorf",
     "provider": "Genossenschaft Elektra Roggwil-Freidorf",
+    "providerId": "ch-genossenschaft-elektra-roggwil-freidorf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

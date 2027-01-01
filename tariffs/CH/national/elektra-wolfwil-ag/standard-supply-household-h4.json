@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Wolfwil AG",
     "provider": "Elektra Wolfwil AG",
+    "providerId": "ch-elektra-wolfwil-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

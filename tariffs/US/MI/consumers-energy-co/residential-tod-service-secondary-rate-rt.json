@@ -5,6 +5,7 @@
     "country": "US",
     "region": "MI",
     "provider": "Consumers Energy Co",
+    "providerId": "us-consumers-energy-co",
     "plan": "Residential ToD Service - Secondary (Rate RT)",
     "currency": "USD",
     "unit": "kWh",

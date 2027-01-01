@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Schmitten, Stromversorgung",
     "provider": "Gemeinde Schmitten, Stromversorgung",
+    "providerId": "ch-gemeinde-schmitten-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

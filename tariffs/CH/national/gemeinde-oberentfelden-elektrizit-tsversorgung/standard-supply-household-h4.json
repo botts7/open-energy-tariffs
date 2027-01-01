@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Oberentfelden, Elektrizitätsversorgung",
     "provider": "Gemeinde Oberentfelden, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-oberentfelden-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

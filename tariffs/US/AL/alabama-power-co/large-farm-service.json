@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AL",
     "provider": "Alabama Power Co",
+    "providerId": "us-alabama-power-co",
     "plan": "Large Farm Service",
     "currency": "USD",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Belmont, Electricité",
     "provider": "Commune de Belmont, Electricité",
+    "providerId": "ch-commune-de-belmont-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

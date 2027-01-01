@@ -5,6 +5,7 @@
     "country": "US",
     "region": "VA",
     "provider": "Virginia Electric & Power Co",
+    "providerId": "us-virginia-electric-power-co",
     "plan": "Residential Schedule 1",
     "currency": "USD",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Horn AG",
     "provider": "Elektra Horn AG",
+    "providerId": "ch-elektra-horn-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

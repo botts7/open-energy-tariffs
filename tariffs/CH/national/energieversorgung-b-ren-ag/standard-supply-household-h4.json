@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energieversorgung Büren AG",
     "provider": "Energieversorgung Büren AG",
+    "providerId": "ch-energieversorgung-buren-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

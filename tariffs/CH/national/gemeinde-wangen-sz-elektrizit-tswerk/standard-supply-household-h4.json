@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Wangen SZ, Elektrizitätswerk",
     "provider": "Gemeinde Wangen SZ, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-wangen-sz-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

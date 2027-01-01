@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsversorgung Innerthal",
     "provider": "Elektrizitätsversorgung Innerthal",
+    "providerId": "ch-elektrizitatsversorgung-innerthal",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Eriswil, Elektrizitätsversorgung",
     "provider": "Gemeinde Eriswil, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-eriswil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

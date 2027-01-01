@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Elnet Midt A/S",
     "provider": "Elnet Midt",
+    "providerId": "dk-elnet-midt",
     "plan": "Nettarif C time (hourly meter)",
     "currency": "DKK",
     "unit": "kWh",

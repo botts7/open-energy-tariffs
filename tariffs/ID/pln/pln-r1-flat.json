@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "ID",
     "provider": "PLN",
+    "providerId": "id-pln",
     "plan": "R-1 Rumah Tangga",
     "currency": "IDR",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EDSH Energiedienst Steg-Hohtenn AG",
     "provider": "EDSH Energiedienst Steg-Hohtenn AG",
+    "providerId": "ch-edsh-energiedienst-steg-hohtenn-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

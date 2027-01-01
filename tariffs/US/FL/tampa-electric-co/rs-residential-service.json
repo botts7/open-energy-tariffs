@@ -5,6 +5,7 @@
     "country": "US",
     "region": "FL",
     "provider": "Tampa Electric Co",
+    "providerId": "us-tampa-electric-co",
     "plan": "RS RESIDENTIAL SERVICE",
     "currency": "USD",
     "unit": "kWh",

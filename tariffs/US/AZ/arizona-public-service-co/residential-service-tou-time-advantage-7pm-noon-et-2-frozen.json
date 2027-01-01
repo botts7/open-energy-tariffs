@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Residential Service TOU Time Advantage 7PM-Noon (ET-2) [Frozen]",
     "currency": "USD",
     "unit": "kWh",

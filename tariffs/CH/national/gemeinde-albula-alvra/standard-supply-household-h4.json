@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Albula/Alvra",
     "provider": "Gemeinde Albula/Alvra",
+    "providerId": "ch-gemeinde-albula-alvra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

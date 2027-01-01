@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ELEKTRAGENOSSENSCHAFT OLSBERG",
     "provider": "ELEKTRAGENOSSENSCHAFT OLSBERG",
+    "providerId": "ch-elektragenossenschaft-olsberg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

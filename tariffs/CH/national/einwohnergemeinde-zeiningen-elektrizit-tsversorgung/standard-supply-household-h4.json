@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Zeiningen, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Zeiningen, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-zeiningen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

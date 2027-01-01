@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Nidau, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Nidau, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-nidau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

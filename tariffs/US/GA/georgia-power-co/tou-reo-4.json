@@ -5,6 +5,7 @@
     "country": "US",
     "region": "GA",
     "provider": "Georgia Power Co",
+    "providerId": "us-georgia-power-co",
     "plan": "TOU-REO-4",
     "currency": "USD",
     "unit": "kWh",

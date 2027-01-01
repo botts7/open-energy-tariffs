@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Cooperativa Elettrica di Faido (CEF)",
     "provider": "Cooperativa Elettrica di Faido (CEF)",
+    "providerId": "ch-cooperativa-elettrica-di-faido-cef",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

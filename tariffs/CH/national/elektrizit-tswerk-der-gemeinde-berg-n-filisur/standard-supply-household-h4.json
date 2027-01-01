@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk der Gemeinde Bergün Filisur",
     "provider": "Elektrizitätswerk der Gemeinde Bergün Filisur",
+    "providerId": "ch-elektrizitatswerk-der-gemeinde-bergun-filisur",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Hunzenschwil AG (ENH)",
     "provider": "Energie Hunzenschwil AG (ENH)",
+    "providerId": "ch-energie-hunzenschwil-ag-enh",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

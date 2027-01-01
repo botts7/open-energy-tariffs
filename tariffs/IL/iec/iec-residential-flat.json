@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "IL",
     "provider": "Israel Electric",
+    "providerId": "il-israel-electric",
     "plan": "Residential",
     "currency": "ILS",
     "unit": "kWh",

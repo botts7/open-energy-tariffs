@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Regio Energie Amriswil (REA)",
     "provider": "Regio Energie Amriswil (REA)",
+    "providerId": "ch-regio-energie-amriswil-rea",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

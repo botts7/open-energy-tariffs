@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NV",
     "provider": "Nevada Power Co",
+    "providerId": "us-nevada-power-co",
     "plan": "RS (Residential Service) DG Rate",
     "currency": "USD",
     "unit": "kWh",

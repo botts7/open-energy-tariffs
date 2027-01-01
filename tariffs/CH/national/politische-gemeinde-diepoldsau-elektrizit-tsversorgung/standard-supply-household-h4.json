@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-diepoldsau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

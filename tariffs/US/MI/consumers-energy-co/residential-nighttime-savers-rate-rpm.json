@@ -5,6 +5,7 @@
     "country": "US",
     "region": "MI",
     "provider": "Consumers Energy Co",
+    "providerId": "us-consumers-energy-co",
     "plan": "Residential Nighttime Savers Rate (RPM)",
     "currency": "USD",
     "unit": "kWh",

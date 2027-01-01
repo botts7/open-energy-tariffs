@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",
     "provider": "Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",
+    "providerId": "ch-einwohnergemeinde-lengnau-finanzverwaltung-elektrizitat-wasser-abwasser-abfallentsorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

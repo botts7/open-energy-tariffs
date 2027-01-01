@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts- und Wasserwerk der Stadt Buchs (EWB)",
     "provider": "Elektrizitäts- und Wasserwerk der Stadt Buchs (EWB)",
+    "providerId": "ch-elektrizitats-und-wasserwerk-der-stadt-buchs-ewb",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

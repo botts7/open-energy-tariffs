@@ -5,6 +5,7 @@
     "country": "BR",
     "region": "SP",
     "provider": "Enel SP",
+    "providerId": "br-enel-sp",
     "plan": "Residencial B1 (convencional)",
     "currency": "BRL",
     "unit": "kWh",

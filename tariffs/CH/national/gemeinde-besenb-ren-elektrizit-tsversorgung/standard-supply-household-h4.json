@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Besenbüren, Elektrizitätsversorgung",
     "provider": "Gemeinde Besenbüren, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-besenburen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

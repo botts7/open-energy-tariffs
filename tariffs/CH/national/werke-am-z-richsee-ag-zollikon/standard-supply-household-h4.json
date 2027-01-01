@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Werke am Zürichsee AG (Zollikon)",
     "provider": "Werke am Zürichsee AG (Zollikon)",
+    "providerId": "ch-werke-am-zurichsee-ag-zollikon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Società Elettrica Sopracenerina SA (Mesolcina)",
     "provider": "Società Elettrica Sopracenerina SA (Mesolcina)",
+    "providerId": "ch-societa-elettrica-sopracenerina-sa-mesolcina",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

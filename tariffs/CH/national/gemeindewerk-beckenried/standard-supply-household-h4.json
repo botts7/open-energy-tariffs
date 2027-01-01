@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindewerk Beckenried",
     "provider": "Gemeindewerk Beckenried",
+    "providerId": "ch-gemeindewerk-beckenried",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

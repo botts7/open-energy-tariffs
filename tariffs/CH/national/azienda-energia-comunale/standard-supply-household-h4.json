@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Azienda energia comunale",
     "provider": "Azienda energia comunale",
+    "providerId": "ch-azienda-energia-comunale",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

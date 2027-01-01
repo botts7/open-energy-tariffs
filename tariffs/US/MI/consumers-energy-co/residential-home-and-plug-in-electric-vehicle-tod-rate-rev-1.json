@@ -5,6 +5,7 @@
     "country": "US",
     "region": "MI",
     "provider": "Consumers Energy Co",
+    "providerId": "us-consumers-energy-co",
     "plan": "Residential Home and Plug-in Electric Vehicle ToD Rate (REV-1)",
     "currency": "USD",
     "unit": "kWh",

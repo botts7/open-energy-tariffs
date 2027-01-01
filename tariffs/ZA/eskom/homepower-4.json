@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "ZA",
     "provider": "Eskom",
+    "providerId": "za-eskom",
     "plan": "Homepower 4 (flat energy)",
     "currency": "ZAR",
     "unit": "kWh",

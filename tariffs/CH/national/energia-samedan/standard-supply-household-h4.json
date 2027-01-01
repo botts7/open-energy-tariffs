@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energia Samedan",
     "provider": "Energia Samedan",
+    "providerId": "ch-energia-samedan",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

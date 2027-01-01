@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe, Stadt Rorschach",
     "provider": "Technische Betriebe, Stadt Rorschach",
+    "providerId": "ch-technische-betriebe-stadt-rorschach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

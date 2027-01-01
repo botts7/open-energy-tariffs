@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Dintikon, Elektrizitätswerk",
     "provider": "Einwohnergemeinde Dintikon, Elektrizitätswerk",
+    "providerId": "ch-einwohnergemeinde-dintikon-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

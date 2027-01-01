@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrakorporation Wagerswil Wagerswil",
     "provider": "Elektrakorporation Wagerswil Wagerswil",
+    "providerId": "ch-elektrakorporation-wagerswil-wagerswil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

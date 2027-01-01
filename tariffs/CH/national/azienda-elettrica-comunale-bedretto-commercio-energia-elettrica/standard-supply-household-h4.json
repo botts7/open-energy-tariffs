@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica",
     "provider": "Azienda Elettrica Comunale Bedretto, Commercio Energia Elettrica",
+    "providerId": "ch-azienda-elettrica-comunale-bedretto-commercio-energia-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

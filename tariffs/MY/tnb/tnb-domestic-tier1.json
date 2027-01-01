@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "MY",
     "provider": "TNB",
+    "providerId": "my-tnb",
     "plan": "Domestic (tier, base step)",
     "currency": "MYR",
     "unit": "kWh",

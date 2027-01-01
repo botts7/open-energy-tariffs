@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Oberlunkhofen",
     "provider": "Elektra Genossenschaft Oberlunkhofen",
+    "providerId": "ch-elektra-genossenschaft-oberlunkhofen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

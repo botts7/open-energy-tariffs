@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "StWZ Energie AG",
     "provider": "StWZ Energie AG",
+    "providerId": "ch-stwz-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

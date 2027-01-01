@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Murg Flums Energie",
     "provider": "Murg Flums Energie",
+    "providerId": "ch-murg-flums-energie",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

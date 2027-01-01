@@ -5,6 +5,7 @@
     "country": "US",
     "region": "VA",
     "provider": "Virginia Electric & Power Co",
+    "providerId": "us-virginia-electric-power-co",
     "plan": "1W Residential Service (Time Controlled Storage Water Heating)",
     "currency": "USD",
     "unit": "kWh",

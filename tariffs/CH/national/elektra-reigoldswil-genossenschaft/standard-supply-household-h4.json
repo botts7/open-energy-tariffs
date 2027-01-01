@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Reigoldswil Genossenschaft",
     "provider": "Elektra Reigoldswil Genossenschaft",
+    "providerId": "ch-elektra-reigoldswil-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

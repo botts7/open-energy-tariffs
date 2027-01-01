@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AL",
     "provider": "Alabama Power Co",
+    "providerId": "us-alabama-power-co",
     "plan": "Family Dwelling Service",
     "currency": "USD",
     "unit": "kWh",

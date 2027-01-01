@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einheitsgemeinde Müllheim, Elektrizitätsversorgung",
     "provider": "Einheitsgemeinde Müllheim, Elektrizitätsversorgung",
+    "providerId": "ch-einheitsgemeinde-mullheim-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

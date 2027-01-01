@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EWL Genossenschaft",
     "provider": "EWL Genossenschaft",
+    "providerId": "ch-ewl-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

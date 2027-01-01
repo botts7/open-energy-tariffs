@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "AEW Energie AG",
     "provider": "AEW Energie AG",
+    "providerId": "ch-aew-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

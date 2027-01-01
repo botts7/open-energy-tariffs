@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Urnäsch AG",
     "provider": "Elektrizitätswerk Urnäsch AG",
+    "providerId": "ch-elektrizitatswerk-urnasch-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

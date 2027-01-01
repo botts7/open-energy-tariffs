@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Licht- und Kraftgenossenschaft Richigen",
     "provider": "Licht- und Kraftgenossenschaft Richigen",
+    "providerId": "ch-licht-und-kraftgenossenschaft-richigen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

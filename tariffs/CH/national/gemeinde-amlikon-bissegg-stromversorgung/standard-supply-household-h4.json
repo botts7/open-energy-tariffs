@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Amlikon-Bissegg, Stromversorgung",
     "provider": "Gemeinde Amlikon-Bissegg, Stromversorgung",
+    "providerId": "ch-gemeinde-amlikon-bissegg-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

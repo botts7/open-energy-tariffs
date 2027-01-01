@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Werk Bichelsee-Balterswil",
     "provider": "Genossenschaft Werk Bichelsee-Balterswil",
+    "providerId": "ch-genossenschaft-werk-bichelsee-balterswil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

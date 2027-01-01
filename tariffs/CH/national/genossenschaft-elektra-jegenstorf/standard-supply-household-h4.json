@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra, Jegenstorf",
     "provider": "Genossenschaft Elektra, Jegenstorf",
+    "providerId": "ch-genossenschaft-elektra-jegenstorf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

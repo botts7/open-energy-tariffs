@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Surses, Elektrizitätsversorgung",
     "provider": "Gemeinde Surses, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-surses-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

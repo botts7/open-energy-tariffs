@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Grindsted Elnet A/S",
     "provider": "Grindsted Elnet",
+    "providerId": "dk-grindsted-elnet",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

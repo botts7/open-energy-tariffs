@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "HK",
     "provider": "CLP Power",
+    "providerId": "hk-clp-power",
     "plan": "Residential",
     "currency": "HKD",
     "unit": "kWh",

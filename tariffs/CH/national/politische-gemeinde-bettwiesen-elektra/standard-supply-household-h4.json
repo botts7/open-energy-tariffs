@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Bettwiesen, Elektra",
     "provider": "Politische Gemeinde Bettwiesen, Elektra",
+    "providerId": "ch-politische-gemeinde-bettwiesen-elektra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

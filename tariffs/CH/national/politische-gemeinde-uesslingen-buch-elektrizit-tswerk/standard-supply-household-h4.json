@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk",
     "provider": "Politische Gemeinde Uesslingen-Buch, Elektrizitätswerk",
+    "providerId": "ch-politische-gemeinde-uesslingen-buch-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

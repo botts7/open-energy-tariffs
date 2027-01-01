@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektro- und Wasserkorporation Wartau EW Wartau",
     "provider": "Elektro- und Wasserkorporation Wartau EW Wartau",
+    "providerId": "ch-elektro-und-wasserkorporation-wartau-ew-wartau",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

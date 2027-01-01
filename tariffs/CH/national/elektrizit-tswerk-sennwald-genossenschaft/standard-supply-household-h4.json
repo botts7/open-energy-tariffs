@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Sennwald Genossenschaft",
     "provider": "Elektrizitätswerk Sennwald Genossenschaft",
+    "providerId": "ch-elektrizitatswerk-sennwald-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

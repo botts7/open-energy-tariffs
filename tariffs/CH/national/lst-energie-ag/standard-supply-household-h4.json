@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "LST Energie AG",
     "provider": "LST Energie AG",
+    "providerId": "ch-lst-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

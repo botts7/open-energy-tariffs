@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Genossenschaft Rottenschwil-Werd",
     "provider": "Elektra-Genossenschaft Rottenschwil-Werd",
+    "providerId": "ch-elektra-genossenschaft-rottenschwil-werd",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

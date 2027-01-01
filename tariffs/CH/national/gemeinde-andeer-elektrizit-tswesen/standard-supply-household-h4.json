@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Andeer, Elektrizitätswesen",
     "provider": "Gemeinde Andeer, Elektrizitätswesen",
+    "providerId": "ch-gemeinde-andeer-elektrizitatswesen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

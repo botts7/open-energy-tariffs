@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Altnau, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Altnau, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-altnau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

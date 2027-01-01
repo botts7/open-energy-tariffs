@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "RAH Net A/S",
     "provider": "RAH Net",
+    "providerId": "dk-rah-net",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

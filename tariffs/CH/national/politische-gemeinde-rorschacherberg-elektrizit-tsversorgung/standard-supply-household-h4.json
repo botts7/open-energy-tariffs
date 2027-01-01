@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-rorschacherberg-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

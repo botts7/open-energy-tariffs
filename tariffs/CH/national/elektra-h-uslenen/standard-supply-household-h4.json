@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Häuslenen",
     "provider": "Elektra Häuslenen",
+    "providerId": "ch-elektra-hauslenen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

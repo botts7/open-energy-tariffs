@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Time-of-Use 3pm-8pm Weekdays with Demand Charge (R-3) - Closed",
     "currency": "USD",
     "unit": "kWh",

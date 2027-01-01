@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Madiswil, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Madiswil, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-madiswil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

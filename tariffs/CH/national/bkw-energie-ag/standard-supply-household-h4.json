@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "BKW Energie AG",
     "provider": "BKW Energie AG",
+    "providerId": "ch-bkw-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

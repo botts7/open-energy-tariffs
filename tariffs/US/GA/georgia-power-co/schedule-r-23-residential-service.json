@@ -5,6 +5,7 @@
     "country": "US",
     "region": "GA",
     "provider": "Georgia Power Co",
+    "providerId": "us-georgia-power-co",
     "plan": "SCHEDULE R-23 RESIDENTIAL SERVICE",
     "currency": "USD",
     "unit": "kWh",

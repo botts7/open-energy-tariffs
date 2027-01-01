@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Nods, Electricité",
     "provider": "Commune de Nods, Electricité",
+    "providerId": "ch-commune-de-nods-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

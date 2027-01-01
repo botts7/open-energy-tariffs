@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Polit. Gemeinde Münsterlingen, Elektra",
     "provider": "Polit. Gemeinde Münsterlingen, Elektra",
+    "providerId": "ch-polit-gemeinde-munsterlingen-elektra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

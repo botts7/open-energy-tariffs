@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Rudolfstetten-Friedlisberg AG",
     "provider": "Elektra Rudolfstetten-Friedlisberg AG",
+    "providerId": "ch-elektra-rudolfstetten-friedlisberg-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

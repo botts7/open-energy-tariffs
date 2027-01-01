@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "TW",
     "provider": "Taipower",
+    "providerId": "tw-taipower",
     "plan": "Residential Time-of-Use (three-section)",
     "currency": "TWD",
     "unit": "kWh",

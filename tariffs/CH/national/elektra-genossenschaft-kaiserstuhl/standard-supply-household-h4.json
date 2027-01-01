@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Kaiserstuhl",
     "provider": "Elektra Genossenschaft Kaiserstuhl",
+    "providerId": "ch-elektra-genossenschaft-kaiserstuhl",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

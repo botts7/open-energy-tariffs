@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Lutry, Electricité",
     "provider": "Commune de Lutry, Electricité",
+    "providerId": "ch-commune-de-lutry-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

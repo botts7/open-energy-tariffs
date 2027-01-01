@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Tägerwilen, Elektrizitätswerk",
     "provider": "Politische Gemeinde Tägerwilen, Elektrizitätswerk",
+    "providerId": "ch-politische-gemeinde-tagerwilen-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
     "plan": "E-23 STANDARD PRICE PLAN FOR RESIDENTIAL SERVICE",
     "currency": "USD",
     "unit": "kWh",

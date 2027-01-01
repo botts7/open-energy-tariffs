@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts-Genossenschaft Riniken (EGR)",
     "provider": "Elektrizitäts-Genossenschaft Riniken (EGR)",
+    "providerId": "ch-elektrizitats-genossenschaft-riniken-egr",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

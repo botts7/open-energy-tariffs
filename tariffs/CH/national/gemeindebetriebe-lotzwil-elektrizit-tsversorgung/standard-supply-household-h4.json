@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",
     "provider": "Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",
+    "providerId": "ch-gemeindebetriebe-lotzwil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

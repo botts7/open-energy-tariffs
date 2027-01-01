@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "endigo Holding AG",
     "provider": "endigo Holding AG",
+    "providerId": "ch-endigo-holding-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

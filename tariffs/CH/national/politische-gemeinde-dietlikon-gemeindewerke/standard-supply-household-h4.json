@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Dietlikon, Gemeindewerke",
     "provider": "Politische Gemeinde Dietlikon, Gemeindewerke",
+    "providerId": "ch-politische-gemeinde-dietlikon-gemeindewerke",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

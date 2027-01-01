@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "AGE SA",
     "provider": "AGE SA",
+    "providerId": "ch-age-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

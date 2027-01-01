@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrogenossenschaft Moos-Dieselbach",
     "provider": "Elektrogenossenschaft Moos-Dieselbach",
+    "providerId": "ch-elektrogenossenschaft-moos-dieselbach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

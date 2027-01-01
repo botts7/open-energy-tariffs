@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Eichberg, Elektra",
     "provider": "Gemeinde Eichberg, Elektra",
+    "providerId": "ch-gemeinde-eichberg-elektra",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

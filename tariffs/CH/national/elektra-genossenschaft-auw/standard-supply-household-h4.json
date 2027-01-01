@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Auw",
     "provider": "Elektra Genossenschaft Auw",
+    "providerId": "ch-elektra-genossenschaft-auw",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

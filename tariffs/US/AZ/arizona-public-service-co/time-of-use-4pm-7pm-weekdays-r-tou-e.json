@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Time-of-Use 4pm-7pm Weekdays (R-TOU-E)",
     "currency": "USD",
     "unit": "kWh",

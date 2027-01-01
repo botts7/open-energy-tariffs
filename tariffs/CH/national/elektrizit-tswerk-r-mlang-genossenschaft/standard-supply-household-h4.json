@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Rümlang Genossenschaft",
     "provider": "Elektrizitätswerk Rümlang Genossenschaft",
+    "providerId": "ch-elektrizitatswerk-rumlang-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

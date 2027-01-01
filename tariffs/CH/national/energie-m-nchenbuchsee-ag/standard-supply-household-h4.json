@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Münchenbuchsee AG",
     "provider": "Energie Münchenbuchsee AG",
+    "providerId": "ch-energie-munchenbuchsee-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

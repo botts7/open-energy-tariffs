@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Widen Betriebs AG",
     "provider": "Elektra Widen Betriebs AG",
+    "providerId": "ch-elektra-widen-betriebs-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

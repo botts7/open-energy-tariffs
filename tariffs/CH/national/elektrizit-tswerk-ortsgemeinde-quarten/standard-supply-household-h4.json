@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk, Ortsgemeinde Quarten",
     "provider": "Elektrizitätswerk, Ortsgemeinde Quarten",
+    "providerId": "ch-elektrizitatswerk-ortsgemeinde-quarten",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

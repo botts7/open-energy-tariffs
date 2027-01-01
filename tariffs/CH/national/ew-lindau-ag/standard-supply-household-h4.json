@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW Lindau AG",
     "provider": "EW Lindau AG",
+    "providerId": "ch-ew-lindau-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

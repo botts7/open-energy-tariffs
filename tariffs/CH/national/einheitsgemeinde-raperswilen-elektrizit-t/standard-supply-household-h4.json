@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einheitsgemeinde Raperswilen, Elektrizität",
     "provider": "Einheitsgemeinde Raperswilen, Elektrizität",
+    "providerId": "ch-einheitsgemeinde-raperswilen-elektrizitat",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

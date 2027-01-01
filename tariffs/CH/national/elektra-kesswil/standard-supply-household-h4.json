@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Kesswil",
     "provider": "Elektra Kesswil",
+    "providerId": "ch-elektra-kesswil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

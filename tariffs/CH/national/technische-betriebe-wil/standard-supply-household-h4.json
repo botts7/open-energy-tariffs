@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Wil",
     "provider": "Technische Betriebe Wil",
+    "providerId": "ch-technische-betriebe-wil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

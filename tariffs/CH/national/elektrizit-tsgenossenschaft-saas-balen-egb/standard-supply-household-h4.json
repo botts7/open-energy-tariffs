@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Saas-Balen (EGB)",
     "provider": "Elektrizitätsgenossenschaft Saas-Balen (EGB)",
+    "providerId": "ch-elektrizitatsgenossenschaft-saas-balen-egb",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

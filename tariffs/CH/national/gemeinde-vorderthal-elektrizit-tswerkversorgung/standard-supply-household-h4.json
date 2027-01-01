@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Vorderthal, Elektrizitätswerkversorgung",
     "provider": "Gemeinde Vorderthal, Elektrizitätswerkversorgung",
+    "providerId": "ch-gemeinde-vorderthal-elektrizitatswerkversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

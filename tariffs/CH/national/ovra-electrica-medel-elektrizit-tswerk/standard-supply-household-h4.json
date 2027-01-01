@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Ovra Electrica Medel, Elektrizitätswerk",
     "provider": "Ovra Electrica Medel, Elektrizitätswerk",
+    "providerId": "ch-ovra-electrica-medel-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

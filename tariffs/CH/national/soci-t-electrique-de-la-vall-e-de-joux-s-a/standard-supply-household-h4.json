@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Société Electrique de la Vallée de Joux S.A.",
     "provider": "Société Electrique de la Vallée de Joux S.A.",
+    "providerId": "ch-societe-electrique-de-la-vallee-de-joux-s-a",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVR Energieversorgung Raron AG",
     "provider": "EVR Energieversorgung Raron AG",
+    "providerId": "ch-evr-energieversorgung-raron-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

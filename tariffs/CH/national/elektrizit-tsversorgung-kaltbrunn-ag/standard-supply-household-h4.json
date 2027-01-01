@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsversorgung Kaltbrunn AG",
     "provider": "Elektrizitätsversorgung Kaltbrunn AG",
+    "providerId": "ch-elektrizitatsversorgung-kaltbrunn-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

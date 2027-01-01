@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektrizitätsversorgung Saas-Grund",
     "provider": "Genossenschaft Elektrizitätsversorgung Saas-Grund",
+    "providerId": "ch-genossenschaft-elektrizitatsversorgung-saas-grund",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "SG",
     "provider": "SP Group",
+    "providerId": "sg-sp-group",
     "plan": "Regulated electricity tariff",
     "currency": "SGD",
     "unit": "kWh",

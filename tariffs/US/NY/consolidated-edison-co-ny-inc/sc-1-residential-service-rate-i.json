@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NY",
     "provider": "Consolidated Edison Co-NY Inc",
+    "providerId": "us-consolidated-edison-co-ny-inc",
     "plan": "SC-1 (Residential Service Rate I)",
     "currency": "USD",
     "unit": "kWh",

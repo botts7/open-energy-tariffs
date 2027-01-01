@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Uznach AG",
     "provider": "Elektrizitätswerk Uznach AG",
+    "providerId": "ch-elektrizitatswerk-uznach-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

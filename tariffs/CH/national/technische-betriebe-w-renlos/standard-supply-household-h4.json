@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Würenlos",
     "provider": "Technische Betriebe Würenlos",
+    "providerId": "ch-technische-betriebe-wurenlos",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

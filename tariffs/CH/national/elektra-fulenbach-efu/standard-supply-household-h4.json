@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Fulenbach (EFU)",
     "provider": "Elektra Fulenbach (EFU)",
+    "providerId": "ch-elektra-fulenbach-efu",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

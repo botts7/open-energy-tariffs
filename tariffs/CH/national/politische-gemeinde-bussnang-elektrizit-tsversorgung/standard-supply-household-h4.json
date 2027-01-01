@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Bussnang, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Bussnang, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-bussnang-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

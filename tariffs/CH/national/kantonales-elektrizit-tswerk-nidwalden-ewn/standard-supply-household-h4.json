@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Kantonales Elektrizitätswerk Nidwalden (EWN)",
     "provider": "Kantonales Elektrizitätswerk Nidwalden (EWN)",
+    "providerId": "ch-kantonales-elektrizitatswerk-nidwalden-ewn",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",
