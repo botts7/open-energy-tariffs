@@ -44,6 +44,19 @@ const BAND_TYPES = {
 const UNIT = { '01': '01', '02': '03', '04': '03', '06': '03' };
 const ENERGY = new Set(['04', '06']); // energy, and energy from renewable sources
 
+// Conditions that sellers state only in the offer's name or description, while the fields say nothing.
+// Such an offer would be stored with a wrong price, or as open to everyone.
+const IN_NAME = [
+  [/\d\s*[km]wh\b/i, 'the name states a level of consumption'],
+  [/second[ae] cas[ae]/i, 'the name says it is for second homes'],
+];
+const IN_TEXT = [
+  [/\bgratis\b|pari a 0 ?€ ?\/ ?kWh/i, 'the text announces free energy that the prices do not show'],
+  [/riservat[ao] ai soci|aderi(re|scono) alla fondazione/i, 'the text reserves it for members'],
+  [/che acquistano|prevede l['’]acquisto|riservat[ao] ai clienti che sottoscrivono contestualmente/i, 'the text requires buying another product'],
+  [/destinat[ao] ai clienti che desiderano rinegoziare|esclusivamente per nuova attivazione/i, 'the text limits it to some customers of the seller or to new connections'],
+];
+
 /** kebab-case slug that keeps accented letters. */
 export const slug = (s) => asciiSlug(String(s ?? '').normalize('NFD').replace(/\p{M}/gu, ''));
 
@@ -98,6 +111,9 @@ function mapOffer(offer, sellers, { today, updated }) {
   if (detail('TIPO_CLIENTE') !== '01') skip('not for homes');
   if (detail('TIPO_OFFERTA') !== '01') skip('not a fixed price');
   if (at(offer, 'RiferimentiPrezzoEnergia').length) skip('declared fixed, but refers to a price index');
+  const name = detail('NOME_OFFERTA').replace(/\s+/g, ' '), text = `${name} ${detail('DESCRIZIONE') ?? ''}`.replace(/\s+/g, ' ');
+  for (const [re, reason] of IN_NAME) if (re.test(name)) skip(reason);
+  for (const [re, reason] of IN_TEXT) if (re.test(text)) skip(reason);
   const from = day(at(offer, 'ValiditaOfferta', 'DATA_INIZIO')[0]), to = day(at(offer, 'ValiditaOfferta', 'DATA_FINE')[0]);
   if (!from || !to) skip('no subscription dates');
   if (from > today || to < today) skip('not on offer today');
@@ -116,14 +132,14 @@ function mapOffer(offer, sellers, { today, updated }) {
   const provider = sellers.get(at(offer, 'IdentificativiOfferta', 'PIVA_UTENTE')[0]);
   if (!provider) skip('seller not named in the files');
 
-  const plan = `${detail('NOME_OFFERTA').replace(/\s+/g, ' ')} (${type.label})`;
+  const plan = `${name} (${type.label})`;
   const months = Number(detail('DURATA'));
   const power = [['from', limit(offer, 'POTENZA_MIN')], ['up to', limit(offer, 'POTENZA_MAX')]].filter(([, kw]) => kw > 0);
   const notes = [
     'Source: Portale Offerte.',
     "Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses.",
     'NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff.',
-    `For contracts signed from ${from} to ${to}.`,
+    `For contracts signed from ${from} to ${to}. The seller may set other conditions.`,
     months > 0 ? `Contract length stated by the seller: ${months} months.` : '',
     power.length ? `Only for a contracted power ${power.map((p) => p.join(' ')).join(' ')} kW.` : '',
     at(offer, 'Sconto').length ? 'The seller also lists discounts or bonuses, which are not included.' : '',
@@ -198,8 +214,17 @@ export function mapOffers({ offers, sellers }, { today, updated = today }) {
   return { entries, skipped };
 }
 
-/** Stored plans of this importer that today's files did not return. */
-export function notReturned(stored, entries) {
-  const returned = new Set(entries.map((e) => e.meta.id));
-  return stored.filter(({ meta }) => meta.sourceUrl === DATA_PAGE && !returned.has(meta.id)).map(({ meta }) => meta.id).sort();
+/** Last day a stored plan could be signed, from the sentence mapOffer writes in its notes. */
+const closesOn = ({ meta }) => /For contracts signed from \S+ to (\d{4}-\d{2}-\d{2})/.exec(meta.notes ?? '')?.[1];
+
+/**
+ * Ids of this importer's stored plans to remove: closed to new customers before today or, when the
+ * day's entries are given, not among them. A plan with no readable closing date counts as closed.
+ */
+export function withdrawn(stored, { today, entries }) {
+  const offered = entries && new Set(entries.map((e) => e.meta.id));
+  return stored
+    .filter((e) => e.meta.sourceUrl === DATA_PAGE && (offered ? !offered.has(e.meta.id) : !(closesOn(e) >= today)))
+    .map((e) => e.meta.id)
+    .sort();
 }

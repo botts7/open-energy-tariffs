@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { DATA_PAGE, fileLinks, parseOffers, sellerNames } from './fetch.mjs';
-import { mapOffers, notReturned } from './map.mjs';
+import { mapOffers, withdrawn } from './map.mjs';
 
 // The shape of the real files, with invented sellers and prices.
 const price = (value, unit, band, extra = '') =>
@@ -13,11 +13,11 @@ const component = (area, prices, kind = '01') =>
   `<ComponenteImpresa><NOME>x</NOME><TIPOLOGIA>${kind}</TIPOLOGIA><MACROAREA>${area}</MACROAREA>${prices}</ComponenteImpresa>`;
 const FEE = component('01', price('146.0', '01'));
 const offer = ({
-  code = 'A1', seller = '00000000001', name = 'Luce &amp; Casa', client = '01', type = '01', alone = 'SI', bands = '01', from = '01/12/2026', to = '31/01/2027',
+  code = 'A1', seller = '00000000001', name = 'Luce &amp; Casa', text = '', client = '01', type = '01', alone = 'SI', bands = '01', from = '01/12/2026', to = '31/01/2027',
   components = FEE + component('04', price('0.20', '03', '01')), dispatching = '<TIPO_DISPACCIAMENTO>14</TIPO_DISPACCIAMENTO><NOME>CDISPd</NOME>', extra = '<ZoneOfferta/><CaratteristicheOfferta/>',
 } = {}) => `<offerta>
   <IdentificativiOfferta><PIVA_UTENTE>${seller}</PIVA_UTENTE><COD_OFFERTA>${code}</COD_OFFERTA></IdentificativiOfferta>
-  <DettaglioOfferta><OFFERTA_SINGOLA>${alone}</OFFERTA_SINGOLA><TIPO_CLIENTE>${client}</TIPO_CLIENTE><TIPO_OFFERTA>${type}</TIPO_OFFERTA><NOME_OFFERTA>${name}</NOME_OFFERTA><DURATA>12</DURATA></DettaglioOfferta>
+  <DettaglioOfferta><OFFERTA_SINGOLA>${alone}</OFFERTA_SINGOLA><TIPO_CLIENTE>${client}</TIPO_CLIENTE><TIPO_OFFERTA>${type}</TIPO_OFFERTA><NOME_OFFERTA>${name}</NOME_OFFERTA><DESCRIZIONE>${text}</DESCRIZIONE><DURATA>12</DURATA></DettaglioOfferta>
   <ValiditaOfferta><DATA_INIZIO>${from}_00:00:00</DATA_INIZIO><DATA_FINE>${to}_23:59:59</DATA_FINE></ValiditaOfferta>
   <TipoPrezzo><TIPOLOGIA_FASCE>${bands}</TIPOLOGIA_FASCE></TipoPrezzo><Dispacciamento>${dispatching}</Dispacciamento>${components}${extra}</offerta>`;
 const xml = (...offers) => `<?xml version="1.0" encoding="UTF-8"?>\n<ListaOfferteMercatoLibero xmlns="urn:x">${offers.join('')}</ListaOfferteMercatoLibero>`;
@@ -72,6 +72,7 @@ test('whatever the model or the documented codes do not cover is left out, with 
     [{ extra: '<RiferimentiPrezzoEnergia><IDX_PREZZO_ENERGIA>12</IDX_PREZZO_ENERGIA></RiferimentiPrezzoEnergia>' }, /price index/],
     [{ alone: 'NO' }, /not sold on its own/],
     [{ extra: '<ZoneOfferta><REGIONE>01</REGIONE></ZoneOfferta>' }, /not nationwide/],
+    [{ extra: '<ZoneOfferta><PROVINCIA>021</PROVINCIA></ZoneOfferta>' }, /not nationwide/],
     [{ extra: '<CaratteristicheOfferta><CONSUMO_MAX>2000</CONSUMO_MAX></CaratteristicheOfferta>' }, /levels of consumption/],
     [{ extra: '<ComponentiRegolate><CODICE>01</CODICE></ComponentiRegolate>' }, /regulated component/],
     [{ dispatching: '<TIPO_DISPACCIAMENTO>99</TIPO_DISPACCIAMENTO><VALORE_DISP>0.01</VALORE_DISP>' }, /dispatching/],
@@ -94,6 +95,28 @@ test('whatever the model or the documented codes do not cover is left out, with 
     assert.equal(entries.length, 0, String(reason));
     assert.match(Object.keys(skipped).join(), reason);
   }
+});
+
+test('conditions stated only in the name or the description leave the offer out', () => {
+  const cases = [
+    [{ name: 'DOM FIX 24m - 5000kWh' }, /level of consumption/],
+    [{ name: 'FIX Smart - Max 5 Mwh/anno' }, /level of consumption/],
+    [{ name: 'SECONDA CASA LUCE' }, /second homes/],
+    [{ name: 'LUCE DOMENICA GRATIS' }, /free energy/],
+    [{ text: 'La domenica il prezzo della componente energia è scontato del 100% e pertanto pari a 0 €/kWh.' }, /free energy/],
+    [{ text: 'Offerta riservata ai Soci Coop.' }, /members/],
+    [{ text: 'Offerta per clienti che aderiscono alla Fondazione X' }, /members/],
+    [{ text: 'Offerta dedicata ai soli clienti domestici che acquistano il prodotto assicurativo X' }, /another product/],
+    [{ text: "Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV" }, /another product/],
+    [{ text: 'Offerta riservata ai clienti che sottoscrivono contestualmente il contratto Fibra.' }, /another product/],
+    [{ text: 'offerta destinata ai clienti che desiderano rinegoziare le loro condizioni' }, /some customers/],
+  ];
+  for (const [o, reason] of cases) {
+    const { entries, skipped } = run([o]);
+    assert.equal(entries.length, 0, String(reason));
+    assert.match(Object.keys(skipped).join(), reason);
+  }
+  one({ text: 'Energia 100% da fonti rinnovabili, prezzo pari a 0,209 €/kWh, riservata ai clienti finali domestici. Sconto per chi acquista online.' });
 });
 
 test('only offers on sale that day; zero limits mean no limit, a power limit is in the notes', () => {
@@ -131,9 +154,15 @@ test('output validates against schema/v1', () => {
   for (const o of [{}, BI, TRI]) assert.ok(validate(one(o)), JSON.stringify(validate.errors, null, 2));
 });
 
-test('stored plans that the files no longer return are listed, and only its own', () => {
+test('a plan nobody can sign any more is withdrawn, and only from this importer', () => {
   const stored = [one({}), { meta: { id: 'it-other', sourceUrl: 'https://example.org' } }];
+  const { id } = stored[0].meta;
   assert.equal(stored[0].meta.sourceUrl, DATA_PAGE);
-  assert.deepEqual(notReturned(stored, []), [stored[0].meta.id]);
-  assert.deepEqual(notReturned(stored, run([{}]).entries), []);
+  // With the files of the day: what they do not return.
+  assert.deepEqual(withdrawn(stored, { today: TODAY, entries: [] }), [id]);
+  assert.deepEqual(withdrawn(stored, { today: TODAY, entries: run([{}]).entries }), []);
+  // Without them: what closed, the last day included in the offer.
+  assert.deepEqual(withdrawn(stored, { today: '2027-01-31' }), []);
+  assert.deepEqual(withdrawn(stored, { today: '2027-02-01' }), [id]);
+  assert.deepEqual(withdrawn([{ meta: { ...stored[0].meta, notes: 'edited' } }], { today: TODAY }), [id]);
 });

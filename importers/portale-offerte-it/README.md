@@ -21,7 +21,20 @@ node importers/portale-offerte-it/run.mjs --updated 2027-01-01 --dir <folder>
 
 The site refuses some automated clients. When it does, download the three files in a browser (free-market
 electricity XML, and the two PLACET offer CSVs, electricity and gas) and pass their folder with `--dir`.
-The importer is not in the monthly refresh for that reason.
+The importer is not in the monthly refresh for that reason. Use the files as published: a shortened copy
+can lose a condition, such as the provinces of an offer.
+
+## Withdrawing plans
+
+Offers close to new customers after a few weeks. A run removes the stored plans of this importer that it
+did not import again. Between two runs, this removes those whose subscription period is over, and downloads nothing:
+
+```
+node importers/portale-offerte-it/run.mjs --expired
+```
+
+The closing date is read from the sentence "For contracts signed from … to …" in `meta.notes`. No plan is removed
+when the files give none to import.
 
 ## Codes
 
@@ -46,7 +59,8 @@ The operator's technical specification of the file, which lists every code, was 
 
 A run prints how many offers it left out, and why: variable prices; prices that depend on consumption or
 change during the contract; regional and local offers; offers for some levels of consumption, or sold only
-with another product; `TIPOLOGIA` 02 components, whose meaning is in none of the documents above; sellers the
+with another product; free energy, limits on consumption and limits on who can sign that a seller states only in the offer's
+name or description; `TIPOLOGIA` 02 components, whose meaning is in none of the documents above; sellers the
 files name only by VAT number; a band priced at a fraction of the others.
 
 When a seller has several offers of one name on sale, the one with the latest start date is kept. If two start
@@ -57,4 +71,6 @@ that day with different terms, none is kept.
 - On national public holidays the whole day is charged at F3 (or F23). The schedule cannot express this.
 - `sourceId` is the offer code. It names one version and changes with the price; `meta.id` does not.
 - Discounts and bonuses are not stored; the notes say when a seller lists some.
+- The text rules are a list of phrases found in the files of 1 January 2027 (`IN_NAME` and `IN_TEXT` in `map.mjs`).
+  A seller can word a condition differently, so read the names and descriptions of new offers before committing them.
 - Limits on the contracted power have no field: they are in the notes.
