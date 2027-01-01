@@ -52,6 +52,11 @@ jobs:
         continue-on-error: true
         run: node importers/myelectricaldata-fr/run.mjs --updated "$UPDATED"
 
+      # Same here: unproven from a runner, and a warning lists plans that left the V-test.
+      - name: Belgium (Vlaamse Nutsregulator, V-test of Flanders)
+        continue-on-error: true
+        run: node importers/vnr-be/run.mjs --updated "$UPDATED"
+
       # --- Dev-lane stats offices: public APIs, CI-reachability unproven. Don't let
       #     one unreachable source fail the whole monthly refresh. ---
       - name: Switzerland (ElCom / LINDAS)
