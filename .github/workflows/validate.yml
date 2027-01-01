@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'tariffs/**'
+      - 'providers/**'
       - 'schema/**'
       - 'scripts/**'
       - 'importers/**'

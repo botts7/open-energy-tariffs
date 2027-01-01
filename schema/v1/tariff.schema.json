@@ -35,6 +35,7 @@
         },
         "distributor": { "type": "string", "description": "Network / DNO, e.g. Ausgrid. Part of identity." },
         "provider": { "type": "string", "description": "Retailer, e.g. AGL, Octopus Energy." },
+        "providerId": { "type": "string", "pattern": "^[a-z]{2}-[a-z0-9]+(-[a-z0-9]+)*$", "description": "Optional id of the retailer's record, e.g. fr-edf for providers/FR/edf.json (see provider.schema.json). The record must exist." },
         "plan": { "type": "string", "description": "Plan name, e.g. Night Saver EV." },
         "customerType": { "type": "string", "enum": ["residential", "business"], "description": "Who the plan is sold to. Omit if unknown." },
         "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217, e.g. AUD, GBP, USD." },

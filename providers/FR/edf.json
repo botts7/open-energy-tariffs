@@ -1,0 +1,10 @@
+{
+  "id": "fr-edf",
+  "name": "EDF",
+  "legalName": "ELECTRICITE DE FRANCE",
+  "country": "FR",
+  "website": "https://www.edf.fr",
+  "identifiers": [
+    { "scheme": "FR-SIREN", "value": "552081317" }
+  ]
+}
