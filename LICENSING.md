@@ -22,6 +22,7 @@ source research in [SOURCES.md](SOURCES.md).
 | OpenEI URDB / IURDB (US/intl) | `urdb` | **CC0-1.0** | ✅ yes | none (cite OpenEI/NREL as courtesy) | ✅ |
 | Octopus Energy (UK) | `octopus` | **No open licence** (ToS forbids distributing content) | ❌ **never** store/redistribute | display only via **on-device runtime fetch**; fixtures/sample use **illustrative** rates | ✅ no real rates committed |
 | CRE regulated tariffs (France, EDF Tarif Bleu) | `provider` | **`other`** — no licence stated on data.gouv.fr (`notspecified`); CRE legal notice applies (see §8) | ⚠️ on the CRE notice's terms; confirmation from the CRE outstanding | cite **CRE** + date, link the source, keep the data's integrity | ⚠️ terms carried in `meta.notes` |
+| MyElectricalData (France, market offers) | `other` | **CC BY 4.0**, for the rights it holds only (see §9) | ✅ rows whose `source_url` is the supplier's own price sheet | **Attribution** "Source: MyElectricalData (https://www.myelectricaldata.fr), CC BY 4.0, modified" in `meta.notes` | ✅ importer |
 | Community / your own plan | `manual` | **CC0-1.0** | ✅ yes | none | ✅ |
 
 Dynamic providers (Amber, Tibber, Nord Pool, aWATTar, Octopus Agile) are **not
@@ -120,3 +121,15 @@ is respected and the source and date are cited with a link. We therefore record
 `license: other`, name the CRE and the retrieval date, and disclose our one numeric
 change (annual fixed charge converted to a daily one). Record Etalab 2.0 only if the CRE
 confirms it in writing or on the dataset page.
+
+## 9. MyElectricalData (France): CC BY 4.0 with a condition
+
+[MyElectricalData](https://www.myelectricaldata.fr) puts the prices, subscriptions and dates of its
+catalogue under CC BY 4.0
+([LICENSE-DATA.md](https://github.com/MyElectricalData/myelectricaldata_new/blob/main/LICENSE-DATA.md)).
+The licence covers only the rights it holds: it does not guarantee those of the suppliers, and it
+excludes their documents, marketing texts, brands and logos.
+
+We therefore import a price only when its row has a `source_url` on the supplier's own site
+([#120](https://github.com/botts7/open-energy-tariffs/issues/120)), and we keep that address, the
+reading date and the SHA-256 of the document. EDF's regulated tariffs still come from the CRE (§8).

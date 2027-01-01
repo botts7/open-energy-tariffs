@@ -1,0 +1,28 @@
+{
+  "country": "FR",
+  "name": "MyElectricalData (catalogue of French electricity offers)",
+  "sourceUrl": "https://www.myelectricaldata.fr/api/energy/offers",
+  "docsUrl": "https://github.com/MyElectricalData/myelectricaldata_new/blob/main/LICENSE-DATA.md",
+  "format": "json",
+  "licence": "CC-BY-4.0",
+  "licenceUrl": "https://github.com/MyElectricalData/myelectricaldata_new/blob/main/LICENSE-DATA.md",
+  "attribution": "Source: MyElectricalData (https://www.myelectricaldata.fr), CC BY 4.0, modified.",
+  "fieldMap": {
+    "rate": "data[].base_price",
+    "supply": "data[].subscription_price"
+  },
+  "sample": {
+    "name": "Plenifix 1 an",
+    "offer_type": "BASE",
+    "power_kva": 6,
+    "subscription_price": "18.26000",
+    "base_price": "0.20659",
+    "valid_from": "2026-11-30T23:00:00+00:00",
+    "valid_to": "2027-01-04T22:59:59+00:00",
+    "source_url": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
+    "source_read_on": "2026-12-31",
+    "source_sha256": "6ccf003f833a1c2dc2515fabb8f356384cf88e9ed05ae1220fcab749ad1ac8c2"
+  },
+  "contact": "@juherr",
+  "notes": "Residential offers, one row per offer, option and subscribed power; prices include tax, the subscription is monthly. The licence covers only the rights MyElectricalData holds: it does not guarantee those of the suppliers, and excludes their documents, marketing texts, brands and logos. Agreed in issue #120: import only rows whose source_url points to the supplier's own price sheet, and not EDF's regulated tariffs, which come from the CRE. Off-peak hours are usually not stated."
+}
