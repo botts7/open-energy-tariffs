@@ -165,7 +165,7 @@ export function mapPlanDetail(detail, opts = {}) {
   const { plan, contract } = pickElectricityContract(detail);
   if (!plan) throw new Error('mapPlanDetail: no plan in payload');
 
-  const provider = plan.brandName || plan.brand || 'Unknown';
+  const provider = (plan.brandName || plan.brand || '').trim() || 'Unknown'; // "GEE Energy "
   const distributor = contract?.distributors?.[0] || plan.geography?.distributors?.[0] || '';
   const region = DISTRIBUTOR_STATE[distributor] || '';
   const planName = plan.displayName || plan.planId || 'Unnamed plan';

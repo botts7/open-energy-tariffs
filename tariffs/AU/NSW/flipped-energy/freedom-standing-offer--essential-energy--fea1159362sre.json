@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "id": "au-nsw-essential-energy-flipped-energy-freedom-standing-offer-fea1159362sre",
+    "schemaVersion": "1",
+    "country": "AU",
+    "region": "NSW",
+    "distributor": "Essential Energy",
+    "provider": "Flipped Energy",
+    "plan": "Freedom Standing Offer",
+    "customerType": "residential",
+    "currency": "AUD",
+    "unit": "kWh",
+    "timezone": "Australia/Sydney",
+    "source": "cdr",
+    "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
+    "license": "other",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
+    "coverage": {
+      "postcodes": [
+        "3644",
+        "3691",
+        "3707",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ]
+    },
+    "sourceId": "FEA1159362SRE2@EME",
+    "sourceUpdated": "2026-09-15T01:51:47.312Z"
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "day",
+          "name": "Day",
+          "rate": 0.210176,
+          "role": "offpeak"
+        },
+        {
+          "id": "evening",
+          "name": "Evening",
+          "rate": 0.503144,
+          "role": "peak"
+        },
+        {
+          "id": "overnight",
+          "name": "Overnight",
+          "rate": 0.295517,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "08:00",
+          "to": "16:00",
+          "band": "day"
+        },
+        {
+          "days": "all",
+          "from": "16:00",
+          "to": "20:00",
+          "band": "evening"
+        },
+        {
+          "days": "all",
+          "from": "20:00",
+          "to": "08:00",
+          "band": "overnight"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 2.50629
+    },
+    "export": {
+      "flatRate": 0.02
+    },
+    "validFrom": "2026-09-15"
+  }
+}

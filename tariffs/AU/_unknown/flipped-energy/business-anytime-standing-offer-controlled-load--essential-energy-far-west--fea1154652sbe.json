@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "id": "au-essential-energy-far-west-flipped-energy-business-anytime-standing-offer-controlled-load-fea1154652sbe",
+    "schemaVersion": "1",
+    "country": "AU",
+    "distributor": "Essential Energy Far West",
+    "provider": "Flipped Energy",
+    "plan": "Business Anytime Standing Offer - Controlled Load",
+    "customerType": "business",
+    "currency": "AUD",
+    "unit": "kWh",
+    "timezone": "Australia/Sydney",
+    "source": "cdr",
+    "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
+    "license": "other",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
+    "coverage": {
+      "postcodes": [
+        "2648",
+        "2715",
+        "2717",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ]
+    },
+    "sourceId": "FEA1154652SBE2@EME",
+    "sourceUpdated": "2026-09-15T01:51:46.726Z"
+  },
+  "tariff": {
+    "kind": "flat",
+    "import": {
+      "flatRate": 0.352558
+    },
+    "supply": {
+      "daily": 4.820073
+    },
+    "export": {
+      "flatRate": 0.02
+    },
+    "controlledLoad": [
+      {
+        "id": "controlled-load-1",
+        "name": "Controlled Load 1",
+        "rate": 0.211316
+      }
+    ],
+    "validFrom": "2026-09-15"
+  }
+}

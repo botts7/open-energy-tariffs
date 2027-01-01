@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "id": "au-nsw-essential-energy-flow-power-standing-offer-fy27-tou-fp11199345sre",
+    "schemaVersion": "1",
+    "country": "AU",
+    "region": "NSW",
+    "distributor": "Essential Energy",
+    "provider": "Flow Power",
+    "plan": "Standing Offer FY27 TOU",
+    "customerType": "residential",
+    "currency": "AUD",
+    "unit": "kWh",
+    "timezone": "Australia/Sydney",
+    "source": "cdr",
+    "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
+    "license": "other",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
+    "coverage": {
+      "postcodes": [
+        "3644",
+        "3691",
+        "3707",
+        "4352",
+        "4357",
+        "4380",
+        "4382",
+        "4383",
+        "4384",
+        "4385",
+        "4387",
+        "4388",
+        "4390",
+        "4406",
+        "4422",
+        "4486",
+        "4487",
+        "4494",
+        "4496",
+        "4497",
+        "4498"
+      ]
+    },
+    "sourceId": "FP11199345SRE1@EME",
+    "sourceUpdated": "2026-09-30T14:05:31.841Z"
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "peak",
+          "name": "Peak",
+          "rate": 0.38289818,
+          "role": "peak"
+        },
+        {
+          "id": "off-peak",
+          "name": "Off Peak",
+          "rate": 0.21949818,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "07:00",
+          "to": "10:00",
+          "band": "peak"
+        },
+        {
+          "days": "all",
+          "from": "15:00",
+          "to": "22:00",
+          "band": "peak"
+        },
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "all",
+          "from": "10:00",
+          "to": "15:00",
+          "band": "off-peak"
+        },
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "24:00",
+          "band": "off-peak"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 2.47469818
+    },
+    "validFrom": "2026-10-01"
+  }
+}

@@ -37,6 +37,12 @@ npm run validate    # schema + unique-id + compliance
 npm run build       # regenerate dist/ + index.json
 ```
 
+## Which retailers
+
+`run-au.mjs` imports every code in the AER's list that returns electricity plans. Plans
+whose price follows the wholesale market are left out, because the feed only holds an
+estimate for them: Flow Power's market plans and Ezi Power's "Ezi Market" plans.
+
 ## Which plan is which
 
 Rules in `identity.mjs`, used by `run-au.mjs`:
