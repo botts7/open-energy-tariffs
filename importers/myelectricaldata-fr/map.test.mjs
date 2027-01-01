@@ -50,6 +50,8 @@ test("only prices read in the supplier's own sheet are imported", () => {
     [row({ source_url: 'https://comparateur.example/plenitude.pdf' }), 'Plenitude', /not on the supplier/],
     [row({ source_url: 'https://eniplenitude.fr.example/grille.pdf' }), 'Plenitude', /not on the supplier/],
     [row({ source_url: 'http://www.eniplenitude.fr/grille.pdf' }), 'Plenitude', /not on the supplier/],
+    [row({ source_url: 'https://web.archive.org/web/20261231120000id_/https://comparateur.example/a.pdf' }), 'Plenitude', /not on the supplier/],
+    [row({ source_url: 'https://web.archive.org/web/2026/https://www.eniplenitude.fr/grille.pdf' }), 'Plenitude', /not on the supplier/],
     [row(), 'Mint Énergie', /not checked yet/],
     [row({ name: 'Tarif Bleu' }), 'EDF', /regulated/],
     [row({ name: 'Tempo', offer_type: 'TEMPO' }), 'EDF', /regulated/],
@@ -57,6 +59,8 @@ test("only prices read in the supplier's own sheet are imported", () => {
   ];
   for (const [r, provider, reason] of cases) assert.match(skipReason(r, provider, TODAY), reason);
   assert.equal(skipReason(row(), 'Plenitude', TODAY), null);
+  const copy = row({ source_url: 'https://web.archive.org/web/20261231120000id_/https://www.eniplenitude.fr/grille.pdf' });
+  assert.equal(skipReason(copy, 'Plenitude', TODAY), null);
 });
 
 test('only offers on sale that day are imported, by Paris dates', () => {
