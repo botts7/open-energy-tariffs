@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "id": "it-lifegate-energy-srl-societa-benefit-lge-dom-ee-fix-smart-12-2026-24m-max-5-mwh-anno-triorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "LIFEGATE Energy Srl – Società Benefit",
+    "plan": "LGE DOM EE FIX Smart_12.2026 24m - Max 5 Mwh/anno (triorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "024446ESFML01XXLGEDOMEEFIXL26X12",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-04 to 2027-01-31. Contract length stated by the seller: 24 months. On Italian national public holidays the whole day is charged at the F3 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-04",
+    "supply": {
+      "daily": 0.39452055
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.179
+        },
+        {
+          "id": "f2",
+          "name": "F2",
+          "rate": 0.179
+        },
+        {
+          "id": "f3",
+          "name": "F3",
+          "rate": 0.179
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "08:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "07:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sun"
+          ],
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f3"
+        }
+      ]
+    }
+  }
+}

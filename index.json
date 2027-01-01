@@ -91818,10 +91818,886 @@
   },
   "IT": {
     "": {
+      "A2A ENERGIA SPA": [
+        {
+          "id": "it-a2a-energia-spa-a2a-click-luce-biorario",
+          "plan": "A2A Click Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-click-luce-monorario",
+          "plan": "A2A Click Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-full-luce-biorario",
+          "plan": "A2A Full Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-full-luce-monorario",
+          "plan": "A2A Full Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-ready-12-luce-biorario",
+          "plan": "A2A Ready 12 Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-ready-12-luce-monorario",
+          "plan": "A2A Ready 12 Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-start-luce-biorario",
+          "plan": "A2A Start Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-a2a-start-luce-monorario",
+          "plan": "A2A Start Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-esclusiva2a-luce-biorario",
+          "plan": "Esclusiva2a Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-a2a-energia-spa-esclusiva2a-luce-monorario",
+          "plan": "Esclusiva2a Luce (monorario)",
+          "verified": false
+        }
+      ],
+      "Acinque Energia S.r.l.": [
+        {
+          "id": "it-acinque-energia-s-r-l-mia-fissa-36-monorario",
+          "plan": "Mia Fissa 36 (monorario)",
+          "verified": false
+        }
+      ],
+      "AGESP ENERGIA SRL": [
+        {
+          "id": "it-agesp-energia-srl-mia-fissa-36-agesp-monorario",
+          "plan": "Mia Fissa 36 Agesp (monorario)",
+          "verified": false
+        }
+      ],
+      "AJO' ENERGIA S.R.L.": [
+        {
+          "id": "it-ajo-energia-s-r-l-ajo-fisso-12-monorario",
+          "plan": "AJO FISSO 12 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-ajo-energia-s-r-l-ajo-fisso-36-monorario",
+          "plan": "AJO FISSO 36 (monorario)",
+          "verified": false
+        }
+      ],
+      "ALLEANZA LUCE&GAS S.p.A. - in breve ALG S.p.A.": [
+        {
+          "id": "it-alleanza-luce-gas-s-p-a-in-breve-alg-s-p-a-coop-accendi-fix-36-mesi-biorario",
+          "plan": "Coop Accendi Fix 36 mesi (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alleanza-luce-gas-s-p-a-in-breve-alg-s-p-a-coop-accendi-fix-36-mesi-monorario",
+          "plan": "Coop Accendi Fix 36 mesi (monorario)",
+          "verified": false
+        }
+      ],
+      "ALPERIA SMART SERVICES SRL": [
+        {
+          "id": "it-alperia-smart-services-srl-alperia-direct-sudtirol-alto-adige-monorario",
+          "plan": "Alperia Direct Südtirol - Alto Adige (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alperia-smart-services-srl-alperia-home-plus-fix-monorario",
+          "plan": "Alperia Home Plus Fix (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alperia-smart-services-srl-alperia-smile-clear-monorario",
+          "plan": "Alperia Smile Clear (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alperia-smart-services-srl-alperia-smile-easy-monorario",
+          "plan": "Alperia Smile Easy (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alperia-smart-services-srl-alperia-smile-safety-monorario",
+          "plan": "Alperia Smile Safety (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-alperia-smart-services-srl-alperia-smile-standard-monorario",
+          "plan": "Alperia Smile Standard (monorario)",
+          "verified": false
+        }
+      ],
+      "Asm Energia S.p.A.": [
+        {
+          "id": "it-asm-energia-s-p-a-fix24-luce-casa-monorario",
+          "plan": "FIX24 LUCE CASA (monorario)",
+          "verified": false
+        }
+      ],
+      "ASTEA ENERGIA SPA": [
+        {
+          "id": "it-astea-energia-spa-serena-luce-36-monorario",
+          "plan": "SERENA LUCE 36 (monorario)",
+          "verified": false
+        }
+      ],
+      "ATENA TRADING SRL": [
+        {
+          "id": "it-atena-trading-srl-atena-prima-scelta-luce-fix-monorario",
+          "plan": "ATENA PRIMA SCELTA LUCE FIX (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-prima-scelta-luce-smart-monorario",
+          "plan": "ATENA PRIMA SCELTA LUCE SMART (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-revolution-salute-luce-fisso-monorario",
+          "plan": "ATENA REVOLUTION SALUTE LUCE FISSO (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-seconda-casa-luce-monorario",
+          "plan": "ATENA SECONDA CASA LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-small-luce-fisso-monorario",
+          "plan": "ATENA SMALL LUCE FISSO (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-small-luce-fisso-smart-monorario",
+          "plan": "ATENA SMALL LUCE FISSO SMART (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-atena-trading-srl-atena-special-20-20-luce-monorario",
+          "plan": "ATENA SPECIAL 20+20 LUCE (monorario)",
+          "verified": false
+        }
+      ],
+      "BLUENERGY GROUP S.P.A.": [
+        {
+          "id": "it-bluenergy-group-s-p-a-stop-5-monorario",
+          "plan": "Stop 5 (monorario)",
+          "verified": false
+        }
+      ],
+      "Broni Stradella Gas e Luce S.r.l.": [
+        {
+          "id": "it-broni-stradella-gas-e-luce-s-r-l-domestico-sicuro-luce-fisso-24-triorario",
+          "plan": "DOMESTICO SICURO LUCE FISSO 24 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-broni-stradella-gas-e-luce-s-r-l-luce-sicuro-rata-costante-triorario",
+          "plan": "LUCE SICURO Rata Costante (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-broni-stradella-gas-e-luce-s-r-l-luce-sicuro-triorario",
+          "plan": "LUCE SICURO (triorario)",
+          "verified": false
+        }
+      ],
+      "E.ON Energia S.p.A.": [
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-amico-new-monorario",
+          "plan": "E.ON Luce - Amico new (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-casa-per-24-monorario",
+          "plan": "E.ON Luce Casa Per 24 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-casa-smarty-triorario",
+          "plan": "E.ON Luce Casa Smarty (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-libera-per-12-monorario",
+          "plan": "E.ON Luce Libera Per 12 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-premia-monorario",
+          "plan": "E.ON Luce Premia (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luce-tua-per-24-monorario",
+          "plan": "E.ON Luce Tua Per 24 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luceclick-amico-new-monorario",
+          "plan": "E.ON LuceClick - Amico new (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luceclick-per-24-monorario",
+          "plan": "E.ON LuceClick Per 24 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luceclickverde-monorario",
+          "plan": "E.ON LuceClickVerde (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-e-on-energia-s-p-a-e-on-luceverde-casa-monorario",
+          "plan": "E.ON LuceVerde Casa (monorario)",
+          "verified": false
+        }
+      ],
+      "Edison Energia S.p.A.": [
+        {
+          "id": "it-edison-energia-s-p-a-edison-easyfix-luce-biorario",
+          "plan": "Edison EasyFix Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-edison-energia-s-p-a-edison-easyfix-luce-monorario",
+          "plan": "Edison EasyFix Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-edison-energia-s-p-a-edison-sweet-luce-biorario",
+          "plan": "Edison Sweet Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-edison-energia-s-p-a-edison-sweet-luce-monorario",
+          "plan": "Edison Sweet Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-edison-energia-s-p-a-edison-web-luce-biorario",
+          "plan": "Edison Web Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-edison-energia-s-p-a-edison-web-luce-monorario",
+          "plan": "Edison Web Luce (monorario)",
+          "verified": false
+        }
+      ],
+      "Egogreen Srl": [
+        {
+          "id": "it-egogreen-srl-egocasa-sicura-winter-2-monorario",
+          "plan": "EgoCasa Sicura Winter 2 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-egogreen-srl-egocasa-sicura-winter-monorario",
+          "plan": "EgoCasa Sicura Winter (monorario)",
+          "verified": false
+        }
+      ],
+      "Enel Energia S.p.A.": [
+        {
+          "id": "it-enel-energia-s-p-a-enel-fix-web-luce-monorario",
+          "plan": "Enel Fix Web Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enel-energia-s-p-a-enel-luce-e-giga-monorario",
+          "plan": "Enel Luce e Giga (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enel-energia-s-p-a-enel-luce-pass-monorario",
+          "plan": "Enel Luce Pass (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enel-energia-s-p-a-enel-move-luce-monorario",
+          "plan": "ENEL MOVE LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enel-energia-s-p-a-enel-wow-luce-monorario",
+          "plan": "Enel Wow Luce (monorario)",
+          "verified": false
+        }
+      ],
+      "ENERGIA PULITA S.R.L.": [
+        {
+          "id": "it-energia-pulita-s-r-l-casa-fissa-top-green-monorario",
+          "plan": "CASA FISSA TOP GREEN (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-energia-pulita-s-r-l-casa-sicura-monorario",
+          "plan": "CASA SICURA (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-energia-pulita-s-r-l-green-network-casa-luce-fix-monorario",
+          "plan": "Green Network Casa Luce FIX (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-energia-pulita-s-r-l-sicura-home-monorario",
+          "plan": "SICURA HOME (monorario)",
+          "verified": false
+        }
+      ],
+      "ENERGICA S.r.l.": [
+        {
+          "id": "it-energica-s-r-l-e-xtra-top-fix-monorario",
+          "plan": "E.xtra Top Fix (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-energica-s-r-l-energica-km0-monorario",
+          "plan": "Energica Km0 (monorario)",
+          "verified": false
+        }
+      ],
+      "ENGIE ITALIA S.p.A.": [
+        {
+          "id": "it-engie-italia-s-p-a-resti-e-risparmi-luce-triorario",
+          "plan": "Resti e Risparmi Luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-engie-italia-s-p-a-taaanta-energia-sera-e-relax-triorario",
+          "plan": "Taaanta Energia Sera e Relax (triorario)",
+          "verified": false
+        }
+      ],
+      "Eni Plenitude S.p.A. Società Benefit": [
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-12-luce-biorario",
+          "plan": "Fixa 12 Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-12-luce-monorario",
+          "plan": "Fixa 12 Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-24-fibra-luce-biorario",
+          "plan": "Fixa 24 Fibra Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-24-fibra-luce-monorario",
+          "plan": "Fixa 24 Fibra Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-24-luce-biorario",
+          "plan": "Fixa 24 Luce (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-eni-plenitude-s-p-a-societa-benefit-fixa-24-luce-monorario",
+          "plan": "Fixa 24 Luce (monorario)",
+          "verified": false
+        }
+      ],
+      "ENJOY ENERGY SRL": [
+        {
+          "id": "it-enjoy-energy-srl-just-enjoy-fix-12-monorario",
+          "plan": "Just Enjoy! Fix 12 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enjoy-energy-srl-just-enjoy-fix-36-monorario",
+          "plan": "Just Enjoy! Fix 36 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-enjoy-energy-srl-pronto-luce-24-monorario",
+          "plan": "Pronto Luce 24 (monorario)",
+          "verified": false
+        }
+      ],
+      "Esa S.p.A. Società Benefit": [
+        {
+          "id": "it-esa-s-p-a-societa-benefit-fisso-luce-casa-24-mesi-monorario",
+          "plan": "FISSO LUCE CASA 24 MESI (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-esa-s-p-a-societa-benefit-fisso-luce-casa-light-24mesi-monorario",
+          "plan": "FISSO LUCE CASA LIGHT 24MESI (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-esa-s-p-a-societa-benefit-prezzo-fisso-luce-casa-24-mesi-monorario",
+          "plan": "PREZZO FISSO LUCE CASA 24 MESI (monorario)",
+          "verified": false
+        }
+      ],
+      "Estra Energie": [
+        {
+          "id": "it-estra-energie-facile-fix-luce-24-monorario",
+          "plan": "FACILE FIX LUCE 24 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-estra-energie-scudo-24-luce-monorario",
+          "plan": "SCUDO 24 LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-estra-energie-scudo-24-luce-plus-monorario",
+          "plan": "SCUDO 24 LUCE PLUS (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-estra-energie-web-casa-fix-24-luce-monorario",
+          "plan": "WEB CASA FIX 24 LUCE (monorario)",
+          "verified": false
+        }
+      ],
+      "EVISO S.P.A.": [
+        {
+          "id": "it-eviso-s-p-a-evisome-fix-17dic26-con100-rinnovabile-monorario",
+          "plan": "eVISOME FIX 17DIC26 con100% RINNOVABILE (monorario)",
+          "verified": false
+        }
+      ],
+      "EXALTO ENERGY & INNOVATION SRL": [
+        {
+          "id": "it-exalto-energy-innovation-srl-green-fix-energie-comuni-monorario",
+          "plan": "Green Fix Energie Comuni (monorario)",
+          "verified": false
+        }
+      ],
+      "GAZEL SRL": [
+        {
+          "id": "it-gazel-srl-gazel-dom-fix-ee-12-2026-24m-5000kwh-triorario",
+          "plan": "GAZEL DOM FIX EE_12.2026 24m - 5000kWh (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-gazel-srl-sgl-dom-fix-ee-12-2026-24m-5000kwh-triorario",
+          "plan": "SGL DOM FIX EE_12.2026 24m - 5000kWh (triorario)",
+          "verified": false
+        }
+      ],
+      "GELSIA SRL": [
+        {
+          "id": "it-gelsia-srl-gelsia-casa-luce-fix24-biorario",
+          "plan": "GELSIA CASA LUCE FIX24 (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-gelsia-srl-gelsia-casa-luce-fix24-monorario",
+          "plan": "GELSIA CASA LUCE FIX24 (monorario)",
+          "verified": false
+        }
+      ],
+      "GOLDENERGY S.P.A.": [
+        {
+          "id": "it-goldenergy-s-p-a-insiemenergia-casa-fix-24-ee-triorario",
+          "plan": "InsiemEnergia Casa Fix 24 EE (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-goldenergy-s-p-a-insiemenergia-casa-fix-36-ee-triorario",
+          "plan": "InsiemEnergia Casa Fix 36 EE (triorario)",
+          "verified": false
+        }
+      ],
+      "Iren Mercato SpA": [
+        {
+          "id": "it-iren-mercato-spa-iren-day-prezzo-fisso-luce-new-triorario",
+          "plan": "IREN DAY PREZZO FISSO LUCE NEW (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-prezzo-fisso-extra-small-luminea-luce-monorario",
+          "plan": "IREN PREZZO FISSO EXTRA SMALL LUMINEA LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-prezzo-fisso-ultra-luce-monorario",
+          "plan": "IREN PREZZO FISSO ULTRA LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-prezzo-fisso-universo-luce-monorario",
+          "plan": "IREN PREZZO FISSO UNIVERSO LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-revolution-salute-prezzo-fisso-luce-monorario",
+          "plan": "IREN REVOLUTION SALUTE PREZZO FISSO LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-smart-no-stress-luce-monorario",
+          "plan": "IREN SMART NO STRESS LUCE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-stay-luce-prezzo-fisso-connettivita-monorario",
+          "plan": "IREN STAY LUCE PREZZO FISSO CONNETTIVITA' (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-iren-mercato-spa-iren-stay-tech-luce-prezzo-fisso-monorario",
+          "plan": "IREN STAY TECH LUCE PREZZO FISSO (monorario)",
+          "verified": false
+        }
+      ],
+      "Lene Srl": [
+        {
+          "id": "it-lene-srl-lene-special-luce-24-monorario",
+          "plan": "Lene Special Luce 24 (monorario)",
+          "verified": false
+        }
+      ],
+      "Libarna Gas e Luce Spa": [
+        {
+          "id": "it-libarna-gas-e-luce-spa-domestico-sicuro-luce-fisso-24-triorario",
+          "plan": "DOMESTICO SICURO LUCE FISSO 24 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-libarna-gas-e-luce-spa-luce-sicuro-triorario",
+          "plan": "LUCE SICURO (triorario)",
+          "verified": false
+        }
+      ],
+      "LIFEGATE Energy Srl – Società Benefit": [
+        {
+          "id": "it-lifegate-energy-srl-societa-benefit-lge-dom-ee-fix-smart-12-2026-24m-max-5-mwh-anno-triorario",
+          "plan": "LGE DOM EE FIX Smart_12.2026 24m - Max 5 Mwh/anno (triorario)",
+          "verified": false
+        }
+      ],
+      "Magis Energia S.p.a.": [
+        {
+          "id": "it-magis-energia-s-p-a-mia-luce-fix-36-plus-monorario",
+          "plan": "MIA LUCE FIX 36 PLUS (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-magis-energia-s-p-a-mia-luce-fix-36-pro-monorario",
+          "plan": "MIA LUCE FIX 36 PRO (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-magis-energia-s-p-a-mia-luce-fix-36-smart-monorario",
+          "plan": "MIA LUCE FIX 36 SMART (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-magis-energia-s-p-a-mia-luce-fix-36-web-monorario",
+          "plan": "MIA LUCE FIX 36 WEB (monorario)",
+          "verified": false
+        }
+      ],
+      "metamer srl": [
+        {
+          "id": "it-metamer-srl-blocco-36-luce-monorario",
+          "plan": "BLOCCO 36 LUCE (monorario)",
+          "verified": false
+        }
+      ],
       "National average": [
         {
           "id": "it-national-average-household-average-eurostat",
           "plan": "Household average (Eurostat)",
+          "verified": false
+        }
+      ],
+      "NOVA AEG S.P.A.": [
+        {
+          "id": "it-nova-aeg-s-p-a-enerweb-energia-senza-sorprese-bioraria-biorario",
+          "plan": "ENERWEB ENERGIA SENZA SORPRESE - bioraria (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-nova-aeg-s-p-a-enerweb-energia-senza-sorprese-monoraria-monorario",
+          "plan": "ENERWEB ENERGIA SENZA SORPRESE - monoraria (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-nova-aeg-s-p-a-novanow-web-energia-flat-bioraria-biorario",
+          "plan": "NOVANOW WEB - ENERGIA FLAT - BIORARIA (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-nova-aeg-s-p-a-novanow-web-energia-flat-monoraria-monorario",
+          "plan": "NOVANOW WEB - ENERGIA FLAT - MONORARIA (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-nova-aeg-s-p-a-senza-sorprese-luce-bio-biorario",
+          "plan": "SENZA SORPRESE LUCE bio (biorario)",
+          "verified": false
+        },
+        {
+          "id": "it-nova-aeg-s-p-a-senza-sorprese-luce-mono-monorario",
+          "plan": "SENZA SORPRESE LUCE mono (monorario)",
+          "verified": false
+        }
+      ],
+      "Olimpia S.r.l.": [
+        {
+          "id": "it-olimpia-s-r-l-offerta-fix-ed-24ms-1226-triorario",
+          "plan": "OFFERTA FIX ED 24MS 1226 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-olimpia-s-r-l-offerta-fix-ed-24ms-ar-1226-triorario",
+          "plan": "OFFERTA FIX ED 24MS AR 1226 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-olimpia-s-r-l-offerta-fix-ed-24ms-ars-1226-triorario",
+          "plan": "OFFERTA FIX ED 24MS ARS 1226 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-olimpia-s-r-l-offerta-fix-ed-24ms-bf-1226-triorario",
+          "plan": "OFFERTA FIX ED 24MS BF 1226 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-olimpia-s-r-l-offerta-fix-ed-24mw-1226-triorario",
+          "plan": "OFFERTA FIX ED 24MW 1226 (triorario)",
+          "verified": false
+        }
+      ],
+      "POSTEPAY": [
+        {
+          "id": "it-postepay-poste-energia-luce-monorario",
+          "plan": "Poste Energia Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-postepay-tim-energia-luce-monorario",
+          "plan": "TIM Energia Luce (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-postepay-tim-energia-luce-special-monorario",
+          "plan": "TIM Energia Luce Special (monorario)",
+          "verified": false
+        }
+      ],
+      "SEGNOVERDE S.P.A.": [
+        {
+          "id": "it-segnoverde-s-p-a-casa-luce-fissa-monorario",
+          "plan": "CASA LUCE FISSA (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-casa-sicura-monorario",
+          "plan": "CASA SICURA (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-chiara-fix-monorario",
+          "plan": "CHIARA FIX (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-chiarissima-fix-monorario",
+          "plan": "CHIARISSIMA FIX (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-chiarissima-fix-perte-monorario",
+          "plan": "CHIARISSIMA FIX PERTE (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-chiarissima-promo-monorario",
+          "plan": "CHIARISSIMA PROMO (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-ciao-canone-luce-green-prezzo-fisso-monorario",
+          "plan": "CIAO CANONE! LUCE GREEN! Prezzo fisso (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-ciao-canone-super-luce-fissa-monorario",
+          "plan": "CIAO CANONE SUPER! LUCE Fissa (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-segno-v-luce-fix-cipcip-triorario",
+          "plan": "Segno-V-Luce Fix CipCip (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-segno-v-luce-fix-monorario",
+          "plan": "Segno-V-Luce Fix (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-segno-v-luce-smartx-monorario",
+          "plan": "Segno-V-Luce SmartX (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-sicura-monorario",
+          "plan": "Sicura (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-segnoverde-s-p-a-super-luce-fix-monorario",
+          "plan": "SUPER LUCE FIX (monorario)",
+          "verified": false
+        }
+      ],
+      "SIMECOM S.R.L.": [
+        {
+          "id": "it-simecom-s-r-l-simecom-fix-and-go-casa-triorario",
+          "plan": "Simecom FIX and GO Casa (triorario)",
+          "verified": false
+        }
+      ],
+      "Sorgenia S.p.A.": [
+        {
+          "id": "it-sorgenia-s-p-a-next-energy-ventiquattro-luce-monorario",
+          "plan": "Next Energy Ventiquattro - Luce (monorario)",
+          "verified": false
+        }
+      ],
+      "Tea Energia s.r.l.": [
+        {
+          "id": "it-tea-energia-s-r-l-energia-certa-36-monorario",
+          "plan": "Energia Certa 36 (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-tea-energia-s-r-l-energia-certa-monorario",
+          "plan": "Energia Certa (monorario)",
+          "verified": false
+        }
+      ],
+      "UNION SRL": [
+        {
+          "id": "it-union-srl-af1lczxnmg0127b-monorario",
+          "plan": "AF1LCZXNMG0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-fix3601lcmt0127b-monorario",
+          "plan": "FIX3601LCMT0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-fixpmn1lcmg0127b-monorario",
+          "plan": "FIXPMN1LCMG0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-fixpmn1lcmt0127b-monorario",
+          "plan": "FIXPMN1LCMT0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-fixsml1lcmg0127b-monorario",
+          "plan": "FIXSML1LCMG0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-fixsml1lcmt0127b-monorario",
+          "plan": "FIXSML1LCMT0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-uf1lcfxnmg0127b-monorario",
+          "plan": "UF1LCFXNMG0127B (monorario)",
+          "verified": false
+        },
+        {
+          "id": "it-union-srl-uf1lcfxnmt0127b-monorario",
+          "plan": "UF1LCFXNMT0127B (monorario)",
+          "verified": false
+        }
+      ],
+      "UNOENERGY SPA": [
+        {
+          "id": "it-unoenergy-spa-domestico-sicuro-luce-fisso-24-triorario",
+          "plan": "DOMESTICO SICURO LUCE FISSO 24 (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-unoenergy-spa-luce-sicuro-domenica-gratis-triorario",
+          "plan": "LUCE SICURO DOMENICA GRATIS (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-unoenergy-spa-luce-sicuro-med-ethica-triorario",
+          "plan": "LUCE SICURO MED ETHICA (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-unoenergy-spa-luce-sicuro-rata-costante-triorario",
+          "plan": "LUCE SICURO Rata Costante (triorario)",
+          "verified": false
+        }
+      ],
+      "Vivigas S.p.A.": [
+        {
+          "id": "it-vivigas-s-p-a-viviattivo-fix-luce-triorario",
+          "plan": "viviattivo fix luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviclear-fix-luce-triorario",
+          "plan": "viviclear fix luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviconsapevole-fix-luce-triorario",
+          "plan": "viviconsapevole fix luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviplan-fix-luce-triorario",
+          "plan": "viviplan fix luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviplan-fix24-luce-triorario",
+          "plan": "viviplan fix24 luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviplan-real-fix-luce-triorario",
+          "plan": "viviplan real fix luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviplan-real-fix24-luce-triorario",
+          "plan": "viviplan real fix24 luce (triorario)",
+          "verified": false
+        },
+        {
+          "id": "it-vivigas-s-p-a-viviweb-allday-fix-luce-monorario",
+          "plan": "viviweb allday fix luce (monorario)",
           "verified": false
         }
       ]
