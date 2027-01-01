@@ -7,6 +7,7 @@
 import { writeFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fetchEia } from './eia-fetch.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const key = process.env.EIA_API_KEY;
@@ -18,9 +19,7 @@ const url = 'https://api.eia.gov/v2/electricity/retail-sales/data/'
   + '&frequency=annual&data[0]=price&facets[sectorid][0]=RES'
   + '&sort[0][column]=period&sort[0][direction]=desc&length=5000';
 
-const res = await fetch(url, { headers: { accept: 'application/json' } });
-if (!res.ok) throw new Error(`EIA ${res.status} ${res.statusText}`);
-const body = await res.json();
+const body = await fetchEia(url, key);
 const rows = (body.response && body.response.data) || [];
 if (!rows.length) throw new Error('EIA returned no rows — check the key / query.');
 

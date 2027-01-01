@@ -40,7 +40,11 @@ jobs:
       - name: Refresh Eurostat EU baseline (no key)
         run: node scripts/refresh-baseline.mjs
 
+      # A failure here must not hold back the FX and Eurostat refresh, so the PR
+      # opens first and the last step then marks the run as failed.
       - name: Refresh EIA US baseline (if key set)
+        id: eia
+        continue-on-error: true
         env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: |
@@ -53,7 +57,9 @@ jobs:
       - name: Sanity-check the JS still parses
         run: node -e "require('node:fs').readdirSync('map').filter(f=>/^(fx|baseline|baseline-us)\.js$/.test(f)).forEach(f=>new Function(require('node:fs').readFileSync('map/'+f,'utf8')))"
 
+      # A run started from another branch is a trial: it fetches, but opens no PR.
       - name: Open a PR with the refreshed data
+        if: github.ref_name == github.event.repository.default_branch
         uses: peter-evans/create-pull-request@v6
         with:
           branch: refresh/baselines
@@ -72,3 +78,9 @@ jobs:
             map/baseline.js
             map/baseline-us.js
           delete-branch: true
+
+      - name: Fail the run if the EIA refresh failed
+        if: steps.eia.outcome == 'failure'
+        run: |
+          echo "::error::The US baseline (EIA) was not refreshed; map/baseline-us.js keeps its old prices. See the EIA step for the reason."
+          exit 1
