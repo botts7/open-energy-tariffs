@@ -141,7 +141,7 @@ window.OET = window.OET || {};
         + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(unit)}</td>`
         + `<td data-label="Supply /day">${sup == null ? '—' : sup.toFixed(3) + ' ' + esc(unit)}</td>`
         + `<td data-label="Feed-in">${fin == null ? '—' : fin.toFixed(3) + ' ' + esc(unit)}</td>`
-        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}</td>`
+        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}${OET.hasDemand(r.tariff) ? '<div style="font-size:11px;color:var(--muted,#64748b)" title="Also charges for your highest power use. The estimated cost includes it.">+ demand</div>' : ''}</td>`
         + `<td data-label="Compare"><input type="checkbox" data-cmp="${esc(r.id)}"${inCmp ? ' checked' : ''} aria-label="Add to compare"></td>`
         + '</tr>';
     }

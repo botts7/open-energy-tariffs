@@ -137,5 +137,5 @@ Dynamic providers are **out of scope for presets** — document them so apps off
 - ✅ **Schema mapping for extensions decided** (`ARCHITECTURE.md` §4 + Appendix A):
   supply charge + solar feed-in are **v1** (`tariff.supply.daily`,
   `tariff.export`); controlled load v1-optional (`tariff.controlledLoad[]`);
-  tiered/block + demand charges are **v1.1** (pre-shaped: `band.tiers[]`,
-  `tariff.demand[]`).
+  tiered/block rates are **v1.1** (pre-shaped: `band.tiers[]`). Demand charges are
+  stored in `tariff.demand[]` (AU only so far).

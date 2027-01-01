@@ -19,8 +19,8 @@ plain JS, deployed to GitHub Pages by the `pages` workflow):
 - **Compare against your real usage** — paste annual kWh, enter per-band
   peak/shoulder/off-peak averages, or **upload your distributor's interval CSV**
   (pluggable parsers — see [docs/USAGE_CSV_PARSERS.md](docs/USAGE_CSV_PARSERS.md)).
-- **Detailed per-plan breakdown** — per-band kWh + cost, daily supply, solar
-  feed-in credit, and a **side-by-side rate comparison vs your current plan**
+- **Detailed per-plan breakdown** — per-band kWh + cost, daily supply, demand
+  charge, solar feed-in credit, and a **side-by-side rate comparison vs your current plan**
   (green = cheaper, red = dearer).
 - **Real coverage boundaries** fetched on demand (ABS postcode areas), address
   autocomplete, light / dark / mobile.

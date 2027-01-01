@@ -59,8 +59,107 @@ OET.estimateAnnualCost = function (tariff, usage) {
   const supply = (r.supplyDaily || 0) * 365;
   let credit = 0;
   if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') credit = usage.exportKwh * tariff.export.flatRate;
-  return energy + supply - credit;
+  const demand = OET.demandCost(tariff, usage);
+  return energy + supply + (demand ? demand.total : 0) - credit;
 };
+
+// --- Demand charges ---------------------------------------------------------
+// They bill the highest power draw (kW), which an average profile does not hold. Used in
+// this order: usage.peakKw (what the customer knows), usage.peaks (measured, from an
+// interval file), else an estimate from the annual kWh.
+const DAYS_IN_MONTH = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+// Typical highest demand (kW) for an annual consumption. Fitted to Ausgrid's customer
+// samples: 4,929 kWh/yr has 5 kW, 23,313 has 13 kW, 50,240 has 18 kW (AER, Ausgrid revised
+// proposal 2024-29, Att. 8.3, Nov 2023). Real customers vary widely around it.
+OET.typicalPeakKw = function (annualKwh) {
+  return annualKwh > 0 ? 5 * Math.pow(annualKwh / 4929, 0.55) : 0;
+};
+
+// Is clock hour h (0-23) at least partly inside a charge's window?
+function inWindow(w, h) {
+  const at = (t) => { const p = String(t).split(':'); return Number(p[0]) + Number(p[1] || 0) / 60; };
+  const from = at(w.from), to = at(w.to);
+  return from < to ? (h + 1 > from && h < to) : (h + 1 > from || h < to);
+}
+
+// Highest value of a { weekday:[24], weekend:[24] } table inside a charge's window.
+function windowMax(table, w) {
+  const d = w ? w.days : 'all';
+  const has = (list) => Array.isArray(d) && d.some((x) => list.indexOf(x) !== -1);
+  let max = 0;
+  for (let h = 0; h < 24; h++) {
+    if (w && !inWindow(w, h)) continue;
+    if (d === 'all' || d === 'weekday' || has(['mon', 'tue', 'wed', 'thu', 'fri'])) max = Math.max(max, table.weekday[h] || 0);
+    if (d === 'all' || d === 'weekend' || has(['sat', 'sun'])) max = Math.max(max, table.weekend[h] || 0);
+  }
+  return max;
+}
+
+// Demand (kW) inside the window in month m (0-11); m = null for the year's highest.
+function demandKw(charge, usage, m) {
+  if (usage.peakKw > 0) return usage.peakKw;
+  const peaks = (usage.peaks || []).filter(Boolean);
+  if (peaks.length) {
+    if (m != null && usage.peaks[m]) return windowMax(usage.peaks[m], charge.window);
+    const each = peaks.map((t) => windowMax(t, charge.window));
+    // A month without data gets the average of the others.
+    return m == null ? Math.max(...each) : each.reduce((a, b) => a + b, 0) / each.length;
+  }
+  let annual = 0;
+  for (let h = 0; h < 24; h++) annual += (usage.weekday[h] || 0) * WEEKDAY_DAYS + (usage.weekend[h] || 0) * WEEKEND_DAYS;
+  const top = windowMax(usage, null);
+  return top > 0 ? OET.typicalPeakKw(annual) * windowMax(usage, charge.window) / top : 0;
+}
+
+// Annual cost of a tariff's demand charges for a usage profile, with kVA taken as kW.
+// -> { total, basis: 'entered'|'measured'|'estimated', charges: [{ name, kw, cost }] }, or
+// null when it has none. kw is the highest demand billed in any month.
+OET.demandCost = function (tariff, usage) {
+  const list = (tariff && tariff.demand) || [];
+  if (!list.length || !usage) return null;
+  const charges = list.map((c) => {
+    let cost = 0, kw = 0;
+    for (let m = 0; m < 12; m++) {
+      if (c.months && c.months.indexOf(m) === -1) continue;
+      const billed = Math.max(c.min || 0, demandKw(c, usage, c.peakOver === 'year' ? null : m));
+      kw = Math.max(kw, billed);
+      cost += c.rate * billed * (c.per === 'month' ? 1 : DAYS_IN_MONTH[m]);
+    }
+    return { name: c.name || 'Demand charge', kw, cost };
+  });
+  const basis = usage.peakKw > 0 ? 'entered' : (usage.peaks || []).some(Boolean) ? 'measured' : 'estimated';
+  return { total: charges.reduce((s, c) => s + c.cost, 0), basis, charges };
+};
+
+// Collects the highest kW per month, hour and day type -> peaks[month] = { weekday, weekend }.
+function peakTable() {
+  const peaks = [];
+  return {
+    peaks,
+    add(date, hour, kw) {
+      const m = date.getMonth(), day = date.getDay();
+      const t = (peaks[m] = peaks[m] || { weekday: Array(24).fill(0), weekend: Array(24).fill(0) });
+      const row = day === 0 || day === 6 ? t.weekend : t.weekday;
+      if (kw > row[hour]) row[hour] = kw;
+    },
+  };
+}
+
+// Peaks from [timestamp ms, kWh] readings. kW needs the length of a reading: the most
+// common step between timestamps, up to an hour. Longer steps hold no peak.
+function peaksFromReadings(readings) {
+  const times = Array.from(new Set(readings.map((r) => r[0]))).sort((a, b) => a - b);
+  const steps = {};
+  for (let i = 1; i < times.length; i++) { const s = times[i] - times[i - 1]; steps[s] = (steps[s] || 0) + 1; }
+  const step = Number(Object.keys(steps).sort((a, b) => steps[b] - steps[a])[0]);
+  if (!(step > 0 && step <= 3600000)) return null;
+  const sum = {}; // readings with one timestamp (several registers) add up
+  for (const r of readings) sum[r[0]] = (sum[r[0]] || 0) + r[1];
+  const table = peakTable();
+  for (const t of times) { const d = new Date(t); table.add(d, d.getHours(), sum[t] * 3600000 / step); }
+  return table.peaks;
+}
 
 // Band id painted onto each hour (weekday/weekend) + rate/name by band id. Used
 // for the detailed per-band cost breakdown.
@@ -104,7 +203,8 @@ OET.costBreakdown = function (tariff, usage) {
   if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') exportCredit = usage.exportKwh * tariff.export.flatRate;
   const bands = Object.keys(acc).map((id) => ({ name: bh.nameById[id] || id, rate: bh.rateById[id], kwh: acc[id].kwh, cost: acc[id].cost })).sort((a, b) => b.cost - a.cost);
   const annualKwh = bands.reduce((s, b) => s + b.kwh, 0);
-  return { total: energy + supply - exportCredit, energy, supply, exportCredit, exportKwh: usage.exportKwh || 0, annualKwh, bands };
+  const demand = OET.demandCost(tariff, usage);
+  return { total: energy + supply + (demand ? demand.total : 0) - exportCredit, energy, supply, demand, exportCredit, exportKwh: usage.exportKwh || 0, annualKwh, bands };
 };
 
 // Per-day load shapes (relative weights, 24h). Scaled to the user's annual kWh.
@@ -173,6 +273,7 @@ OET.parseWideCsv = function (text) {
   const conDays = new Set(), genDays = new Set();
   const seen = new Set(); // skip EXACT duplicate rows (e.g. from merging 2 yrs of exports)
   let exportTotal = 0, duplicates = 0;
+  const loads = {}; // date -> { d, kwh: [48] }, registers added up
   for (let r = 1; r < lines.length; r++) {
     const c = lines[r].split(delim).map((s) => s.trim().replace(/^"|"$/g, ''));
     if (c.length <= intervalCols[intervalCols.length - 1]) continue;
@@ -187,6 +288,7 @@ OET.parseWideCsv = function (text) {
     for (let j = 0; j < intervalCols.length; j++) {
       const v = parseFloat(c[intervalCols[j]]); if (!isFinite(v)) continue;
       dayKwh += v;
+      if (!isGen) { const load = (loads[dk] = loads[dk] || { d, kwh: [] }); load.kwh[j] = (load.kwh[j] || 0) + v; }
       if (!isGen) { const h = Math.floor(j / 2); const k = we + '|' + h; (con[k] = con[k] || {}); con[k][dk] = (con[k][dk] || 0) + v; }
     }
     if (isGen) { exportTotal += dayKwh; genDays.add(dk); } else conDays.add(dk);
@@ -197,6 +299,9 @@ OET.parseWideCsv = function (text) {
   const annualKwh = Math.round(profile.weekday.reduce((a, b) => a + b, 0) * 261 + profile.weekend.reduce((a, b) => a + b, 0) * 104);
   const exportKwh = genDays.size ? Math.round(exportTotal / genDays.size * 365) : 0;
   if (exportKwh) profile.exportKwh = exportKwh;
+  const table = peakTable(); // half-hour kWh x 2 = kW
+  for (const { d, kwh } of Object.values(loads)) kwh.forEach((v, j) => table.add(d, Math.floor(j / 2), v * 2));
+  profile.peaks = table.peaks;
   return { profile, annualKwh, exportKwh, days: conDays.size, hasExport: genDays.size > 0, duplicates };
 };
 
@@ -232,7 +337,7 @@ OET.registerUsageParser({
 
 // Parse interval CSV into the raw series for an exact HISTORICAL replay.
 OET.parseIntervals = function (text) {
-  const intervals = []; const days = new Set(); let total = 0;
+  const intervals = []; const days = new Set(); let total = 0; const readings = [];
   for (const line of String(text).split(/\r?\n/)) {
     const c = line.split(',');
     if (c.length < 2) continue;
@@ -241,9 +346,21 @@ OET.parseIntervals = function (text) {
     intervals.push({ we: d.getDay() === 0 || d.getDay() === 6, hour: d.getHours(), kwh: k });
     days.add(d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate());
     total += k;
+    readings.push([d.getTime(), k]);
   }
-  return { intervals, days: days.size, totalKwh: Math.round(total) };
+  const peaks = peaksFromReadings(readings);
+  return { intervals, days: days.size, totalKwh: Math.round(total), ...(peaks ? { peaks } : {}) };
 };
+
+// Parsed intervals -> usage profile (average kWh per hour), with their measured peaks.
+function averageDay(parsed) {
+  const usage = { weekday: Array(24).fill(0), weekend: Array(24).fill(0), peaks: parsed.peaks, peakKw: parsed.peakKw };
+  const days = parsed.days || 1;
+  for (const iv of parsed.intervals) {
+    if (iv.we) usage.weekend[iv.hour] += iv.kwh / (days * 2 / 7); else usage.weekday[iv.hour] += iv.kwh / (days * 5 / 7);
+  }
+  return usage;
+}
 
 // HISTORICAL replay: cost the user's ACTUAL intervals against a plan's bands for
 // their data's period, then annualise. -> { periodCost, annual, days }.
@@ -252,7 +369,9 @@ OET.estimateFromIntervals = function (tariff, parsed) {
   const r = OET.hourlyRates(tariff);
   let energy = 0;
   for (const iv of parsed.intervals) energy += iv.kwh * (iv.we ? r.weekend : r.weekday)[iv.hour];
-  const periodCost = energy + (r.supplyDaily || 0) * parsed.days;
+  // Peaks differ by month, so the year's demand cost is spread evenly over the period.
+  const demand = tariff.demand ? OET.demandCost(tariff, averageDay(parsed)) : null;
+  const periodCost = energy + ((r.supplyDaily || 0) + (demand ? demand.total / 365 : 0)) * parsed.days;
   const annual = parsed.days ? periodCost * 365 / parsed.days : periodCost;
   return { periodCost, annual, days: parsed.days };
 };
@@ -263,6 +382,7 @@ OET.estimateFromIntervals = function (tariff, parsed) {
 OET.parseUsageCsv = function (text) {
   const sum = {}; const seen = {}; // key dayType|hour -> total ; and per (date|dayType|hour)
   const dailyHour = {}; // dayType|hour -> { dateKey -> kWh }
+  const readings = [];
   for (const line of String(text).split(/\r?\n/)) {
     const c = line.split(',');
     if (c.length < 2) continue;
@@ -275,6 +395,7 @@ OET.parseUsageCsv = function (text) {
     const key = we + '|' + hour;
     (dailyHour[key] = dailyHour[key] || {});
     dailyHour[key][dk] = (dailyHour[key][dk] || 0) + kwh;
+    readings.push([d.getTime(), kwh]);
   }
   const avgArr = (we) => {
     const out = Array(24).fill(0);
@@ -287,6 +408,8 @@ OET.parseUsageCsv = function (text) {
     return out;
   };
   const profile = { weekday: avgArr('wd'), weekend: avgArr('we') };
+  const peaks = peaksFromReadings(readings);
+  if (peaks) profile.peaks = peaks;
   const total = profile.weekday.reduce((a, b) => a + b, 0) * WEEKDAY_DAYS + profile.weekend.reduce((a, b) => a + b, 0) * WEEKEND_DAYS;
   return { profile, annualKwh: Math.round(total) };
 };

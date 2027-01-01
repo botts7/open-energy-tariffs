@@ -82,6 +82,17 @@ The rules are in `prune.mjs`:
   answers an unknown retailer code with an empty list. Check it, then pass
   `--allow-empty "<provider>"`.
 
+## Demand charges
+
+`demand.mjs` maps `demandCharges[]` to `tariff.demand[]`. The structured fields are
+unreliable, so it reads the name and description first:
+- season, days and hours in the text win over `startDate`, `days` and `startTime`;
+- the amount decides between a daily and a monthly price, because `chargePeriod` and the
+  labels contradict each other (daily prices stay under $1 per kW, monthly ones are over $2);
+- a charge of 0 is not stored. Kogan, Powershop, Lumo and Red Energy publish plans like that.
+
+Hours that the source doesn't give are left out of the entry.
+
 ## Verified against a real capture (2026-06-20)
 
 Tested against a live Ergon plan detail. Real-shape fixes already folded in:
@@ -94,5 +105,5 @@ Tested against a live Ergon plan detail. Real-shape fixes already folded in:
 
 Remaining follow-ups (not in the sampled plan): seasonal multi-`tariffPeriod`
 (→ `seasons[]` + `band.seasonRates`), time-varying solar export, stepped/
-`steppedRate` blocks (→ reserved `band.tiers[]`), demand + controlled load. Add a
+`steppedRate` blocks (→ reserved `band.tiers[]`) + controlled load. Add a
 fixture for each as you encounter them.

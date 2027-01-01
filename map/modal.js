@@ -81,6 +81,7 @@ window.OET = window.OET || {};
     add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : OET.isDayType(t) ? 'Day type' : esc(t.kind));
     add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(unit)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(unit)}/kWh`);
     if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${OET.supplyText(t.supply.daily)} ${esc(unit)}/day`);
+    if (OET.hasDemand(t)) add('Demand charge', 'yes, see below');
     add('Source', esc(sName));
     add('Updated', esc(m.updated) + (OET.freshPill ? ' ' + OET.freshPill(m.updated) : ''));
     add('Verified', (m.verified ? 'yes' : 'no') + (OET.maturityPill ? ' ' + OET.maturityPill(OET.countryMaturity(m.country)) : ''));
@@ -123,6 +124,7 @@ window.OET = window.OET || {};
       body += '<table class="oet-tbl"><tbody>'
         + bd.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name)} <span style="color:#94a3b8">${Math.round(b.kwh).toLocaleString()} kWh @ ${b.rate} ${esc(unit)}</span></td><td>${Math.round(b.cost).toLocaleString()} ${esc(unit)}</td></tr>`).join('')
         + `<tr><td>Daily supply × 365</td><td>${Math.round(bd.supply).toLocaleString()} ${esc(unit)}</td></tr>`
+        + OET.demandCostRows(bd.demand, unit)
         + (bd.exportCredit ? `<tr><td>Solar export credit <span style="color:#94a3b8">${Math.round(bd.exportKwh).toLocaleString()} kWh</span></td><td>−${Math.round(bd.exportCredit).toLocaleString()} ${esc(unit)}</td></tr>` : '')
         + `<tr style="font-weight:700;border-top:2px solid #e2e8f0"><td>Total / year</td><td>${Math.round(bd.total).toLocaleString()} ${esc(unit)}</td></tr>`
         + '</tbody></table>';
@@ -139,11 +141,12 @@ window.OET = window.OET || {};
         const gstNote = OET.gstBaselineNote([rec]);
         if (gstNote) body += `<div class="oet-note" style="margin-top:8px">${esc(gstNote)}</div>`;
       }
-      body += `<div class="oet-note" style="margin-top:8px">Based on your usage (~${Math.round(bd.annualKwh).toLocaleString()} kWh/yr), annualised against this plan's own time-of-use bands.</div>`;
+      body += `<div class="oet-note" style="margin-top:8px">Based on your usage (~${Math.round(bd.annualKwh).toLocaleString()} kWh/yr), annualised against this plan's own time-of-use bands. ${esc(OET.demandBasisText(bd.demand))}</div>`;
     }
     body += OET.isDayType(t)
       ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, unit)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
       : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, unit) || '—'}`;
+    body += OET.demandHtml(t, unit);
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
     if (blRec && blRec.tariff && blRec.id !== rec.id && blRec.meta.currency === cur) {
@@ -154,6 +157,7 @@ window.OET = window.OET || {};
       const rows = [];
       if (bd && bdCur) rows.push(['Effective rate /kWh', bd.energy / (bd.annualKwh || 1), bdCur.energy / (bdCur.annualKwh || 1), true, 4]);
       rows.push(['Daily supply', supplyOf(t), supplyOf(blRec.tariff), true, 3]);
+      if (bd && bdCur && (bd.demand || bdCur.demand)) rows.push(['Demand charge / year', bd.demand ? bd.demand.total : 0, bdCur.demand ? bdCur.demand.total : 0, true, 0]);
       const fT = feed(t), fC = feed(blRec.tariff);
       if (fT != null || fC != null) rows.push(['Solar feed-in /kWh', fT || 0, fC || 0, false, 3]);
       if (bd && bdCur) rows.push(['Total / year', bd.total, bdCur.total, true, 0]);
@@ -254,6 +258,11 @@ window.OET = window.OET || {};
       html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : esc(r.tariff.kind));
       html += row('Rate /kWh', (r) => r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => r.rate === minRate : null);
       html += row('Daily supply', (r) => (r.tariff.supply && num(r.tariff.supply.daily) != null) ? `${OET.supplyText(r.tariff.supply.daily)} ${cur(r)}` : '—');
+      if (recs.some((r) => OET.hasDemand(r.tariff))) html += row('Demand charge', (r, i) => {
+        if (!OET.hasDemand(r.tariff)) return 'none';
+        const d = usage ? OET.demandCost(r.tariff, usage) : null;
+        return d ? `~${Math.round(d.total).toLocaleString()} ${cur(r)}/yr` : 'yes';
+      });
       html += row('Export', (r) => (r.tariff.export && r.tariff.export.flatRate != null) ? `${r.tariff.export.flatRate} ${cur(r)}` : '—');
       html += row('Coverage', (r) => { const c = r.meta.coverage || {}; return c.national ? 'National' : (c.postcodes ? c.postcodes.length + ' pc' : (c.gsp ? 'GSP ' + esc(c.gsp) : (c.utilityId ? 'utility' : '—'))); });
       html += row('Source', (r) => esc(sName(r)));
