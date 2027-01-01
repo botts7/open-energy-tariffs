@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Flow Power",
+    "providerId": "au-flow-power",
     "plan": "Standing Offer FY27 SR",
     "customerType": "residential",
     "currency": "AUD",

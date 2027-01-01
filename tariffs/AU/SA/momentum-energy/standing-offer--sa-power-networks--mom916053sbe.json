@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Standing Offer",
     "customerType": "business",
     "currency": "AUD",

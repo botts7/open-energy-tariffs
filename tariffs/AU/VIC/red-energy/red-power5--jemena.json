@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Red Power5",
     "customerType": "residential",
     "currency": "AUD",

@@ -1,0 +1,9 @@
+{
+  "id": "au-globird",
+  "name": "GloBird Energy",
+  "legalName": "GloBird Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "68600285827" }
+  ]
+}

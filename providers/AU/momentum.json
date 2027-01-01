@@ -1,0 +1,9 @@
+{
+  "id": "au-momentum",
+  "name": "Momentum Energy",
+  "legalName": "Momentum Energy Pty Limited",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "42100569159" }
+  ]
+}

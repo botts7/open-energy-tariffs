@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Anytime Standing Offer - Controlled Load",
     "customerType": "business",
     "currency": "AUD",

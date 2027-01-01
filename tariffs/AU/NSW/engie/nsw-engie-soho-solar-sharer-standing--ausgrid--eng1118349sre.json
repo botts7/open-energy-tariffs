@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW ENGIE SOHO Solar Sharer Standing",
     "customerType": "residential",
     "currency": "AUD",

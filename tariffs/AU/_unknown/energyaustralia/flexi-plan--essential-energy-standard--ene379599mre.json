@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Flexi Plan",
     "customerType": "residential",
     "currency": "AUD",

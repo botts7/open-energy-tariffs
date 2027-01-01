@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "MyConnect- daytime economy + CL1 15% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",

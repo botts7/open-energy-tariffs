@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Midday Power Saver Citipower Resi TOU",
     "customerType": "residential",
     "currency": "AUD",

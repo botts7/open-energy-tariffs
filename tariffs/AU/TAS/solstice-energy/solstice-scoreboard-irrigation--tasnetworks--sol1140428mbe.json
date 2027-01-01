@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Solstice Energy",
+    "providerId": "au-solstice",
     "plan": "Solstice Scoreboard Irrigation",
     "customerType": "business",
     "currency": "AUD",

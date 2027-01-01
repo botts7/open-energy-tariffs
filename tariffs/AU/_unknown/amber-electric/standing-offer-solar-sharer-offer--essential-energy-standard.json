@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: Solar Sharer Offer",
     "customerType": "residential",
     "currency": "AUD",

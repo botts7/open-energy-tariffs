@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Battery Saver",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Flex - Demand Time of Use 5 Day Medium Opt Out + CL",
     "customerType": "business",
     "currency": "AUD",

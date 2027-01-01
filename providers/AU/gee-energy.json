@@ -1,0 +1,9 @@
+{
+  "id": "au-gee-energy",
+  "name": "GEE Energy",
+  "legalName": "GEE Power & Gas Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "42636908220" }
+  ]
+}

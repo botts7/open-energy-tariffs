@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Business Saver",
     "customerType": "business",
     "currency": "AUD",

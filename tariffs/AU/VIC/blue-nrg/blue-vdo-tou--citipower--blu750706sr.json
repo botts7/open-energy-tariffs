@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue VDO TOU",
     "customerType": "residential",
     "currency": "AUD",

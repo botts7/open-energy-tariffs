@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Solar Partner Plus - Oct'26 (TOU 5 Day)",
     "customerType": "residential",
     "currency": "AUD",

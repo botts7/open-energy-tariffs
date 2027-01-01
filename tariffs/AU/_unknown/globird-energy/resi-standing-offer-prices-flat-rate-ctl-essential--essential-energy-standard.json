@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "Resi Standing Offer Prices (Flat Rate CTL)-Essential",
     "customerType": "residential",
     "currency": "AUD",

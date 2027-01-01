@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Lumo Energy",
+    "providerId": "au-lumo",
     "plan": "Victorian Default Offer",
     "customerType": "residential",
     "currency": "AUD",

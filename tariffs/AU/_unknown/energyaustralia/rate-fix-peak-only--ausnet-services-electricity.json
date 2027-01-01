@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Rate Fix  - Peak Only",
     "customerType": "residential",
     "currency": "AUD",

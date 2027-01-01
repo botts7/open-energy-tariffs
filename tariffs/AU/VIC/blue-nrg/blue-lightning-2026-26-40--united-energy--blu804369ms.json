@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Lightning 2026 26-40",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: Fixed Rate Small Business",
     "customerType": "business",
     "currency": "AUD",

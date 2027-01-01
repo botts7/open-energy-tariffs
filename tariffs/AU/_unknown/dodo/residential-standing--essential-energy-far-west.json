@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Dodo",
+    "providerId": "au-dodo",
     "plan": "Residential Standing",
     "customerType": "residential",
     "currency": "AUD",

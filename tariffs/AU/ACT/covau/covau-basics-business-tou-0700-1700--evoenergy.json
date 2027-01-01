@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Business TOU 0700-1700",
     "customerType": "business",
     "currency": "AUD",

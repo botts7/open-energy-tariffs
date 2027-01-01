@@ -1,0 +1,9 @@
+{
+  "id": "au-energy-locals",
+  "name": "1st Energy (EL Retail Energy)",
+  "legalName": "EL Retail Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "23606408879" }
+  ]
+}

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Standing Offer Business - 5 Day TOU",
     "customerType": "business",
     "currency": "AUD",

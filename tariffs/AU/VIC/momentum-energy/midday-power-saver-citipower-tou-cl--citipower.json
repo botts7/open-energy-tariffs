@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Midday Power Saver - Citipower TOU + CL",
     "customerType": "residential",
     "currency": "AUD",

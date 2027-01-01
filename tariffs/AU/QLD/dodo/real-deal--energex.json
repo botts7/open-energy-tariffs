@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Dodo",
+    "providerId": "au-dodo",
     "plan": "Real Deal",
     "customerType": "residential",
     "currency": "AUD",

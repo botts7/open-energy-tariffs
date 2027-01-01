@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Solar Max (7 day TOU Interval)",
     "customerType": "residential",
     "currency": "AUD",

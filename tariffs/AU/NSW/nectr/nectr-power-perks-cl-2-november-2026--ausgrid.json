@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Power Perks + CL 2 - November 2026",
     "customerType": "residential",
     "currency": "AUD",

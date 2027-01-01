@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Rate Fix  - 7 Day Interval + CL 1 & 2",
     "customerType": "business",
     "currency": "AUD",

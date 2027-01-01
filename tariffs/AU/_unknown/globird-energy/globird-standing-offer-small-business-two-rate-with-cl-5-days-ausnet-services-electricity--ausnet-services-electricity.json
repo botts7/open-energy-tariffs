@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird STANDING OFFER Small Business (Two Rate With CL 5 days) AusNet Services (electricity)",
     "customerType": "business",
     "currency": "AUD",

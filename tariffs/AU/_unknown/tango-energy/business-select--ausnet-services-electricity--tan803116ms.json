@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Business Select",
     "customerType": "business",
     "currency": "AUD",

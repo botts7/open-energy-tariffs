@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Standing - Oct'26 (Business Transitional Demand)",
     "customerType": "business",
     "currency": "AUD",

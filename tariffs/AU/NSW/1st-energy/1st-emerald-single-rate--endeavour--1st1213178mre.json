@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Emerald - Single Rate",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "AGL Residential Smart Saver",
     "customerType": "residential",
     "currency": "AUD",

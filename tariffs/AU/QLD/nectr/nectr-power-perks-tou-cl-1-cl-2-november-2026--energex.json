@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Power Perks TOU + CL 1 & CL 2 - November 2026",
     "customerType": "residential",
     "currency": "AUD",

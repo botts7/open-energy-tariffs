@@ -1,0 +1,9 @@
+{
+  "id": "au-dodo",
+  "name": "Dodo",
+  "legalName": "M2 Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "15123155840" }
+  ]
+}

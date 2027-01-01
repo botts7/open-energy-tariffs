@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Energy Shapers Plan Essential",
     "customerType": "residential",
     "currency": "AUD",

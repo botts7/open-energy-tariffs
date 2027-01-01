@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Standing Offer - Tariff 22, General Business",
     "customerType": "business",
     "currency": "AUD",

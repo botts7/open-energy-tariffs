@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark Time of Use (A23N) + CL - Jemena - October 2026",
     "customerType": "business",
     "currency": "AUD",

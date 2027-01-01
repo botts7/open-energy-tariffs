@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

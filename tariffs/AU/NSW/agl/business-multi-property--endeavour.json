@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Multi Property",
     "customerType": "business",
     "currency": "AUD",

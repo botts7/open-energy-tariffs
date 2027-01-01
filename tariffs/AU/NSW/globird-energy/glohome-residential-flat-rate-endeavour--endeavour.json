@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "GLOHOME Residential (Flat Rate)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",

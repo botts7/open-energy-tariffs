@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW ENGIE Home Business Standing elec",
     "customerType": "residential",
     "currency": "AUD",

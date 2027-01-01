@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business seasonal TOU + CL 1 - 8% off supply & usage",
     "customerType": "business",
     "currency": "AUD",

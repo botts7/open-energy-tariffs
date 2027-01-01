@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Static",
     "customerType": "residential",
     "currency": "AUD",

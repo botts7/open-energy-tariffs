@@ -1,0 +1,9 @@
+{
+  "id": "au-solstice",
+  "name": "Solstice Energy",
+  "legalName": "Solstice Energy Retail Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "90110370726" }
+  ]
+}

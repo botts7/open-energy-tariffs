@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "ACT Standard Business plan with CL (smart meters)",
     "customerType": "business",
     "currency": "AUD",

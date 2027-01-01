@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Home Select",
     "customerType": "residential",
     "currency": "AUD",

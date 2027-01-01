@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Midday Power Saver Powercor Resi TOU CL",
     "customerType": "residential",
     "currency": "AUD",

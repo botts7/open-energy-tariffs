@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Smart Saver",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Standing Offer (TOU Interval V2)",
     "customerType": "business",
     "currency": "AUD",

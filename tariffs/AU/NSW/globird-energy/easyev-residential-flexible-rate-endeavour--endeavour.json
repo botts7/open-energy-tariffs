@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "EASYEV Residential (Flexible Rate)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",

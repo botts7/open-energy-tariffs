@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Lumo Energy",
+    "providerId": "au-lumo",
     "plan": "Lumo Plus",
     "customerType": "residential",
     "currency": "AUD",

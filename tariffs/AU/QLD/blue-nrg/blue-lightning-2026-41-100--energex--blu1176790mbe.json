@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Lightning 2026 41-100",
     "customerType": "business",
     "currency": "AUD",

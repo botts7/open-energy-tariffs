@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Direct Retain",
     "customerType": "business",
     "currency": "AUD",

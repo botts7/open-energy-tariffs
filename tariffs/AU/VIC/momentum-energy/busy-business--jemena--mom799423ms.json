@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Busy Business",
     "customerType": "business",
     "currency": "AUD",

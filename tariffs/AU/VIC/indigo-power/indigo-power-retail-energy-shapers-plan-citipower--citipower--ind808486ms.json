@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Energy Shapers Plan Citipower",
     "customerType": "business",
     "currency": "AUD",

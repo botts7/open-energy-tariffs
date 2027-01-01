@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Battery Saver with controlled load 2",
     "customerType": "residential",
     "currency": "AUD",

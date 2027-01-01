@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Super Saver Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Business Standing - Single Rate",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Ergon",
     "provider": "Ergon Energy",
+    "providerId": "au-ergon",
     "plan": "Tariff 14C",
     "customerType": "residential",
     "currency": "AUD",

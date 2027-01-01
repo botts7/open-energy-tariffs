@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable Ongoing - Field Sales",
     "customerType": "business",
     "currency": "AUD",

@@ -1,0 +1,9 @@
+{
+  "id": "au-future-x",
+  "name": "Future X Power",
+  "legalName": "Online Power and Gas Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "95164285634" }
+  ]
+}

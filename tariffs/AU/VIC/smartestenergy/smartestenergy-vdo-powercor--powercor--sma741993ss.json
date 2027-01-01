@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "SmartestEnergy",
+    "providerId": "au-smartestenergy",
     "plan": "SmartestEnergy VDO - Powercor",
     "customerType": "business",
     "currency": "AUD",

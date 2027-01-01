@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "WHOLESAVE Resi (Two Rate) estimate-Essential",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Core - Single Rate",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW -ENGIE - NRMA Solar Elec",
     "customerType": "residential",
     "currency": "AUD",

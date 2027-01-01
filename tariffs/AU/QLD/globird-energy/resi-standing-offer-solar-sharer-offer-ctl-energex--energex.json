@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "Resi Standing Offer (Solar Sharer Offer CTL)-Energex",
     "customerType": "residential",
     "currency": "AUD",

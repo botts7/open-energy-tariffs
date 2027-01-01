@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "GEE Energy",
+    "providerId": "au-gee-energy",
     "plan": "GEE Sync",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Essential - RESI Anytime FY27",
     "customerType": "residential",
     "currency": "AUD",

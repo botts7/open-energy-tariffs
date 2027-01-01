@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Home Buzz + CL 2 - October 2026",
     "customerType": "residential",
     "currency": "AUD",

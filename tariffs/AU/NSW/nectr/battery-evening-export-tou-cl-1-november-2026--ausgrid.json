@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Battery Evening Export TOU + CL 1 - November 2026",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Battery Evening Export TOU + CL1&2 - November 2026",
     "customerType": "residential",
     "currency": "AUD",

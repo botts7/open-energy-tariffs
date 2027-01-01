@@ -1,0 +1,9 @@
+{
+  "id": "au-1st-energy",
+  "name": "1st Energy",
+  "legalName": "1st Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "71604999706" }
+  ]
+}

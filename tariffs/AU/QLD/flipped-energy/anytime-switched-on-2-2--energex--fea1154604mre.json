@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Anytime Switched On 2.2!",
     "customerType": "residential",
     "currency": "AUD",

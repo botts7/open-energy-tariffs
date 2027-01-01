@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "NBE Standing Resi VIC Jemena",
     "customerType": "residential",
     "currency": "AUD",

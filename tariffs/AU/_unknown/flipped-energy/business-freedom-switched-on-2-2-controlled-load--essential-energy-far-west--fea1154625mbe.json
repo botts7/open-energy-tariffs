@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Freedom Switched On 2.2! Controlled Load",
     "customerType": "business",
     "currency": "AUD",

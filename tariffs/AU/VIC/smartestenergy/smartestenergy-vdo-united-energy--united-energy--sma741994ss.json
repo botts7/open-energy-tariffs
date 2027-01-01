@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "SmartestEnergy",
+    "providerId": "au-smartestenergy",
     "plan": "SmartestEnergy VDO - United Energy",
     "customerType": "business",
     "currency": "AUD",

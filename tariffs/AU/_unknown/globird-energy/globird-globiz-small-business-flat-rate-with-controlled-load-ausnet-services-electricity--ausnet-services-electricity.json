@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOBIZ Small Business (Flat Rate With Controlled Load)-AusNet Services (electricity)",
     "customerType": "business",
     "currency": "AUD",

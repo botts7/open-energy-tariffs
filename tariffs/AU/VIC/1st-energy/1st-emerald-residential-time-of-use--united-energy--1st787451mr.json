@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Emerald, Residential - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

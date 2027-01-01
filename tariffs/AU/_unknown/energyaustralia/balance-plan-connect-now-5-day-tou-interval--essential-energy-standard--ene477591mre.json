@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Balance Plan - Connect Now (5 day TOU Interval)",
     "customerType": "residential",
     "currency": "AUD",

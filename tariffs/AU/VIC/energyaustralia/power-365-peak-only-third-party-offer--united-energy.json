@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Power 365 - Peak Only - Third Party Offer",
     "customerType": "residential",
     "currency": "AUD",

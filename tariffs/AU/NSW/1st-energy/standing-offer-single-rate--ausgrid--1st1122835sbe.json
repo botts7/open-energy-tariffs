@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Standing Offer - Single Rate",
     "customerType": "business",
     "currency": "AUD",

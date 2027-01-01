@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Connect (MyAccount offer) - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

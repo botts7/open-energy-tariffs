@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "WHOLESAVE Resi (Two Rate CTL) estimate-SAPN",
     "customerType": "residential",
     "currency": "AUD",

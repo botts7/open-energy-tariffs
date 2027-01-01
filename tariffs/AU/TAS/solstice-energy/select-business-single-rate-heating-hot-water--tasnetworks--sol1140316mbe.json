@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Solstice Energy",
+    "providerId": "au-solstice",
     "plan": "Select Business Single Rate + Heating & Hot Water",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower + CL - Citipower - October 2026",
     "customerType": "residential",
     "currency": "AUD",

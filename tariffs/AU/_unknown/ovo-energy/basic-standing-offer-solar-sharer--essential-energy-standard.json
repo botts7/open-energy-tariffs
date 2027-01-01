@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "Basic Standing Offer (Solar Sharer)",
     "customerType": "residential",
     "currency": "AUD",

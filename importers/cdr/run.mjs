@@ -10,6 +10,7 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
+import { auProviderIds } from './providers.mjs';
 import { mapPlanDetail, slug } from './map.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -31,12 +32,13 @@ const plans = await fetchPlans(base);
 console.log(`fetched ${plans.length} plan(s) from ${base}`);
 const work = limit ? plans.slice(0, limit) : plans;
 
+const providerIds = await auProviderIds();
 const seen = new Set();
 let written = 0, skipped = 0;
 for (const p of work) {
   try {
     const detail = await fetchPlanDetail(base, p.planId);
-    const entry = mapPlanDetail(detail, updated ? { updated } : {});
+    const entry = mapPlanDetail(detail, { ...(updated ? { updated } : {}), providerIds });
     if (seen.has(entry.meta.id)) { skipped++; continue; }
     seen.add(entry.meta.id);
 

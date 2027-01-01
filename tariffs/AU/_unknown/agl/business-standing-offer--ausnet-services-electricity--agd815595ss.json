@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Standing Offer",
     "customerType": "business",
     "currency": "AUD",

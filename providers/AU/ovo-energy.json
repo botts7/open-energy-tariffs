@@ -1,0 +1,9 @@
+{
+  "id": "au-ovo-energy",
+  "name": "OVO Energy",
+  "legalName": "OVO Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ACN", "value": "623475089" }
+  ]
+}

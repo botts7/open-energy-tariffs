@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business Rewards - 8% off suppy & usage",
     "customerType": "business",
     "currency": "AUD",

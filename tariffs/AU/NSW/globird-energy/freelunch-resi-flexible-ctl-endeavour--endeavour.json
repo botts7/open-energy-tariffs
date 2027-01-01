@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "FREELUNCH Resi (Flexible CTL)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark Demand (CG) + CL - Citipower - October 2026",
     "customerType": "business",
     "currency": "AUD",

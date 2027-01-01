@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ERC Energy",
+    "providerId": "au-erc-energy",
     "plan": "Standing Offer -  Time of Use",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business seasonal time-of-use plan + controlled load 2",
     "customerType": "business",
     "currency": "AUD",

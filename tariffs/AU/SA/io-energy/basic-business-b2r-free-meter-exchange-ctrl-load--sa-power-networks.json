@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "iO Energy",
+    "providerId": "au-io-energy",
     "plan": "Basic Business (B2R) | Free meter exchange | Ctrl. Load",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Standing Offer (SunSoak)",
     "customerType": "residential",
     "currency": "AUD",

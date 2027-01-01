@@ -1,0 +1,9 @@
+{
+  "id": "au-amber",
+  "name": "Amber Electric",
+  "legalName": "Amber Electric Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "98623603805" }
+  ]
+}

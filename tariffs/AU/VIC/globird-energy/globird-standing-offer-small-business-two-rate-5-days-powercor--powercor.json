@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird STANDING OFFER Small Business (Two Rate 5 days) Powercor",
     "customerType": "business",
     "currency": "AUD",

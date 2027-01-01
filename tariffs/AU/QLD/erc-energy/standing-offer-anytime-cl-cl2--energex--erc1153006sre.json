@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "ERC Energy",
+    "providerId": "au-erc-energy",
     "plan": "Standing  Offer - Anytime + CL & CL2",
     "customerType": "residential",
     "currency": "AUD",

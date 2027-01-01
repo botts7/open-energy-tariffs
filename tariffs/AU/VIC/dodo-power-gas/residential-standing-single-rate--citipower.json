@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Residential Standing - Single Rate",
     "customerType": "residential",
     "currency": "AUD",

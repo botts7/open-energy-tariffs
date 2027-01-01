@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "DMO FY26-27",
     "customerType": "business",
     "currency": "AUD",

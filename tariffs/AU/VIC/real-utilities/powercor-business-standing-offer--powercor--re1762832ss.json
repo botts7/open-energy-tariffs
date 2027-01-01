@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Real Utilities",
+    "providerId": "au-real-utilities",
     "plan": "Powercor - Business Standing Offer",
     "customerType": "business",
     "currency": "AUD",

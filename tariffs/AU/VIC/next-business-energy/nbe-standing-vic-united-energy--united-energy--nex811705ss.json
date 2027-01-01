@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "NBE Standing VIC United Energy",
     "customerType": "business",
     "currency": "AUD",

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePlanId, auDate, currentOffers, nameId, newPlanId, linkSuccessors, isNextVersion } from './identity.mjs';
+import { parsePlanId, auDate, currentOffers, nameId, newPlanId, linkSuccessors, isNextVersion, providerIdOf } from './identity.mjs';
 
 test('a planId splits into offer and version; Victorian ids have no version', () => {
   assert.deepEqual(parsePlanId('RED552800MRE22@EME'), { offer: 'RED552800MRE', version: 22, type: 'MRE' });
@@ -62,4 +62,13 @@ test('isNextVersion: only the version straight after, and never without versions
   assert.ok(!isNextVersion('RED552800MRE19@EME', 'RED552800MRE22@EME'));
   assert.ok(!isNextVersion('RED552800MRE19@EME', 'RED552801MRE20@EME'));
   assert.ok(!isNextVersion('OR2801692SS@VEC', 'OR2801693SS@VEC'));
+});
+
+test('one provider per feed brand, whatever the brandName', () => {
+  const ids = new Set(['au-globird', 'au-arc-energy']);
+  assert.equal(providerIdOf({ brand: 'globird', brandName: 'Globird Energy' }, ids), 'au-globird');
+  assert.equal(providerIdOf({ brand: 'globird', brandName: 'GloBird Energy' }, ids), 'au-globird');
+  assert.equal(providerIdOf({ brand: 'arc-energy ' }, ids), 'au-arc-energy');
+  assert.equal(providerIdOf({ brand: 'newcomer' }, ids), undefined);
+  assert.equal(providerIdOf({}, ids), undefined);
 });

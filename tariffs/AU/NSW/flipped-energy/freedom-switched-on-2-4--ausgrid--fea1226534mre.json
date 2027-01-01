@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Freedom Switched On 2.4!",
     "customerType": "residential",
     "currency": "AUD",

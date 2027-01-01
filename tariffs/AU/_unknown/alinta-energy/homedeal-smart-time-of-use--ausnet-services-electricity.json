@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Smart - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

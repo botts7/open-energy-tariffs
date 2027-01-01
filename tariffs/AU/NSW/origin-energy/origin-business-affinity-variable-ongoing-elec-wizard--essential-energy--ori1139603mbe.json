@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Essential Energy",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable Ongoing - Elec Wizard",
     "customerType": "business",
     "currency": "AUD",

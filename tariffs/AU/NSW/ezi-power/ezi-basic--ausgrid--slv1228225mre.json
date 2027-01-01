@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Ezi Power",
+    "providerId": "au-silver-asset",
     "plan": "Ezi Basic",
     "customerType": "residential",
     "currency": "AUD",

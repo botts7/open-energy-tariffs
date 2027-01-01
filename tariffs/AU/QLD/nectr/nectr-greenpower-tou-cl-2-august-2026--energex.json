@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower TOU + CL 2 - August 2026",
     "customerType": "residential",
     "currency": "AUD",

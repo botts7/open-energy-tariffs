@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "SmartestEnergy",
+    "providerId": "au-smartestenergy",
     "plan": "SmartestEnergy VDO - Jemena",
     "customerType": "business",
     "currency": "AUD",

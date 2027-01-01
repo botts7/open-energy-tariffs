@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Energy Rewards - home with CL 2 6% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",

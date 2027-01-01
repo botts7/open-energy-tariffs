@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Lightning 2026 0-10",
     "customerType": "business",
     "currency": "AUD",

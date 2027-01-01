@@ -43,6 +43,17 @@ npm run build       # regenerate dist/ + index.json
 whose price follows the wholesale market are left out, because the feed only holds an
 estimate for them: Amber Electric's and Flow Power's market plans and Ezi Power's "Ezi Market" plans.
 
+## Which provider is which
+
+The importer sets `meta.providerId` from the feed's `brand` code (`globird` gives
+`au-globird`), because one retailer can write its `brandName` in several ways.
+`meta.provider` keeps the name as published. A brand with no record in `providers/AU/` is
+imported without `providerId`; once the record is added, the next run fills it in.
+
+Company names and numbers in `providers/AU/` come from the AER's public register of
+authorised retailers. They are left out when a brand belongs to several companies (AGL,
+ENGIE, Lumo, ActewAGL) or when the register doesn't name the brand.
+
 ## Which plan is which
 
 Rules in `identity.mjs`, used by `run-au.mjs`:

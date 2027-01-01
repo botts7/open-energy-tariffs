@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Energy Shapers Plan Jemena",
     "customerType": "residential",
     "currency": "AUD",

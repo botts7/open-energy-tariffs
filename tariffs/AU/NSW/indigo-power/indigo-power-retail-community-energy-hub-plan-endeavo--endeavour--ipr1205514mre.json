@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Community Energy Hub plan Endeavo",
     "customerType": "residential",
     "currency": "AUD",

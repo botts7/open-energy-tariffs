@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Quartz - Single Rate + Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

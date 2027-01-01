@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC-ENGIE - Home Business GreenPower elec",
     "customerType": "residential",
     "currency": "AUD",

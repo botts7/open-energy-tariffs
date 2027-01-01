@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Energex - RESI Anytime FY27",
     "customerType": "residential",
     "currency": "AUD",

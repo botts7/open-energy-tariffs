@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "QLD Seniors Offer - 7 Day TOU + CL 2 - $250 Credit",
     "customerType": "residential",
     "currency": "AUD",

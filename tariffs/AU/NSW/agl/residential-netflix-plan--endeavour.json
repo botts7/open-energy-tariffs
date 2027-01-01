@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Netflix Plan",
     "customerType": "residential",
     "currency": "AUD",

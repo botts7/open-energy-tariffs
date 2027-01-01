@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Smart - Single Rate",
     "customerType": "residential",
     "currency": "AUD",

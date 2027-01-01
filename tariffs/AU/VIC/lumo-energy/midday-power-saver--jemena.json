@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Lumo Energy",
+    "providerId": "au-lumo",
     "plan": "Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

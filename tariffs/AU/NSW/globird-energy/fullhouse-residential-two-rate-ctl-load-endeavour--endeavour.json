@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "FULLHOUSE Residential (Two Rate CTL Load)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",

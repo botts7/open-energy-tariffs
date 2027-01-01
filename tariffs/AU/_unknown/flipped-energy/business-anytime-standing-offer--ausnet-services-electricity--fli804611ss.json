@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Anytime Standing Offer",
     "customerType": "business",
     "currency": "AUD",

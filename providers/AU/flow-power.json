@@ -1,0 +1,9 @@
+{
+  "id": "au-flow-power",
+  "name": "Flow Power",
+  "legalName": "Progressive Green Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "27130175343" }
+  ]
+}

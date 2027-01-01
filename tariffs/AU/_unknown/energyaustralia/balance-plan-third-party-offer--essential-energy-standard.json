@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Balance Plan - Third Party Offer",
     "customerType": "residential",
     "currency": "AUD",

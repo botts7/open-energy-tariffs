@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Solar Sharer Offer (Flexible Ref: DM)",
     "customerType": "residential",
     "currency": "AUD",

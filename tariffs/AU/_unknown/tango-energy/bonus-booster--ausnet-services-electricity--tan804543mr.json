@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Bonus Booster",
     "customerType": "residential",
     "currency": "AUD",

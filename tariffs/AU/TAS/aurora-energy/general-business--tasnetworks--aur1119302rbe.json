@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Aurora Energy",
+    "providerId": "au-aurora",
     "plan": "General Business",
     "customerType": "business",
     "currency": "AUD",

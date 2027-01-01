@@ -1,0 +1,9 @@
+{
+  "id": "au-next-business",
+  "name": "Next Business Energy",
+  "legalName": "Next Business Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "91167937555" }
+  ]
+}

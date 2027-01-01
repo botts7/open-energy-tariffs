@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "The EV Plan - OCT2026",
     "customerType": "residential",
     "currency": "AUD",

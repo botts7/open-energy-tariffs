@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Diamond Standing - Single Rate",
     "customerType": "business",
     "currency": "AUD",

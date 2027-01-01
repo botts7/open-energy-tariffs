@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Anytime Standing Offer - Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business low voltage time-of-use demand plan",
     "customerType": "business",
     "currency": "AUD",

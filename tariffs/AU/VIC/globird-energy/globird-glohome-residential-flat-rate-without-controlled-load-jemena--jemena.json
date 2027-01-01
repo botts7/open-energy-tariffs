@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOHOME Residential (Flat Rate Without Controlled Load)-Jemena",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Red Living Energy",
     "customerType": "residential",
     "currency": "AUD",

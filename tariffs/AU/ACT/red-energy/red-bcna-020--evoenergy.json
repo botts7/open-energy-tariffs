@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Red BCNA (020)",
     "customerType": "residential",
     "currency": "AUD",

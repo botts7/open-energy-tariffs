@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "AGL Residential Smart Saver",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue VDO TOU with controlled load",
     "customerType": "residential",
     "currency": "AUD",

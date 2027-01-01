@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "NAB Business",
     "customerType": "business",
     "currency": "AUD",

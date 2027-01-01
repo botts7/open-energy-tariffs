@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable - Zembl - Oct'26 (2 Period TOU)",
     "customerType": "business",
     "currency": "AUD",

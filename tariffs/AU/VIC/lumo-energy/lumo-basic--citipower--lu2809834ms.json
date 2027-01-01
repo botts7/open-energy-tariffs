@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Lumo Energy",
+    "providerId": "au-lumo",
     "plan": "Lumo Basic",
     "customerType": "business",
     "currency": "AUD",

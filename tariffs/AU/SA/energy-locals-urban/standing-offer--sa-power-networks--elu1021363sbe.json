@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Energy Locals Urban",
+    "providerId": "au-energy-locals-urban",
     "plan": "Standing Offer",
     "customerType": "business",
     "currency": "AUD",

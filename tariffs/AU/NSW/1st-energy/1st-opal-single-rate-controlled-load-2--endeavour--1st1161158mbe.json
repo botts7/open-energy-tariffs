@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Opal - Single Rate + Controlled Load 2",
     "customerType": "business",
     "currency": "AUD",

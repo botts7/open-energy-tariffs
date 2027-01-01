@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Standing Offer Midday Power Saver - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

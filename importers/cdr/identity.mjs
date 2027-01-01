@@ -91,3 +91,14 @@ export function linkSuccessors(stored, added, onOffer) {
   }
   return links;
 }
+
+/**
+ * Id of the provider record (providers/AU) for a CDR plan, from the feed's `brand` code:
+ * GloBird writes its brandName in two ways, but brand is always "globird". The code can
+ * hold stray spaces. Undefined when `ids` (a Set) has no such record, so a new retailer
+ * can still be imported.
+ */
+export function providerIdOf(plan, ids) {
+  const id = `au-${slug(plan.brand || '')}`;
+  return ids?.has(id) ? id : undefined;
+}

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Home 365 - Time of Use with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

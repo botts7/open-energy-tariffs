@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Solar Sharer Offer (Flexible Ref: TUCL)",
     "customerType": "residential",
     "currency": "AUD",

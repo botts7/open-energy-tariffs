@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Energy Shapers Plan AusNet Services (electricity)",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Home Hustle",
     "customerType": "residential",
     "currency": "AUD",

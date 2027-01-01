@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  STANDING OFFER Residential (Flexible Rate With CL) United Energy",
     "customerType": "residential",
     "currency": "AUD",

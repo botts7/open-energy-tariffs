@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Standing Offer Flat Rate",
     "customerType": "residential",
     "currency": "AUD",

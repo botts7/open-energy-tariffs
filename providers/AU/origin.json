@@ -1,0 +1,9 @@
+{
+  "id": "au-origin",
+  "name": "Origin Energy",
+  "legalName": "Origin Energy Electricity Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "33071052287" }
+  ]
+}

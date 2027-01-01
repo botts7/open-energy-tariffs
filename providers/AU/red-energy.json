@@ -1,0 +1,9 @@
+{
+  "id": "au-red-energy",
+  "name": "Red Energy",
+  "legalName": "Red Energy Pty Limited",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "60107479372" }
+  ]
+}

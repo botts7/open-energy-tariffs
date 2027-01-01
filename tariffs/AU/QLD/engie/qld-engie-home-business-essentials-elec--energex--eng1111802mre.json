@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "QLD _ ENGIE Home Business Essentials Elec",
     "customerType": "residential",
     "currency": "AUD",

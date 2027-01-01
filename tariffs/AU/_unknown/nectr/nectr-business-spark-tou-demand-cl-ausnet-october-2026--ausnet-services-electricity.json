@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark TOU Demand + CL - AusNet - October 2026",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Dodo",
+    "providerId": "au-dodo",
     "plan": "Business Standing",
     "customerType": "business",
     "currency": "AUD",

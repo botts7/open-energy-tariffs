@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Solar Partner Plus",
     "customerType": "residential",
     "currency": "AUD",

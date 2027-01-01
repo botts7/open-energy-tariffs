@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

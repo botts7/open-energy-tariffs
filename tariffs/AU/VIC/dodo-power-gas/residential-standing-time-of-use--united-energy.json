@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Residential Standing - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

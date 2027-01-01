@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower - United Energy - October 2026",
     "customerType": "residential",
     "currency": "AUD",

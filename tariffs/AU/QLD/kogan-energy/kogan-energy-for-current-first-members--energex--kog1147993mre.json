@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Kogan Energy",
+    "providerId": "au-kogan",
     "plan": "Kogan Energy for current FIRST members",
     "customerType": "residential",
     "currency": "AUD",

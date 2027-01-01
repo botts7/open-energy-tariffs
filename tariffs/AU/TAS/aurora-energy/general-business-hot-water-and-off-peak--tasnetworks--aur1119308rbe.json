@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Aurora Energy",
+    "providerId": "au-aurora",
     "plan": "General Business, Hot Water and Off-Peak",
     "customerType": "business",
     "currency": "AUD",

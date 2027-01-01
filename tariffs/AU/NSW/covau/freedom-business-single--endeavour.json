@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business Single",
     "customerType": "business",
     "currency": "AUD",

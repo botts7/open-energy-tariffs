@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "SolarMax QLD Energex Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

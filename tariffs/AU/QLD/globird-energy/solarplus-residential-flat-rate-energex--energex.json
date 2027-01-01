@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "SOLARPLUS Residential (Flat Rate)-Energex",
     "customerType": "residential",
     "currency": "AUD",

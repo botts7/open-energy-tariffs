@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Solar Max",
     "customerType": "residential",
     "currency": "AUD",

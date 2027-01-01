@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  FOUR4FREE Residential (Two Rate  With CL) Citipower",
     "customerType": "residential",
     "currency": "AUD",

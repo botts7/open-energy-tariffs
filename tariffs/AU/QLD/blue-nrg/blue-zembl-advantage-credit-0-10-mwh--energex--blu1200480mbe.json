@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Zembl Advantage Credit 0-10 Mwh",
     "customerType": "business",
     "currency": "AUD",

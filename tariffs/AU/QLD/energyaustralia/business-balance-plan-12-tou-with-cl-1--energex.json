@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Balance Plan 12 - TOU with CL 1",
     "customerType": "business",
     "currency": "AUD",

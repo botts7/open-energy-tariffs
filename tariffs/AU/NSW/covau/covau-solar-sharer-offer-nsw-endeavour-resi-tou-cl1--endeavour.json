@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Solar Sharer Offer NSW Endeavour Resi TOU CL1",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Static",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Super Saver Business TOU 5 Day Demand",
     "customerType": "business",
     "currency": "AUD",

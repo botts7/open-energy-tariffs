@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Powershop",
+    "providerId": "au-powershop",
     "plan": "Solar Sharer",
     "customerType": "residential",
     "currency": "AUD",

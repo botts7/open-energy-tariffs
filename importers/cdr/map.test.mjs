@@ -17,6 +17,14 @@ test('mapPlanDetail maps the REAL Ergon Tariff 12D capture to expected canonical
   assert.deepEqual(got, expected);
 });
 
+test('mapPlanDetail points to the provider record of the feed brand, when there is one', () => {
+  const detail = read('fixtures/ergon-tariff12d.detail.json');
+  const { meta } = mapPlanDetail(detail, { providerIds: new Set(['au-ergon']) });
+  assert.equal(meta.providerId, 'au-ergon');
+  assert.equal(meta.provider, 'Ergon Energy');
+  assert.equal('providerId' in mapPlanDetail(detail, { providerIds: new Set(['au-agl']) }).meta, false);
+});
+
 test('CDR inclusive end times become exclusive (20:59 -> 21:00, wrap kept)', () => {
   const got = mapPlanDetail(read('fixtures/ergon-tariff12d.detail.json'), { updated: '2026-06-20' });
   const peak = got.tariff.import.schedule.find((s) => s.band === 'peak');

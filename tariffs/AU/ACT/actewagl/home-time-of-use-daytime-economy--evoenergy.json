@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Home time-of-use daytime economy",
     "customerType": "residential",
     "currency": "AUD",

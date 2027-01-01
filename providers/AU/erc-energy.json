@@ -1,0 +1,9 @@
+{
+  "id": "au-erc-energy",
+  "name": "ERC Energy",
+  "legalName": "ERC Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ACN", "value": "629720994" }
+  ]
+}

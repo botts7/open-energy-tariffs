@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ERC Energy",
+    "providerId": "au-erc-energy",
     "plan": "Standing Offer -   Time of Use + CL1",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: Fixed Rate Small Business",
     "customerType": "business",
     "currency": "AUD",

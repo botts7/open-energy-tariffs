@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Lumo Energy",
+    "providerId": "au-lumo",
     "plan": "Victorian Default Offer",
     "customerType": "residential",
     "currency": "AUD",

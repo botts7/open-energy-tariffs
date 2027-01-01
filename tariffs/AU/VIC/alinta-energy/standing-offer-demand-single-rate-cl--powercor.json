@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Standing Offer - Demand Single Rate + CL",
     "customerType": "residential",
     "currency": "AUD",

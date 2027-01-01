@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Standing Offer - Two Period Time of Use + CL",
     "customerType": "residential",
     "currency": "AUD",

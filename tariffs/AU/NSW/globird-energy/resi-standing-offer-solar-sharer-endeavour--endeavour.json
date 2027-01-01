@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "Resi Standing Offer (Solar Sharer)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",

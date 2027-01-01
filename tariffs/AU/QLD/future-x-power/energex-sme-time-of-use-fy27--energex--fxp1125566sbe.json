@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Energex - SME Time of Use FY27",
     "customerType": "business",
     "currency": "AUD",

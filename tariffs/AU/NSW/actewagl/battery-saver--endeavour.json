@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Battery Saver",
     "customerType": "residential",
     "currency": "AUD",

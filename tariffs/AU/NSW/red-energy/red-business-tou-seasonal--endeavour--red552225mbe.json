@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Red Business (TOU Seasonal)",
     "customerType": "business",
     "currency": "AUD",

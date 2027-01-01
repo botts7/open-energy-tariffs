@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable Ongoing - CheapBills",
     "customerType": "business",
     "currency": "AUD",

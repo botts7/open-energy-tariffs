@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Residential Standing - Time of Use with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

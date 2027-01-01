@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "ULTRAEASY Residential (Two Rate)-Essential",
     "customerType": "residential",
     "currency": "AUD",

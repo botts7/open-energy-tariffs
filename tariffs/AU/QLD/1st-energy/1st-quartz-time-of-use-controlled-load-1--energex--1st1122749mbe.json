@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Quartz - Time of Use + Controlled Load 1",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Solar Max - Time of Use with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Midday Power Saver Ausnet Resi TOU",
     "customerType": "residential",
     "currency": "AUD",

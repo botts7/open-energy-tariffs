@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "Midday Power Saver Standing Offer",
     "customerType": "residential",
     "currency": "AUD",

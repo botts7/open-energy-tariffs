@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Static",
     "customerType": "business",
     "currency": "AUD",

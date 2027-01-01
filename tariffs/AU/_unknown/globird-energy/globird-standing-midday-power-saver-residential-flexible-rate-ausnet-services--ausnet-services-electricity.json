@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  STANDING Midday Power Saver Residential (Flexible Rate) AusNet Services",
     "customerType": "residential",
     "currency": "AUD",

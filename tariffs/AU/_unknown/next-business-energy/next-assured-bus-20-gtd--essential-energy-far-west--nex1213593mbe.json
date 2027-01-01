@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "Next Assured Bus 20% GTD",
     "customerType": "business",
     "currency": "AUD",

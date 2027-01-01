@@ -1,0 +1,9 @@
+{
+  "id": "au-silver-asset",
+  "name": "Ezi Power",
+  "legalName": "Ezi Power Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "11631775105" }
+  ]
+}

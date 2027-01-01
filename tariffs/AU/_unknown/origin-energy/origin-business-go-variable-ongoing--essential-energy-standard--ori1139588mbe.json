@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Go Variable Ongoing",
     "customerType": "business",
     "currency": "AUD",

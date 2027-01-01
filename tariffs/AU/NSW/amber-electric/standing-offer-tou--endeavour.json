@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: TOU",
     "customerType": "residential",
     "currency": "AUD",

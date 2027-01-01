@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable - Zembl - Oct'26 (TOU 5 Day)",
     "customerType": "business",
     "currency": "AUD",

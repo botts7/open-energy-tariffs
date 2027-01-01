@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Standing Offer",
     "customerType": "business",
     "currency": "AUD",

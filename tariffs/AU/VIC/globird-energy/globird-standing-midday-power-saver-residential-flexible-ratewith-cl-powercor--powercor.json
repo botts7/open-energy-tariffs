@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  STANDING Midday Power Saver Residential (Flexible RateWith CL) Powercor",
     "customerType": "residential",
     "currency": "AUD",

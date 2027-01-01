@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Ezi Power",
+    "providerId": "au-silver-asset",
     "plan": "Ezi Basic Business",
     "customerType": "business",
     "currency": "AUD",

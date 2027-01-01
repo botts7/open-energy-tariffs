@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business Single + CL1",
     "customerType": "business",
     "currency": "AUD",

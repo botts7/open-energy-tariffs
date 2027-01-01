@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Business Single",
     "customerType": "business",
     "currency": "AUD",

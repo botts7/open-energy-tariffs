@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: TOU + Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

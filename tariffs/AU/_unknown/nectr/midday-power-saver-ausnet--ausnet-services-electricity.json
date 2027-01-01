@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Midday Power Saver - Ausnet",
     "customerType": "residential",
     "currency": "AUD",

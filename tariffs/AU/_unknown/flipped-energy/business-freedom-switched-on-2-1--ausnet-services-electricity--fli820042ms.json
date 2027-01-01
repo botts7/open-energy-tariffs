@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Freedom Switched On 2.1!",
     "customerType": "business",
     "currency": "AUD",

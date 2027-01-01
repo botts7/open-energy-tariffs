@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Demand + CL - 25% off supply & usage - Compare&Connect",
     "customerType": "residential",
     "currency": "AUD",

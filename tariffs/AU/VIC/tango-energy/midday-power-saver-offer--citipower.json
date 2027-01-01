@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Midday Power Saver Offer",
     "customerType": "residential",
     "currency": "AUD",

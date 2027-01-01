@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Midday Power Saver + Controlled Load - Jemena",
     "customerType": "residential",
     "currency": "AUD",

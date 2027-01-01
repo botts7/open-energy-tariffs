@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Megawatt 2026",
     "customerType": "business",
     "currency": "AUD",

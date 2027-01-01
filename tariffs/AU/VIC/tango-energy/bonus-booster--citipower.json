@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Bonus Booster",
     "customerType": "residential",
     "currency": "AUD",

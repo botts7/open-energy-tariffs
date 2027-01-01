@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC-ENGIE Business Flyer Elec",
     "customerType": "business",
     "currency": "AUD",

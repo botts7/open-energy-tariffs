@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC -_ENGIE Seniors Elec",
     "customerType": "residential",
     "currency": "AUD",

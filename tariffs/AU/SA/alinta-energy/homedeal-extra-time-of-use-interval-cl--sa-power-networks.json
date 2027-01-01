@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Extra - Time of Use (Interval) + CL",
     "customerType": "residential",
     "currency": "AUD",

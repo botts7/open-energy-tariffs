@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "ZEROHERO VPP Residential (Flexible Rate CTL)-Energex",
     "customerType": "residential",
     "currency": "AUD",

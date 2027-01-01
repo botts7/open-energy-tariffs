@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  STANDING OFFER Small Business (Flat Rate  With Controlled Load)-Citipower",
     "customerType": "business",
     "currency": "AUD",

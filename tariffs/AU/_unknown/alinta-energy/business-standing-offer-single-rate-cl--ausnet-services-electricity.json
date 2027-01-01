@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Business Standing Offer - Single Rate + CL",
     "customerType": "business",
     "currency": "AUD",

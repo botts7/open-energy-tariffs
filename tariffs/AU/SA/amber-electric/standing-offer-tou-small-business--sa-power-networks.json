@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: TOU Small Business",
     "customerType": "business",
     "currency": "AUD",

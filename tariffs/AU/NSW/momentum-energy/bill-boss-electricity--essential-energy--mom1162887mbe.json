@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Essential Energy",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Bill Boss Electricity",
     "customerType": "business",
     "currency": "AUD",

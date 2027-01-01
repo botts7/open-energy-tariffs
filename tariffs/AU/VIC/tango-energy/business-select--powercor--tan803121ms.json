@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Business Select",
     "customerType": "business",
     "currency": "AUD",

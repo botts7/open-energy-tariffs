@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Rate Fix  - Peak with Controlled Load 1 & 2",
     "customerType": "business",
     "currency": "AUD",

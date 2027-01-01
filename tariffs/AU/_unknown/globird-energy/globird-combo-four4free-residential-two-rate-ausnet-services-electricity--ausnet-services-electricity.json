@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  Combo FOUR4FREE Residential (Two Rate) AusNet Services (electricity)",
     "customerType": "residential",
     "currency": "AUD",

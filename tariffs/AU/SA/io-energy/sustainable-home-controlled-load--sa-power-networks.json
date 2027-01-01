@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "iO Energy",
+    "providerId": "au-io-energy",
     "plan": "Sustainable Home | Controlled load",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "NBE Standing VIC Powercor",
     "customerType": "business",
     "currency": "AUD",
