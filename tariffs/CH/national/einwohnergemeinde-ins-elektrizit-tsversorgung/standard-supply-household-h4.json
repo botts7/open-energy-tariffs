@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Ins, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Ins, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-ins-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Steiner Energie AG",
     "provider": "Steiner Energie AG",
+    "providerId": "ch-steiner-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

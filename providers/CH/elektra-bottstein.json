@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-bottstein",
+  "name": "Elektra Böttstein",
+  "country": "CH",
+  "website": "https://www.elektra-boettstein.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103358869"
+    }
+  ]
+}

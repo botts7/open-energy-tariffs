@@ -1,0 +1,12 @@
+{
+  "id": "ch-steiner-energie-ag",
+  "name": "Steiner Energie AG",
+  "country": "CH",
+  "website": "https://www.steiner-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105942401"
+    }
+  ]
+}

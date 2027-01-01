@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Rüderswil Genossenschaft",
     "provider": "Elektra Rüderswil Genossenschaft",
+    "providerId": "ch-elektra-ruderswil-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

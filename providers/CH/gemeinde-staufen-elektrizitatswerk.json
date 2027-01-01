@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-staufen-elektrizitatswerk",
+  "name": "Gemeinde Staufen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.staufen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112558321"
+    }
+  ]
+}

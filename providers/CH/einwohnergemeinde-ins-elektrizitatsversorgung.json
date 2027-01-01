@@ -1,0 +1,11 @@
+{
+  "id": "ch-einwohnergemeinde-ins-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Ins, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112571600"
+    }
+  ]
+}

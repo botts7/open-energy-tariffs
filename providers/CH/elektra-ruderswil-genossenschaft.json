@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-ruderswil-genossenschaft",
+  "name": "Elektra Rüderswil Genossenschaft",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100576536"
+    }
+  ]
+}

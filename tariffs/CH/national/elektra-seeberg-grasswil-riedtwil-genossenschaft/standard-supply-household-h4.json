@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Seeberg-Grasswil-Riedtwil Genossenschaft",
     "provider": "Elektra Seeberg-Grasswil-Riedtwil Genossenschaft",
+    "providerId": "ch-elektra-seeberg-grasswil-riedtwil-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

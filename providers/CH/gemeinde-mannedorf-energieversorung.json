@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-mannedorf-energieversorung",
+  "name": "Gemeinde Männedorf, Energieversorung",
+  "country": "CH",
+  "website": "https://www.maennedorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116176409"
+    }
+  ]
+}

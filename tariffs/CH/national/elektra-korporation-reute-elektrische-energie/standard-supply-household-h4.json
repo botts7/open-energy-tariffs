@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Korporation Reute, Elektrische Energie",
     "provider": "Elektra-Korporation Reute, Elektrische Energie",
+    "providerId": "ch-elektra-korporation-reute-elektrische-energie",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

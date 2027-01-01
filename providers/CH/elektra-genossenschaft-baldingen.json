@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-genossenschaft-baldingen",
+  "name": "Elektra Genossenschaft Baldingen",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102120880"
+    }
+  ]
+}
