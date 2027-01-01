@@ -46,6 +46,12 @@ jobs:
           node importers/cre-fr/run.mjs --option HPHC --updated "$UPDATED"
           node importers/cre-fr/run.mjs --option TEMPO --updated "$UPDATED"
 
+      # Its reachability from a runner is unproven too. It logs a warning that
+      # lists the stored plans no longer on offer.
+      - name: France (MyElectricalData — market offers)
+        continue-on-error: true
+        run: node importers/myelectricaldata-fr/run.mjs --updated "$UPDATED"
+
       # --- Dev-lane stats offices: public APIs, CI-reachability unproven. Don't let
       #     one unreachable source fail the whole monthly refresh. ---
       - name: Switzerland (ElCom / LINDAS)
@@ -61,6 +67,13 @@ jobs:
         continue-on-error: true
         run: node importers/statice-is/run.mjs --updated "$UPDATED"
 
+      # After the two French refreshes: a second reading of EDF's prices, and price sheets that
+      # changed at their address. A warning only, it never blocks the refresh.
+      - name: France — cross-check prices and price sheets
+        run: |
+          node importers/myelectricaldata-fr/check-run.mjs \
+            || echo "::warning title=French price check::It found a difference or could not run. See this step's log."
+
       - name: Validate + PII + build
         run: npm run validate && npm run pii && npm run build
 
@@ -73,7 +86,9 @@ jobs:
           title: 'data: monthly tariff refresh (national stats offices)'
           body: |
             Automated **monthly** refresh of the key-less national tariff importers
-            (DK, NL, Eurostat, FR — plus CH/FI/NO/IS where the runner can reach them).
+            (DK, NL, Eurostat, FR — plus FR market offers and CH/FI/NO/IS where the runner
+            can reach them). Warnings on the run page list French plans no longer on offer and
+            French prices or price sheets that need a look.
             Review the `tariffs/**` diff before merging. Any source unreachable from
             the runner is skipped (see the run log). Re-runs update THIS same PR.
           add-paths: |

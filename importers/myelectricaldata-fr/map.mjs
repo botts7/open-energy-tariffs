@@ -45,6 +45,18 @@ function onSupplierSite(url, provider) {
   return u.protocol === 'https:' && (u.hostname === host || u.hostname.endsWith(`.${host}`));
 }
 
+// Opens meta.notes of every entry made here, so that stored ones can be told apart.
+const CREDIT = 'Source: MyElectricalData (https://www.myelectricaldata.fr)';
+
+/** Stored plans of this importer that today's import did not return: no longer on offer, or withdrawn. */
+export function notReturned(stored, entries) {
+  const returned = new Set(entries.map((e) => e.meta.id));
+  return stored
+    .filter(({ meta }) => meta.notes?.startsWith(CREDIT) && !returned.has(meta.id))
+    .map(({ meta }) => meta.id)
+    .sort();
+}
+
 /** Why a row is not imported on `today`, or null when it is. */
 export function skipReason(row, provider, today) {
   if (provider === 'EDF' && REGULATED.has(row.name)) return 'regulated tariff (from the CRE)';
@@ -85,7 +97,7 @@ export function mapOffer(row, provider, { updated } = {}) {
 
   const from = parisDay(row.valid_from), to = parisDay(row.valid_to);
   const notes =
-    'Source: MyElectricalData (https://www.myelectricaldata.fr), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), modified: monthly subscription converted to a daily charge. The licence does not cover the rights of the supplier.' +
+    CREDIT + ', licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), modified: monthly subscription converted to a daily charge. The licence does not cover the rights of the supplier.' +
     ` Prices read in the supplier's price sheet (meta.sourceUrl)${row.source_read_on ? ` on ${row.source_read_on}` : ''}.` +
     ` Tax included. Prices for contracts signed from ${from}${to ? ` to ${to}` : ''}.` +
     (isHpHc ? DEFAULT_HC_NOTES : '');

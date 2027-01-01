@@ -17,6 +17,9 @@ canonical v1 entries.
 node importers/myelectricaldata-fr/run.mjs --updated 2027-01-01
 ```
 
+The monthly refresh (`scheduled-tariffs.yml`) runs it. One warning lists the stored plans that
+today's catalogue no longer returns.
+
 ## Check
 
 ```
@@ -25,7 +28,8 @@ node importers/myelectricaldata-fr/check-run.mjs
 
 Changes no file. It compares two independent readings of EDF's regulated tariffs, the CRE entries and
 MyElectricalData's reading of EDF's own sheets, and exits 1 when they disagree. It also downloads
-each price sheet and says whether its address still serves the file the prices were read in.
+each price sheet and says whether its address still serves the file the prices were read in. The monthly
+refresh runs it last, as a warning that does not block.
 
 A supplier can replace a sheet at the same address. The checksum shows it, but does not keep the
 old edition: a `source_url` that is a dated copy on web.archive.org does, and the importer accepts
