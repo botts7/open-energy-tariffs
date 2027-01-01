@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "FR",
     "provider": "Plenitude",
+    "providerId": "fr-plenitude",
     "plan": "Plenifix 1 an HP/HC 30 kVA",
     "customerType": "residential",
     "currency": "EUR",

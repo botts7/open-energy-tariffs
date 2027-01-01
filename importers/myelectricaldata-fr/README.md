@@ -38,7 +38,8 @@ one when the copied address is on the supplier's own site.
 ## Add a supplier
 
 Once its rows have a `source_url`, open the price sheet, compare a few prices, and add the
-supplier and its web domain to `SHEET_HOSTS` in `map.mjs`.
+supplier and its web domain to `SHEET_HOSTS` in `map.mjs`. If it has a record in `providers/FR`,
+add its id to `PROVIDER_IDS` too, so that its plans get `meta.providerId`.
 
 ## Caveats
 

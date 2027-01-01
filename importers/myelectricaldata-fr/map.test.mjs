@@ -37,6 +37,13 @@ test('Base: a flat plan that keeps the source document and the credit line', () 
   assert.equal(Number(((tariff.supply.daily * 365) / 12).toFixed(5)), 15);
 });
 
+test('a supplier with a record is referenced, another one is not', () => {
+  const { providerId } = mapOffer(row(), 'Plenitude').meta;
+  assert.equal(providerId, 'fr-plenitude');
+  assert.equal(JSON.parse(readFileSync(new URL('../../providers/FR/plenitude.json', import.meta.url))).id, providerId);
+  assert.equal('providerId' in mapOffer(row(), 'Mint Énergie').meta, false);
+});
+
 test('HP/HC: the off-peak hours are marked as a default', () => {
   const { meta, tariff } = mapOffer(hpHc(), 'Plenitude');
   assert.equal(tariff.kind, 'tou');
