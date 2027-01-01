@@ -546,7 +546,7 @@ OET.initSidebar = function () {
       let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''}${variant ? ' · ' + variant : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + OET.priceUnit(m)}${OET.hasDemand(r.tariff) ? ' + demand charge' : ''}${r.located ? '' : ' · (no map area)'}`;
       if (usage) sub += r._cost == null ? (OET.isDayType(r.tariff) ? ' · no yearly estimate' : ' · cost n/a') : ` · ~${Math.round(r._cost).toLocaleString()} ${OET.priceUnit(m)}/yr`;
       const subEl = h('div', { class: 'sb-sub', text: sub });
-      if (usage && baseline != null && r._cost != null && !isCurrent) {
+      if (usage && baseline != null && r._cost != null && !isCurrent && OET.baselineComparable(r)) {
         const d = r._cost - baseline;
         subEl.appendChild(h('span', { class: d < 0 ? 'sb-save' : 'sb-cost', text: ` · ${d < 0 ? 'save ' : '+'}${Math.abs(Math.round(d)).toLocaleString()} ${m.currency}/yr` }));
       }
