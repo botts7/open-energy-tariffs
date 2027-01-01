@@ -92016,10 +92016,1860 @@
   },
   "PE": {
     "": {
+      "Adinelsa": [
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-cajatambo",
+          "plan": "BT5B No Residencial - PSE CAJATAMBO",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-cangallo-asquipata",
+          "plan": "BT5B No Residencial - PSE CANGALLO-ASQUIPATA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-canta",
+          "plan": "BT5B No Residencial - PSE CANTA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-charape",
+          "plan": "BT5B No Residencial - PSE CHARAPE",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-chuquibamba",
+          "plan": "BT5B No Residencial - PSE CHUQUIBAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-coracora-marcabamba",
+          "plan": "BT5B No Residencial - PSE CORACORA-MARCABAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-gracias-a-dios",
+          "plan": "BT5B No Residencial - PSE GRACIAS A DIOS",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-hongos",
+          "plan": "BT5B No Residencial - PSE HONGOS",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-huarochiri",
+          "plan": "BT5B No Residencial - PSE HUAROCHIRI",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-humay-pampano",
+          "plan": "BT5B No Residencial - PSE HUMAY PAMPANO",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-lunahuana",
+          "plan": "BT5B No Residencial - PSE LUNAHUANA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-pormacana-barranca-1ra-y-2da-etapa",
+          "plan": "BT5B No Residencial - PSE PORMACANA, BARRANCA 1RA y 2DA ETAPA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-quicacha",
+          "plan": "BT5B No Residencial - PSE QUICACHA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-quinches",
+          "plan": "BT5B No Residencial - PSE QUINCHES",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-quiparacra",
+          "plan": "BT5B No Residencial - PSE QUIPARACRA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-santa-leonor",
+          "plan": "BT5B No Residencial - PSE SANTA LEONOR",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-pse-yauyos",
+          "plan": "BT5B No Residencial - PSE YAUYOS",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-castrovirreyna-huaytara",
+          "plan": "BT5B No Residencial - SER CASTROVIRREYNA-HUAYTARA",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-chacas-san-luis",
+          "plan": "BT5B No Residencial - SER CHACAS SAN LUIS",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-cora-cora-ayacucho-sur",
+          "plan": "BT5B No Residencial - SER CORA CORA, AYACUCHO SUR",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-datem-del-maranon",
+          "plan": "BT5B No Residencial - SER DATEM DEL MARAÑON",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-pse-huaura-sayan",
+          "plan": "BT5B No Residencial - SER PSE HUAURA SAYÁN",
+          "verified": false
+        },
+        {
+          "id": "pe-adinelsa-bt5b-no-residencial-ser-pse-yauca-del-rosario",
+          "plan": "BT5B No Residencial - SER PSE YAUCA DEL ROSARIO",
+          "verified": false
+        }
+      ],
       "Peru (regulated)": [
         {
           "id": "pe-bt5b-residential-flat",
           "plan": "BT5B Residencial",
+          "verified": false
+        }
+      ],
+      "Chavimochic": [
+        {
+          "id": "pe-chavimochic-bt5b-no-residencial-chao",
+          "plan": "BT5B No Residencial - CHAO",
+          "verified": false
+        },
+        {
+          "id": "pe-chavimochic-bt5b-no-residencial-ser-chao",
+          "plan": "BT5B No Residencial - SER CHAO",
+          "verified": false
+        },
+        {
+          "id": "pe-chavimochic-bt5b-no-residencial-ser-tanguche-desarenador",
+          "plan": "BT5B No Residencial - SER TANGUCHE DESARENADOR",
+          "verified": false
+        },
+        {
+          "id": "pe-chavimochic-bt5b-no-residencial-tanguche-desarenador",
+          "plan": "BT5B No Residencial - TANGUCHE DESARENADOR",
+          "verified": false
+        }
+      ],
+      "Coelvisac": [
+        {
+          "id": "pe-coelvisac-bt5b-no-residencial-andahuasi",
+          "plan": "BT5B No Residencial - ANDAHUASI",
+          "verified": false
+        },
+        {
+          "id": "pe-coelvisac-bt5b-no-residencial-hospicio",
+          "plan": "BT5B No Residencial - HOSPICIO",
+          "verified": false
+        },
+        {
+          "id": "pe-coelvisac-bt5b-no-residencial-olmos-motupe-illimo",
+          "plan": "BT5B No Residencial - OLMOS-MOTUPE-ILLIMO",
+          "verified": false
+        },
+        {
+          "id": "pe-coelvisac-bt5b-no-residencial-tierras-nuevas-olmos",
+          "plan": "BT5B No Residencial - Tierras Nuevas- Olmos",
+          "verified": false
+        },
+        {
+          "id": "pe-coelvisac-bt5b-no-residencial-villacuri",
+          "plan": "BT5B No Residencial - VILLACURÍ",
+          "verified": false
+        }
+      ],
+      "Edelsa": [
+        {
+          "id": "pe-edelsa-bt5b-no-residencial-edelsa",
+          "plan": "BT5B No Residencial - EDELSA",
+          "verified": false
+        }
+      ],
+      "Egepsa": [
+        {
+          "id": "pe-egepsa-bt5b-no-residencial-pangoa-2",
+          "plan": "BT5B No Residencial - PANGOA 2",
+          "verified": false
+        }
+      ],
+      "Eilhicha": [
+        {
+          "id": "pe-eilhicha-bt5b-no-residencial-chacas",
+          "plan": "BT5B No Residencial - CHACAS",
+          "verified": false
+        },
+        {
+          "id": "pe-eilhicha-bt5b-no-residencial-ser-chacas",
+          "plan": "BT5B No Residencial - SER CHACAS",
+          "verified": false
+        }
+      ],
+      "Electro Dunas": [
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-chavina",
+          "plan": "BT5B No Residencial - CHAVIÑA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-chincha",
+          "plan": "BT5B No Residencial - CHINCHA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-chincha-baja-densidad",
+          "plan": "BT5B No Residencial - CHINCHA BAJA DENSIDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-coracora",
+          "plan": "BT5B No Residencial - CORACORA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-huaytara-chocorvos",
+          "plan": "BT5B No Residencial - HUAYTARÁ-CHOCORVOS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-ica",
+          "plan": "BT5B No Residencial - ICA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-incuyo",
+          "plan": "BT5B No Residencial - INCUYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-nasca",
+          "plan": "BT5B No Residencial - NASCA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-nasca-palpa-puquio",
+          "plan": "BT5B No Residencial - NASCA-PALPA-PUQUIO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-nasca-rural",
+          "plan": "BT5B No Residencial - NASCA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-palpa-rural",
+          "plan": "BT5B No Residencial - PALPA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-paracas",
+          "plan": "BT5B No Residencial - PARACAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-pausa",
+          "plan": "BT5B No Residencial - PAUSA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-pisco",
+          "plan": "BT5B No Residencial - PISCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-pisco-urbano-rural",
+          "plan": "BT5B No Residencial - PISCO URBANO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-puquio",
+          "plan": "BT5B No Residencial - PUQUIO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-puquio-rural",
+          "plan": "BT5B No Residencial - PUQUIO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-santa-margarita-tacama",
+          "plan": "BT5B No Residencial - SANTA MARGARITA-TACAMA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-tacama",
+          "plan": "BT5B No Residencial - TACAMA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-dunas-bt5b-no-residencial-tambo-quemado",
+          "plan": "BT5B No Residencial - TAMBO QUEMADO",
+          "verified": false
+        }
+      ],
+      "Electro Oriente": [
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-bagua-jaen",
+          "plan": "BT5B No Residencial - BAGUA-JAÉN",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-bagua-jaen-rural",
+          "plan": "BT5B No Residencial - BAGUA-JAÉN RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-bellavista-bellavista-urbano-rural",
+          "plan": "BT5B No Residencial - BELLAVISTA, BELLAVISTA URBANO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-bellavista-rural",
+          "plan": "BT5B No Residencial - BELLAVISTA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-caballococha",
+          "plan": "BT5B No Residencial - CABALLOCOCHA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-chachapoyas",
+          "plan": "BT5B No Residencial - CHACHAPOYAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-chachapoyas-rural",
+          "plan": "BT5B No Residencial - CHACHAPOYAS RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-contamana",
+          "plan": "BT5B No Residencial - CONTAMANA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-gera",
+          "plan": "BT5B No Residencial - GERA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-indiana",
+          "plan": "BT5B No Residencial - INDIANA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-iquitos",
+          "plan": "BT5B No Residencial - IQUITOS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-iquitos-rural-orellana",
+          "plan": "BT5B No Residencial - IQUITOS RURAL, ORELLANA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-jumbilla",
+          "plan": "BT5B No Residencial - JUMBILLA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-lagunas-jenaro-herrera",
+          "plan": "BT5B No Residencial - LAGUNAS, JENARO HERRERA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-moyobamba",
+          "plan": "BT5B No Residencial - MOYOBAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-moyobamba-rural",
+          "plan": "BT5B No Residencial - MOYOBAMBA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-nauta",
+          "plan": "BT5B No Residencial - NAUTA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-padrecocha",
+          "plan": "BT5B No Residencial - PADRECOCHA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-pomahuaca",
+          "plan": "BT5B No Residencial - POMAHUACA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-pongo-de-caynarachi",
+          "plan": "BT5B No Residencial - PONGO DE CAYNARACHI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-pse-nuevo-seasme",
+          "plan": "BT5B No Residencial - PSE NUEVO SEASME",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-pucara",
+          "plan": "BT5B No Residencial - PUCARÁ",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-requena",
+          "plan": "BT5B No Residencial - REQUENA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-rioja-oriente",
+          "plan": "BT5B No Residencial - RIOJA ORIENTE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-rodriguez-de-mendoza",
+          "plan": "BT5B No Residencial - RODRIGUEZ DE MENDOZA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-san-ignacio",
+          "plan": "BT5B No Residencial - SAN IGNACIO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-bellavista",
+          "plan": "BT5B No Residencial - SER BELLAVISTA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-chachapoyas",
+          "plan": "BT5B No Residencial - SER CHACHAPOYAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-electro-oriente",
+          "plan": "BT5B No Residencial - SER ELECTRO ORIENTE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-islandia",
+          "plan": "BT5B No Residencial - SER ISLANDIA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-napo-curacay",
+          "plan": "BT5B No Residencial - SER NAPO-CURACAY",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-pisuquia",
+          "plan": "BT5B No Residencial - SER PISUQUIA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-pongo-de-caynarachi",
+          "plan": "BT5B No Residencial - SER PONGO DE CAYNARACHI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-san-ignacio",
+          "plan": "BT5B No Residencial - SER SAN IGNACIO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-san-lorenzo",
+          "plan": "BT5B No Residencial - SER SAN LORENZO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-ser-yurimaguas",
+          "plan": "BT5B No Residencial - SER YURIMAGUAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-tabaconas",
+          "plan": "BT5B No Residencial - TABACONAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-tamshiyacu",
+          "plan": "BT5B No Residencial - TAMSHIYACU",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-tarapoto",
+          "plan": "BT5B No Residencial - TARAPOTO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-tarapoto-rural",
+          "plan": "BT5B No Residencial - TARAPOTO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-oriente-bt5b-no-residencial-yurimaguas",
+          "plan": "BT5B No Residencial - YURIMAGUAS",
+          "verified": false
+        }
+      ],
+      "Electro Pangoa": [
+        {
+          "id": "pe-electro-pangoa-bt5b-no-residencial-pangoa",
+          "plan": "BT5B No Residencial - PANGOA",
+          "verified": false
+        }
+      ],
+      "Electro Puno": [
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-antauta",
+          "plan": "BT5B No Residencial - ANTAUTA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-antauta-amazonia",
+          "plan": "BT5B No Residencial - ANTAUTA AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ayaviri",
+          "plan": "BT5B No Residencial - AYAVIRI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-azangaro",
+          "plan": "BT5B No Residencial - AZÁNGARO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-azangaro-amazonia",
+          "plan": "BT5B No Residencial - AZÁNGARO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-azangaro-rural",
+          "plan": "BT5B No Residencial - AZÁNGARO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ilave-pomata",
+          "plan": "BT5B No Residencial - ILAVE-POMATA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-juliaca",
+          "plan": "BT5B No Residencial - JULIACA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-juliaca-rural",
+          "plan": "BT5B No Residencial - JULIACA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-puno",
+          "plan": "BT5B No Residencial - PUNO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-puno-baja-densidad",
+          "plan": "BT5B No Residencial - PUNO BAJA DENSIDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-san-gaban",
+          "plan": "BT5B No Residencial - SAN GABÁN",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-san-gaban-amazonia",
+          "plan": "BT5B No Residencial - SAN GABÁN AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-amantani",
+          "plan": "BT5B No Residencial - SER AMANTANI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-ayaviri",
+          "plan": "BT5B No Residencial - SER AYAVIRI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-azangaro",
+          "plan": "BT5B No Residencial - SER AZÁNGARO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-azangaro-amazonia",
+          "plan": "BT5B No Residencial - SER AZÁNGARO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-juliaca",
+          "plan": "BT5B No Residencial - SER JULIACA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-puno",
+          "plan": "BT5B No Residencial - SER PUNO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-san-gaban",
+          "plan": "BT5B No Residencial - SER SAN GABÁN",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-san-gaban-amazonia",
+          "plan": "BT5B No Residencial - SER SAN GABÁN AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-puno-bt5b-no-residencial-ser-taquile",
+          "plan": "BT5B No Residencial - SER TAQUILE",
+          "verified": false
+        }
+      ],
+      "Electro Sur Este": [
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-abancay",
+          "plan": "BT5B No Residencial - ABANCAY",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-abancay-rural",
+          "plan": "BT5B No Residencial - ABANCAY RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-andahuaylas",
+          "plan": "BT5B No Residencial - ANDAHUAYLAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-chacapuente",
+          "plan": "BT5B No Residencial - CHACAPUENTE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-chumbivilcas",
+          "plan": "BT5B No Residencial - CHUMBIVILCAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-chuquibambilla",
+          "plan": "BT5B No Residencial - CHUQUIBAMBILLA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-combapata",
+          "plan": "BT5B No Residencial - COMBAPATA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-cusco",
+          "plan": "BT5B No Residencial - CUSCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-la-convencion",
+          "plan": "BT5B No Residencial - LA CONVENCIÓN",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-la-convencion-rural",
+          "plan": "BT5B No Residencial - LA CONVENCIÓN RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-la-convencion-rural-amazonia",
+          "plan": "BT5B No Residencial - LA CONVENCIÓN RURAL AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-machupicchu",
+          "plan": "BT5B No Residencial - MACHUPICCHU",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-mazuko",
+          "plan": "BT5B No Residencial - MAZUKO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-puerto-maldonado",
+          "plan": "BT5B No Residencial - PUERTO MALDONADO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-puerto-maldonado-rural-inapari-iberia",
+          "plan": "BT5B No Residencial - PUERTO MALDONADO RURAL, IÑAPARI, IBERIA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-apurimac-y-valle-sagrado",
+          "plan": "BT5B No Residencial - SER APURIMAC Y VALLE SAGRADO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-iberia",
+          "plan": "BT5B No Residencial - SER IBERIA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-machupicchu",
+          "plan": "BT5B No Residencial - SER MACHUPICCHU",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-machupicchu-amazonia",
+          "plan": "BT5B No Residencial - SER MACHUPICCHU AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-mazuco",
+          "plan": "BT5B No Residencial - SER MAZUCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-quispicanchis",
+          "plan": "BT5B No Residencial - SER QUISPICANCHIS",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-valle-sagrado-amazonia",
+          "plan": "BT5B No Residencial - SER VALLE SAGRADO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-vilcanota",
+          "plan": "BT5B No Residencial - SER VILCANOTA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-ser-yauri",
+          "plan": "BT5B No Residencial - SER YAURI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-sicuani",
+          "plan": "BT5B No Residencial - SICUANI",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-sicuani-rural",
+          "plan": "BT5B No Residencial - SICUANI RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-valle-sagrado-1",
+          "plan": "BT5B No Residencial - VALLE SAGRADO 1",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-valle-sagrado-1-amazonia",
+          "plan": "BT5B No Residencial - VALLE SAGRADO 1 AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-valle-sagrado-2",
+          "plan": "BT5B No Residencial - VALLE SAGRADO 2",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-valle-sagrado-3",
+          "plan": "BT5B No Residencial - VALLE SAGRADO 3",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-sur-este-bt5b-no-residencial-yauri",
+          "plan": "BT5B No Residencial - YAURI",
+          "verified": false
+        }
+      ],
+      "Electro Tocache": [
+        {
+          "id": "pe-electro-tocache-bt5b-no-residencial-ser-tocache",
+          "plan": "BT5B No Residencial - SER TOCACHE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-tocache-bt5b-no-residencial-tocache",
+          "plan": "BT5B No Residencial - TOCACHE",
+          "verified": false
+        }
+      ],
+      "Electro Ucayali": [
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-aguaytia",
+          "plan": "BT5B No Residencial - AGUAYTÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-atalaya",
+          "plan": "BT5B No Residencial - ATALAYA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-campo-verde",
+          "plan": "BT5B No Residencial - CAMPO VERDE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-pucallpa",
+          "plan": "BT5B No Residencial - PUCALLPA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-ser-atalaya",
+          "plan": "BT5B No Residencial - SER ATALAYA",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-ser-pucallpa-campo-verde",
+          "plan": "BT5B No Residencial - SER PUCALLPA-CAMPO VERDE",
+          "verified": false
+        },
+        {
+          "id": "pe-electro-ucayali-bt5b-no-residencial-ser-purus",
+          "plan": "BT5B No Residencial - SER PURUS",
+          "verified": false
+        }
+      ],
+      "Electrocentro": [
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-aucayacu",
+          "plan": "BT5B No Residencial - AUCAYACU",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-aucayacu-amazonia",
+          "plan": "BT5B No Residencial - AUCAYACU AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ayacucho",
+          "plan": "BT5B No Residencial - AYACUCHO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ayacucho-rural",
+          "plan": "BT5B No Residencial - AYACUCHO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ayacucho-rural-amazonia",
+          "plan": "BT5B No Residencial - AYACUCHO RURAL AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-cangallo-llusita",
+          "plan": "BT5B No Residencial - CANGALLO-LLUSITA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-carhuamayo",
+          "plan": "BT5B No Residencial - CARHUAMAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-carhuamayo-amazonia",
+          "plan": "BT5B No Residencial - CARHUAMAYO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-chalhuamayo-satipo",
+          "plan": "BT5B No Residencial - CHALHUAMAYO-SATIPO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-chanchamayo",
+          "plan": "BT5B No Residencial - CHANCHAMAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huancavelica-ciudad",
+          "plan": "BT5B No Residencial - HUANCAVELICA CIUDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huancavelica-rural",
+          "plan": "BT5B No Residencial - HUANCAVELICA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huancayo",
+          "plan": "BT5B No Residencial - HUANCAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanta-ciudad",
+          "plan": "BT5B No Residencial - HUANTA CIUDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanta-rural",
+          "plan": "BT5B No Residencial - HUANTA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco",
+          "plan": "BT5B No Residencial - HUÁNUCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco-amazonia",
+          "plan": "BT5B No Residencial - HUÁNUCO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco-rural-1",
+          "plan": "BT5B No Residencial - HUÁNUCO RURAL 1",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco-rural-1-amazonia",
+          "plan": "BT5B No Residencial - HUÁNUCO RURAL 1 AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco-rural-2",
+          "plan": "BT5B No Residencial - HUÁNUCO RURAL 2",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-huanuco-rural-2-amazonia",
+          "plan": "BT5B No Residencial - HUÁNUCO RURAL 2 AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-junin",
+          "plan": "BT5B No Residencial - JUNÍN",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-oroya",
+          "plan": "BT5B No Residencial - OROYA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pampas",
+          "plan": "BT5B No Residencial - PAMPAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pampas-amazonia",
+          "plan": "BT5B No Residencial - PAMPAS AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pasco",
+          "plan": "BT5B No Residencial - PASCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pasco-rural",
+          "plan": "BT5B No Residencial - PASCO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pichanaki",
+          "plan": "BT5B No Residencial - PICHANAKI",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pozuzo-pozuzo-urbano-rural",
+          "plan": "BT5B No Residencial - POZUZO, POZUZO URBANO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-pozuzo-rural",
+          "plan": "BT5B No Residencial - POZUZO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-san-francisco-san-francisco-urbano",
+          "plan": "BT5B No Residencial - SAN FRANCISCO, SAN FRANCISCO URBANO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-san-jose",
+          "plan": "BT5B No Residencial - SAN JOSÉ",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-aislados-electrocentro",
+          "plan": "BT5B No Residencial - SER AISLADOS ELECTROCENTRO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-aucayacu",
+          "plan": "BT5B No Residencial - SER AUCAYACU",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-aucayacu-amazonia",
+          "plan": "BT5B No Residencial - SER AUCAYACU AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-carhuamayo",
+          "plan": "BT5B No Residencial - SER CARHUAMAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-carhuamayo-amazonia",
+          "plan": "BT5B No Residencial - SER CARHUAMAYO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-huancavelica",
+          "plan": "BT5B No Residencial - SER HUANCAVELICA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-huanuco",
+          "plan": "BT5B No Residencial - SER HUANUCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-huanuco-amazonia",
+          "plan": "BT5B No Residencial - SER HUÁNUCO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-mantaro-ayacucho",
+          "plan": "BT5B No Residencial - SER MANTARO AYACUCHO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-mantaro-ayacucho-amazonia",
+          "plan": "BT5B No Residencial - SER MANTARO AYACUCHO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-mantaro-huancavelica",
+          "plan": "BT5B No Residencial - SER MANTARO HUANCAVELICA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-mantaro-huancavelica-amazonia",
+          "plan": "BT5B No Residencial - SER MANTARO HUANCAVELICA AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-mantaro-huancayo",
+          "plan": "BT5B No Residencial - SER MANTARO HUANCAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-pasco",
+          "plan": "BT5B No Residencial - SER PASCO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-pasco-amazonia",
+          "plan": "BT5B No Residencial - SER PASCO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-tarma-chanchamayo",
+          "plan": "BT5B No Residencial - SER TARMA-CHANCHAMAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-tarma-chanchamayo-amazonia",
+          "plan": "BT5B No Residencial - SER TARMA-CHANCHAMAYO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-tingo-maria",
+          "plan": "BT5B No Residencial - SER TINGO MARIA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-tingo-maria-amazonia",
+          "plan": "BT5B No Residencial - SER TINGO MARIA AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-valle-mantaro",
+          "plan": "BT5B No Residencial - SER VALLE MANTARO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-valle-mantaro-amazonia",
+          "plan": "BT5B No Residencial - SER VALLE MANTARO AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-yaupi",
+          "plan": "BT5B No Residencial - SER YAUPI",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-ser-yaupi-amazonia",
+          "plan": "BT5B No Residencial - SER YAUPI AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tablachaca",
+          "plan": "BT5B No Residencial - TABLACHACA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tarma",
+          "plan": "BT5B No Residencial - TARMA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tarma-rural",
+          "plan": "BT5B No Residencial - TARMA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tingo-maria",
+          "plan": "BT5B No Residencial - TINGO MARÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tingo-maria-rural",
+          "plan": "BT5B No Residencial - TINGO MARÍA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-tingo-maria-rural-amazonia",
+          "plan": "BT5B No Residencial - TINGO MARÍA RURAL AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-1",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 1",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-2-rural",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 2 RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-2-urbano",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 2 URBANO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-3",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 3",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-4",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 4",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-valle-del-mantaro-4-amazonia",
+          "plan": "BT5B No Residencial - VALLE DEL MANTARO 4 AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrocentro-bt5b-no-residencial-yaupi",
+          "plan": "BT5B No Residencial - YAUPI",
+          "verified": false
+        }
+      ],
+      "Electronoroeste": [
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-ayabaca-las-lomas",
+          "plan": "BT5B No Residencial - AYABACA, LAS LOMAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-bajo-piura",
+          "plan": "BT5B No Residencial - BAJO PIURA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-catacaos",
+          "plan": "BT5B No Residencial - CATACAOS",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-chulucanas-chulucanas-urbano-rural",
+          "plan": "BT5B No Residencial - CHULUCANAS, CHULUCANAS URBANO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-corrales",
+          "plan": "BT5B No Residencial - CORRALES",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-el-arenal",
+          "plan": "BT5B No Residencial - EL ARENAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-frontera",
+          "plan": "BT5B No Residencial - FRONTERA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-huancabamba-huarmaca",
+          "plan": "BT5B No Residencial - HUANCABAMBA-HUARMACA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-huancabamba-huarmaca-amazonia",
+          "plan": "BT5B No Residencial - HUANCABAMBA-HUARMACA AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-mancora-urbano",
+          "plan": "BT5B No Residencial - MÁNCORA URBANO",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-paita",
+          "plan": "BT5B No Residencial - PAITA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-piura",
+          "plan": "BT5B No Residencial - PIURA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-santo-domingo-chalaco-i-y-ii",
+          "plan": "BT5B No Residencial - SANTO DOMINGO-CHALACO I Y II",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-ser-la-nina",
+          "plan": "BT5B No Residencial - SER LA NINA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-ser-piura-chulucanas",
+          "plan": "BT5B No Residencial - SER PIURA,CHULUCANAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-ser-tumbes",
+          "plan": "BT5B No Residencial - SER TUMBES",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-sullana",
+          "plan": "BT5B No Residencial - SULLANA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-sullana-ii-y-iii-poechos-ser-sullana",
+          "plan": "BT5B No Residencial - SULLANA II Y III (POECHOS), SER SULLANA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-talara",
+          "plan": "BT5B No Residencial - TALARA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-tumbes",
+          "plan": "BT5B No Residencial - TUMBES",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-tumbes-rural",
+          "plan": "BT5B No Residencial - TUMBES RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-zarumilla",
+          "plan": "BT5B No Residencial - ZARUMILLA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-zarumilla-rural",
+          "plan": "BT5B No Residencial - ZARUMILLA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronoroeste-bt5b-no-residencial-zorritos",
+          "plan": "BT5B No Residencial - ZORRITOS",
+          "verified": false
+        }
+      ],
+      "Electronorte": [
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-bambamarca",
+          "plan": "BT5B No Residencial - BAMBAMARCA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-bambamarca-rural",
+          "plan": "BT5B No Residencial - BAMBAMARCA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-chiclayo",
+          "plan": "BT5B No Residencial - CHICLAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-chiclayo-baja-densidad",
+          "plan": "BT5B No Residencial - CHICLAYO BAJA DENSIDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-chongoyape",
+          "plan": "BT5B No Residencial - CHONGOYAPE",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-chota",
+          "plan": "BT5B No Residencial - CHOTA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-chota-rural",
+          "plan": "BT5B No Residencial - CHOTA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-cutervo",
+          "plan": "BT5B No Residencial - CUTERVO",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-niepos",
+          "plan": "BT5B No Residencial - NIEPOS",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-olmos",
+          "plan": "BT5B No Residencial - OLMOS",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-querocoto",
+          "plan": "BT5B No Residencial - QUEROCOTO",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-ser-bambamarca",
+          "plan": "BT5B No Residencial - SER BAMBAMARCA",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-ser-chiclayo",
+          "plan": "BT5B No Residencial - SER CHICLAYO",
+          "verified": false
+        },
+        {
+          "id": "pe-electronorte-bt5b-no-residencial-ser-chongoyape",
+          "plan": "BT5B No Residencial - SER CHONGOYAPE",
+          "verified": false
+        }
+      ],
+      "Electrosur": [
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-ilo",
+          "plan": "BT5B No Residencial - ILO",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-moquegua",
+          "plan": "BT5B No Residencial - MOQUEGUA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-moquegua-rural",
+          "plan": "BT5B No Residencial - MOQUEGUA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-puquina-omate-ubinas",
+          "plan": "BT5B No Residencial - PUQUINA-OMATE-UBINAS",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-ser-inclan",
+          "plan": "BT5B No Residencial - SER INCLAN",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-ser-torata",
+          "plan": "BT5B No Residencial - SER TORATA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-tacna",
+          "plan": "BT5B No Residencial - TACNA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-tarata",
+          "plan": "BT5B No Residencial - TARATA",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-tomasiri",
+          "plan": "BT5B No Residencial - TOMASIRI",
+          "verified": false
+        },
+        {
+          "id": "pe-electrosur-bt5b-no-residencial-yarada",
+          "plan": "BT5B No Residencial - YARADA",
+          "verified": false
+        }
+      ],
+      "Emsemsa": [
+        {
+          "id": "pe-emsemsa-bt5b-no-residencial-paramonga",
+          "plan": "BT5B No Residencial - PARAMONGA",
+          "verified": false
+        }
+      ],
+      "Emseusa": [
+        {
+          "id": "pe-emseusa-bt5b-no-residencial-utcubamba",
+          "plan": "BT5B No Residencial - UTCUBAMBA",
+          "verified": false
+        }
+      ],
+      "Esempat": [
+        {
+          "id": "pe-esempat-bt5b-no-residencial-ser-valle-pativilca",
+          "plan": "BT5B No Residencial - SER VALLE PATIVILCA",
+          "verified": false
+        }
+      ],
+      "Hidrandina": [
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-cajabamba",
+          "plan": "BT5B No Residencial - CAJABAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-cajamarca",
+          "plan": "BT5B No Residencial - CAJAMARCA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-cajamarca-baja-densidad",
+          "plan": "BT5B No Residencial - CAJAMARCA BAJA DENSIDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-cajamarca-rural",
+          "plan": "BT5B No Residencial - CAJAMARCA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-caraz-carhuaz-huaraz",
+          "plan": "BT5B No Residencial - CARAZ-CARHUAZ-HUARAZ",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-casma",
+          "plan": "BT5B No Residencial - CASMA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-casma-rural",
+          "plan": "BT5B No Residencial - CASMA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-catilluc",
+          "plan": "BT5B No Residencial - CATILLUC",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-celendin",
+          "plan": "BT5B No Residencial - CELENDÍN",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-chimbote",
+          "plan": "BT5B No Residencial - CHIMBOTE",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-chimbote-rural",
+          "plan": "BT5B No Residencial - CHIMBOTE RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-chiquian",
+          "plan": "BT5B No Residencial - CHIQUIÁN",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-guadalupe",
+          "plan": "BT5B No Residencial - GUADALUPE",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-guadalupe-rural",
+          "plan": "BT5B No Residencial - GUADALUPE RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-huallanca",
+          "plan": "BT5B No Residencial - HUALLANCA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-huamachuco",
+          "plan": "BT5B No Residencial - HUAMACHUCO",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-huari",
+          "plan": "BT5B No Residencial - HUARI",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-huarmey",
+          "plan": "BT5B No Residencial - HUARMEY",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-namora",
+          "plan": "BT5B No Residencial - NAMORA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-nepena",
+          "plan": "BT5B No Residencial - NEPEÑA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-otuzco-motil-florida",
+          "plan": "BT5B No Residencial - OTUZCO-MOTIL-FLORIDA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-paijan-malabrigo",
+          "plan": "BT5B No Residencial - PAIJÁN-MALABRIGO",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-pallasca",
+          "plan": "BT5B No Residencial - PALLASCA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-pomabamba",
+          "plan": "BT5B No Residencial - POMABAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-porcon-la-pajuela",
+          "plan": "BT5B No Residencial - PORCÓN-LA PAJUELA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-quiruvilca",
+          "plan": "BT5B No Residencial - QUIRUVILCA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-santa",
+          "plan": "BT5B No Residencial - SANTA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-santa-rural",
+          "plan": "BT5B No Residencial - SANTA RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-cajamarca",
+          "plan": "BT5B No Residencial - SER CAJAMARCA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-cajamarca-norte",
+          "plan": "BT5B No Residencial - SER CAJAMARCA NORTE",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-catilluc",
+          "plan": "BT5B No Residencial - SER CATILLUC",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-chimbote",
+          "plan": "BT5B No Residencial - SER CHIMBOTE",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-huari",
+          "plan": "BT5B No Residencial - SER HUARI",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-huaymey",
+          "plan": "BT5B No Residencial - SER HUAYMEY",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-tayabamba-amazonia",
+          "plan": "BT5B No Residencial - SER TAYABAMBA AMAZONÍA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-ticapampa",
+          "plan": "BT5B No Residencial - SER TICAPAMPA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ser-trujillo",
+          "plan": "BT5B No Residencial - SER TRUJILLO",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-sihuas",
+          "plan": "BT5B No Residencial - SIHUAS",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-tayabamba",
+          "plan": "BT5B No Residencial - TAYABAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-ticapampa",
+          "plan": "BT5B No Residencial - TICAPAMPA",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-trujillo",
+          "plan": "BT5B No Residencial - TRUJILLO",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-trujillo-baja-densidad",
+          "plan": "BT5B No Residencial - TRUJILLO BAJA DENSIDAD",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-trujillo-rural",
+          "plan": "BT5B No Residencial - TRUJILLO RURAL",
+          "verified": false
+        },
+        {
+          "id": "pe-hidrandina-bt5b-no-residencial-viru",
+          "plan": "BT5B No Residencial - VIRÚ",
+          "verified": false
+        }
+      ],
+      "Luz del Sur": [
+        {
+          "id": "pe-luz-del-sur-bt5b-no-residencial-canete",
+          "plan": "BT5B No Residencial - CAÑETE",
+          "verified": false
+        },
+        {
+          "id": "pe-luz-del-sur-bt5b-no-residencial-lima-sur",
+          "plan": "BT5B No Residencial - LIMA SUR",
+          "verified": false
+        },
+        {
+          "id": "pe-luz-del-sur-bt5b-no-residencial-lunahuana",
+          "plan": "BT5B No Residencial - LUNAHUANÁ",
+          "verified": false
+        }
+      ],
+      "Pluz Energía Perú": [
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-canta",
+          "plan": "BT5B No Residencial - CANTA",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-churin",
+          "plan": "BT5B No Residencial - CHURÍN",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-hoyos-acos",
+          "plan": "BT5B No Residencial - HOYOS-ACOS",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-huacho",
+          "plan": "BT5B No Residencial - HUACHO",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-huaral-chancay",
+          "plan": "BT5B No Residencial - HUARAL-CHANCAY",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-lima-norte",
+          "plan": "BT5B No Residencial - LIMA NORTE",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-pativilca",
+          "plan": "BT5B No Residencial - PATIVILCA",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-ravira-pacaraos",
+          "plan": "BT5B No Residencial - RAVIRA-PACARAOS",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-sayan-humaya",
+          "plan": "BT5B No Residencial - SAYÁN-HUMAYA",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-ser-chillon",
+          "plan": "BT5B No Residencial - SER CHILLÓN",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-supe-barranca",
+          "plan": "BT5B No Residencial - SUPE-BARRANCA",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-valle-del-caral",
+          "plan": "BT5B No Residencial - VALLE DEL CARAL",
+          "verified": false
+        },
+        {
+          "id": "pe-pluz-energia-peru-bt5b-no-residencial-yaso",
+          "plan": "BT5B No Residencial - YASO",
+          "verified": false
+        }
+      ],
+      "SEAL": [
+        {
+          "id": "pe-seal-bt5b-no-residencial-acari-chala",
+          "plan": "BT5B No Residencial - ACARI-CHALA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-arequipa",
+          "plan": "BT5B No Residencial - AREQUIPA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-atico",
+          "plan": "BT5B No Residencial - ATICO",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-bella-union-chala",
+          "plan": "BT5B No Residencial - BELLA UNIÓN-CHALA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-camana",
+          "plan": "BT5B No Residencial - CAMANÁ",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-caraveli",
+          "plan": "BT5B No Residencial - CARAVELÍ",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-chuquibamba",
+          "plan": "BT5B No Residencial - CHUQUIBAMBA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-cotahuasi",
+          "plan": "BT5B No Residencial - COTAHUASI",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-islay",
+          "plan": "BT5B No Residencial - ISLAY",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-majes-siguas",
+          "plan": "BT5B No Residencial - MAJES-SIGUAS",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ocona",
+          "plan": "BT5B No Residencial - OCOÑA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-orcopampa",
+          "plan": "BT5B No Residencial - ORCOPAMPA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-reparticion-la-cano",
+          "plan": "BT5B No Residencial - REPARTICIÓN-LA CANO",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ser-arcata",
+          "plan": "BT5B No Residencial - SER ARCATA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ser-chuquibamba-iv-etapa",
+          "plan": "BT5B No Residencial - SER CHUQUIBAMBA IV ETAPA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ser-colca",
+          "plan": "BT5B No Residencial - SER COLCA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ser-cotahuasi",
+          "plan": "BT5B No Residencial - SER COTAHUASI",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-ser-huanca",
+          "plan": "BT5B No Residencial - SER HUANCA",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-valle-de-majes",
+          "plan": "BT5B No Residencial - VALLE DE MAJES",
+          "verified": false
+        },
+        {
+          "id": "pe-seal-bt5b-no-residencial-valle-del-colca",
+          "plan": "BT5B No Residencial - VALLE DEL COLCA",
+          "verified": false
+        }
+      ],
+      "Sersa": [
+        {
+          "id": "pe-sersa-bt5b-no-residencial-rioja",
+          "plan": "BT5B No Residencial - RIOJA",
           "verified": false
         }
       ]
