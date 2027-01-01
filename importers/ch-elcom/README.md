@@ -39,7 +39,8 @@ Adds the missing `providers/CH/` records: name, website and company number (`CH-
 publishes them on LINDAS. Existing records are not changed. A website is kept only if it
 answers, and a number only if its check digit is right (ElCom also uses made-up `999.999.xxx`
 numbers). `run.mjs` sets `meta.providerId` when a record matches the operator's name, so run this
-first when a new year brings new operators.
+first when a new year brings new operators. `--period 2026` reads an earlier year, for operators
+that have left the list since.
 
 ## Notes
 

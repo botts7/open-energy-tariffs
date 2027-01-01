@@ -1,13 +1,17 @@
 // Add the missing providers/CH records from ElCom's operator list. Existing records are left
-// as they are, so they can be completed by hand.
+// as they are, so they can be completed by hand. The list is the latest year's unless --period
+// names another one, for operators that have left it since.
 //
-//   node importers/ch-elcom/run-providers.mjs [--dry]
+//   node importers/ch-elcom/run-providers.mjs [--period 2026] [--dry]
 import { mkdir, writeFile } from 'node:fs/promises';
 import { loadProviderIds } from '../_lib/providers.mjs';
 import { fetchOperators } from './fetch.mjs';
 import { mapOperator, siteHost } from './providers.mjs';
 
 const dry = process.argv.includes('--dry');
+const at = process.argv.indexOf('--period');
+const period = at === -1 ? undefined : process.argv[at + 1];
+if (at !== -1 && !/^\d{4}$/.test(period ?? '')) throw new Error('--period must be a year');
 const dir = new URL('../../providers/CH/', import.meta.url);
 
 /** The site's address, https if it answers there, or undefined when it answers nowhere. */
@@ -25,7 +29,7 @@ async function liveSite(host) {
 }
 
 const known = await loadProviderIds('CH');
-const operators = await fetchOperators();
+const operators = await fetchOperators({ period });
 const todo = operators.filter((op) => !known.has(mapOperator(op).id));
 const ids = todo.map((op) => mapOperator(op).id);
 const twice = ids.filter((id, i) => ids.indexOf(id) !== i);
