@@ -1,16 +1,10 @@
 name: validate
 
 on:
+  # No paths filter: `validate` is meant to be a required check on main, and a PR
+  # that skips the workflow would wait for it forever. Keep the job name too, since
+  # the branch ruleset selects the check by that name.
   pull_request:
-    paths:
-      - 'tariffs/**'
-      - 'schema/**'
-      - 'scripts/**'
-      - 'importers/**'
-      - 'adapters/**'
-      - 'packages/**'
-      - 'package.json'
-      - '.github/workflows/validate.yml'
   push:
     branches: [main]
 
