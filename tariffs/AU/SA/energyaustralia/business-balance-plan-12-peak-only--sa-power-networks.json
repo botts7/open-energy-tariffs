@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Balance Plan 12 - Peak Only",
     "customerType": "business",
     "currency": "AUD",

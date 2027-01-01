@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Power 365 - Time of Use -Third Party Offer",
     "customerType": "residential",
     "currency": "AUD",

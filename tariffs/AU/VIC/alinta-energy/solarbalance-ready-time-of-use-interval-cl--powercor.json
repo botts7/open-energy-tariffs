@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SolarBalance Ready - Time of Use (Interval) + CL",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Victorian Default Offer, Business - Time of Use",
     "customerType": "business",
     "currency": "AUD",

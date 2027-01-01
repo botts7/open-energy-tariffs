@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Victorian Default Offer - Oct'26 (2 Period TOU with Dedicated Circuit)",
     "customerType": "business",
     "currency": "AUD",

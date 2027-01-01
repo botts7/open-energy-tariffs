@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  FULLHOUSE Residential (Flexible Rate) Jemena",
     "customerType": "residential",
     "currency": "AUD",

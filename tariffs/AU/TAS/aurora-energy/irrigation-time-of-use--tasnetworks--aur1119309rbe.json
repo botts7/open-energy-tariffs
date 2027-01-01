@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Aurora Energy",
+    "providerId": "au-aurora",
     "plan": "Irrigation Time of Use",
     "customerType": "business",
     "currency": "AUD",

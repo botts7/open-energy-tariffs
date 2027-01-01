@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Solar Savers - 3rd Party",
     "customerType": "residential",
     "currency": "AUD",

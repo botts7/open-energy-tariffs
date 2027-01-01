@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue NEO",
     "customerType": "business",
     "currency": "AUD",

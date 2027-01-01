@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Residential TOU + CL2",
     "customerType": "residential",
     "currency": "AUD",

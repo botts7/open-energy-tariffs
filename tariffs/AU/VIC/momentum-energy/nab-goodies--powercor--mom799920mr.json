@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "NAB Goodies",
     "customerType": "residential",
     "currency": "AUD",

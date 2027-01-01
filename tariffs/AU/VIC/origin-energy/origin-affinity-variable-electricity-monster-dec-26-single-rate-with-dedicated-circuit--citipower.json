@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Affinity Variable - Electricity Monster - Dec'26 (Single Rate with Dedicated Circuit)",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "WHOLESAVE Small Business (Two Rate)-Essential",
     "customerType": "business",
     "currency": "AUD",

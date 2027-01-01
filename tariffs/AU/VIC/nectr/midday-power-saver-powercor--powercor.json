@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Midday Power Saver - Powercor",
     "customerType": "residential",
     "currency": "AUD",

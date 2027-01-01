@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SolarBalance Smart - Demand Time of Use",
     "customerType": "residential",
     "currency": "AUD",

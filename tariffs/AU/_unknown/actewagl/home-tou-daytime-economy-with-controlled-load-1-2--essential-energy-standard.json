@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Home TOU daytime economy with controlled load 1 & 2",
     "customerType": "residential",
     "currency": "AUD",

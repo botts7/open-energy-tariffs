@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Standing Offer - Solar Sharer",
     "customerType": "residential",
     "currency": "AUD",

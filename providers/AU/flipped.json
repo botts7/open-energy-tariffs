@@ -1,0 +1,9 @@
+{
+  "id": "au-flipped",
+  "name": "Flipped Energy",
+  "legalName": "Flipped Energy Australia Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "73653445740" }
+  ]
+}

@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "The One Plan",
     "customerType": "residential",
     "currency": "AUD",

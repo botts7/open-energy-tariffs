@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Flow Power",
+    "providerId": "au-flow-power",
     "plan": "Solar Sharer Offer FY27",
     "customerType": "residential",
     "currency": "AUD",

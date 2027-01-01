@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Emerald - Time of Use + Controlled Load 2",
     "customerType": "residential",
     "currency": "AUD",

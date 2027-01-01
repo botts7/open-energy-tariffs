@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Affinity Variable ePlus - One Big Switch - New and Moving Customers Only - Oct'26 (Time of Use)",
     "customerType": "residential",
     "currency": "AUD",

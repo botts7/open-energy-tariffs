@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "Midday Power Saver with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

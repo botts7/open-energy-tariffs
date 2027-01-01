@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
     "customerType": "residential",
     "currency": "AUD",

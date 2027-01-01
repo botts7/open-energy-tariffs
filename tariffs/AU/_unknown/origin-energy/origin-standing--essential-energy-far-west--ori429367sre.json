@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Standing",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Aurora Energy",
+    "providerId": "au-aurora",
     "plan": "aurora+ on Time of Use",
     "customerType": "residential",
     "currency": "AUD",

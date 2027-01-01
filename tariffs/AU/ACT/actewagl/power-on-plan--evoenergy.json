@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Power On plan",
     "customerType": "residential",
     "currency": "AUD",

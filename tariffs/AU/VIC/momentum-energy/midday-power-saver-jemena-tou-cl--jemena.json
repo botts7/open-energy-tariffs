@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Midday Power Saver - Jemena TOU + CL",
     "customerType": "residential",
     "currency": "AUD",

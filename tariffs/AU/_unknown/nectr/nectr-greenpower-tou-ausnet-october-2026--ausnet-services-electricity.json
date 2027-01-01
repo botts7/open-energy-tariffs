@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower TOU - AusNet - October 2026",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Flex - Demand Single Rate",
     "customerType": "business",
     "currency": "AUD",

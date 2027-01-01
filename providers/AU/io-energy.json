@@ -1,0 +1,9 @@
+{
+  "id": "au-io-energy",
+  "name": "iO Energy",
+  "legalName": "Radian Holdings Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ACN", "value": "633200656" }
+  ]
+}

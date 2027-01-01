@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Lumo Energy (SA)",
+    "providerId": "au-lumo",
     "plan": "Lumo Basic (TOUCL)",
     "customerType": "residential",
     "currency": "AUD",

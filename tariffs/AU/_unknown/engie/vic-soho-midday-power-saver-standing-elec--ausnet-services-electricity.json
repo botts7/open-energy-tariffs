@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC SOHO Midday Power Saver Standing Elec",
     "customerType": "residential",
     "currency": "AUD",

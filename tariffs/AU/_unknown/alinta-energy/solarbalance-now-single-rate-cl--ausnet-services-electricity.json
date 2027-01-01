@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SolarBalance Now - Single Rate + CL",
     "customerType": "residential",
     "currency": "AUD",

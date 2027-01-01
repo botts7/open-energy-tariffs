@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Community Energy Hub Plan Citipower",
     "customerType": "residential",
     "currency": "AUD",

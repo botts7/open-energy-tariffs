@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "SolarMax VIC Ausnet Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

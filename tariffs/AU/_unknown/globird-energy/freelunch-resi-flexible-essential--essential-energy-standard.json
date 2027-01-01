@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "FREELUNCH Resi (Flexible)-Essential",
     "customerType": "residential",
     "currency": "AUD",

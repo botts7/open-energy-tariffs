@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

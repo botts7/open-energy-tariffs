@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Midday Power Saver United Energy Resi TOU",
     "customerType": "residential",
     "currency": "AUD",

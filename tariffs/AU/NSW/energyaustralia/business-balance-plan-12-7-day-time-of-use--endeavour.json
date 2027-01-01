@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Balance Plan 12 - 7 Day Time of Use",
     "customerType": "business",
     "currency": "AUD",

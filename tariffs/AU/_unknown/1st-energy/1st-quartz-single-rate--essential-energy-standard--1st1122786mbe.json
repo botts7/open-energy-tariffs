@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Quartz - Single Rate",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue VDO Single Rate (General Usage)",
     "customerType": "business",
     "currency": "AUD",

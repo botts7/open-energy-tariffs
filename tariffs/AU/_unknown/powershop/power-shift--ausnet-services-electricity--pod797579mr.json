@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Powershop",
+    "providerId": "au-powershop",
     "plan": "Power Shift",
     "customerType": "residential",
     "currency": "AUD",

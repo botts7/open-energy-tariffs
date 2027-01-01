@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business Irrigation LV TOU",
     "customerType": "business",
     "currency": "AUD",

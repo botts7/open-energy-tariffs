@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Standing Offer",
     "customerType": "business",
     "currency": "AUD",

@@ -1,0 +1,9 @@
+{
+  "id": "au-diamond",
+  "name": "Diamond Energy",
+  "legalName": "Diamond Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "97107516334" }
+  ]
+}

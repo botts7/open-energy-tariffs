@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Freedom Switched On 2.3! Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

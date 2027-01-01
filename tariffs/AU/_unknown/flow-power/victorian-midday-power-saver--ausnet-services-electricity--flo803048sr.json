@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Flow Power",
+    "providerId": "au-flow-power",
     "plan": "Victorian Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

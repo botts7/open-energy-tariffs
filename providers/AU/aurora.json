@@ -1,0 +1,9 @@
+{
+  "id": "au-aurora",
+  "name": "Aurora Energy",
+  "legalName": "Aurora Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "85082464622" }
+  ]
+}

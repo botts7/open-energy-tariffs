@@ -1,0 +1,9 @@
+{
+  "id": "au-smartestenergy",
+  "name": "SmartestEnergy",
+  "legalName": "SmartestEnergy Australia Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ACN", "value": "632313029" }
+  ]
+}

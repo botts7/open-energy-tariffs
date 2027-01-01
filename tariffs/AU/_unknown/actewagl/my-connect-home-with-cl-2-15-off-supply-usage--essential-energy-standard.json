@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "My Connect - home with CL 2 15% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",

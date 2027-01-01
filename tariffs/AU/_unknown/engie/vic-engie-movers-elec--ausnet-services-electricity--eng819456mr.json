@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC- ENGIE Movers Elec",
     "customerType": "residential",
     "currency": "AUD",

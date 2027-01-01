@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Balance Plan - Connect Now - 7 Day TOU + CL 2",
     "customerType": "residential",
     "currency": "AUD",

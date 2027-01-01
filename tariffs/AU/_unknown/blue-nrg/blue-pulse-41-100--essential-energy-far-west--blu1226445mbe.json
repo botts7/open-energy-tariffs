@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Pulse 41-100",
     "customerType": "business",
     "currency": "AUD",

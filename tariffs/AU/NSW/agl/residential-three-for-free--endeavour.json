@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Three for Free",
     "customerType": "residential",
     "currency": "AUD",

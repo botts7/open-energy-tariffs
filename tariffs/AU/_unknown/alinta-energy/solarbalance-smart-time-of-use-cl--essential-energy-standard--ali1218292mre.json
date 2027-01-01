@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SolarBalance Smart - Time of Use + CL",
     "customerType": "residential",
     "currency": "AUD",

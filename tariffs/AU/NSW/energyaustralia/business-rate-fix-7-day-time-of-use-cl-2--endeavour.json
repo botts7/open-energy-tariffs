@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Rate Fix  - 7 Day Time of Use + CL 2",
     "customerType": "business",
     "currency": "AUD",

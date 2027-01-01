@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Anytime Standing Offer",
     "customerType": "residential",
     "currency": "AUD",

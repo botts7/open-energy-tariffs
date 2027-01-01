@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Smart Saver (No Exit Fee)",
     "customerType": "residential",
     "currency": "AUD",

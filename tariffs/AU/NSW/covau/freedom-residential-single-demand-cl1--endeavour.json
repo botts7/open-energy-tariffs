@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Residential Single Demand + CL1",
     "customerType": "residential",
     "currency": "AUD",

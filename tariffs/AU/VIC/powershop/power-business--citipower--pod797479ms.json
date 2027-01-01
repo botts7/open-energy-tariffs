@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Powershop",
+    "providerId": "au-powershop",
     "plan": "Power Business",
     "customerType": "business",
     "currency": "AUD",

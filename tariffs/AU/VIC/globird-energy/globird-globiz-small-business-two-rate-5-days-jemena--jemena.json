@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOBIZ Small Business (Two Rate 5 days) Jemena",
     "customerType": "business",
     "currency": "AUD",

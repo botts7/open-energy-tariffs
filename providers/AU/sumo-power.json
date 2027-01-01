@@ -1,0 +1,9 @@
+{
+  "id": "au-sumo-power",
+  "name": "Sumo",
+  "legalName": "Sumo Power Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "86601199151" }
+  ]
+}

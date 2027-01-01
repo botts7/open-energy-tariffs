@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower + CL 2 - August 2026",
     "customerType": "residential",
     "currency": "AUD",

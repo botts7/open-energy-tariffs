@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOHOME Residential (Flat Rate With Controlled Load)-United Energy",
     "customerType": "residential",
     "currency": "AUD",

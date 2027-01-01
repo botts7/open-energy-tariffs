@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Balance Plan 12 - 5 Day Time of Use",
     "customerType": "business",
     "currency": "AUD",

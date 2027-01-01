@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ERC Energy",
+    "providerId": "au-erc-energy",
     "plan": "Standing Offer -   Time of Use + CL1 & CL2",
     "customerType": "residential",
     "currency": "AUD",

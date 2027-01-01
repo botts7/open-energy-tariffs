@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Diamond Standing - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Plus plan - time-of-use + controlled load (My Connect)",
     "customerType": "residential",
     "currency": "AUD",

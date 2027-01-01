@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Anytime Standing Offer",
     "customerType": "business",
     "currency": "AUD",

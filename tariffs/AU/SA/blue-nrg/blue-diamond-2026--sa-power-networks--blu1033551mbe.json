@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Diamond 2026",
     "customerType": "business",
     "currency": "AUD",

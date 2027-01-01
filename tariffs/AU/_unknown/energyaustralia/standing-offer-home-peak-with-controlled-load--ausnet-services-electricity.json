@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Standing Offer (Home)  - Peak with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

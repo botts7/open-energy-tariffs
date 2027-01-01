@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Aurora Energy",
+    "providerId": "au-aurora",
     "plan": "Residential Flat rate (Light & Power)",
     "customerType": "residential",
     "currency": "AUD",

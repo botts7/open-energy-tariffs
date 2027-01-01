@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Diamond Everyday - Daylight",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Home Select",
     "customerType": "residential",
     "currency": "AUD",

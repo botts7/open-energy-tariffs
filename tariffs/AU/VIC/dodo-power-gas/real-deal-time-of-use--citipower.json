@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Real Deal - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

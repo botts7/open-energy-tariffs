@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Business Affinity Variable - Comparable - Oct'26 (TOU 5 Day)",
     "customerType": "business",
     "currency": "AUD",

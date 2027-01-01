@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Smart Saver (Velocity) - New To AGL",
     "customerType": "residential",
     "currency": "AUD",

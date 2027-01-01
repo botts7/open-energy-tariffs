@@ -10,7 +10,7 @@
 // could not exercise the live API (the x-v header isn't settable from its fetch).
 
 import { slug, money, toHHMM, assignRoles } from '../_lib/canonical.mjs';
-import { auDate, nameId } from './identity.mjs';
+import { auDate, nameId, providerIdOf } from './identity.mjs';
 import { mapDemand } from './demand.mjs';
 
 // Re-export the shared helpers so existing importers/tests can keep importing
@@ -160,6 +160,7 @@ function mapControlledLoad(controlledLoad = []) {
  * Map a CDR EnergyPlanDetail into a canonical v1 entry.
  * @param {object} detail  CDR EnergyPlanDetail (or { data: EnergyPlanDetail }).
  * @param {object} [opts]  { updated: 'YYYY-MM-DD' } — stamp; pass in (no clock here).
+ *                         { providerIds: Set } — ids of the known provider records.
  * @returns {object} canonical entry { meta, tariff }
  */
 export function mapPlanDetail(detail, opts = {}) {
@@ -167,6 +168,7 @@ export function mapPlanDetail(detail, opts = {}) {
   if (!plan) throw new Error('mapPlanDetail: no plan in payload');
 
   const provider = (plan.brandName || plan.brand || '').trim() || 'Unknown'; // "GEE Energy "
+  const providerId = providerIdOf(plan, opts.providerIds);
   const distributor = contract?.distributors?.[0] || plan.geography?.distributors?.[0] || '';
   const region = DISTRIBUTOR_STATE[distributor] || '';
   const planName = plan.displayName || plan.planId || 'Unnamed plan';
@@ -214,6 +216,7 @@ export function mapPlanDetail(detail, opts = {}) {
     ...(region ? { region } : {}),
     ...(distributor ? { distributor } : {}),
     provider,
+    ...(providerId ? { providerId } : {}),
     plan: planName,
     ...(CUSTOMER_TYPE[plan.customerType] ? { customerType: CUSTOMER_TYPE[plan.customerType] } : {}),
     currency: 'AUD',

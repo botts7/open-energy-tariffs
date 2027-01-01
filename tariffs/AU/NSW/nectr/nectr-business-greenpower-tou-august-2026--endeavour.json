@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business GreenPower TOU - August 2026",
     "customerType": "business",
     "currency": "AUD",

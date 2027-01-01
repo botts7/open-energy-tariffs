@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "ULTRAEASY Residential (Flat Rate)-SAPN",
     "customerType": "residential",
     "currency": "AUD",

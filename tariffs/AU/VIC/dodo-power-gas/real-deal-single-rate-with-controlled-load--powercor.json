@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Real Deal - Single Rate with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

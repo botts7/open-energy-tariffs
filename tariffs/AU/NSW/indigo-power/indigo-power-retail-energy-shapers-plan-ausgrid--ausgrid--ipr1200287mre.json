@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid",
     "customerType": "residential",
     "currency": "AUD",

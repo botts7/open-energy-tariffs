@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Smart Saver - BP Fuel New To AGL",
     "customerType": "residential",
     "currency": "AUD",

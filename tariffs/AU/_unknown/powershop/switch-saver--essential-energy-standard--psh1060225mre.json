@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Powershop",
+    "providerId": "au-powershop",
     "plan": "Switch Saver",
     "customerType": "residential",
     "currency": "AUD",

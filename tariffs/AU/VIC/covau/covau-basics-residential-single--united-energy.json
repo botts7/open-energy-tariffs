@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Residential Single",
     "customerType": "residential",
     "currency": "AUD",

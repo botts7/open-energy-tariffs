@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "WHOLESAVE Small Business (Flat Rate)-Energex",
     "customerType": "business",
     "currency": "AUD",

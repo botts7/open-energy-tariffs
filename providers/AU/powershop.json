@@ -1,0 +1,9 @@
+{
+  "id": "au-powershop",
+  "name": "Powershop",
+  "legalName": "Powershop Australia Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "41154914075" }
+  ]
+}

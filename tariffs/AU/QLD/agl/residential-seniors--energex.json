@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Seniors",
     "customerType": "residential",
     "currency": "AUD",

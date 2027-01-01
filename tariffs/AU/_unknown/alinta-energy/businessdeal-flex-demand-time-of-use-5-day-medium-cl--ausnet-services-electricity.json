@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Flex - Demand Time of Use 5 Day Medium + CL",
     "customerType": "business",
     "currency": "AUD",

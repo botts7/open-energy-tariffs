@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower TOU + CL - Jemena - October 2026",
     "customerType": "residential",
     "currency": "AUD",

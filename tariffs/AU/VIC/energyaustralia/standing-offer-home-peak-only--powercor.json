@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Standing Offer (Home)  - Peak Only",
     "customerType": "residential",
     "currency": "AUD",

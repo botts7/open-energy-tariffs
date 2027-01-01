@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Smart Saver - 3rd Party",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "QLD ENGIE - EV Flex Charge Elec",
     "customerType": "residential",
     "currency": "AUD",

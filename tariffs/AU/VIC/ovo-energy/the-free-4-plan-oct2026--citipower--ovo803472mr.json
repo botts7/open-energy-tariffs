@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "The Free 4 Plan - OCT2026",
     "customerType": "residential",
     "currency": "AUD",

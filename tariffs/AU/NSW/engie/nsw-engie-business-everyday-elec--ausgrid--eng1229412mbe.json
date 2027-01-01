@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW-ENGIE - Business Everyday Elec",
     "customerType": "business",
     "currency": "AUD",

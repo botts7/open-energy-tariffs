@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "SOLARPLUS Residential (Flexible Rate CTL)-Essential",
     "customerType": "residential",
     "currency": "AUD",

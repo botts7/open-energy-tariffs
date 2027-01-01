@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Balance Plan - Connect Now",
     "customerType": "residential",
     "currency": "AUD",

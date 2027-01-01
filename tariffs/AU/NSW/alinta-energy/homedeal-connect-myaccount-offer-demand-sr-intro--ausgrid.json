@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Connect (MyAccount Offer) - Demand SR Intro",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  FREELUNCH Residential (Flexible Rate) Citipower",
     "customerType": "residential",
     "currency": "AUD",

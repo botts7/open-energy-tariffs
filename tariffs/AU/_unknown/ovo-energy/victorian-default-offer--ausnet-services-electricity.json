@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "Victorian Default Offer",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

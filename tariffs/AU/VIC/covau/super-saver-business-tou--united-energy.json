@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Super Saver Business TOU",
     "customerType": "business",
     "currency": "AUD",

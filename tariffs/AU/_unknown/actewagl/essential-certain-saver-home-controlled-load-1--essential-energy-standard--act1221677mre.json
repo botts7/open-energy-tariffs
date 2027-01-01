@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Essential Certain Saver - home + controlled load 1",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SolarBalance Now - Time of Use (Interval) + CL",
     "customerType": "residential",
     "currency": "AUD",

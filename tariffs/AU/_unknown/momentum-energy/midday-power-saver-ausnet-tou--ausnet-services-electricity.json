@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Midday Power Saver - Ausnet TOU",
     "customerType": "residential",
     "currency": "AUD",

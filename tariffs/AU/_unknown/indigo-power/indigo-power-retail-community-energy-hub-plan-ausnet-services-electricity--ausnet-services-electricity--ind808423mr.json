@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Community Energy Hub Plan AusNet Services (electricity)",
     "customerType": "residential",
     "currency": "AUD",

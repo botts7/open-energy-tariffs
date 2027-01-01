@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "RACT Members Only - Tariff 31, Residential",
     "customerType": "residential",
     "currency": "AUD",

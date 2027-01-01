@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Smart Saver - 3rd Party",
     "customerType": "business",
     "currency": "AUD",

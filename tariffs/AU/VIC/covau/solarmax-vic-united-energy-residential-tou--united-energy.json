@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "SolarMax VIC United Energy Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

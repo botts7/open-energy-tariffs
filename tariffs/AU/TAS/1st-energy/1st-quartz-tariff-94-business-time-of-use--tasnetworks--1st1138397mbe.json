@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Quartz - Tariff 94, Business Time of Use",
     "customerType": "business",
     "currency": "AUD",

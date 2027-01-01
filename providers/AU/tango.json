@@ -1,0 +1,9 @@
+{
+  "id": "au-tango",
+  "name": "Tango Energy",
+  "legalName": "Tango Energy Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "43155908839" }
+  ]
+}

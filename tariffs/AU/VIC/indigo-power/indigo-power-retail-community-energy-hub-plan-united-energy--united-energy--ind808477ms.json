@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Indigo Power",
+    "providerId": "au-indigo",
     "plan": "Indigo Power Retail - Community Energy Hub Plan United Energy",
     "customerType": "business",
     "currency": "AUD",

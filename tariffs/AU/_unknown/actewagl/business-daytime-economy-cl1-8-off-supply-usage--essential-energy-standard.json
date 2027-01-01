@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business daytime economy + CL1 - 8% off supply & usage",
     "customerType": "business",
     "currency": "AUD",

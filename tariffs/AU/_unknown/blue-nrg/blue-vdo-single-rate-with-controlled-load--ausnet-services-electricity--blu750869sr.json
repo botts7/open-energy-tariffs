@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue VDO Single Rate with controlled load",
     "customerType": "residential",
     "currency": "AUD",

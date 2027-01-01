@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "EASYEV Residential (Flexible Rate)-Ausgrid",
     "customerType": "residential",
     "currency": "AUD",

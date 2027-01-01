@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Lightning 2026 101-160",
     "customerType": "business",
     "currency": "AUD",

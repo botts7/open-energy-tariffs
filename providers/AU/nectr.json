@@ -1,0 +1,9 @@
+{
+  "id": "au-nectr",
+  "name": "Nectr",
+  "legalName": "Hanwha Energy Retail Australia Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "82630397214" }
+  ]
+}

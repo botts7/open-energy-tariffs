@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Real Utilities",
+    "providerId": "au-real-utilities",
     "plan": "Ausnet - Business Standing Offer",
     "customerType": "business",
     "currency": "AUD",

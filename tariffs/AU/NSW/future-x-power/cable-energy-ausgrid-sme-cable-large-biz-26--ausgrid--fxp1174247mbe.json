@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Cable Energy  - Ausgrid - SME Cable Large Biz 26",
     "customerType": "business",
     "currency": "AUD",

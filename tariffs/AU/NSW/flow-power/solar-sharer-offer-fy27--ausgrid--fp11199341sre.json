@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Flow Power",
+    "providerId": "au-flow-power",
     "plan": "Solar Sharer Offer FY27",
     "customerType": "residential",
     "currency": "AUD",

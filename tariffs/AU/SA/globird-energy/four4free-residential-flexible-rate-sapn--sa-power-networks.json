@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "FOUR4FREE Residential (Flexible Rate)-SAPN",
     "customerType": "residential",
     "currency": "AUD",

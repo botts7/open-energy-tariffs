@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Standing Offer Business - 7 Day Time of Use Demand",
     "customerType": "business",
     "currency": "AUD",

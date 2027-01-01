@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Dodo",
+    "providerId": "au-dodo",
     "plan": "Residential Standing",
     "customerType": "residential",
     "currency": "AUD",

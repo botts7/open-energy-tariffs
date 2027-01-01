@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC _ ENGIE Home Business Essentials Elec",
     "customerType": "residential",
     "currency": "AUD",

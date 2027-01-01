@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "WHOLESAVE Resi (Two Rate CTL) estimate-Energex",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Smart Saver - Westpac",
     "customerType": "residential",
     "currency": "AUD",

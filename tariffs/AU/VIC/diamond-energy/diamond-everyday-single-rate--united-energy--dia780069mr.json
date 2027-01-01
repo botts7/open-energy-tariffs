@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Diamond Everyday - Single Rate",
     "customerType": "residential",
     "currency": "AUD",

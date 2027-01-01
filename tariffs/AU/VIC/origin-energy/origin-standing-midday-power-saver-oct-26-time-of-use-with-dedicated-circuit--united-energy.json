@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Standing Midday Power Saver - Oct'26 (Time of Use with Dedicated Circuit)",
     "customerType": "residential",
     "currency": "AUD",

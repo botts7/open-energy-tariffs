@@ -1,0 +1,9 @@
+{
+  "id": "au-alinta",
+  "name": "Alinta Energy",
+  "legalName": "Alinta Energy Retail Sales Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "22149658300" }
+  ]
+}

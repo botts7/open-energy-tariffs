@@ -1,0 +1,9 @@
+{
+  "id": "au-ergon",
+  "name": "Ergon Energy",
+  "legalName": "Ergon Energy Queensland Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "11121177802" }
+  ]
+}

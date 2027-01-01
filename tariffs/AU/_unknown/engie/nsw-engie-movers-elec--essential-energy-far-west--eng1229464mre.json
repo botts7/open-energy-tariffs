@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW -ENGIE - Movers Elec",
     "customerType": "residential",
     "currency": "AUD",

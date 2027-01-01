@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "GLOHOME Residential (Flexible Rate CTL Load)-Essential",
     "customerType": "residential",
     "currency": "AUD",

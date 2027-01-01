@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Standing Offer (SunSoak)",
     "customerType": "residential",
     "currency": "AUD",

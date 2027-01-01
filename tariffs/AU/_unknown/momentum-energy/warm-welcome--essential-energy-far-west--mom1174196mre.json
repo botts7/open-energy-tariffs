@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Warm Welcome",
     "customerType": "residential",
     "currency": "AUD",

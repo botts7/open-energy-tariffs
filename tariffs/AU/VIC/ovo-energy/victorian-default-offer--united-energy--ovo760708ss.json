@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "Victorian Default Offer",
     "customerType": "business",
     "currency": "AUD",

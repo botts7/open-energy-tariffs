@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Dodo",
+    "providerId": "au-dodo",
     "plan": "Business Standing",
     "customerType": "business",
     "currency": "AUD",

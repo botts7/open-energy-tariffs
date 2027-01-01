@@ -1,0 +1,9 @@
+{
+  "id": "au-blue-nrg",
+  "name": "Blue NRG",
+  "legalName": "Blue NRG Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "30151014658" }
+  ]
+}

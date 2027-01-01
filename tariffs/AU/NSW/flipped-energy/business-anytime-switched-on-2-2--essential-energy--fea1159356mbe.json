@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Essential Energy",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Anytime Switched On 2.2!",
     "customerType": "business",
     "currency": "AUD",

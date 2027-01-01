@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business 365 - Peak Only",
     "customerType": "business",
     "currency": "AUD",

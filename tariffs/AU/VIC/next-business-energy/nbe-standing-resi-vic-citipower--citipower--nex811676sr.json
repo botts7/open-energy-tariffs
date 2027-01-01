@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "NBE Standing Resi VIC Citipower",
     "customerType": "residential",
     "currency": "AUD",

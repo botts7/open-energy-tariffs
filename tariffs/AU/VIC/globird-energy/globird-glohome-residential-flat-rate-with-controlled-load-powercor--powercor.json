@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOHOME Residential (Flat Rate With Controlled Load)-Powercor",
     "customerType": "residential",
     "currency": "AUD",

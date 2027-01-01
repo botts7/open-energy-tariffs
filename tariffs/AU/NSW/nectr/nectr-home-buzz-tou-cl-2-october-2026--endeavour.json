@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Home Buzz TOU + CL 2 - October 2026",
     "customerType": "residential",
     "currency": "AUD",

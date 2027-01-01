@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Energy Rewards - home with CL 1 6% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",

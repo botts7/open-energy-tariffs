@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "OVO Energy",
+    "providerId": "au-ovo-energy",
     "plan": "Basic Standing Offer",
     "customerType": "business",
     "currency": "AUD",

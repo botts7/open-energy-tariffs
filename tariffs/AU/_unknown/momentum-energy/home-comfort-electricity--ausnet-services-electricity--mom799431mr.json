@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Momentum Energy",
+    "providerId": "au-momentum",
     "plan": "Home Comfort Electricity",
     "customerType": "residential",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "NSW-ENGIE - Business Everyday Elec",
     "customerType": "business",
     "currency": "AUD",

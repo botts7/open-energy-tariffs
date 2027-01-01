@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Power 365 - Peak with Controlled Load - Residential Connections",
     "customerType": "residential",
     "currency": "AUD",

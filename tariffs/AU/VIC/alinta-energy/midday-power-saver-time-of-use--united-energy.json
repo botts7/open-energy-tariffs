@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Midday Power Saver - Time of Use",
     "customerType": "residential",
     "currency": "AUD",

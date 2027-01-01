@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Balance Plan - 3rd Party - 7 Day TOU + CL 2 - $250CR",
     "customerType": "residential",
     "currency": "AUD",

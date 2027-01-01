@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Smart Saver - Velocity",
     "customerType": "residential",
     "currency": "AUD",

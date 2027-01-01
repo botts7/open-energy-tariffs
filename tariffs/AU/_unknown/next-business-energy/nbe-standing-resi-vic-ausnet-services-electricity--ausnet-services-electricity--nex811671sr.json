@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Next Business Energy",
+    "providerId": "au-next-business",
     "plan": "NBE Standing Resi VIC AusNet Services (electricity)",
     "customerType": "residential",
     "currency": "AUD",

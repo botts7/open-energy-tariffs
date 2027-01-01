@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Diamond Energy",
+    "providerId": "au-diamond",
     "plan": "Diamond Standing - Solar Sharer Offer",
     "customerType": "residential",
     "currency": "AUD",

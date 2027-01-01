@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Kogan Energy",
+    "providerId": "au-kogan",
     "plan": "Kogan Energy Basic",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Business Freedom Standing Offer",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Anytime Standing Offer",
     "customerType": "residential",
     "currency": "AUD",

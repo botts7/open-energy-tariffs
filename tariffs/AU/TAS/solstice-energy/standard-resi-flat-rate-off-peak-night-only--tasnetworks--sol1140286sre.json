@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Solstice Energy",
+    "providerId": "au-solstice",
     "plan": "Standard Resi Flat Rate + Off Peak Night Only",
     "customerType": "residential",
     "currency": "AUD",

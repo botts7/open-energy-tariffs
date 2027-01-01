@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Standard",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Solar Sharer with controlled load 1",
     "customerType": "residential",
     "currency": "AUD",

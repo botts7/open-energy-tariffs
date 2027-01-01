@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Energy Locals Urban",
+    "providerId": "au-energy-locals-urban",
     "plan": "Standing Offer",
     "customerType": "business",
     "currency": "AUD",

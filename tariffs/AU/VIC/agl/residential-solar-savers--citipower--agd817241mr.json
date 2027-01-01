@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Solar Savers",
     "customerType": "residential",
     "currency": "AUD",

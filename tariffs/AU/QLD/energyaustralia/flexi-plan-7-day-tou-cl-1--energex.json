@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Flexi Plan - 7 Day TOU + CL 1",
     "customerType": "residential",
     "currency": "AUD",

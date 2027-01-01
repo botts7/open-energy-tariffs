@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Standing Offer - Demand Single Rate",
     "customerType": "residential",
     "currency": "AUD",

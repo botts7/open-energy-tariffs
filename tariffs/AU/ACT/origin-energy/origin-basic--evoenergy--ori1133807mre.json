@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Basic",
     "customerType": "residential",
     "currency": "AUD",

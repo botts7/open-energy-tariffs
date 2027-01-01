@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Business Single + CL1",
     "customerType": "business",
     "currency": "AUD",

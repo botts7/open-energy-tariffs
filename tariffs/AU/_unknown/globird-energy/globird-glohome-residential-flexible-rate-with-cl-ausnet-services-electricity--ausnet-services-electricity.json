@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  GLOHOME Residential (Flexible Rate With CL) AusNet Services (electricity)",
     "customerType": "residential",
     "currency": "AUD",

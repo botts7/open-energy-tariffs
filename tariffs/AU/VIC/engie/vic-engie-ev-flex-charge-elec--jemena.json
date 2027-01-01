@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "ENGIE",
+    "providerId": "au-engie",
     "plan": "VIC _ ENGIE EV Flex Charge Elec",
     "customerType": "residential",
     "currency": "AUD",

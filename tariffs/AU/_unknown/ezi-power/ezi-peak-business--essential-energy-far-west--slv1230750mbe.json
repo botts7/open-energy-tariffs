@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Ezi Power",
+    "providerId": "au-silver-asset",
     "plan": "Ezi Peak Business",
     "customerType": "business",
     "currency": "AUD",

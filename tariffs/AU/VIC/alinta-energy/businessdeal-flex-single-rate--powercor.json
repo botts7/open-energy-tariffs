@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Flex - Single Rate",
     "customerType": "business",
     "currency": "AUD",

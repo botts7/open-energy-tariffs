@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Quartz - Tariff 31 and 62, Residential",
     "customerType": "residential",
     "currency": "AUD",

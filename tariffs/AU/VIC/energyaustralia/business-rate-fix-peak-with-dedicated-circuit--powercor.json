@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Rate Fix - Peak with Dedicated Circuit",
     "customerType": "business",
     "currency": "AUD",

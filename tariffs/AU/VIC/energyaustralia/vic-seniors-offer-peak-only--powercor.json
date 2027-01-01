@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "VIC Seniors Offer - Peak Only",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "SME Standing Offer - Time of Use + CL",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Winter Saver Plus",
     "customerType": "residential",
     "currency": "AUD",

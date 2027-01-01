@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Netflix Plan - 3rd Party",
     "customerType": "residential",
     "currency": "AUD",

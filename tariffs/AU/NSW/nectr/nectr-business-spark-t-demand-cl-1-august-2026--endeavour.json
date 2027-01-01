@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark T Demand + CL 1- August 2026",
     "customerType": "business",
     "currency": "AUD",

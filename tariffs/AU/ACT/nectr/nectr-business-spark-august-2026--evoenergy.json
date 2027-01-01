@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark - August 2026",
     "customerType": "business",
     "currency": "AUD",

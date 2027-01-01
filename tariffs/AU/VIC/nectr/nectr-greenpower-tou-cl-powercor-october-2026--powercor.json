@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr GreenPower TOU + CL - Powercor - October 2026",
     "customerType": "residential",
     "currency": "AUD",

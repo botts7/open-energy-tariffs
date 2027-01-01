@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Freedom Standing Offer",
     "customerType": "residential",
     "currency": "AUD",

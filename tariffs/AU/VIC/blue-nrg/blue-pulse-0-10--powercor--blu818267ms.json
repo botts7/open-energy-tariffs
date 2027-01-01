@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Pulse 0-10",
     "customerType": "business",
     "currency": "AUD",

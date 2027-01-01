@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Business Balance Plan 12 - Peak with Controlled Load 2",
     "customerType": "business",
     "currency": "AUD",

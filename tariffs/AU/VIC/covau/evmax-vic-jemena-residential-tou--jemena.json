@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "EVMax VIC Jemena Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Blue NRG",
+    "providerId": "au-blue-nrg",
     "plan": "Blue Thunder 2026 41-100",
     "customerType": "business",
     "currency": "AUD",

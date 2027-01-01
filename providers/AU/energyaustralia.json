@@ -1,0 +1,9 @@
+{
+  "id": "au-energyaustralia",
+  "name": "EnergyAustralia",
+  "legalName": "EnergyAustralia Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "99086014968" }
+  ]
+}

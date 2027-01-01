@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "1st Energy (EL Retail Energy)",
+    "providerId": "au-energy-locals",
     "plan": "Home Choice",
     "customerType": "residential",
     "currency": "AUD",

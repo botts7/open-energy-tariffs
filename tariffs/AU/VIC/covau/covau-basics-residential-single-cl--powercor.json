@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Residential Single + CL",
     "customerType": "residential",
     "currency": "AUD",

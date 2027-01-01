@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Freedom Switched On 2.1! Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

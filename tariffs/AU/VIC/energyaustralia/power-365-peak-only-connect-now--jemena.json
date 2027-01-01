@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Power 365 - Peak Only - Connect Now",
     "customerType": "residential",
     "currency": "AUD",

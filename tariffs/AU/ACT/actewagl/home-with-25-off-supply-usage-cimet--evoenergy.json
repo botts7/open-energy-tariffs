@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Home with 25% off supply & usage - CIMET",
     "customerType": "residential",
     "currency": "AUD",

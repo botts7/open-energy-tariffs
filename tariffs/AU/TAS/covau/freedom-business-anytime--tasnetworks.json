@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business Anytime",
     "customerType": "business",
     "currency": "AUD",

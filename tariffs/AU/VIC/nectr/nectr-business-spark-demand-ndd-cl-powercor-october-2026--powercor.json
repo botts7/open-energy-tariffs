@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Business Spark Demand (NDD) + CL - Powercor - October 2026",
     "customerType": "business",
     "currency": "AUD",

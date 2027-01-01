@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "GEE Energy",
+    "providerId": "au-gee-energy",
     "plan": "Business Sync",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Residential TOU Demand + CL2",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Smart Saver",
     "customerType": "business",
     "currency": "AUD",

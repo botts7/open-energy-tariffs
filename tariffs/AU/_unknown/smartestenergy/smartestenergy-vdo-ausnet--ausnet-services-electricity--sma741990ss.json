@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "SmartestEnergy",
+    "providerId": "au-smartestenergy",
     "plan": "SmartestEnergy VDO - AusNet",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business TOU Demand + CL1",
     "customerType": "business",
     "currency": "AUD",

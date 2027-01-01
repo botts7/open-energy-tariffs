@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "VIC Seniors Offer - Peak with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

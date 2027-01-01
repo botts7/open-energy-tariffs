@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Basic - Oct'26 (Residential Demand)",
     "customerType": "residential",
     "currency": "AUD",

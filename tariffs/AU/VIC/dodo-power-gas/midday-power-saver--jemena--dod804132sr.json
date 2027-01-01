@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Dodo Power & Gas",
+    "providerId": "au-dodo",
     "plan": "Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Super Saver Residential Single + CL",
     "customerType": "residential",
     "currency": "AUD",

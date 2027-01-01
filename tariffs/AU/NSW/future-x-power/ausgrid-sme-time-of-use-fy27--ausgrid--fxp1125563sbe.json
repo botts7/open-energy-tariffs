@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Ausgrid - SME Time of Use FY27",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Solar Saver -seasonal time-of-use + controlled load 1&2",
     "customerType": "residential",
     "currency": "AUD",

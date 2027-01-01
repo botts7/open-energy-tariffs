@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "CovaU Basics Residential TOU 7 Days",
     "customerType": "residential",
     "currency": "AUD",

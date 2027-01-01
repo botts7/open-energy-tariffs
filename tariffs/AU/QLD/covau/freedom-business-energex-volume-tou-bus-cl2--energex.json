@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business Energex Volume TOU Bus + CL2",
     "customerType": "business",
     "currency": "AUD",

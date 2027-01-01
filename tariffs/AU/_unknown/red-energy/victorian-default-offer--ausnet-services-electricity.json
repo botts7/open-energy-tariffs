@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Victorian Default Offer",
     "customerType": "business",
     "currency": "AUD",

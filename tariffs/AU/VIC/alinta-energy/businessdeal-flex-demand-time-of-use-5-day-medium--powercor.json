@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "BusinessDeal Flex - Demand Time of Use 5 Day Medium",
     "customerType": "business",
     "currency": "AUD",

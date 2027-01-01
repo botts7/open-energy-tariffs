@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Freedom Business TOU 5-Day",
     "customerType": "business",
     "currency": "AUD",

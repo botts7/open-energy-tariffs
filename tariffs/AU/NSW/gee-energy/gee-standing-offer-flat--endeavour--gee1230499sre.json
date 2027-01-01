@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "GEE Energy",
+    "providerId": "au-gee-energy",
     "plan": "GEE Standing Offer Flat",
     "customerType": "residential",
     "currency": "AUD",

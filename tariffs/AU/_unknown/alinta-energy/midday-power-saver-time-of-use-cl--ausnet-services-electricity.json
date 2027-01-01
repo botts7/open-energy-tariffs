@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Midday Power Saver - Time of Use + CL",
     "customerType": "residential",
     "currency": "AUD",

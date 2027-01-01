@@ -6,6 +6,7 @@
     "region": "TAS",
     "distributor": "TasNetworks",
     "provider": "Solstice Energy",
+    "providerId": "au-solstice",
     "plan": "Scoreboard Resi Single Rate + H&H/W + Off Peak Night",
     "customerType": "residential",
     "currency": "AUD",

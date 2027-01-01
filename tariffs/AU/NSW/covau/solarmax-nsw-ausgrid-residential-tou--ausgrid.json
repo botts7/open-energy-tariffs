@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "SolarMax NSW Ausgrid Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

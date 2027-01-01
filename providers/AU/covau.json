@@ -1,0 +1,9 @@
+{
+  "id": "au-covau",
+  "name": "CovaU",
+  "legalName": "Cova U Pty Ltd",
+  "country": "AU",
+  "identifiers": [
+    { "scheme": "AU-ABN", "value": "54090117730" }
+  ]
+}

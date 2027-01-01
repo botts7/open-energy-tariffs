@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "HomeDeal Connect (MyAccount Offer) - Single Rate",
     "customerType": "residential",
     "currency": "AUD",

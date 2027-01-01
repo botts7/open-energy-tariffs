@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "Essential Energy Far West",
     "provider": "GEE Energy",
+    "providerId": "au-gee-energy",
     "plan": "GEE Standing Offer Business Time of Use",
     "customerType": "business",
     "currency": "AUD",

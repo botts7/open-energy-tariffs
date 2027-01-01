@@ -23,7 +23,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPlans, fetchPlanDetail } from './fetch.mjs';
 import { mapPlanDetail, slug, CUSTOMER_TYPE, zeroPlaceholderRates } from './map.mjs';
-import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors, isNextVersion } from './identity.mjs';
+import { parsePlanId, auDate, currentOffers, newPlanId, linkSuccessors, isNextVersion, providerIdOf } from './identity.mjs';
+import { auProviderIds } from './providers.mjs';
 import { planPrune } from './prune.mjs';
 import { pool } from '../_lib/pool.mjs';
 import { stampRefresh } from '../_lib/write.mjs';
@@ -73,6 +74,8 @@ const prune = pruneOnly || Boolean(arg('prune', false)); // delete withdrawn pla
 const allowEmpty = String(arg('allow-empty', '')).split(',').map((s) => s.trim()).filter(Boolean);
 const dry = Boolean(arg('dry', false));
 const today = typeof updated === 'string' ? updated : auDate(Date.now());
+
+const providerIds = await auProviderIds();
 
 // Add a key to an object at a fixed place, so patched and freshly mapped files match.
 function insertAfter(obj, after, key, value) {
@@ -166,15 +169,16 @@ for (const code of RETAILERS) {
     const { offer } = parsePlanId(p.planId);
     const ex = stored.get(offer);
     if (!full && ex && ex.planId === p.planId && p.lastUpdated && ex.entry.meta.sourceUpdated === p.lastUpdated) {
-      // The list carries these two, so files written before them need no detail fetch.
-      const validFrom = auDate(p.effectiveFrom), customerType = CUSTOMER_TYPE[p.customerType];
+      // The list carries these three, so files written before them need no detail fetch.
+      const validFrom = auDate(p.effectiveFrom), customerType = CUSTOMER_TYPE[p.customerType], providerId = providerIdOf(p, providerIds);
       // Files written before placeholder rates became 0 are corrected here too.
       const zeroed = zeroPlaceholderRates(ex.entry.tariff);
       // A start date already stored stays: it can be earlier than this version's, because
       // it says since when the PRICE applies.
-      if (zeroed || (validFrom && !ex.entry.tariff.validFrom) || (customerType && ex.entry.meta.customerType !== customerType)) {
+      if (zeroed || (validFrom && !ex.entry.tariff.validFrom) || (customerType && ex.entry.meta.customerType !== customerType) || (providerId && ex.entry.meta.providerId !== providerId)) {
         if (validFrom) ex.entry.tariff.validFrom ??= validFrom;
         if (customerType) ex.entry.meta = insertAfter(ex.entry.meta, 'plan', 'customerType', customerType);
+        if (providerId) ex.entry.meta = insertAfter(ex.entry.meta, 'provider', 'providerId', providerId);
         await save(offer, ex.file, ex.entry);
       }
       confirm(offer, ex.file); reused++; reusedThis++;
@@ -194,7 +198,7 @@ for (const code of RETAILERS) {
   for (const d of fetched) {
     if (!d || d.error || !d.detail) { skipped++; detailFailed++; continue; }
     try {
-      const entry = mapPlanDetail(d.detail, updated ? { updated } : {});
+      const entry = mapPlanDetail(d.detail, { ...(updated ? { updated } : {}), providerIds });
       // Store the change markers so the NEXT run can skip this plan when unchanged.
       entry.meta.sourceId = d.p.planId;
       if (d.p.lastUpdated) entry.meta.sourceUpdated = d.p.lastUpdated;

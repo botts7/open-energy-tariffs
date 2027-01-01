@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Business Select",
     "customerType": "business",
     "currency": "AUD",

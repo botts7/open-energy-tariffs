@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "CovaU",
+    "providerId": "au-covau",
     "plan": "Super Saver Residential TOU",
     "customerType": "residential",
     "currency": "AUD",

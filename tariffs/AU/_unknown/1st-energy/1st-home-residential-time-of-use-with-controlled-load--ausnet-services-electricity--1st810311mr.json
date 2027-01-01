@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "1st Energy",
+    "providerId": "au-1st-energy",
     "plan": "1st Home, Residential - Time of Use with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

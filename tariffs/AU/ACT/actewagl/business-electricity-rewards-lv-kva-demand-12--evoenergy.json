@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Business Electricity Rewards LV KVA demand 12%",
     "customerType": "business",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Red Qantas Plan",
     "customerType": "residential",
     "currency": "AUD",

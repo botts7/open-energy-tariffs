@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Sumo Local Business Medium Demand",
     "customerType": "business",
     "currency": "AUD",

@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Flipped Energy",
+    "providerId": "au-flipped",
     "plan": "Freedom Switched On 2.1! Midday Power",
     "customerType": "residential",
     "currency": "AUD",

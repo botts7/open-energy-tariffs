@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: Fixed Rate + Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

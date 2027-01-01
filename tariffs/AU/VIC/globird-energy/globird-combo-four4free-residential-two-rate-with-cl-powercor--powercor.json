@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Powercor",
     "provider": "GloBird Energy",
+    "providerId": "au-globird",
     "plan": "GloBird  Combo FOUR4FREE Residential (Two Rate With CL) Powercor",
     "customerType": "residential",
     "currency": "AUD",

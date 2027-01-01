@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Essential Energy",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Nectr Power Perks TOU (BLNT3AL) + CL1 - November 2026",
     "customerType": "residential",
     "currency": "AUD",

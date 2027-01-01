@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Midday Power Saver - United Energy",
     "customerType": "residential",
     "currency": "AUD",

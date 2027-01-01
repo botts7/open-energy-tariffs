@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Residential Netflix Plan",
     "customerType": "residential",
     "currency": "AUD",

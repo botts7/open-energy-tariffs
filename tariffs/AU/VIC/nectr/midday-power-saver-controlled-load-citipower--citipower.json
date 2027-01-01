@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "Nectr",
+    "providerId": "au-nectr",
     "plan": "Midday Power Saver + Controlled Load - Citipower",
     "customerType": "residential",
     "currency": "AUD",

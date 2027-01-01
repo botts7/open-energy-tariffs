@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Everyday Easy",
     "customerType": "residential",
     "currency": "AUD",

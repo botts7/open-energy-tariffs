@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Origin Energy",
+    "providerId": "au-origin",
     "plan": "Origin Go Variable Ongoing",
     "customerType": "residential",
     "currency": "AUD",

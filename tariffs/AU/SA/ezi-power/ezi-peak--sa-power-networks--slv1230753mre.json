@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "Ezi Power",
+    "providerId": "au-silver-asset",
     "plan": "Ezi Peak",
     "customerType": "residential",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Ausgrid",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Business Standing Offer (Flat Rate)",
     "customerType": "business",
     "currency": "AUD",

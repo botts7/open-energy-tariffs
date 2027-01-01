@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "My Connect - seasonal TOU + CL 1 15% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",

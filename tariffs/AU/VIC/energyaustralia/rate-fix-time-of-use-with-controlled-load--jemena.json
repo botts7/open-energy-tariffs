@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "EnergyAustralia",
+    "providerId": "au-energyaustralia",
     "plan": "Rate Fix - Time of Use with Controlled Load",
     "customerType": "residential",
     "currency": "AUD",

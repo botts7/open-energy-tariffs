@@ -6,6 +6,7 @@
     "region": "SA",
     "distributor": "SA Power Networks",
     "provider": "AGL",
+    "providerId": "au-agl",
     "plan": "Business Standing Offer (No Exit Fee)",
     "customerType": "business",
     "currency": "AUD",

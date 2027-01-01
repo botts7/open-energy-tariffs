@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Energex",
     "provider": "Globird Energy",
+    "providerId": "au-globird",
     "plan": "ULTRAEASY Residential (Flat Rate CTL Load)-Energex",
     "customerType": "residential",
     "currency": "AUD",

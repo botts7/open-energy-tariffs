@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Jemena",
     "provider": "Sumo",
+    "providerId": "au-sumo-power",
     "plan": "Business Saver",
     "customerType": "business",
     "currency": "AUD",

@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "Citipower",
     "provider": "SmartestEnergy",
+    "providerId": "au-smartestenergy",
     "plan": "SmartestEnergy VDO - CitiPower",
     "customerType": "business",
     "currency": "AUD",

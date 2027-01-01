@@ -6,6 +6,7 @@
     "region": "ACT",
     "distributor": "Evoenergy",
     "provider": "Red Energy",
+    "providerId": "au-red-energy",
     "plan": "Standing Offer (Capacity Demand)",
     "customerType": "business",
     "currency": "AUD",

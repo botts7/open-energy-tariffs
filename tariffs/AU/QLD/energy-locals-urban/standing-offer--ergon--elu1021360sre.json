@@ -6,6 +6,7 @@
     "region": "QLD",
     "distributor": "Ergon",
     "provider": "Energy Locals Urban",
+    "providerId": "au-energy-locals-urban",
     "plan": "Standing Offer",
     "customerType": "residential",
     "currency": "AUD",

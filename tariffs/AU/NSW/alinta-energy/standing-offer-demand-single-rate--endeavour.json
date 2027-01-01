@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Alinta Energy",
+    "providerId": "au-alinta",
     "plan": "Standing Offer - Demand Single Rate",
     "customerType": "residential",
     "currency": "AUD",

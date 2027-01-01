@@ -6,6 +6,7 @@
     "region": "VIC",
     "distributor": "United Energy",
     "provider": "Tango Energy",
+    "providerId": "au-tango",
     "plan": "Everyday Easy",
     "customerType": "residential",
     "currency": "AUD",

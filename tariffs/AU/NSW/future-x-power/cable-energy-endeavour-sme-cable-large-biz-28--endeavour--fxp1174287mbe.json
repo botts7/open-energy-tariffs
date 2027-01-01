@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "Future X Power",
+    "providerId": "au-future-x",
     "plan": "Cable Energy  - Endeavour - SME Cable Large Biz 28",
     "customerType": "business",
     "currency": "AUD",

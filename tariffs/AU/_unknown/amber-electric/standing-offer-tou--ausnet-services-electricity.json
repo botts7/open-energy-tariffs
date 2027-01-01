@@ -5,6 +5,7 @@
     "country": "AU",
     "distributor": "AusNet Services (electricity)",
     "provider": "Amber Electric",
+    "providerId": "au-amber",
     "plan": "Standing Offer: TOU",
     "customerType": "residential",
     "currency": "AUD",

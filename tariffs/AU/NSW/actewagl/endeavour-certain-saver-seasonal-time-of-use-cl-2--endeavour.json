@@ -6,6 +6,7 @@
     "region": "NSW",
     "distributor": "Endeavour",
     "provider": "ActewAGL",
+    "providerId": "au-actewagl",
     "plan": "Endeavour Certain Saver - seasonal time-of-use + CL 2",
     "customerType": "residential",
     "currency": "AUD",
