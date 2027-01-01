@@ -10,6 +10,9 @@ import { hpHcSchedule } from '../cre-fr/map.mjs';
 // site, a copy) is not the supplier's own. Check a new supplier's sheets, then add it.
 export const SHEET_HOSTS = { Plenitude: 'eniplenitude.fr' };
 
+// The suppliers that have a record in providers/FR.
+const PROVIDER_IDS = { Plenitude: 'fr-plenitude' };
+
 // Regulated tariffs, filed under EDF: they come from the CRE (importers/cre-fr).
 const REGULATED = new Set(['Tarif Bleu', 'Tempo']);
 const OPTIONS = { BASE: 'Base', HC_HP: 'HP/HC' };
@@ -108,6 +111,7 @@ export function mapOffer(row, provider, { updated } = {}) {
       schemaVersion: '1',
       country: 'FR',
       provider,
+      ...(Object.hasOwn(PROVIDER_IDS, provider) ? { providerId: PROVIDER_IDS[provider] } : {}),
       plan: planName,
       customerType: 'residential',
       currency: 'EUR',

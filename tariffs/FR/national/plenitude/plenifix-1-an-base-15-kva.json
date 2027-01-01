@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "FR",
     "provider": "Plenitude",
+    "providerId": "fr-plenitude",
     "plan": "Plenifix 1 an Base 15 kVA",
     "customerType": "residential",
     "currency": "EUR",

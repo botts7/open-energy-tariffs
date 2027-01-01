@@ -1,0 +1,10 @@
+{
+  "id": "fr-plenitude",
+  "name": "Plenitude",
+  "legalName": "ENI PLENITUDE FRANCE",
+  "country": "FR",
+  "website": "https://www.eniplenitude.fr",
+  "identifiers": [
+    { "scheme": "FR-SIREN", "value": "451225692" }
+  ]
+}
