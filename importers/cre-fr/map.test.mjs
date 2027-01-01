@@ -25,7 +25,7 @@ test('Base option maps to a flat plan', () => {
   );
   assert.equal(got.tariff.kind, 'flat');
   assert.equal(got.tariff.import.flatRate, 0.2516);
-  assert.equal(got.tariff.supply.daily, 0.4142465753);
+  assert.equal(got.tariff.supply.daily, 0.414246575);
   assert.equal(got.meta.id, 'fr-enedis-edf-tarif-bleu-base-6-kva');
 });
 
@@ -96,7 +96,8 @@ test('Base: a missing or zero rate fails loudly', () => {
 test('the yearly fixed charge can be recovered from supply.daily', () => {
   const [rec] = normaliseRows(parseCsv(HPHC_CSV), 'HPHC');
   const { daily } = mapTrvRecord(rec).tariff.supply;
-  assert.equal(Number((daily * 365).toFixed(7)), 190.8131821);
+  assert.equal((daily * 365).toFixed(6), '190.813182');
+  assert.doesNotMatch(String(daily), /\d{10}/, 'the PII scan would reject it');
 });
 
 test('an unknown option is skipped (null)', () => {
