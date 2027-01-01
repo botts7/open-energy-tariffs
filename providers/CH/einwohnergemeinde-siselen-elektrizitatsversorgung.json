@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-siselen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Siselen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.siselen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112577258"
+    }
+  ]
+}

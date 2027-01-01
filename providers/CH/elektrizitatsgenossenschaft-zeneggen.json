@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-zeneggen",
+  "name": "Elektrizitätsgenossenschaft Zeneggen",
+  "country": "CH",
+  "website": "https://www.zeneggen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104177891"
+    }
+  ]
+}

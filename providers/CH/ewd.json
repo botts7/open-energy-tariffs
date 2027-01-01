@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewd",
+  "name": "EWD",
+  "country": "CH",
+  "website": "https://www.ewd-derendingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112340928"
+    }
+  ]
+}

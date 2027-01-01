@@ -1,0 +1,11 @@
+{
+  "id": "ch-aare-versorgungs-ag-avag",
+  "name": "Aare Versorgungs AG (AVAG)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106844310"
+    }
+  ]
+}

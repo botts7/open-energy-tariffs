@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-korporation-reute-elektrische-energie",
+  "name": "Elektra-Korporation Reute, Elektrische Energie",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113520901"
+    }
+  ]
+}

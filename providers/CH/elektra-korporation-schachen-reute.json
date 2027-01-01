@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-korporation-schachen-reute",
+  "name": "Elektra-Korporation Schachen-Reute",
+  "country": "CH",
+  "website": "https://www.reute.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108963629"
+    }
+  ]
+}

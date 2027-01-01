@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektro-genossenschaft-ulisbach",
+  "name": "Elektro-Genossenschaft Ulisbach",
+  "country": "CH",
+  "website": "https://www.egu-ulisbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102280242"
+    }
+  ]
+}
