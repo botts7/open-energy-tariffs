@@ -56,7 +56,7 @@ documented as a hand-off, never stored.
     US (URDB) remain **example entries only** until their importers land (Phase 2).
   - **Static structures:** flat, time-of-use, EV/night windows, seasonal, **daily
     supply charge**, **solar feed-in (export)**. Controlled load = v1 optional
-    (common in AU). Tiered/block + demand charges = **v1.1** (US/commercial-heavy).
+    (common in AU). Tiered/block = **v1.1** (US/commercial-heavy).
   - **Electricity only.**
 - Out of scope (v1 and likely forever):
   - DYNAMIC / wholesale / half-hourly market price (Amber, Tibber, Nord Pool,
@@ -129,7 +129,7 @@ documented as a hand-off, never stored.
   | Schedule that is only a default (e.g. FR off-peak hours, set per connection) | ✅ optional | `import.scheduleIsDefault: true`; the client should let the user replace the hours |
   | Geographic coverage (mapping) | ✅ | `meta.coverage` (postcodes / gsp / utilityId → boundary data) |
   | Tiered / block (stepped by kWh) | v1.1 | `band.tiers[]` `{ upTo, rate }` |
-  | Demand charges (c/kW peak) | v1.1 | `tariff.demand[]` `{ window, rate }` |
+  | Demand charges (price per kW of highest use) | ✅ optional | `tariff.demand[]` `{ rate, per, unit, min, peakOver, months, window }`. They add to the energy cost: a client that ignores them shows the plan too cheap |
   | **Day-type / colour days** (e.g. FR EDF **Tempo**: blue/white/red) | proposed | `tariff.kind: "daytype"` + `tariff.calendars[]` `{ id, values, dayStartsAt }` + `interval.dayType` `{ calendar, values }`. A new kind, not an extra field, so a v1 client detects the plan instead of ignoring the condition. Observed colours stay out of tariff files; an unknown or undeclared colour, or a date before `validFrom`, is a gap, never a default. Each value prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/daytype.mjs`) |
 
 - Rationale. Path-based major versioning lets old and new coexist on a CDN with
@@ -137,8 +137,9 @@ documented as a hand-off, never stored.
   store stay clean while consumers don't break on a minor bump. Supply charge and
   feed-in are in v1 because every real bill has a supply charge and the reference
   user has solar — omitting them makes cost numbers wrong.
-- Consequences. Appendix A is the v1 schema. v1.1 tiers/demand are pre-shaped (the
-  fields are reserved/documented) so adding them is additive, not breaking.
+- Consequences. Appendix A is the v1 schema. v1.1 tiers are pre-shaped (the
+  field is reserved/documented) so adding them is additive, not breaking. Demand
+  charges were added that way in January 2027.
 
 ## 5. Distribution architecture — `DECIDED`
 
@@ -420,7 +421,8 @@ timezone**; `days` is a day-set. Lossless; the Wallbox adapter projects it to th
       { "id": "summer", "name": "Summer", "from": 11, "to": 1 }  // 0-indexed months, may wrap
     ]
 
-    // v1.1 reserved: "demand": [ { "window": {...}, "rate": 12.5 } ]
+    // optional: "demand": [ { "rate": 0.24, "per": "day", "months": [10, 11, 0, 1, 2],
+    //             "window": { "days": "weekday", "from": "16:00", "to": "20:00" } } ]
   },
 
   "history": [                                    // optional prior versions

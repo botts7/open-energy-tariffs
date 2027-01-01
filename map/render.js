@@ -34,7 +34,7 @@ function popupHtml(meta, tariff, rate) {
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
     + `<span style="color:#555">${esc(cName)}${meta.region ? ' / ' + esc(meta.region) : ''} · ${esc(sName)}</span><br>`
-    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply})<br>`
+    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''})<br>`
     + `Coverage: ${where}`
     // data-id (HTML-attribute, esc'd) + delegated handler — NOT an inline onclick
     // built from data (esc() can't safely place data inside a JS-string-in-attribute).

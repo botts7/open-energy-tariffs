@@ -11,6 +11,7 @@
 
 import { slug, money, toHHMM, assignRoles } from '../_lib/canonical.mjs';
 import { auDate, nameId } from './identity.mjs';
+import { mapDemand } from './demand.mjs';
 
 // Re-export the shared helpers so existing importers/tests can keep importing
 // them from this module.
@@ -192,6 +193,8 @@ export function mapPlanDetail(detail, opts = {}) {
   if (exp) tariff.export = exp;
   const cl = mapControlledLoad(contract?.controlledLoad);
   if (cl) tariff.controlledLoad = cl;
+  const demand = mapDemand(contract, mapDays);
+  if (demand) tariff.demand = demand;
   zeroPlaceholderRates(tariff);
 
   const validFrom = auDate(plan.effectiveFrom);

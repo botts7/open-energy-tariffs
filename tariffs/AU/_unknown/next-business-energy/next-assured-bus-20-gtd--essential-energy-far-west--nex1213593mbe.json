@@ -391,6 +391,20 @@
     "export": {
       "flatRate": 0.001
     },
+    "demand": [
+      {
+        "name": "Max Demand",
+        "rate": 0.55242,
+        "per": "day",
+        "unit": "kVA"
+      },
+      {
+        "name": "Rolling Anytime Demand",
+        "rate": 0.20574,
+        "per": "day",
+        "unit": "kVA"
+      }
+    ],
     "validFrom": "2026-10-23"
   }
 }

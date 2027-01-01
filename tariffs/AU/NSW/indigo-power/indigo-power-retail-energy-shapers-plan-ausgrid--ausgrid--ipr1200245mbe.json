@@ -291,6 +291,29 @@
     "supply": {
       "daily": 3.316
     },
+    "demand": [
+      {
+        "name": "Summer/Winter Demand",
+        "rate": 0.014,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          11
+        ]
+      }
+    ],
     "validFrom": "2026-09-30"
   }
 }

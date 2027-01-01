@@ -243,6 +243,19 @@
         "rate": 0.1908
       }
     ],
+    "demand": [
+      {
+        "name": "Maximum Demand",
+        "rate": 0.2352,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "16:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-09-28"
   }
 }

@@ -23,12 +23,13 @@ function priceKey(tariff) {
     const price = new Map((s.bands || []).map(({ id, name, role, color, ...rates }) => [id, rates]));
     return { flatRate: s.flatRate, schedule: (s.schedule || []).map((i) => ({ ...i, band: price.get(i.band) })) };
   };
-  const { validFrom, import: buy, export: sell, controlledLoad, ...rest } = tariff;
+  const { validFrom, import: buy, export: sell, controlledLoad, demand, ...rest } = tariff;
   return JSON.stringify(sorted({
     ...rest,
     import: structure(buy),
     export: structure(sell),
     controlledLoad: (controlledLoad || []).map(({ id, name, ...load }) => load),
+    demand: (demand || []).map(({ name, ...charge }) => charge),
   }));
 }
 

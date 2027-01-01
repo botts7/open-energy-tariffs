@@ -82,7 +82,7 @@ OET.initSidebar = function () {
   const providers = uniq((p) => p.meta.provider);
   const distributors = uniq((p) => p.meta.distributor);
 
-  const state = { text: '', countries: new Set(), sources: new Set(), provider: '', distributor: '', kind: '', sort: 'az', min: '', max: '', usage: null, usageKwh: '', shape: 'flat', bandPeak: '', bandShoulder: '', bandOff: '', exportKwh: '', currentPlanId: '', currentCostActual: '', intervals: null, outline: false };
+  const state = { text: '', countries: new Set(), sources: new Set(), provider: '', distributor: '', kind: '', sort: 'az', min: '', max: '', usage: null, usageKwh: '', shape: 'flat', bandPeak: '', bandShoulder: '', bandOff: '', exportKwh: '', peakKw: '', currentPlanId: '', currentCostActual: '', intervals: null, outline: false };
   // A typical-household profile so "cheapest for typical use" sorting works even
   // before the user enters their own usage (~4000 kWh/yr, even load).
   const typicalUsage = OET.usageFromAnnual ? OET.usageFromAnnual(4000, 'flat') : null;
@@ -260,7 +260,7 @@ OET.initSidebar = function () {
     state.text = ''; state.countries.clear(); state.sources.clear(); state.provider = ''; state.min = ''; state.max = '';
     state.usage = null; state.usageKwh = ''; state.shape = 'flat'; state.currentPlanId = ''; state.currentCostActual = ''; state.intervals = null;
     state.bandPeak = ''; state.bandShoulder = ''; state.bandOff = ''; peakIn.value = ''; shoulderIn.value = ''; offIn.value = '';
-    state.exportKwh = ''; exportIn.value = '';
+    state.exportKwh = ''; exportIn.value = ''; state.peakKw = ''; peakKwIn.value = '';
     state.outline = false; outlineCb.checked = false; if (OET.setOutline) OET.setOutline(false);
     state.kind = ''; state.sort = 'az'; kindSel.value = ''; sortSel.value = 'az';
     state.distributor = ''; distributorCombo.setValue('');
@@ -307,10 +307,12 @@ OET.initSidebar = function () {
 
   // --- compare to my usage ---
   const cmpNote = h('div', { class: 'sb-sub' });
-  // Attach annual solar export (kWh) to the active usage profile so estimateAnnualCost
-  // credits each plan's feed-in rate. Daily input × 365.
+  // Attach annual solar export (kWh) and the entered peak (kW) to the active usage profile,
+  // so estimateAnnualCost credits each plan's feed-in rate and prices demand charges.
   function attachExport() {
     if (!state.usage) return;
+    const kw = parseFloat(state.peakKw) || 0;
+    for (const u of [state.usage, state.intervals]) if (u) { if (kw > 0) u.peakKw = kw; else delete u.peakKw; }
     const ex = parseFloat(state.exportKwh) || 0;
     if (ex > 0) state.usage.exportKwh = ex * 365; else delete state.usage.exportKwh;
   }
@@ -361,6 +363,8 @@ OET.initSidebar = function () {
     offIn = bandNum('bandOff', 'off', 'Off-peak kWh per day');
   const exportIn = h('input', { type: 'number', step: '0.5', min: '0', placeholder: 'kWh/day', name: 'export', title: 'Average solar export to the grid per day — credits each plan’s feed-in rate', class: 'sb-num sb-numw',
     oninput: (e) => { state.exportKwh = e.target.value; recomputeExport(); } });
+  const peakKwIn = h('input', { type: 'number', step: '0.1', min: '0', placeholder: 'peak kW', name: 'peak-kw', title: 'Your highest half-hour power use in a month. It prices plans with a demand charge. Left empty, a typical value for your yearly kWh is used.', class: 'sb-num sb-numw',
+    oninput: (e) => { state.peakKw = e.target.value; recomputeExport(); } });
   const csvIn = h('input', { type: 'file', accept: '.csv', class: 'sb-input', name: 'csv',
     onchange: (e) => {
       const f = e.target.files[0]; if (!f) return;
@@ -423,6 +427,7 @@ OET.initSidebar = function () {
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'Annual kWh + load shape' }), kwhIn, shapeSel]),
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'or daily kWh by time (peak / shoulder / off-peak)' }), peakIn, shoulderIn, offIn]),
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: '☀ Solar export to grid (avg kWh/day) — credits feed-in' }), exportIn]),
+    h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'Peak power (kW, optional), for plans with a demand charge' }), peakKwIn]),
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'or upload usage CSV (distributor 48-col export, or time,kWh)' }), csvIn]),
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'or upload a bill PDF (best-effort)' }), pdfIn]),
     h('div', { class: 'sb-chips' }, [h('span', { class: 'sb-lbl', text: 'Baseline: my current plan, or my actual annual $' }), currentCombo.el, currentCostIn]),
@@ -538,7 +543,7 @@ OET.initSidebar = function () {
       if (isCurrent) kids.push(h('span', { class: 'sb-cur', text: 'current' }));
       if (best && !isCurrent) kids.push(h('span', { class: 'sb-best', text: 'cheapest' }));
       const variant = OET.variantText(r);
-      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''}${variant ? ' · ' + variant : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + OET.priceUnit(m)}${r.located ? '' : ' · (no map area)'}`;
+      let sub = `${OET.countryName(m.country)}${m.region ? '/' + m.region : ''}${variant ? ' · ' + variant : ''} · ${OET.sourceName(m.source)} · ${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + OET.priceUnit(m)}${OET.hasDemand(r.tariff) ? ' + demand charge' : ''}${r.located ? '' : ' · (no map area)'}`;
       if (usage) sub += r._cost == null ? (OET.isDayType(r.tariff) ? ' · no yearly estimate' : ' · cost n/a') : ` · ~${Math.round(r._cost).toLocaleString()} ${OET.priceUnit(m)}/yr`;
       const subEl = h('div', { class: 'sb-sub', text: sub });
       if (usage && baseline != null && r._cost != null && !isCurrent) {
@@ -645,6 +650,7 @@ OET.initSidebar = function () {
     if (state.max) p.set('max', state.max);
     if (state.usageKwh) p.set('kwh', state.usageKwh);
     if (state.shape && state.shape !== 'flat') p.set('shape', state.shape);
+    if (state.peakKw) p.set('kw', state.peakKw);
     if (state.currentCostActual) p.set('cost', state.currentCostActual);
     if (state.currentPlanId) p.set('cur', state.currentPlanId);
     if (state.outline) p.set('o', '1');
@@ -673,7 +679,8 @@ OET.initSidebar = function () {
     state.currentPlanId = p.get('cur') || ''; currentCombo.setValue(state.currentPlanId);
     state.outline = p.get('o') === '1'; outlineCb.checked = state.outline; if (state.outline && OET.setOutline) OET.setOutline(true);
     (p.get('cmp') || '').split(',').filter(Boolean).forEach((id) => { OET.compareSet = OET.compareSet || []; if (OET.compareSet.indexOf(id) === -1) OET.compareSet.push(id); });
-    if (parseFloat(state.usageKwh) > 0) state.usage = OET.usageFromAnnual(parseFloat(state.usageKwh), state.shape);
+    state.peakKw = p.get('kw') || ''; peakKwIn.value = state.peakKw;
+    if (parseFloat(state.usageKwh) > 0) { state.usage = OET.usageFromAnnual(parseFloat(state.usageKwh), state.shape); attachExport(); }
   }
 
   const copyBtn = h('button', { class: 'sb-reset', text: '🔗 Copy link', onclick: () => {

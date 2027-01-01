@@ -236,6 +236,14 @@
     "export": {
       "flatRate": 0.03
     },
+    "demand": [
+      {
+        "name": "Daily Demand",
+        "rate": 0.7009,
+        "per": "day",
+        "unit": "kVA"
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

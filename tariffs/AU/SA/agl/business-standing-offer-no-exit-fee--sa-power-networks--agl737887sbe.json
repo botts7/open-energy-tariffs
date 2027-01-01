@@ -436,6 +436,15 @@
         "rate": 0.126795
       }
     ],
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.09212,
+        "per": "day",
+        "unit": "kVA",
+        "peakOver": "year"
+      }
+    ],
     "validFrom": "2026-12-09"
   }
 }

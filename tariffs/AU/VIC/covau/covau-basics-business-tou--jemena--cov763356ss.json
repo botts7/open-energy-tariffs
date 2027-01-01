@@ -133,6 +133,14 @@
     "supply": {
       "daily": 2.12
     },
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.2134,
+        "per": "day",
+        "unit": "kW"
+      }
+    ],
     "validFrom": "2026-07-01"
   }
 }

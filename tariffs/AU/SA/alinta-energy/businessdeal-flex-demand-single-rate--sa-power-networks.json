@@ -368,6 +368,37 @@
     "export": {
       "flatRate": 0.44
     },
+    "demand": [
+      {
+        "name": "Demand Summer",
+        "rate": 0.0861,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Demand All Year Shoulder",
+        "rate": 0.0861,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "12:00",
+          "to": "16:00"
+        }
+      }
+    ],
     "validFrom": "2026-07-14"
   }
 }

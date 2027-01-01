@@ -312,6 +312,14 @@
     "export": {
       "flatRate": 0.001
     },
+    "demand": [
+      {
+        "name": "Peak Demand",
+        "rate": 0.462436,
+        "per": "day",
+        "unit": "kW"
+      }
+    ],
     "validFrom": "2026-10-23"
   }
 }

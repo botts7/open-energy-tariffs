@@ -368,6 +368,26 @@
     "export": {
       "flatRate": 0.44
     },
+    "demand": [
+      {
+        "name": "Summer Demand",
+        "rate": 0.432413,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      }
+    ],
     "validFrom": "2026-10-23"
   }
 }

@@ -39,6 +39,9 @@ time-of-use bands. You only have to turn the file into that profile.
 - `OET.parseUsageCsv(text)` / `OET.parseIntervals(text)` — long format (`timestamp,kWh`).
 - The `profile` is **average kWh in each hour** (weekday & weekend separately); the
   engine annualises with ~261 weekdays + ~104 weekend days.
+- Optional `profile.peaks`: the highest kW per month (index 0-11), as
+  `{ weekday: [24], weekend: [24] }`. The helpers above fill it in. It prices plans with a
+  demand charge; without it, a typical peak for the yearly kWh is used.
 
 ## How to contribute
 

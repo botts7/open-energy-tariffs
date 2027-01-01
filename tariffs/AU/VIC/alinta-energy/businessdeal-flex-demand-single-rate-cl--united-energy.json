@@ -141,6 +141,37 @@
         "rate": 0.1609
       }
     ],
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.6386,
+        "per": "day",
+        "unit": "kW",
+        "min": 20,
+        "months": [
+          0,
+          1,
+          2,
+          11
+        ]
+      },
+      {
+        "name": "Demand",
+        "rate": 0.3136,
+        "per": "day",
+        "unit": "kW",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
     "validFrom": "2026-09-11"
   }
 }

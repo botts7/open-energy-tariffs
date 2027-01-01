@@ -299,6 +299,19 @@
         "rate": 0.1522
       }
     ],
+    "demand": [
+      {
+        "name": "Demand Charge All kW",
+        "rate": 0.2301,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-12-23"
   }
 }

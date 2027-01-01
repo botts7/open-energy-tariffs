@@ -307,6 +307,19 @@
         "rate": 0.212
       }
     ],
+    "demand": [
+      {
+        "name": "Demand (Bus. Days)",
+        "rate": 0.5034,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "15:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-07-01"
   }
 }

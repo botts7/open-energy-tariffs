@@ -294,6 +294,19 @@
         "rate": 0.1418
       }
     ],
+    "demand": [
+      {
+        "name": "Peak demand",
+        "rate": 0.272,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-11-30"
   }
 }
