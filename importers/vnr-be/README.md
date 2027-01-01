@@ -24,6 +24,23 @@ The monthly refresh (`scheduled-tariffs.yml`) runs it. It prints the products it
 warns about stored plans that are no longer in the V-test. `xlsx.mjs` reads the workbook, so
 there is no new dependency.
 
+## Check
+
+```
+node importers/vnr-be/check-run.mjs
+```
+
+Changes no file. It compares the stored rates with the suppliers' own price sheets, as
+[Energieplatform Vlaanderen](https://energieplatform-vlaanderen.be/datasets) reads them (CC BY 4.0, an
+independent project), and exits 1 when one differs by more than 0.01 c€/kWh. The monthly refresh runs
+it after the import, as a warning that does not block.
+
+- It covers the rates, not the yearly fee, which that dataset doesn't have. The certificate costs
+  come from the workbook, unless the sheet has them in its price.
+- Only a sheet of the same month as the stored prices is compared. Early in a month some sheets can
+  already be newer than the workbook: the run lists the plans it could not compare.
+- Nothing from that dataset is stored: its fixed offers are already in the V-test.
+
 ## Prices
 
 | Entry | Workbook |
