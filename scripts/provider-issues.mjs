@@ -10,8 +10,26 @@ export function providerPath(id) {
  */
 export function providerIssues(path, provider) {
   const want = providerPath(provider.id);
-  return path === want ? [] : [`id "${provider.id}" belongs in ${want}`];
+  return [
+    ...(path === want ? [] : [`id "${provider.id}" belongs in ${want}`]),
+    ...energyMixIssues(provider.energyMixes ?? []),
+  ];
 }
+
+// Published shares are rounded, so a full mix can add up to slightly more than 100.
+const MAX_TOTAL_PERCENT = 101;
+
+function energyMixIssues(mixes) {
+  const issues = repeated(mixes.map((m) => m.year)).map((y) => `energyMixes: ${y} is listed twice`);
+  for (const { year, sources } of mixes) {
+    for (const s of repeated(sources.map((x) => x.source))) issues.push(`energyMixes ${year}: "${s}" is listed twice`);
+    const total = sources.reduce((sum, s) => sum + s.percentage, 0);
+    if (total > MAX_TOTAL_PERCENT) issues.push(`energyMixes ${year}: shares add up to ${total.toFixed(2)} %`);
+  }
+  return issues;
+}
+
+const repeated = (values) => [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
 
 /** Problems with the provider a tariff entry points to; `providerIds` is a Set. */
 export function providerRefIssues(meta, providerIds) {

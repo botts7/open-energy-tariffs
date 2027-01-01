@@ -40,6 +40,40 @@
           { "if": { "properties": { "scheme": { "const": "LEI" } } }, "then": { "properties": { "value": { "pattern": "^[A-Z0-9]{18}[0-9]{2}$" } } } }
         ]
       }
+    },
+    "energyMixes": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Where the electricity comes from, for everything the retailer sells: one item per year. It is not the mix of a given plan. Anything left out is unknown, not 0.",
+      "items": {
+        "type": "object",
+        "required": ["year", "sources", "sourceUrl"],
+        "additionalProperties": false,
+        "properties": {
+          "year": { "type": "integer", "minimum": 2000, "maximum": 2100, "description": "Year the electricity was supplied, not the year of publication." },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Published share of each source, each listed once. Shares may add up to less than 100.",
+            "items": {
+              "type": "object",
+              "required": ["source", "percentage"],
+              "additionalProperties": false,
+              "properties": {
+                "source": {
+                  "type": "string",
+                  "enum": ["nuclear", "coal", "gas", "oil", "other-fossil", "solar", "wind", "water", "biomass", "geothermal", "other-green"],
+                  "description": "other-fossil and other-green hold only what the retailer does not break down."
+                },
+                "percentage": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            }
+          },
+          "co2GramsPerKwh": { "type": "number", "minimum": 0 },
+          "nuclearWasteGramsPerKwh": { "type": "number", "minimum": 0, "description": "In grams: 2 mg/kWh is 0.002." },
+          "sourceUrl": { "type": "string", "format": "uri", "pattern": "^https?://", "description": "Page or document where the retailer publishes this mix." }
+        }
+      }
     }
   }
 }
