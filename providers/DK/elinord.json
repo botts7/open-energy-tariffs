@@ -1,0 +1,12 @@
+{
+  "id": "dk-elinord",
+  "name": "Elinord",
+  "legalName": "Elinord A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790001095277"
+    }
+  ]
+}

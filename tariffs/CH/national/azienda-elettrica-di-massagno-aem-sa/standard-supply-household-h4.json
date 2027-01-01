@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "AZIENDA ELETTRICA DI MASSAGNO (AEM) SA",
     "provider": "AZIENDA ELETTRICA DI MASSAGNO (AEM) SA",
+    "providerId": "ch-azienda-elettrica-di-massagno-aem-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

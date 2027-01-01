@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-und-wasserversorgung-oberburg",
+  "name": "Energie- und Wasserversorgung Oberburg",
+  "country": "CH",
+  "website": "https://www.ew-o.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE110349410"
+    }
+  ]
+}

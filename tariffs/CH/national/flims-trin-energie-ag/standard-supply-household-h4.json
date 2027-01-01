@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Flims Trin Energie AG",
     "provider": "Flims Trin Energie AG",
+    "providerId": "ch-flims-trin-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

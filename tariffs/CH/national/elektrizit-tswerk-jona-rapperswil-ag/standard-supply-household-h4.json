@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Jona-Rapperswil AG",
     "provider": "Elektrizitätswerk Jona-Rapperswil AG",
+    "providerId": "ch-elektrizitatswerk-jona-rapperswil-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

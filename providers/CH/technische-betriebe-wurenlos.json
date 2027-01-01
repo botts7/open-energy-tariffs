@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-wurenlos",
+  "name": "Technische Betriebe Würenlos",
+  "country": "CH",
+  "website": "https://www.tbwnet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE484802622"
+    }
+  ]
+}

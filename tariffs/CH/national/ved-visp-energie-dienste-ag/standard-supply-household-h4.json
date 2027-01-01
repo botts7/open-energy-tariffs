@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "VED Visp Energie Dienste AG",
     "provider": "VED Visp Energie Dienste AG",
+    "providerId": "ch-ved-visp-energie-dienste-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

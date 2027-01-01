@@ -1,0 +1,12 @@
+{
+  "id": "ch-industrielle-betriebe-kloten-ag",
+  "name": "Industrielle Betriebe Kloten AG",
+  "country": "CH",
+  "website": "https://www.ibkloten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105005063"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-schoftland-elektrizitatsversorgung",
+  "name": "Gemeinde Schöftland, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.tbschoeftland.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112798233"
+    }
+  ]
+}

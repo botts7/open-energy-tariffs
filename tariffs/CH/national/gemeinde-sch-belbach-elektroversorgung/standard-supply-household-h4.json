@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Schübelbach, Elektroversorgung",
     "provider": "Gemeinde Schübelbach, Elektroversorgung",
+    "providerId": "ch-gemeinde-schubelbach-elektroversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

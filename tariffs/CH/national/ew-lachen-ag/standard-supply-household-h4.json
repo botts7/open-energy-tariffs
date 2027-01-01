@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW Lachen AG",
     "provider": "EW Lachen AG",
+    "providerId": "ch-ew-lachen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

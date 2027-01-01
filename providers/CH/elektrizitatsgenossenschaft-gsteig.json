@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-gsteig",
+  "name": "Elektrizitätsgenossenschaft Gsteig",
+  "country": "CH",
+  "website": "https://www.eg-gsteig.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103413304"
+    }
+  ]
+}

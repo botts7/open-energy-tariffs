@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Services industriels de la Ville de Nyon",
     "provider": "Services industriels de la Ville de Nyon",
+    "providerId": "ch-services-industriels-de-la-ville-de-nyon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

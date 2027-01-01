@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-goschenen",
+  "name": "Elektrizitätswerk Göschenen",
+  "country": "CH",
+  "website": "https://www.ew-goeschenen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108960192"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung",
     "provider": "Dorfkorporation Mosnang, Elektrizitäts- und Wasserversorgung",
+    "providerId": "ch-dorfkorporation-mosnang-elektrizitats-und-wasserversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

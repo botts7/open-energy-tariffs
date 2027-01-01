@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-otelfingen",
+  "name": "Elektrizitätsgenossenschaft Otelfingen",
+  "country": "CH",
+  "website": "https://www.eg-otelfingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106954430"
+    }
+  ]
+}

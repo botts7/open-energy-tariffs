@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Sils im Domleschg, Elektrizitätswerk",
     "provider": "Gemeinde Sils im Domleschg, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-sils-im-domleschg-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

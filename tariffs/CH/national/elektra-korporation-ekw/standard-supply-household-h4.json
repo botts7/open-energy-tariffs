@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Korporation EKW",
     "provider": "Elektra Korporation EKW",
+    "providerId": "ch-elektra-korporation-ekw",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

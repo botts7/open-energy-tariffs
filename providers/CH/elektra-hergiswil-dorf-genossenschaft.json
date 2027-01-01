@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-hergiswil-dorf-genossenschaft",
+  "name": "Elektra Hergiswil-Dorf Genossenschaft",
+  "country": "CH",
+  "website": "https://www.elektra-hergiswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102421057"
+    }
+  ]
+}

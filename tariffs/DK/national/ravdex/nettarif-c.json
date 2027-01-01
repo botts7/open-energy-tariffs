@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Ravdex A/S",
     "provider": "Ravdex",
+    "providerId": "dk-ravdex",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

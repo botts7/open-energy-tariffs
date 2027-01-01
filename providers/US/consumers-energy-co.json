@@ -1,0 +1,16 @@
+{
+  "id": "us-consumers-energy-co",
+  "name": "Consumers Energy Co",
+  "legalName": "Consumers Energy Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "4254"
+    },
+    {
+      "scheme": "LEI",
+      "value": "7NKTFWJ1G6MELP9TU740"
+    }
+  ]
+}

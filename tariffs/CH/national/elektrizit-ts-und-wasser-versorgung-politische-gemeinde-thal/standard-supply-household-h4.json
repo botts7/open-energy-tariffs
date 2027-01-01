@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts- und Wasser- Versorgung, Politische Gemeinde Thal",
     "provider": "Elektrizitäts- und Wasser- Versorgung, Politische Gemeinde Thal",
+    "providerId": "ch-elektrizitats-und-wasser-versorgung-politische-gemeinde-thal",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

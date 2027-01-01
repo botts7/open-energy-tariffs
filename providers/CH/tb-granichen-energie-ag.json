@@ -1,0 +1,12 @@
+{
+  "id": "ch-tb-granichen-energie-ag",
+  "name": "TB Gränichen Energie AG",
+  "country": "CH",
+  "website": "https://www.tbgraenichen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE205935844"
+    }
+  ]
+}

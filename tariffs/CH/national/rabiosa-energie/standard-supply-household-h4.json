@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Rabiosa Energie",
     "provider": "Rabiosa Energie",
+    "providerId": "ch-rabiosa-energie",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

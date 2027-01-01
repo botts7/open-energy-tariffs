@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Société Electrique des Forces de l'Aubonne SA (SEFA)",
     "provider": "Société Electrique des Forces de l'Aubonne SA (SEFA)",
+    "providerId": "ch-societe-electrique-des-forces-de-l-aubonne-sa-sefa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

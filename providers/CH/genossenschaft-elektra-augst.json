@@ -1,0 +1,11 @@
+{
+  "id": "ch-genossenschaft-elektra-augst",
+  "name": "Genossenschaft Elektra Augst",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103869035"
+    }
+  ]
+}

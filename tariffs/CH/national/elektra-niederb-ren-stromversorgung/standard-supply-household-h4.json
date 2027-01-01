@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Niederbüren Stromversorgung",
     "provider": "Elektra Niederbüren Stromversorgung",
+    "providerId": "ch-elektra-niederburen-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

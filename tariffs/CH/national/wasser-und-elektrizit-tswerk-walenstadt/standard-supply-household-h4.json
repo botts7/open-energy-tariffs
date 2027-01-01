@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Wasser- und Elektrizitätswerk Walenstadt",
     "provider": "Wasser- und Elektrizitätswerk Walenstadt",
+    "providerId": "ch-wasser-und-elektrizitatswerk-walenstadt",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

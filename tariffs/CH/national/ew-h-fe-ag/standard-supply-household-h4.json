@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW Höfe AG",
     "provider": "EW Höfe AG",
+    "providerId": "ch-ew-hofe-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

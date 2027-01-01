@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gruyère Energie S.A.",
     "provider": "Gruyère Energie S.A.",
+    "providerId": "ch-gruyere-energie-s-a",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

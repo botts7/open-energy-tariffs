@@ -1,0 +1,12 @@
+{
+  "id": "ch-st-galler-stadtwerke",
+  "name": "St.Galler Stadtwerke",
+  "country": "CH",
+  "website": "https://www.sgsw.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE175038369"
+    }
+  ]
+}

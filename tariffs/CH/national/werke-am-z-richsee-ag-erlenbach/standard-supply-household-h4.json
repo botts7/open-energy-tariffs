@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Werke am Zürichsee AG (Erlenbach)",
     "provider": "Werke am Zürichsee AG (Erlenbach)",
+    "providerId": "ch-werke-am-zurichsee-ag-erlenbach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

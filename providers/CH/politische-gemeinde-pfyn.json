@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-pfyn",
+  "name": "Politische Gemeinde Pfyn",
+  "country": "CH",
+  "website": "https://www.pfyn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115084242"
+    }
+  ]
+}

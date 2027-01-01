@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-gossau-ag",
+  "name": "Energie Gossau AG",
+  "country": "CH",
+  "website": "https://www.energiegossau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115584036"
+    }
+  ]
+}

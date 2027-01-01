@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-birmenstorf-ag-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.birmenstorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113535280"
+    }
+  ]
+}

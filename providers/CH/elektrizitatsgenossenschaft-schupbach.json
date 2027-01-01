@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-schupbach",
+  "name": "Elektrizitätsgenossenschaft Schüpbach",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102373145"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Oberbüren, Elektra / Stromversorgung",
     "provider": "Gemeinde Oberbüren, Elektra / Stromversorgung",
+    "providerId": "ch-gemeinde-oberburen-elektra-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

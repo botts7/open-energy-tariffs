@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-steckborn",
+  "name": "Politische Gemeinde Steckborn",
+  "country": "CH",
+  "website": "http://www.steckborn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115084271"
+    }
+  ]
+}

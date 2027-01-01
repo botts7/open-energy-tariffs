@@ -1,0 +1,12 @@
+{
+  "id": "ch-rell-ag",
+  "name": "RELL AG",
+  "country": "CH",
+  "website": "https://www.rell.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE407914038"
+    }
+  ]
+}

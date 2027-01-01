@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Altstätten",
     "provider": "Technische Betriebe Altstätten",
+    "providerId": "ch-technische-betriebe-altstatten",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

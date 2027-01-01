@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune di Brusio, Erogazione d'Energia Elettrica",
     "provider": "Comune di Brusio, Erogazione d'Energia Elettrica",
+    "providerId": "ch-comune-di-brusio-erogazione-d-energia-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

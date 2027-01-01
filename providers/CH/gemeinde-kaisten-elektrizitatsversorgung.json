@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-kaisten-elektrizitatsversorgung",
+  "name": "Gemeinde Kaisten, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.kaisten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112544313"
+    }
+  ]
+}

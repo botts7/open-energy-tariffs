@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-melchnau-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Melchnau, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.melchnau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112550466"
+    }
+  ]
+}

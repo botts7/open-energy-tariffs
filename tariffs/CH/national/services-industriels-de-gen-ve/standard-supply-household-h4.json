@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Services industriels de Genève",
     "provider": "Services industriels de Genève",
+    "providerId": "ch-services-industriels-de-geneve",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

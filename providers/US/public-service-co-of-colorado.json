@@ -1,0 +1,16 @@
+{
+  "id": "us-public-service-co-of-colorado",
+  "name": "Public Service Co of Colorado",
+  "legalName": "Public Service Company of Colorado",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "15466"
+    },
+    {
+      "scheme": "LEI",
+      "value": "5BANEF6PGSEK0SNMQF44"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-energie-oberhofen-ag",
+  "name": "Energie Oberhofen AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE299323312"
+    }
+  ]
+}

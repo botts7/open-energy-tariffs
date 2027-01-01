@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-berlingen-elektizitatsversorgung",
+  "name": "Politische Gemeinde Berlingen, Elektizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.berlingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961748"
+    }
+  ]
+}

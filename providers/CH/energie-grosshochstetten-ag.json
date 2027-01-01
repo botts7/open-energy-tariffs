@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-grosshochstetten-ag",
+  "name": "Energie Grosshöchstetten AG",
+  "country": "CH",
+  "website": "https://www.engh-ag.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE136210765"
+    }
+  ]
+}

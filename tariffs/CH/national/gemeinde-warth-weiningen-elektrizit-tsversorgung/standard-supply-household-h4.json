@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Warth-Weiningen, Elektrizitätsversorgung",
     "provider": "Gemeinde Warth-Weiningen, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-warth-weiningen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-birwinken-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Birwinken, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.birwinken.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108957617"
+    }
+  ]
+}

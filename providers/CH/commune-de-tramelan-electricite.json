@@ -1,0 +1,12 @@
+{
+  "id": "ch-commune-de-tramelan-electricite",
+  "name": "Commune de Tramelan, électricité",
+  "country": "CH",
+  "website": "https://www.tramelan.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116263020"
+    }
+  ]
+}

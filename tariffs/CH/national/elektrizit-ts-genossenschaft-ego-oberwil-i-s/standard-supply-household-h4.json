@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts-Genossenschaft (EGO) Oberwil i.S.",
     "provider": "Elektrizitäts-Genossenschaft (EGO) Oberwil i.S.",
+    "providerId": "ch-elektrizitats-genossenschaft-ego-oberwil-i-s",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

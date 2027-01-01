@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Munizipalgemeinde Eisten, Stromversorgung",
     "provider": "Munizipalgemeinde Eisten, Stromversorgung",
+    "providerId": "ch-munizipalgemeinde-eisten-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Rietheim",
     "provider": "Elektra Genossenschaft Rietheim",
+    "providerId": "ch-elektra-genossenschaft-rietheim",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-grabs-energie-strom-wasser",
+  "name": "Technische Betriebe Grabs, Energie, Strom, Wasser",
+  "country": "CH",
+  "website": "https://www.tbgrabs.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE324770573"
+    }
+  ]
+}

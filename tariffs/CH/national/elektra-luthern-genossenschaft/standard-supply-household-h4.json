@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Luthern Genossenschaft",
     "provider": "Elektra Luthern Genossenschaft",
+    "providerId": "ch-elektra-luthern-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

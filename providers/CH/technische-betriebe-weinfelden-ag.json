@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-weinfelden-ag",
+  "name": "Technische Betriebe Weinfelden AG",
+  "country": "CH",
+  "website": "https://www.tbweinfelden.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109412510"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "CA",
     "provider": "Southern California Edison Co",
+    "providerId": "us-southern-california-edison-co",
     "plan": "Domestic Service: D - Baseline Region 16",
     "currency": "USD",
     "unit": "kWh",

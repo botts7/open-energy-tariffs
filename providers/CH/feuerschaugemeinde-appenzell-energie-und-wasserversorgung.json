@@ -1,0 +1,12 @@
+{
+  "id": "ch-feuerschaugemeinde-appenzell-energie-und-wasserversorgung",
+  "name": "Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung",
+  "country": "CH",
+  "website": "https://www.feuerschaugemeinde.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115152091"
+    }
+  ]
+}

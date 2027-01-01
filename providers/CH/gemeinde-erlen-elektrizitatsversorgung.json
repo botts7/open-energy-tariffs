@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-erlen-elektrizitatsversorgung",
+  "name": "Gemeinde Erlen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.erlen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108962794"
+    }
+  ]
+}

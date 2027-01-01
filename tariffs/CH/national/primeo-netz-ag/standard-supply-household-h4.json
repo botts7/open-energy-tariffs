@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Primeo Netz AG",
     "provider": "Primeo Netz AG",
+    "providerId": "ch-primeo-netz-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

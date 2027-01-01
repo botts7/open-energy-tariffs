@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Sinergy Infrastructure SA",
     "provider": "Sinergy Infrastructure SA",
+    "providerId": "ch-sinergy-infrastructure-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

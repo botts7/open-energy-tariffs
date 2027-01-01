@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-mulligen",
+  "name": "Elektrizitäts - Genossenschaft Mülligen",
+  "country": "CH",
+  "website": "https://www.egm-strom.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102192514"
+    }
+  ]
+}

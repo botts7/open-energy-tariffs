@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerke des Kantons Zürich (EKZ)",
     "provider": "Elektrizitätswerke des Kantons Zürich (EKZ)",
+    "providerId": "ch-elektrizitatswerke-des-kantons-zurich-ekz",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

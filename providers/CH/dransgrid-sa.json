@@ -1,0 +1,11 @@
+{
+  "id": "ch-dransgrid-sa",
+  "name": "DransGrid SA",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE416175601"
+    }
+  ]
+}

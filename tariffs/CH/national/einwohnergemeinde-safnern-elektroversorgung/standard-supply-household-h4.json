@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Safnern, Elektroversorgung",
     "provider": "Einwohnergemeinde Safnern, Elektroversorgung",
+    "providerId": "ch-einwohnergemeinde-safnern-elektroversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

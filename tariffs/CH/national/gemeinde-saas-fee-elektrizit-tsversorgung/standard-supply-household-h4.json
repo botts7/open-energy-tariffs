@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Saas-Fee, Elektrizitätsversorgung",
     "provider": "Gemeinde Saas-Fee, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-saas-fee-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

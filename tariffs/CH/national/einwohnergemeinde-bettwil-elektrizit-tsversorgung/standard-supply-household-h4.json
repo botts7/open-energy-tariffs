@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Bettwil, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Bettwil, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-bettwil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

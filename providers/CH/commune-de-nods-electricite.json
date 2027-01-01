@@ -1,0 +1,12 @@
+{
+  "id": "ch-commune-de-nods-electricite",
+  "name": "Commune de Nods, Electricité",
+  "country": "CH",
+  "website": "https://www.nods.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115257904"
+    }
+  ]
+}

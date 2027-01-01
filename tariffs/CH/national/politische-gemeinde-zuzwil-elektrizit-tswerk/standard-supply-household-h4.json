@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Zuzwil, Elektrizitätswerk",
     "provider": "Politische Gemeinde Zuzwil, Elektrizitätswerk",
+    "providerId": "ch-politische-gemeinde-zuzwil-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

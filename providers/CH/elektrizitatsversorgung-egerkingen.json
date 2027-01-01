@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsversorgung-egerkingen",
+  "name": "Elektrizitätsversorgung Egerkingen",
+  "country": "CH",
+  "website": "https://www.evegerkingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE380008406"
+    }
+  ]
+}

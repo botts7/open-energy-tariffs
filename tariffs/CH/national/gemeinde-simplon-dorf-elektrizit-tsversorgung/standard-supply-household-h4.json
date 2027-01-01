@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Simplon Dorf, Elektrizitätsversorgung",
     "provider": "Gemeinde Simplon Dorf, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-simplon-dorf-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

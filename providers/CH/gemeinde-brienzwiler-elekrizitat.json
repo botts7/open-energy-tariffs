@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-brienzwiler-elekrizitat",
+  "name": "Gemeinde Brienzwiler, Elekrizität",
+  "country": "CH",
+  "website": "https://www.brienzwiler.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961004"
+    }
+  ]
+}

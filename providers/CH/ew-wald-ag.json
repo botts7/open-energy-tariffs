@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-wald-ag",
+  "name": "EW WALD AG",
+  "country": "CH",
+  "website": "https://www.ew-wald.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105685345"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Rebstein, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Rebstein, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-rebstein-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

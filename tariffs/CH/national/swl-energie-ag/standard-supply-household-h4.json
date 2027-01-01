@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "SWL Energie AG",
     "provider": "SWL Energie AG",
+    "providerId": "ch-swl-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

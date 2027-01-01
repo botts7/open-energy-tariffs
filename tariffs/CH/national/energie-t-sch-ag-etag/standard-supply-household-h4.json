@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Täsch AG (ETAG)",
     "provider": "Energie Täsch AG (ETAG)",
+    "providerId": "ch-energie-tasch-ag-etag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

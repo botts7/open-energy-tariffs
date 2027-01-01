@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Service des Energies, Commune d'Yverdon-les-Bains",
     "provider": "Service des Energies, Commune d'Yverdon-les-Bains",
+    "providerId": "ch-service-des-energies-commune-d-yverdon-les-bains",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,11 @@
+{
+  "id": "ch-energie-ag-sumiswald",
+  "name": "Energie AG Sumiswald",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102720123"
+    }
+  ]
+}

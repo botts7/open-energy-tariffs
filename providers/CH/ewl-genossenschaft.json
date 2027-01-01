@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewl-genossenschaft",
+  "name": "EWL Genossenschaft",
+  "country": "CH",
+  "website": "https://www.ewl.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105935594"
+    }
+  ]
+}

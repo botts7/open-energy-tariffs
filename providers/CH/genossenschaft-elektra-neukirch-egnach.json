@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-neukirch-egnach",
+  "name": "Genossenschaft Elektra Neukirch-Egnach",
+  "country": "CH",
+  "website": "https://www.egnach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103353292"
+    }
+  ]
+}

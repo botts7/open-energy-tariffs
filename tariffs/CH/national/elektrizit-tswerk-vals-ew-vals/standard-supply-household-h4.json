@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Vals (EW Vals)",
     "provider": "Elektrizitätswerk Vals (EW Vals)",
+    "providerId": "ch-elektrizitatswerk-vals-ew-vals",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

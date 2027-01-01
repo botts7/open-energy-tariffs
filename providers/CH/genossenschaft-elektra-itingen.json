@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-itingen",
+  "name": "Genossenschaft Elektra Itingen",
+  "country": "CH",
+  "website": "https://www.elektra-itingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101666521"
+    }
+  ]
+}

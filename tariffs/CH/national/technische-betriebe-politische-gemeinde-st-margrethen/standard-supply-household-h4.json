@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe, Politische Gemeinde St. Margrethen",
     "provider": "Technische Betriebe, Politische Gemeinde St. Margrethen",
+    "providerId": "ch-technische-betriebe-politische-gemeinde-st-margrethen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

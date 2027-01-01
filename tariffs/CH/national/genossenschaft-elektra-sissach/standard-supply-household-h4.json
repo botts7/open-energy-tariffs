@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Sissach",
     "provider": "Genossenschaft Elektra Sissach",
+    "providerId": "ch-genossenschaft-elektra-sissach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

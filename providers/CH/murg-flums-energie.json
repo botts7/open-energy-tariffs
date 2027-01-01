@@ -1,0 +1,12 @@
+{
+  "id": "ch-murg-flums-energie",
+  "name": "Murg Flums Energie",
+  "country": "CH",
+  "website": "https://www.mfenergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE175404267"
+    }
+  ]
+}

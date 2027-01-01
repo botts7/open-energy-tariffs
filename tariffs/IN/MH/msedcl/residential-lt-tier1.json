@@ -5,6 +5,7 @@
     "country": "IN",
     "region": "MH",
     "provider": "MSEDCL (Maharashtra)",
+    "providerId": "in-msedcl-maharashtra",
     "plan": "Residential LT-I (tier 1)",
     "currency": "INR",
     "unit": "kWh",

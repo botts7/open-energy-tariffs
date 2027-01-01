@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Biglen, Stromversorgung",
     "provider": "Einwohnergemeinde Biglen, Stromversorgung",
+    "providerId": "ch-einwohnergemeinde-biglen-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Niederhelfenschwil, Elektra / Stromversorgung",
     "provider": "Politische Gemeinde Niederhelfenschwil, Elektra / Stromversorgung",
+    "providerId": "ch-politische-gemeinde-niederhelfenschwil-elektra-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

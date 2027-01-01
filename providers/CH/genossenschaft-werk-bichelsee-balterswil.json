@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-werk-bichelsee-balterswil",
+  "name": "Genossenschaft Werk Bichelsee-Balterswil",
+  "country": "CH",
+  "website": "https://www.w-b-b.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115720931"
+    }
+  ]
+}

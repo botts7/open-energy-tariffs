@@ -1,0 +1,12 @@
+{
+  "id": "ch-evr-energieversorgung-raron-ag",
+  "name": "EVR Energieversorgung Raron AG",
+  "country": "CH",
+  "website": "https://www.evraron.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE111781282"
+    }
+  ]
+}

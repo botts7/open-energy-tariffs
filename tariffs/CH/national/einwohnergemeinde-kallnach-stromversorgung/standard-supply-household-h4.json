@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Kallnach, Stromversorgung",
     "provider": "Einwohnergemeinde Kallnach, Stromversorgung",
+    "providerId": "ch-einwohnergemeinde-kallnach-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

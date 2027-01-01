@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-siglistorf-wislikofen-mellstorf",
+  "name": "Elektra-Genossenschaft Siglistorf-Wislikofen-Mellstorf",
+  "country": "CH",
+  "website": "https://www.egswm.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE309184729"
+    }
+  ]
+}

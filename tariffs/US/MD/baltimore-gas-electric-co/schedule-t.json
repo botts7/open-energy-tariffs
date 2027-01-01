@@ -5,6 +5,7 @@
     "country": "US",
     "region": "MD",
     "provider": "Baltimore Gas & Electric Co",
+    "providerId": "us-baltimore-gas-electric-co",
     "plan": "Schedule T",
     "currency": "USD",
     "unit": "kWh",

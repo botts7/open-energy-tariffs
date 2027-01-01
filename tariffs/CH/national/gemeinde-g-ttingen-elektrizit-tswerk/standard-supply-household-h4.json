@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Güttingen, Elektrizitätswerk",
     "provider": "Gemeinde Güttingen, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-guttingen-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

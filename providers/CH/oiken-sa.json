@@ -1,0 +1,12 @@
+{
+  "id": "ch-oiken-sa",
+  "name": "OIKEN SA",
+  "country": "CH",
+  "website": "https://www.oiken.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE182207803"
+    }
+  ]
+}

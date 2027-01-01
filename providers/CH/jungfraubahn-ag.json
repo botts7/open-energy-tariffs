@@ -1,0 +1,12 @@
+{
+  "id": "ch-jungfraubahn-ag",
+  "name": "Jungfraubahn AG",
+  "country": "CH",
+  "website": "https://www.jungfrau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101404866"
+    }
+  ]
+}

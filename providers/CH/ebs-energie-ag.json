@@ -1,0 +1,12 @@
+{
+  "id": "ch-ebs-energie-ag",
+  "name": "ebs Energie AG",
+  "country": "CH",
+  "website": "https://www.ebs.swiss",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105979887"
+    }
+  ]
+}

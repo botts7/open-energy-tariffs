@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-untereggen",
+  "name": "Elektra Untereggen",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101671574"
+    }
+  ]
+}

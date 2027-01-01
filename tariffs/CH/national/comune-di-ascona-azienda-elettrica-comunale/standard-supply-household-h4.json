@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune di Ascona, Azienda Elettrica Comunale",
     "provider": "Comune di Ascona, Azienda Elettrica Comunale",
+    "providerId": "ch-comune-di-ascona-azienda-elettrica-comunale",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Oberegg",
     "provider": "Elektra Oberegg",
+    "providerId": "ch-elektra-oberegg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

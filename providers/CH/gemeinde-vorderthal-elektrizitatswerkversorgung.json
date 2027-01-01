@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-vorderthal-elektrizitatswerkversorgung",
+  "name": "Gemeinde Vorderthal, Elektrizitätswerkversorgung",
+  "country": "CH",
+  "website": "https://www.vorderthal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116014451"
+    }
+  ]
+}

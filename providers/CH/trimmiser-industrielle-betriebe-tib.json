@@ -1,0 +1,12 @@
+{
+  "id": "ch-trimmiser-industrielle-betriebe-tib",
+  "name": "Trimmiser Industrielle Betriebe (TIB)",
+  "country": "CH",
+  "website": "https://www.trimmis.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114774976"
+    }
+  ]
+}

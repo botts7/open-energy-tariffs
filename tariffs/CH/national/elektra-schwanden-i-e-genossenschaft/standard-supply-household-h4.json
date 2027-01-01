@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Schwanden i.E. Genossenschaft",
     "provider": "Elektra Schwanden i.E. Genossenschaft",
+    "providerId": "ch-elektra-schwanden-i-e-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-gams-genossenschaft",
+  "name": "Elektra Gams Genossenschaft",
+  "country": "CH",
+  "website": "https://www.elektra-gams.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107802366"
+    }
+  ]
+}

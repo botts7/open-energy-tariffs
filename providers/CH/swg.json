@@ -1,0 +1,12 @@
+{
+  "id": "ch-swg",
+  "name": "SWG",
+  "country": "CH",
+  "website": "https://www.swg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954748"
+    }
+  ]
+}

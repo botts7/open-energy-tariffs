@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-wagenhausen-elektrizitatsversorgung",
+  "name": "Gemeinde Wagenhausen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wagenhausen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108957586"
+    }
+  ]
+}

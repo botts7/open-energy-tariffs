@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts- und Wasserwerk (EW Sevelen)",
     "provider": "Elektrizitäts- und Wasserwerk (EW Sevelen)",
+    "providerId": "ch-elektrizitats-und-wasserwerk-ew-sevelen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

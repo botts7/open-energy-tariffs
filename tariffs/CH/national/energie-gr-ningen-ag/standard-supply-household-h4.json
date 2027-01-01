@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Grüningen AG",
     "provider": "Energie Grüningen AG",
+    "providerId": "ch-energie-gruningen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

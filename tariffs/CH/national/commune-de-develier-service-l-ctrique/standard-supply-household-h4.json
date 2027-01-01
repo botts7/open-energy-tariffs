@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Develier, service éléctrique",
     "provider": "Commune de Develier, service éléctrique",
+    "providerId": "ch-commune-de-develier-service-electrique",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

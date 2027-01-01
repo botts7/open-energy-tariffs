@@ -1,0 +1,12 @@
+{
+  "id": "ch-sedre-sa",
+  "name": "SEDRE SA",
+  "country": "CH",
+  "website": "https://www.altis.swiss",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115271382"
+    }
+  ]
+}

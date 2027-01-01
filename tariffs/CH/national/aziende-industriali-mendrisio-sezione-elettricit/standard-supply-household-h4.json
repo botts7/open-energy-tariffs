@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Aziende Industriali Mendrisio, Sezione Elettricità",
     "provider": "Aziende Industriali Mendrisio, Sezione Elettricità",
+    "providerId": "ch-aziende-industriali-mendrisio-sezione-elettricita",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

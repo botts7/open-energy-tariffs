@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-kreuzlingen-stadt-kreuzlingen",
+  "name": "Energie Kreuzlingen, Stadt Kreuzlingen",
+  "country": "CH",
+  "website": "https://www.energiekreuzlingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113520433"
+    }
+  ]
+}

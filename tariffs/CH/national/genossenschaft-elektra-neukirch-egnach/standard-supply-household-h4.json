@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Neukirch-Egnach",
     "provider": "Genossenschaft Elektra Neukirch-Egnach",
+    "providerId": "ch-genossenschaft-elektra-neukirch-egnach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

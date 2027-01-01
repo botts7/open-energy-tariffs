@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-diessenhofen-elektrizitatsversorgung",
+  "name": "Gemeinde Diessenhofen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.diessenhofen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112538063"
+    }
+  ]
+}

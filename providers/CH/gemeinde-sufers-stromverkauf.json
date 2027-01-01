@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-sufers-stromverkauf",
+  "name": "Gemeinde Sufers, Stromverkauf",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115060827"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-scharans-elektrizitatswerk",
+  "name": "Gemeinde Scharans, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.scharans.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112569106"
+    }
+  ]
+}

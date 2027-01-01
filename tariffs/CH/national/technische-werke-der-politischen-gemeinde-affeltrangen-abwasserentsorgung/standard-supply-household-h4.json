@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Werke der Politischen Gemeinde Affeltrangen, Abwasserentsorgung",
     "provider": "Technische Werke der Politischen Gemeinde Affeltrangen, Abwasserentsorgung",
+    "providerId": "ch-technische-werke-der-politischen-gemeinde-affeltrangen-abwasserentsorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

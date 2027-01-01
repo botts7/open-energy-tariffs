@@ -1,0 +1,12 @@
+{
+  "id": "ch-evwr-energiedienste-visp-westlich-raron-ag",
+  "name": "EVWR Energiedienste Visp - Westlich Raron AG",
+  "country": "CH",
+  "website": "https://www.evwr.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112125784"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ibb-strom-ag",
+  "name": "IBB Strom AG",
+  "country": "CH",
+  "website": "https://www.ibbrugg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109261501"
+    }
+  ]
+}

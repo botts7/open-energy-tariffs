@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Residential Bundled & Adjustments No Tax TOU w/ Demand; Combined Adv  7PM-Noon (ECT-2)",
     "currency": "USD",
     "unit": "kWh",

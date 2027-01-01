@@ -1,0 +1,12 @@
+{
+  "id": "ch-services-industriels-de-delemont",
+  "name": "Services industriels de Delémont",
+  "country": "CH",
+  "website": "https://sid.delemont.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956641"
+    }
+  ]
+}

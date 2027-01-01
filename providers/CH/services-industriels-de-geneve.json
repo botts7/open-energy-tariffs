@@ -1,0 +1,11 @@
+{
+  "id": "ch-services-industriels-de-geneve",
+  "name": "Services industriels de Genève",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955185"
+    }
+  ]
+}

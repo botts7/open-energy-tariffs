@@ -1,0 +1,11 @@
+{
+  "id": "ch-genossenschaft-elektra-vogelsang",
+  "name": "Genossenschaft Elektra Vogelsang",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102255830"
+    }
+  ]
+}

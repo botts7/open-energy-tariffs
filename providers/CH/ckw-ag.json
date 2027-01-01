@@ -1,0 +1,12 @@
+{
+  "id": "ch-ckw-ag",
+  "name": "CKW AG",
+  "country": "CH",
+  "website": "https://www.ckw.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105941235"
+    }
+  ]
+}

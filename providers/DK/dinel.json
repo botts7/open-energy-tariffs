@@ -1,0 +1,20 @@
+{
+  "id": "dk-dinel",
+  "name": "Dinel",
+  "legalName": "Dinel A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "25706900"
+    },
+    {
+      "scheme": "LEI",
+      "value": "213800J7JJFYXXXPO623"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000610099"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Marbach SG, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Marbach SG, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-marbach-sg-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

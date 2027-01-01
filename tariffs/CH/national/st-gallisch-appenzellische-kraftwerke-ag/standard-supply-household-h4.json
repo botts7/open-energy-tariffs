@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "St. Gallisch-Appenzellische Kraftwerke AG",
     "provider": "St. Gallisch-Appenzellische Kraftwerke AG",
+    "providerId": "ch-st-gallisch-appenzellische-kraftwerke-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

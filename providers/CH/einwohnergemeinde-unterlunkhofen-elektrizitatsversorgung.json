@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-unterlunkhofen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Unterlunkhofen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.unterlunkhofen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105606162"
+    }
+  ]
+}

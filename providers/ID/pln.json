@@ -1,0 +1,13 @@
+{
+  "id": "id-pln",
+  "name": "PLN",
+  "legalName": "PT PLN (Persero)",
+  "country": "ID",
+  "website": "https://www.pln.co.id",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "254900OYVDRYS9J51J61"
+    }
+  ]
+}

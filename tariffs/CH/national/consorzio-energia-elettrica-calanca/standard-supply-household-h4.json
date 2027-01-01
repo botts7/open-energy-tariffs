@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Consorzio Energia Elettrica Calanca",
     "provider": "Consorzio Energia Elettrica Calanca",
+    "providerId": "ch-consorzio-energia-elettrica-calanca",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Kemmental, Stromverkauf",
     "provider": "Technische Betriebe Kemmental, Stromverkauf",
+    "providerId": "ch-technische-betriebe-kemmental-stromverkauf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

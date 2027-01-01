@@ -1,0 +1,12 @@
+{
+  "id": "ch-werke-rheineck-elektrizitatsversorgung",
+  "name": "Werke Rheineck, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.rheineck.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113521697"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ae-dewa",
+  "name": "DEWA",
+  "legalName": "Dubai Electricity and Water Authority",
+  "country": "AE",
+  "website": "https://www.dewa.gov.ae",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "213800K4OJF8DKATLT41"
+    }
+  ]
+}

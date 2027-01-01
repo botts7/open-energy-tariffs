@@ -1,0 +1,12 @@
+{
+  "id": "ch-service-de-l-electricite-municipalite-de-moutier",
+  "name": "Service de l'Electricité, Municipalité de Moutier",
+  "country": "CH",
+  "website": "https://sim.moutier.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114770464"
+    }
+  ]
+}

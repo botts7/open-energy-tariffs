@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EBL (Genossenschaft Elektra Baselland)",
     "provider": "EBL (Genossenschaft Elektra Baselland)",
+    "providerId": "ch-ebl-genossenschaft-elektra-baselland",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

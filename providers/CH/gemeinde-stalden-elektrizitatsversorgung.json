@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-stalden-elektrizitatsversorgung",
+  "name": "Gemeinde Stalden, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.stalden.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112799468"
+    }
+  ]
+}

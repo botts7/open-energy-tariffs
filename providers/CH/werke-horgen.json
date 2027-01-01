@@ -1,0 +1,12 @@
+{
+  "id": "ch-werke-horgen",
+  "name": "Werke Horgen",
+  "country": "CH",
+  "website": "https://www.horgen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE444636464"
+    }
+  ]
+}

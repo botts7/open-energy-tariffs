@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-widen-betriebs-ag",
+  "name": "Elektra Widen Betriebs AG",
+  "country": "CH",
+  "website": "https://www.widen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE426285214"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-aristau",
+  "name": "Elektrizitätsgenossenschaft Aristau",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100236247"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-fallanden-wasser-abwasser-strom",
+  "name": "Politische Gemeinde Fällanden, Wasser, Abwasser, Strom",
+  "country": "CH",
+  "website": "https://www.werke-faellanden.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112544112"
+    }
+  ]
+}

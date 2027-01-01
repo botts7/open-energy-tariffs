@@ -66,3 +66,19 @@ FROM <${GRAPH}> WHERE {
     municipalities: Number(x.n.value),
   })).filter((r) => Number.isFinite(r.totalRp) && r.operator);
 }
+
+/** The operators with a household tariff that year: [{ name, uid, url }]. */
+export async function fetchOperators({ period, category = 'H4', product = 'standard' } = {}) {
+  const yr = period || (await latestPeriod());
+  const rows = await sparql(`PREFIX schema: <http://schema.org/>
+SELECT DISTINCT ?op ?opName ?uid ?url FROM <${GRAPH}> WHERE {
+  { SELECT DISTINCT ?op WHERE {
+    ?o <${D}/period> ?period ; <${D}/category> ?cat ; <${D}/product> ?prod ; <${D}/operator> ?op .
+    FILTER(STR(?period)="${yr}") FILTER(STRENDS(STR(?cat),"/${category}")) FILTER(STRENDS(STR(?prod),"/${product}"))
+  } }
+  ?op schema:name ?opName .
+  OPTIONAL { ?op schema:identifier ?uid FILTER(isLiteral(?uid)) }
+  OPTIONAL { ?op schema:url ?url }
+}`);
+  return rows.map((x) => ({ name: x.opName.value.trim(), uid: x.uid?.value, url: x.url?.value }));
+}

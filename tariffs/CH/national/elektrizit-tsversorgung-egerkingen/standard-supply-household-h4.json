@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsversorgung Egerkingen",
     "provider": "Elektrizitätsversorgung Egerkingen",
+    "providerId": "ch-elektrizitatsversorgung-egerkingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsversorgung Ried-St. Stephan AG",
     "provider": "Elektrizitätsversorgung Ried-St. Stephan AG",
+    "providerId": "ch-elektrizitatsversorgung-ried-st-stephan-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

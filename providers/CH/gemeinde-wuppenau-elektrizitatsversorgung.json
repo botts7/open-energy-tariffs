@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-wuppenau-elektrizitatsversorgung",
+  "name": "Gemeinde Wuppenau, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wuppenau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE330241633"
+    }
+  ]
+}

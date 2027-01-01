@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Niederbuchsiten (ENI)",
     "provider": "Elektra Niederbuchsiten (ENI)",
+    "providerId": "ch-elektra-niederbuchsiten-eni",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

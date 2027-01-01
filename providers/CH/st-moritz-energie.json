@@ -1,0 +1,12 @@
+{
+  "id": "ch-st-moritz-energie",
+  "name": "St. Moritz Energie",
+  "country": "CH",
+  "website": "https://www.stmoritz-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953861"
+    }
+  ]
+}

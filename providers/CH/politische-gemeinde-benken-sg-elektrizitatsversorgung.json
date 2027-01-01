@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-benken-sg-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Benken SG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.benken.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114765517"
+    }
+  ]
+}

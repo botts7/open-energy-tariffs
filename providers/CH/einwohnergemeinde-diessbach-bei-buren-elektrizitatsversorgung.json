@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-diessbach-bei-buren-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Diessbach bei Büren, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.diessbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106265046"
+    }
+  ]
+}

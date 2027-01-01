@@ -1,0 +1,20 @@
+{
+  "id": "dk-veksel",
+  "name": "Veksel",
+  "legalName": "Veksel A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "25387163"
+    },
+    {
+      "scheme": "LEI",
+      "value": "5493005H15B1NTEYNN20"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001088217"
+    }
+  ]
+}

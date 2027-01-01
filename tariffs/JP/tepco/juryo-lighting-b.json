@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "JP",
     "provider": "TEPCO",
+    "providerId": "jp-tepco",
     "plan": "Juryo Lighting B (tier 1)",
     "currency": "JPY",
     "unit": "kWh",

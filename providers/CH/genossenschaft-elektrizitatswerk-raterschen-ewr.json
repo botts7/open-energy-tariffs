@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektrizitatswerk-raterschen-ewr",
+  "name": "Genossenschaft Elektrizitätswerk Räterschen EWR",
+  "country": "CH",
+  "website": "https://www.ewraeterschen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103310236"
+    }
+  ]
+}

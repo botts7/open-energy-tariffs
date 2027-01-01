@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-schubelbach-elektroversorgung",
+  "name": "Gemeinde Schübelbach, Elektroversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113518488"
+    }
+  ]
+}

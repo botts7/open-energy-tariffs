@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Vogelsang",
     "provider": "Genossenschaft Elektra Vogelsang",
+    "providerId": "ch-genossenschaft-elektra-vogelsang",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

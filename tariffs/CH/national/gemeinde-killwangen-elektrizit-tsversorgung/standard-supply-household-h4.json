@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Killwangen, Elektrizitätsversorgung",
     "provider": "Gemeinde Killwangen, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-killwangen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

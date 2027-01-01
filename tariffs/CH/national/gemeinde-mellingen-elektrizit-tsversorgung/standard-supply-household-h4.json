@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Mellingen, Elektrizitätsversorgung",
     "provider": "Gemeinde Mellingen, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-mellingen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Arbon Energie AG",
     "provider": "Arbon Energie AG",
+    "providerId": "ch-arbon-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

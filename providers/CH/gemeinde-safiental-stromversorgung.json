@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-safiental-stromversorgung",
+  "name": "Gemeinde Safiental, Stromversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112557770"
+    }
+  ]
+}

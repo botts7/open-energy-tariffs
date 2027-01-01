@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Tarm Elværk Net A/S",
     "provider": "Tarm Elværk Net",
+    "providerId": "dk-tarm-elvaerk-net",
     "plan": "Nettarif C (annual meter)",
     "currency": "DKK",
     "unit": "kWh",

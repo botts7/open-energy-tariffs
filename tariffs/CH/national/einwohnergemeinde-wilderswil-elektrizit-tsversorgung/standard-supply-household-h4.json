@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-wilderswil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

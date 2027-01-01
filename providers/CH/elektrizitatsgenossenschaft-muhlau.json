@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-muhlau",
+  "name": "Elektrizitätsgenossenschaft Mühlau",
+  "country": "CH",
+  "website": "https://www.elektra-muehlau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101689692"
+    }
+  ]
+}

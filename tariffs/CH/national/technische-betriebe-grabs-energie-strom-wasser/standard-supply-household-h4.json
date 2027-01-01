@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Grabs, Energie, Strom, Wasser",
     "provider": "Technische Betriebe Grabs, Energie, Strom, Wasser",
+    "providerId": "ch-technische-betriebe-grabs-energie-strom-wasser",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-swl-energie-ag",
+  "name": "SWL Energie AG",
+  "country": "CH",
+  "website": "https://www.swl.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109698660"
+    }
+  ]
+}

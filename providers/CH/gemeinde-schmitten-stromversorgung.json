@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-schmitten-stromversorgung",
+  "name": "Gemeinde Schmitten, Stromversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115978642"
+    }
+  ]
+}

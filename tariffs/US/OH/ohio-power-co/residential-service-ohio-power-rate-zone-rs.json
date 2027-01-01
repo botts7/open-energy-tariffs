@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OH",
     "provider": "Ohio Power Co",
+    "providerId": "us-ohio-power-co",
     "plan": "Residential Service Ohio Power Rate Zone (RS)",
     "currency": "USD",
     "unit": "kWh",

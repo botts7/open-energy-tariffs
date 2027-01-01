@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-saas-balen-egb",
+  "name": "Elektrizitätsgenossenschaft Saas-Balen (EGB)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102258998"
+    }
+  ]
+}

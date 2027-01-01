@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune Mixte de Lamboing, Service Electricité",
     "provider": "Commune Mixte de Lamboing, Service Electricité",
+    "providerId": "ch-commune-mixte-de-lamboing-service-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Sunds Net A.m.b.a",
     "provider": "Sunds Net",
+    "providerId": "dk-sunds-net",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

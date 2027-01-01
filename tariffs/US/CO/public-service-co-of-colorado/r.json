@@ -5,6 +5,7 @@
     "country": "US",
     "region": "CO",
     "provider": "Public Service Co of Colorado",
+    "providerId": "us-public-service-co-of-colorado",
     "plan": "R",
     "currency": "USD",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-bottighofen-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Bottighofen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.bottighofen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112546186"
+    }
+  ]
+}

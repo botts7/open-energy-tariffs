@@ -1,0 +1,11 @@
+{
+  "id": "ch-stadtische-betriebe-olten-sbo",
+  "name": "Städtische Betriebe Olten (SBO)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114663839"
+    }
+  ]
+}

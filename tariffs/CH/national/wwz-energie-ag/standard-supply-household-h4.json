@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "WWZ Energie AG",
     "provider": "WWZ Energie AG",
+    "providerId": "ch-wwz-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

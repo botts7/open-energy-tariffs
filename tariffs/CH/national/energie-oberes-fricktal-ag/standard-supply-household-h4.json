@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Oberes Fricktal AG",
     "provider": "Energie Oberes Fricktal AG",
+    "providerId": "ch-energie-oberes-fricktal-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

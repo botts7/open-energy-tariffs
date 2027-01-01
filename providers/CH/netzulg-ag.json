@@ -1,0 +1,12 @@
+{
+  "id": "ch-netzulg-ag",
+  "name": "NetZulg AG",
+  "country": "CH",
+  "website": "https://www.netzulg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955771"
+    }
+  ]
+}

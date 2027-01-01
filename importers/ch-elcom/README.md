@@ -29,6 +29,18 @@ Writes `tariffs/CH/national/<operator>/standard-supply-household-h4.json`. Defau
 to the **latest** period, so re-running each year refreshes prices to stable ids.
 Then `npm run validate && npm run build`.
 
+## Provider records
+
+```
+node importers/ch-elcom/run-providers.mjs
+```
+
+Adds the missing `providers/CH/` records: name, website and company number (`CH-UID`), as ElCom
+publishes them on LINDAS. Existing records are not changed. A website is kept only if it
+answers, and a number only if its check digit is right (ElCom also uses made-up `999.999.xxx`
+numbers). `run.mjs` sets `meta.providerId` when a record matches the operator's name, so run this
+first when a new year brings new operators.
+
 ## Notes
 
 - The SPARQL query groups by operator (price is constant across an operator's

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gruyere-energie-s-a",
+  "name": "Gruyère Energie S.A.",
+  "country": "CH",
+  "website": "https://www.gruyere-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104815533"
+    }
+  ]
+}

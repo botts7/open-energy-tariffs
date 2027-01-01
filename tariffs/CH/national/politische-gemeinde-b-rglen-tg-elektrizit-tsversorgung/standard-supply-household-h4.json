@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Bürglen TG, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Bürglen TG, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-burglen-tg-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

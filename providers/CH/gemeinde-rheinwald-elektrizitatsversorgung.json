@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-rheinwald-elektrizitatsversorgung",
+  "name": "Gemeinde Rheinwald, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.rheinwald.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE463751309"
+    }
+  ]
+}

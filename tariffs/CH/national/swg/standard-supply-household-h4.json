@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "SWG",
     "provider": "SWG",
+    "providerId": "ch-swg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW WALD AG",
     "provider": "EW WALD AG",
+    "providerId": "ch-ew-wald-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

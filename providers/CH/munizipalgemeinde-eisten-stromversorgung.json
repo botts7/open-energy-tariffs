@@ -1,0 +1,12 @@
+{
+  "id": "ch-munizipalgemeinde-eisten-stromversorgung",
+  "name": "Munizipalgemeinde Eisten, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.eisten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113886762"
+    }
+  ]
+}

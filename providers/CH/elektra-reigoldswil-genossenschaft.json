@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-reigoldswil-genossenschaft",
+  "name": "Elektra Reigoldswil Genossenschaft",
+  "country": "CH",
+  "website": "https://www.elektra-reigoldswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106641296"
+    }
+  ]
+}

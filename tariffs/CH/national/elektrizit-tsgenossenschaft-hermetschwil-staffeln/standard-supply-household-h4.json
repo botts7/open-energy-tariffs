@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Hermetschwil-Staffeln",
     "provider": "Elektrizitätsgenossenschaft Hermetschwil-Staffeln",
+    "providerId": "ch-elektrizitatsgenossenschaft-hermetschwil-staffeln",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

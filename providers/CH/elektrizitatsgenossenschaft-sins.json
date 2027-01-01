@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-sins",
+  "name": "Elektrizitätsgenossenschaft Sins",
+  "country": "CH",
+  "website": "https://www.elektra-sins.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106292729"
+    }
+  ]
+}

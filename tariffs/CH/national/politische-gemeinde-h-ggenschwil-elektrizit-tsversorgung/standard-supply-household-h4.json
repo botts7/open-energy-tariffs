@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-haggenschwil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

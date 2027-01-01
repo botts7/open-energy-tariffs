@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Genossenschaft Siglistorf-Wislikofen-Mellstorf",
     "provider": "Elektra-Genossenschaft Siglistorf-Wislikofen-Mellstorf",
+    "providerId": "ch-elektra-genossenschaft-siglistorf-wislikofen-mellstorf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EE Energia Engiadina",
     "provider": "EE Energia Engiadina",
+    "providerId": "ch-ee-energia-engiadina",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

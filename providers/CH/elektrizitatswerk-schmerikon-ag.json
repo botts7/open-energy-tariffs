@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-schmerikon-ag",
+  "name": "Elektrizitätswerk Schmerikon AG",
+  "country": "CH",
+  "website": "https://www.ewschmerikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107293418"
+    }
+  ]
+}

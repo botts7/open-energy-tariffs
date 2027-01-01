@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Municipalité de La Neuveville",
     "provider": "Municipalité de La Neuveville",
+    "providerId": "ch-municipalite-de-la-neuveville",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

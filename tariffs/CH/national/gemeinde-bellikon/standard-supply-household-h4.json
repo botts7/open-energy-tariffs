@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Bellikon",
     "provider": "Gemeinde Bellikon",
+    "providerId": "ch-gemeinde-bellikon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

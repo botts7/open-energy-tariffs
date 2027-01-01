@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung",
     "provider": "Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung",
+    "providerId": "ch-einwohner-ortsburgergemeinde-niederwil-ag-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

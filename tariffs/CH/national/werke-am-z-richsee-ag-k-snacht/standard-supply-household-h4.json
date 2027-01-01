@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Werke am Zürichsee AG (Küsnacht)",
     "provider": "Werke am Zürichsee AG (Küsnacht)",
+    "providerId": "ch-werke-am-zurichsee-ag-kusnacht",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "US",
     "region": "GA",
     "provider": "Georgia Power Co",
+    "providerId": "us-georgia-power-co",
     "plan": "SCHEDULE TOU-REO-10 TIME OF USE - RESIDENTIAL ENERGY ONLY",
     "currency": "USD",
     "unit": "kWh",

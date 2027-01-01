@@ -1,0 +1,12 @@
+{
+  "id": "ch-burgergemeinde-eischoll-elektrizitatswerk",
+  "name": "Burgergemeinde Eischoll, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.eischoll.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115895915"
+    }
+  ]
+}

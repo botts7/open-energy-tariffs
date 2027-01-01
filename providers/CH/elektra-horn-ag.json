@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-horn-ag",
+  "name": "Elektra Horn AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE445926634"
+    }
+  ]
+}

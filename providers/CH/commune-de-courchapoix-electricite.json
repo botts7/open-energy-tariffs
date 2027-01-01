@@ -1,0 +1,11 @@
+{
+  "id": "ch-commune-de-courchapoix-electricite",
+  "name": "Commune de Courchapoix, electricite",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112591057"
+    }
+  ]
+}

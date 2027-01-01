@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Alpen Energie Dorfgemeinde Meiringen",
     "provider": "Alpen Energie Dorfgemeinde Meiringen",
+    "providerId": "ch-alpen-energie-dorfgemeinde-meiringen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

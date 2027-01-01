@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "ewl Kabelnetz AG",
     "provider": "ewl Kabelnetz AG",
+    "providerId": "ch-ewl-kabelnetz-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

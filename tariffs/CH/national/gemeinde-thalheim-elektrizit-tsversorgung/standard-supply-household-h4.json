@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Thalheim, Elektrizitätsversorgung",
     "provider": "Gemeinde Thalheim, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-thalheim-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

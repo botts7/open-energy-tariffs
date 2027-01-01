@@ -1,0 +1,12 @@
+{
+  "id": "ch-societe-des-forces-electriques-de-la-goule-sa",
+  "name": "Société des Forces Électriques de La Goule SA",
+  "country": "CH",
+  "website": "https://www.lagoule.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105935186"
+    }
+  ]
+}

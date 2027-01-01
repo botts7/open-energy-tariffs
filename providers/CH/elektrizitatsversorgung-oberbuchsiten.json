@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsversorgung-oberbuchsiten",
+  "name": "Elektrizitätsversorgung Oberbuchsiten",
+  "country": "CH",
+  "website": "https://www.evoberbuchsiten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114694739"
+    }
+  ]
+}

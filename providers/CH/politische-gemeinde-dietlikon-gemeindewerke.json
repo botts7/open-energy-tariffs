@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-dietlikon-gemeindewerke",
+  "name": "Politische Gemeinde Dietlikon, Gemeindewerke",
+  "country": "CH",
+  "website": "https://www.dietlikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113528647"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ee-energia-engiadina",
+  "name": "EE Energia Engiadina",
+  "country": "CH",
+  "website": "https://www.ee-energia-engiadina.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113534642"
+    }
+  ]
+}

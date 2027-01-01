@@ -1,0 +1,11 @@
+{
+  "id": "ch-commune-de-paudex-electricite",
+  "name": "Commune de Paudex, Electricité",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108962707"
+    }
+  ]
+}

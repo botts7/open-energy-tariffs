@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung",
     "provider": "Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung",
+    "providerId": "ch-technische-gemeindebetriebe-hauptwil-gottshaus-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Walzenhausen",
     "provider": "Elektra Walzenhausen",
+    "providerId": "ch-elektra-walzenhausen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-obergoms-ag",
+  "name": "Elektrizitätswerk Obergoms AG",
+  "country": "CH",
+  "website": "https://www.ewobergoms.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107914120"
+    }
+  ]
+}

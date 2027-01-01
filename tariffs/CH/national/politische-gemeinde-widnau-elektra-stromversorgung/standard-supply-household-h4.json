@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Widnau, Elektra / Stromversorgung",
     "provider": "Politische Gemeinde Widnau, Elektra / Stromversorgung",
+    "providerId": "ch-politische-gemeinde-widnau-elektra-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

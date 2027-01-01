@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EW Sirnach AG",
     "provider": "EW Sirnach AG",
+    "providerId": "ch-ew-sirnach-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

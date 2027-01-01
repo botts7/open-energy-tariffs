@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Munizipalgemeinde Wängi, Elektrititätswerk",
     "provider": "Munizipalgemeinde Wängi, Elektrititätswerk",
+    "providerId": "ch-munizipalgemeinde-wangi-elektrititatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

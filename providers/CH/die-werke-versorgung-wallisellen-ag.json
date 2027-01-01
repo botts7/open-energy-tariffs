@@ -1,0 +1,12 @@
+{
+  "id": "ch-die-werke-versorgung-wallisellen-ag",
+  "name": "die werke versorgung wallisellen ag",
+  "country": "CH",
+  "website": "https://www.diewerke.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109350300"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EGW Weiach Elektrizitätsgenossenschaft",
     "provider": "EGW Weiach Elektrizitätsgenossenschaft",
+    "providerId": "ch-egw-weiach-elektrizitatsgenossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

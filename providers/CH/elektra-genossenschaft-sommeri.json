@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-sommeri",
+  "name": "Elektra-Genossenschaft Sommeri",
+  "country": "CH",
+  "website": "https://www.sommeri.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102070696"
+    }
+  ]
+}

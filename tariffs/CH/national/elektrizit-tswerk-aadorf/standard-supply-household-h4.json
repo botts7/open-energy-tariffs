@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Aadorf",
     "provider": "Elektrizitätswerk Aadorf",
+    "providerId": "ch-elektrizitatswerk-aadorf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

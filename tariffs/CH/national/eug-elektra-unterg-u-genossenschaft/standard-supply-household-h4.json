@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "eug Elektra Untergäu Genossenschaft",
     "provider": "eug Elektra Untergäu Genossenschaft",
+    "providerId": "ch-eug-elektra-untergau-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

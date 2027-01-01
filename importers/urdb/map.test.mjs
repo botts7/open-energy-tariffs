@@ -48,6 +48,11 @@ test('country-agnostic (IURDB): country name -> ISO-2 + coverage.utilityId', () 
   assert.equal(got.tariff.import.flatRate, 0.25);
 });
 
+test('a utility with a record is referenced', () => {
+  const got = mapRate(read('fixtures/ohio-flat.detail.json'), { providerIds: new Set(['us-ohio-power-co']) });
+  assert.equal(got.meta.providerId, 'us-ohio-power-co');
+});
+
 test('monthly fixed charge converts to a daily supply charge', () => {
   const got = mapRate(
     { label: 'm', utility: 'U', name: 'N', energyratestructure: [[{ rate: 0.1 }]], fixedchargefirstmeter: 30.44, fixedchargeunits: '$/month' },

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitat-wasser-neuenhof-ewn",
+  "name": "Elektrizität Wasser Neuenhof ewn",
+  "country": "CH",
+  "website": "https://www.neuenhof.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE430141802"
+    }
+  ]
+}

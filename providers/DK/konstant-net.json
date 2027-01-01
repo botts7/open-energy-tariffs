@@ -1,0 +1,16 @@
+{
+  "id": "dk-konstant-net",
+  "name": "Konstant Net",
+  "legalName": "Konstant Net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000704842"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000683345"
+    }
+  ]
+}

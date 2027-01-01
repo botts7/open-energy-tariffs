@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-wilen-b-wil-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Wilen b. Wil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wilen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114801248"
+    }
+  ]
+}

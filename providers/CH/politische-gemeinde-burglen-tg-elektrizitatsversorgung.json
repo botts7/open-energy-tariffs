@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-burglen-tg-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Bürglen TG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.buerglen-tg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100615219"
+    }
+  ]
+}

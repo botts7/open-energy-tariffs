@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-munchenbuchsee-ag",
+  "name": "Energie Münchenbuchsee AG",
+  "country": "CH",
+  "website": "https://www.emag.energy",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE145457218"
+    }
+  ]
+}

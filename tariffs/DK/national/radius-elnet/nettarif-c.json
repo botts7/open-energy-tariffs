@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Radius Elnet A/S",
     "provider": "Radius Elnet",
+    "providerId": "dk-radius-elnet",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

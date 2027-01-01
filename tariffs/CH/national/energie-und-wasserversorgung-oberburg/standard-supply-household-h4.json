@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie- und Wasserversorgung Oberburg",
     "provider": "Energie- und Wasserversorgung Oberburg",
+    "providerId": "ch-energie-und-wasserversorgung-oberburg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

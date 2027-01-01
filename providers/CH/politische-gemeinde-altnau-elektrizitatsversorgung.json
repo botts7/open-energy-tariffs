@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-altnau-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Altnau, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.altnau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112540640"
+    }
+  ]
+}

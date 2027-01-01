@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-kestenholz",
+  "name": "Energie Kestenholz",
+  "country": "CH",
+  "website": "https://www.kestenholz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115306879"
+    }
+  ]
+}

@@ -31,6 +31,11 @@ test('maps an ElCom operator record to a flat CHF household tariff', () => {
   assert.match(got.meta.notes, /318 municipalities/);
 });
 
+test('an operator with a record is referenced, another one is not', () => {
+  assert.equal(mapElcom(REC, { providerIds: new Set(['ch-test-energie-ag']) }).meta.providerId, 'ch-test-energie-ag');
+  assert.equal('providerId' in mapElcom(REC, { providerIds: new Set() }).meta, false);
+});
+
 test('zero fixed cost -> no supply charge', () => {
   const got = mapElcom({ ...REC, fixCostChf: 0 }, { updated: '2026-06-22' });
   assert.equal(got.tariff.supply, undefined);

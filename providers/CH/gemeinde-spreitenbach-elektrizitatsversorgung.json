@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-spreitenbach-elektrizitatsversorgung",
+  "name": "Gemeinde Spreitenbach, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.spreitenbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114801685"
+    }
+  ]
+}

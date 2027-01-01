@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-niederbipp-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Niederbipp, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.niederbipp.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114764110"
+    }
+  ]
+}

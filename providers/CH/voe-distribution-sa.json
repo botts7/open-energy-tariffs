@@ -1,0 +1,12 @@
+{
+  "id": "ch-voe-distribution-sa",
+  "name": "VOé distribution SA",
+  "country": "CH",
+  "website": "https://www.voenergies.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE346828867"
+    }
+  ]
+}

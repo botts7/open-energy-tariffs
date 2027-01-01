@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Eli10 SA",
     "provider": "Eli10 SA",
+    "providerId": "ch-eli10-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

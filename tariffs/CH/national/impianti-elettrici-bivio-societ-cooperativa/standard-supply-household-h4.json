@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Impianti elettrici Bivio società cooperativa",
     "provider": "Impianti elettrici Bivio società cooperativa",
+    "providerId": "ch-impianti-elettrici-bivio-societa-cooperativa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

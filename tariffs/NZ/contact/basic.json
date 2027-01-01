@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "NZ",
     "provider": "Contact Energy",
+    "providerId": "nz-contact-energy",
     "plan": "Basic (illustrative)",
     "currency": "NZD",
     "unit": "kWh",

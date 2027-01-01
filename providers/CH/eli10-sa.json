@@ -1,0 +1,12 @@
+{
+  "id": "ch-eli10-sa",
+  "name": "Eli10 SA",
+  "country": "CH",
+  "website": "https://www.eli10.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE345543043"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-killwangen-elektrizitatsversorgung",
+  "name": "Gemeinde Killwangen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.killwangen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112577235"
+    }
+  ]
+}

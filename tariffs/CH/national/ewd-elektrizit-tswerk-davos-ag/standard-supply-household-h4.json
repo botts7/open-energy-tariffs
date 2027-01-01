@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EWD Elektrizitätswerk Davos AG",
     "provider": "EWD Elektrizitätswerk Davos AG",
+    "providerId": "ch-ewd-elektrizitatswerk-davos-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

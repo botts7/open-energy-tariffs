@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Wigoltingen, Elektrizitätswerk",
     "provider": "Politische Gemeinde Wigoltingen, Elektrizitätswerk",
+    "providerId": "ch-politische-gemeinde-wigoltingen-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

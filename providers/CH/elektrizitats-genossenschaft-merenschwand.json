@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-merenschwand",
+  "name": "Elektrizitäts-Genossenschaft Merenschwand",
+  "country": "CH",
+  "website": "https://www.elektra-merenschwand.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103363907"
+    }
+  ]
+}

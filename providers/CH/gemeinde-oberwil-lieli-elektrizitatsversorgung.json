@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-oberwil-lieli-elektrizitatsversorgung",
+  "name": "Gemeinde Oberwil-Lieli, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.oberwil-lieli.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112570316"
+    }
+  ]
+}

@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "SA",
     "provider": "Saudi Electricity Co",
+    "providerId": "sa-saudi-electricity-co",
     "plan": "Residential (slab, base)",
     "currency": "SAR",
     "unit": "kWh",

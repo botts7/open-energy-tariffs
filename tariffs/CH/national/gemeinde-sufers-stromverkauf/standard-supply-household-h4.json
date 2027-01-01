@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Sufers, Stromverkauf",
     "provider": "Gemeinde Sufers, Stromverkauf",
+    "providerId": "ch-gemeinde-sufers-stromverkauf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

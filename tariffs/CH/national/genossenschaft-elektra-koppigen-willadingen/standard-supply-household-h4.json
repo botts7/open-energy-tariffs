@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Koppigen-Willadingen",
     "provider": "Genossenschaft Elektra Koppigen-Willadingen",
+    "providerId": "ch-genossenschaft-elektra-koppigen-willadingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

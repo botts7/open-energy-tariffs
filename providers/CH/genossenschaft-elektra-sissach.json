@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-sissach",
+  "name": "Genossenschaft Elektra Sissach",
+  "country": "CH",
+  "website": "https://www.elektra-sissach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107259812"
+    }
+  ]
+}

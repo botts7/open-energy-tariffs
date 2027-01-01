@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Fehraltorf, Elektrizität",
     "provider": "Gemeinde Fehraltorf, Elektrizität",
+    "providerId": "ch-gemeinde-fehraltorf-elektrizitat",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Städtische Betriebe Olten (SBO)",
     "provider": "Städtische Betriebe Olten (SBO)",
+    "providerId": "ch-stadtische-betriebe-olten-sbo",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

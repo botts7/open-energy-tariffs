@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Zeihen, Elektra, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-zeihen-elektra-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

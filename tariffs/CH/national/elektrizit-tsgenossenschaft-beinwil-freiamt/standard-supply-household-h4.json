@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Beinwil/Freiamt",
     "provider": "Elektrizitätsgenossenschaft Beinwil/Freiamt",
+    "providerId": "ch-elektrizitatsgenossenschaft-beinwil-freiamt",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

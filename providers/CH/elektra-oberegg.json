@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-oberegg",
+  "name": "Elektra Oberegg",
+  "country": "CH",
+  "website": "https://www.elektra-oberegg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115866658"
+    }
+  ]
+}

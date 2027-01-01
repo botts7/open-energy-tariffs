@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Brienz, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Brienz, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-brienz-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

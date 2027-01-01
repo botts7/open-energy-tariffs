@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-wurenlingen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Würenlingen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wuerenlingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109025018"
+    }
+  ]
+}

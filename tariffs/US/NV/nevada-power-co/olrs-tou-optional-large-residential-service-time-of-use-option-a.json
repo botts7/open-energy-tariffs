@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NV",
     "provider": "Nevada Power Co",
+    "providerId": "us-nevada-power-co",
     "plan": "OLRS-TOU Optional Large Residential Service Time of Use (Option A)",
     "currency": "USD",
     "unit": "kWh",

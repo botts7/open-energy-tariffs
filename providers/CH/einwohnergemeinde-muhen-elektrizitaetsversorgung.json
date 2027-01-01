@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-muhen-elektrizitaetsversorgung",
+  "name": "Einwohnergemeinde Muhen, Elektrizitaetsversorgung",
+  "country": "CH",
+  "website": "https://www.muhen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112570428"
+    }
+  ]
+}

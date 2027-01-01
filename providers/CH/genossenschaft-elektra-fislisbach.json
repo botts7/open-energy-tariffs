@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-fislisbach",
+  "name": "Genossenschaft ELEKTRA Fislisbach",
+  "country": "CH",
+  "website": "https://www.elektra-fislisbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102033896"
+    }
+  ]
+}

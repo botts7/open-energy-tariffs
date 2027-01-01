@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "NetZulg AG",
     "provider": "NetZulg AG",
+    "providerId": "ch-netzulg-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

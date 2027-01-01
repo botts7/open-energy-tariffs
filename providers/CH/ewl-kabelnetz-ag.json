@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewl-kabelnetz-ag",
+  "name": "ewl Kabelnetz AG",
+  "country": "CH",
+  "website": "https://www.ewl-luzern.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105698649"
+    }
+  ]
+}

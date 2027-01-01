@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Birmenstorf AG, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-birmenstorf-ag-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

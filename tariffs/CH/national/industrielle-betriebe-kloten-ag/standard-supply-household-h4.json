@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Industrielle Betriebe Kloten AG",
     "provider": "Industrielle Betriebe Kloten AG",
+    "providerId": "ch-industrielle-betriebe-kloten-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-aadorf",
+  "name": "Elektrizitätswerk Aadorf",
+  "country": "CH",
+  "website": "https://www.ewaadorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953536"
+    }
+  ]
+}

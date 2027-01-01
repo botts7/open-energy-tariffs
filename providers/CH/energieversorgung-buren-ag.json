@@ -1,0 +1,12 @@
+{
+  "id": "ch-energieversorgung-buren-ag",
+  "name": "Energieversorgung Büren AG",
+  "country": "CH",
+  "website": "https://www.ev-bueren.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105099561"
+    }
+  ]
+}

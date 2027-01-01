@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Media Mesolcina Energia",
     "provider": "Media Mesolcina Energia",
+    "providerId": "ch-media-mesolcina-energia",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

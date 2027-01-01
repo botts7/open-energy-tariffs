@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Opfersei Genossenschaft",
     "provider": "Elektra Opfersei Genossenschaft",
+    "providerId": "ch-elektra-opfersei-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "CKW AG",
     "provider": "CKW AG",
+    "providerId": "ch-ckw-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

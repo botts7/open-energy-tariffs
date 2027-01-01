@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft EW Münchwilen (EWM)",
     "provider": "Genossenschaft EW Münchwilen (EWM)",
+    "providerId": "ch-genossenschaft-ew-munchwilen-ewm",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

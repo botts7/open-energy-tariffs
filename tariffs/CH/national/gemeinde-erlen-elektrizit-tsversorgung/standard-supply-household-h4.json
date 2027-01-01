@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Erlen, Elektrizitätsversorgung",
     "provider": "Gemeinde Erlen, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-erlen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

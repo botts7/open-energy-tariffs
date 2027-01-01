@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-eschlikon-elektrizitatswerk",
+  "name": "Gemeinde Eschlikon, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.eschlikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108957043"
+    }
+  ]
+}

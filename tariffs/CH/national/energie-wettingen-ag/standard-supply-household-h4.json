@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Wettingen AG",
     "provider": "Energie Wettingen AG",
+    "providerId": "ch-energie-wettingen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

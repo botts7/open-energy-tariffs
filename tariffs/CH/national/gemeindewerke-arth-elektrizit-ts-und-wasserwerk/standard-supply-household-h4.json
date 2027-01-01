@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindewerke Arth Elektrizitäts- und Wasserwerk",
     "provider": "Gemeindewerke Arth Elektrizitäts- und Wasserwerk",
+    "providerId": "ch-gemeindewerke-arth-elektrizitats-und-wasserwerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

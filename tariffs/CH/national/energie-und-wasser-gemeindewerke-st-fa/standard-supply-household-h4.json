@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie und Wasser, Gemeindewerke Stäfa",
     "provider": "Energie und Wasser, Gemeindewerke Stäfa",
+    "providerId": "ch-energie-und-wasser-gemeindewerke-stafa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

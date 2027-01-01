@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Steinebrunn",
     "provider": "Elektra Steinebrunn",
+    "providerId": "ch-elektra-steinebrunn",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-berneck-stromversorgung",
+  "name": "Elektra Berneck, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.berneck.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108960105"
+    }
+  ]
+}

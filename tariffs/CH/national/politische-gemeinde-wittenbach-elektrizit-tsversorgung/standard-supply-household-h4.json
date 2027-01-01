@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Wittenbach, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Wittenbach, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-wittenbach-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "N1 A/S - 131",
     "provider": "N1 A/S - 131",
+    "providerId": "dk-n1",
     "plan": "Nettarif C (hourly meter)",
     "currency": "DKK",
     "unit": "kWh",

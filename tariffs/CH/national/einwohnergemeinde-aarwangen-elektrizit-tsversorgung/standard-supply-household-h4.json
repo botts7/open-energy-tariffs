@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Aarwangen, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Aarwangen, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-aarwangen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

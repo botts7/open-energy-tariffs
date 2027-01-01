@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
     "plan": "E-27 P Pilot Price Plan for Residential Demand Rate Service",
     "currency": "USD",
     "unit": "kWh",

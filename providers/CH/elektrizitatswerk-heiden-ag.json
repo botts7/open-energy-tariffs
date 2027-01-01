@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-heiden-ag",
+  "name": "Elektrizitätswerk Heiden AG",
+  "country": "CH",
+  "website": "https://www.ewheiden.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107067425"
+    }
+  ]
+}

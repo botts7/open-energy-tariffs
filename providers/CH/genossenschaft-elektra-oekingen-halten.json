@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-oekingen-halten",
+  "name": "Genossenschaft ELEKTRA OEKINGEN HALTEN",
+  "country": "CH",
+  "website": "https://www.eoh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106154197"
+    }
+  ]
+}

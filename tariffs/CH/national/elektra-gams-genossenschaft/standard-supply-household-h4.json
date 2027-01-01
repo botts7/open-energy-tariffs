@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Gams Genossenschaft",
     "provider": "Elektra Gams Genossenschaft",
+    "providerId": "ch-elektra-gams-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

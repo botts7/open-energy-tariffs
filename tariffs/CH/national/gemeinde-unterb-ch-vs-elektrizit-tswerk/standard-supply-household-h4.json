@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Unterbäch VS, Elektrizitätswerk",
     "provider": "Gemeinde Unterbäch VS, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-unterbach-vs-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

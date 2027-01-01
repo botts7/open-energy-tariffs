@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "TREFOR El-net Øst A/S",
     "provider": "TREFOR El-net Øst",
+    "providerId": "dk-trefor-el-net-ost",
     "plan": "Nettarif BH04 — transformer side",
     "currency": "DKK",
     "unit": "kWh",

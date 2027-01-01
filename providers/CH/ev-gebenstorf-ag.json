@@ -1,0 +1,12 @@
+{
+  "id": "ch-ev-gebenstorf-ag",
+  "name": "EV Gebenstorf AG",
+  "country": "CH",
+  "website": "https://www.evgebenstorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115951347"
+    }
+  ]
+}

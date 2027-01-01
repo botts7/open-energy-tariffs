@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra- und Wasserkorporation Grub SG",
     "provider": "Elektra- und Wasserkorporation Grub SG",
+    "providerId": "ch-elektra-und-wasserkorporation-grub-sg",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

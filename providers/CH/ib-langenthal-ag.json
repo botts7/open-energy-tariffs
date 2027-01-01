@@ -1,0 +1,12 @@
+{
+  "id": "ch-ib-langenthal-ag",
+  "name": "IB Langenthal AG",
+  "country": "CH",
+  "website": "https://www.ib-langenthal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953370"
+    }
+  ]
+}

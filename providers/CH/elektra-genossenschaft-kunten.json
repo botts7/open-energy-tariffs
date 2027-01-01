@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-kunten",
+  "name": "Elektra-Genossenschaft Künten",
+  "country": "CH",
+  "website": "https://www.elektra-kuenten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107130868"
+    }
+  ]
+}

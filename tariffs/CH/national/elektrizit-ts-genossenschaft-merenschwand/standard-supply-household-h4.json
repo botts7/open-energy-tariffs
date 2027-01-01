@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts-Genossenschaft Merenschwand",
     "provider": "Elektrizitäts-Genossenschaft Merenschwand",
+    "providerId": "ch-elektrizitats-genossenschaft-merenschwand",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

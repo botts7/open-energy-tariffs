@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Kimbrer Elnet A/S",
     "provider": "Kimbrer Elnet",
+    "providerId": "dk-kimbrer-elnet",
     "plan": "Nettarif 0,4 kV Aars-Hornum Net A/S",
     "currency": "DKK",
     "unit": "kWh",

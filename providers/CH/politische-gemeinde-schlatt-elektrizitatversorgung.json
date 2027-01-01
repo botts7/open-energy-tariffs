@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-schlatt-elektrizitatversorgung",
+  "name": "Politische Gemeinde Schlatt, Elektrizitätversorgung",
+  "country": "CH",
+  "website": "https://www.schlatt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961079"
+    }
+  ]
+}

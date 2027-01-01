@@ -1,0 +1,20 @@
+{
+  "id": "dk-cerius",
+  "name": "Cerius",
+  "legalName": "Cerius A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "28113285"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300JAN7OYJPGYYI49"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000705184"
+    }
+  ]
+}

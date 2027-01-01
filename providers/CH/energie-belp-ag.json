@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-belp-ag",
+  "name": "Energie Belp AG",
+  "country": "CH",
+  "website": "https://www.energie-belp.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE110206006"
+    }
+  ]
+}

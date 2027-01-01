@@ -1,0 +1,11 @@
+{
+  "id": "ch-enbag-netze-ag",
+  "name": "EnBAG Netze AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114571930"
+    }
+  ]
+}

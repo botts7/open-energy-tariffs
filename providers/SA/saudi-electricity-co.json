@@ -1,0 +1,13 @@
+{
+  "id": "sa-saudi-electricity-co",
+  "name": "Saudi Electricity Co",
+  "legalName": "Saudi Energy Company",
+  "country": "SA",
+  "website": "https://www.se.com.sa",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "549300FXO4ZXUIAXGP41"
+    }
+  ]
+}

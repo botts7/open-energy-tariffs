@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Kreuzlingen, Stadt Kreuzlingen",
     "provider": "Energie Kreuzlingen, Stadt Kreuzlingen",
+    "providerId": "ch-energie-kreuzlingen-stadt-kreuzlingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

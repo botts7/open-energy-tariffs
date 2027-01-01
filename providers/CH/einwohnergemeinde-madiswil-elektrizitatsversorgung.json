@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-madiswil-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Madiswil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "http://www.madiswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112570983"
+    }
+  ]
+}

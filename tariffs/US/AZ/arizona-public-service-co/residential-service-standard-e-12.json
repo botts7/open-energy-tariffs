@@ -5,6 +5,7 @@
     "country": "US",
     "region": "AZ",
     "provider": "Arizona Public Service Co",
+    "providerId": "us-arizona-public-service-co",
     "plan": "Residential Service Standard (E-12)",
     "currency": "USD",
     "unit": "kWh",

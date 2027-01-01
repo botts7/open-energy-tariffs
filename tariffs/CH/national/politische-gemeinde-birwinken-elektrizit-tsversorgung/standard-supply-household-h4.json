@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Birwinken, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Birwinken, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-birwinken-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

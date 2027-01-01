@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-bruschwil-sonnenberg",
+  "name": "Elektrizitätsgenossenschaft Brüschwil-Sonnenberg",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102404863"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Hatswil",
     "provider": "Genossenschaft Elektra Hatswil",
+    "providerId": "ch-genossenschaft-elektra-hatswil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

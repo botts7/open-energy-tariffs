@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-licht-und-kraftwerke-glattfelden",
+  "name": "Genossenschaft Licht- und Kraftwerke Glattfelden",
+  "country": "CH",
+  "website": "https://www.lkwg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106948866"
+    }
+  ]
+}

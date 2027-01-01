@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-berikon-elektrizitatsversorgung",
+  "name": "Gemeinde Berikon, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.berikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112544388"
+    }
+  ]
+}

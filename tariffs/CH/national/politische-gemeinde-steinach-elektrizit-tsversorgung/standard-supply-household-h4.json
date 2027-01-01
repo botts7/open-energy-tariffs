@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Steinach, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Steinach, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-steinach-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Bereich Verwaltung, SH POWER",
     "provider": "Bereich Verwaltung, SH POWER",
+    "providerId": "ch-bereich-verwaltung-sh-power",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

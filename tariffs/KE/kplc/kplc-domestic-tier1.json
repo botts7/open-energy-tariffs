@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "KE",
     "provider": "Kenya Power",
+    "providerId": "ke-kenya-power",
     "plan": "Domestic (tier, base step)",
     "currency": "KES",
     "unit": "kWh",

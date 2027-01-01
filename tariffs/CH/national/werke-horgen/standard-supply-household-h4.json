@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Werke Horgen",
     "provider": "Werke Horgen",
+    "providerId": "ch-werke-horgen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

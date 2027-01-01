@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune di Poschiavo, Azienda elettrica",
     "provider": "Comune di Poschiavo, Azienda elettrica",
+    "providerId": "ch-comune-di-poschiavo-azienda-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

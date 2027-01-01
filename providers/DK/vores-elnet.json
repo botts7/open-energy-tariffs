@@ -1,0 +1,12 @@
+{
+  "id": "dk-vores-elnet",
+  "name": "Vores Elnet",
+  "legalName": "Vores Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000610976"
+    }
+  ]
+}

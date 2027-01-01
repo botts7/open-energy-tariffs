@@ -11,6 +11,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchRates } from './fetch.mjs';
 import { mapRate } from './map.mjs';
+import { loadProviderIds } from '../_lib/providers.mjs';
 import { slug } from '../_lib/canonical.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -30,6 +31,7 @@ const listPath = join(root, 'importers', 'urdb', 'us-utilities.json');
 const { utilities } = JSON.parse(await readFile(listPath, 'utf8'));
 console.log(`importing ${utilities.length} utility(ies), limit ${limit} each…`);
 
+const providerIds = await loadProviderIds('US');
 const seen = new Set();
 let written = 0, skipped = 0, empty = 0;
 for (const u of utilities) {
@@ -39,7 +41,7 @@ for (const u of utilities) {
   if (!items.length) { empty++; console.warn(`0 items for "${u.utility}" — check the name matches URDB exactly`); continue; }
   for (const item of items) {
     try {
-      const entry = mapRate(item, { state: u.state, timezone: u.timezone, updated });
+      const entry = mapRate(item, { state: u.state, timezone: u.timezone, updated, providerIds });
       if (seen.has(entry.meta.id)) { skipped++; continue; }
       seen.add(entry.meta.id);
       const region = entry.meta.region || u.state || '_unknown';

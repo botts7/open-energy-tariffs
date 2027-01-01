@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Goldach",
     "provider": "Technische Betriebe Goldach",
+    "providerId": "ch-technische-betriebe-goldach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Heiden AG",
     "provider": "Elektrizitätswerk Heiden AG",
+    "providerId": "ch-elektrizitatswerk-heiden-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

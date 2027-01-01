@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Büetigen, Elektroversorgung",
     "provider": "Einwohnergemeinde Büetigen, Elektroversorgung",
+    "providerId": "ch-einwohnergemeinde-buetigen-elektroversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

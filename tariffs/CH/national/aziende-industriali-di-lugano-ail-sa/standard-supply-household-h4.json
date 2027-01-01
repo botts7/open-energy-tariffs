@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Aziende Industriali di Lugano (AIL) SA",
     "provider": "Aziende Industriali di Lugano (AIL) SA",
+    "providerId": "ch-aziende-industriali-di-lugano-ail-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

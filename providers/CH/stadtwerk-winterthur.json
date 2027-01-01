@@ -1,0 +1,12 @@
+{
+  "id": "ch-stadtwerk-winterthur",
+  "name": "Stadtwerk Winterthur",
+  "country": "CH",
+  "website": "https://www.stadtwerk.winterthur.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114866242"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-media-mesolcina-energia",
+  "name": "Media Mesolcina Energia",
+  "country": "CH",
+  "website": "https://www.aemoesano.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE168775600"
+    }
+  ]
+}

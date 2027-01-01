@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-arni-islisberg",
+  "name": "Elektra Genossenschaft Arni-Islisberg",
+  "country": "CH",
+  "website": "https://www.egai.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101730797"
+    }
+  ]
+}

@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "MX",
     "provider": "CFE",
+    "providerId": "mx-cfe",
     "plan": "Doméstico 1 (tier 1, básico)",
     "currency": "MXN",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektrizitats-und-wasserwerk-dozwil",
+  "name": "Genossenschaft Elektrizitäts- und Wasserwerk Dozwil",
+  "country": "CH",
+  "website": "https://www.dozwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100713448"
+    }
+  ]
+}

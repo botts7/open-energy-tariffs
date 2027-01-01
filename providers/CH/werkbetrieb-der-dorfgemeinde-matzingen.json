@@ -1,0 +1,12 @@
+{
+  "id": "ch-werkbetrieb-der-dorfgemeinde-matzingen",
+  "name": "Werkbetrieb der Dorfgemeinde Matzingen",
+  "country": "CH",
+  "website": "https://www.werke-matzingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE183224856"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeindewerke-erstfeld",
+  "name": "Gemeindewerke Erstfeld",
+  "country": "CH",
+  "website": "https://www.gemeindewerke-erstfeld.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106373084"
+    }
+  ]
+}

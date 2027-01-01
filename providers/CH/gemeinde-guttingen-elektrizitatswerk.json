@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-guttingen-elektrizitatswerk",
+  "name": "Gemeinde Güttingen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.guettingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100609259"
+    }
+  ]
+}

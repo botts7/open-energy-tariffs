@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektrizitäts- und Wasserwerk Dozwil",
     "provider": "Genossenschaft Elektrizitäts- und Wasserwerk Dozwil",
+    "providerId": "ch-genossenschaft-elektrizitats-und-wasserwerk-dozwil",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

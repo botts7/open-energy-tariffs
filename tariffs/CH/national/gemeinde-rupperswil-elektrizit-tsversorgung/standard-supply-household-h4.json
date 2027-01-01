@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Rupperswil, Elektrizitätsversorgung",
     "provider": "Gemeinde Rupperswil, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-rupperswil-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

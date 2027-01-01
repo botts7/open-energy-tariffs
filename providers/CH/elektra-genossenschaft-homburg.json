@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-homburg",
+  "name": "Elektra-Genossenschaft Homburg",
+  "country": "CH",
+  "website": "https://www.eghomburg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102266897"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-societa-elettrica-sopracenerina-sa-ticino",
+  "name": "Società Elettrica Sopracenerina SA (Ticino)",
+  "country": "CH",
+  "website": "https://www.ses.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105893814"
+    }
+  ]
+}

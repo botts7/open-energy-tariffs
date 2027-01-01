@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Jenins, Energieversorgung",
     "provider": "Politische Gemeinde Jenins, Energieversorgung",
+    "providerId": "ch-politische-gemeinde-jenins-energieversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

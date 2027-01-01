@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Glarus",
     "provider": "Technische Betriebe Glarus",
+    "providerId": "ch-technische-betriebe-glarus",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrakorporation-wagerswil-wagerswil",
+  "name": "Elektrakorporation Wagerswil Wagerswil",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE314094902"
+    }
+  ]
+}

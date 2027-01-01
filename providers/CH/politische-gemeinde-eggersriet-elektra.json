@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-eggersriet-elektra",
+  "name": "Politische Gemeinde Eggersriet, Elektra",
+  "country": "CH",
+  "website": "https://www.eggersriet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100417033"
+    }
+  ]
+}

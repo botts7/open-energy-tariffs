@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "TBS Strom AG",
     "provider": "TBS Strom AG",
+    "providerId": "ch-tbs-strom-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

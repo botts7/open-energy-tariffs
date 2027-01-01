@@ -1,0 +1,12 @@
+{
+  "id": "ch-ev-energieversorgung-biberist",
+  "name": "EV Energieversorgung Biberist",
+  "country": "CH",
+  "website": "https://www.ev-biberist.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112528544"
+    }
+  ]
+}

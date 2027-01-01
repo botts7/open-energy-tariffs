@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "N1 A/S - 344",
     "provider": "N1 A/S - 344",
+    "providerId": "dk-n1",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

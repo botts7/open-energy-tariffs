@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Wuppenau, Elektrizitätsversorgung",
     "provider": "Gemeinde Wuppenau, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-wuppenau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

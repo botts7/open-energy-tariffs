@@ -1,0 +1,12 @@
+{
+  "id": "ch-impianti-elettrici-bivio-societa-cooperativa",
+  "name": "Impianti elettrici Bivio società cooperativa",
+  "country": "CH",
+  "website": "https://www.surses.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102236873"
+    }
+  ]
+}

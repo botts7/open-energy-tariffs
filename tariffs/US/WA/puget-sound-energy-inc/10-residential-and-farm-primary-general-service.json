@@ -5,6 +5,7 @@
     "country": "US",
     "region": "WA",
     "provider": "Puget Sound Energy Inc",
+    "providerId": "us-puget-sound-energy-inc",
     "plan": "10 (Residential and Farm Primary General Service)",
     "currency": "USD",
     "unit": "kWh",

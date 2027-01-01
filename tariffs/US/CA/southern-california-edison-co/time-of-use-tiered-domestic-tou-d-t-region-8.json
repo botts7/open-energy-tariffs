@@ -5,6 +5,7 @@
     "country": "US",
     "region": "CA",
     "provider": "Southern California Edison Co",
+    "providerId": "us-southern-california-edison-co",
     "plan": "Time-of-use Tiered Domestic: TOU-D-T - Region 8",
     "currency": "USD",
     "unit": "kWh",

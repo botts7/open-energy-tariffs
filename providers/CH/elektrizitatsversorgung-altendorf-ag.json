@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsversorgung-altendorf-ag",
+  "name": "Elektrizitätsversorgung Altendorf AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107265333"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVN Energieversorgung Nikolai AG",
     "provider": "EVN Energieversorgung Nikolai AG",
+    "providerId": "ch-evn-energieversorgung-nikolai-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

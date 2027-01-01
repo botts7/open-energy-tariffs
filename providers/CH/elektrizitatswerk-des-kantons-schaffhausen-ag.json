@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-des-kantons-schaffhausen-ag",
+  "name": "Elektrizitätswerk des Kantons Schaffhausen AG",
+  "country": "CH",
+  "website": "https://www.eks.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103184351"
+    }
+  ]
+}

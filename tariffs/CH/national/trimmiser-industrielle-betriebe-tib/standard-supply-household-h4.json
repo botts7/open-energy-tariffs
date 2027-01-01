@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Trimmiser Industrielle Betriebe (TIB)",
     "provider": "Trimmiser Industrielle Betriebe (TIB)",
+    "providerId": "ch-trimmiser-industrielle-betriebe-tib",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

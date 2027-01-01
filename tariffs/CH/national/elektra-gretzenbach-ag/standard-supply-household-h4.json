@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Gretzenbach AG",
     "provider": "Elektra Gretzenbach AG",
+    "providerId": "ch-elektra-gretzenbach-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

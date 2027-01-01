@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-morschwil-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Mörschwil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.moerschwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112539163"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Dinel A/S",
     "provider": "Dinel",
+    "providerId": "dk-dinel",
     "plan": "Nettarif C time (hourly meter)",
     "currency": "DKK",
     "unit": "kWh",

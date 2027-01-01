@@ -1,0 +1,12 @@
+{
+  "id": "dk-grindsted-elnet",
+  "name": "Grindsted Elnet",
+  "legalName": "Grindsted Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000681105"
+    }
+  ]
+}

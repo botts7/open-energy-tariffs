@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-freiamt-ag",
+  "name": "Energie Freiamt AG",
+  "country": "CH",
+  "website": "https://www.energie-freiamt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108470597"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Groupe E SA",
     "provider": "Groupe E SA",
+    "providerId": "ch-groupe-e-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

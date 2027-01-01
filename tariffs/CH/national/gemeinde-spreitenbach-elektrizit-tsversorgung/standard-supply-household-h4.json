@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Spreitenbach, Elektrizitätsversorgung",
     "provider": "Gemeinde Spreitenbach, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-spreitenbach-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

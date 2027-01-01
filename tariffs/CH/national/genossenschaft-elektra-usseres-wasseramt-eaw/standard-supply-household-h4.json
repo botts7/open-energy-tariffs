@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Äusseres Wasseramt EAW",
     "provider": "Genossenschaft Elektra Äusseres Wasseramt EAW",
+    "providerId": "ch-genossenschaft-elektra-ausseres-wasseramt-eaw",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

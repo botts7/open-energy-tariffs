@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitaetswerk Langrickenbach",
     "provider": "Elektrizitaetswerk Langrickenbach",
+    "providerId": "ch-elektrizitaetswerk-langrickenbach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

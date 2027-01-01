@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-waldkirch-abteilung-elektra",
+  "name": "Politische Gemeinde Waldkirch, Abteilung Elektra",
+  "country": "CH",
+  "website": "https://www.tbwaldkirch.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115250552"
+    }
+  ]
+}

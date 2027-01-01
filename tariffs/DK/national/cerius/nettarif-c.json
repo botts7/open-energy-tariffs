@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Cerius A/S",
     "provider": "Cerius",
+    "providerId": "dk-cerius",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

@@ -1,0 +1,11 @@
+{
+  "id": "ch-werkbetriebe-wynau-wbw",
+  "name": "Werkbetriebe Wynau (WBW)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114571060"
+    }
+  ]
+}

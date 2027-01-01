@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-tubach-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Tübach, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.tuebach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108962854"
+    }
+  ]
+}

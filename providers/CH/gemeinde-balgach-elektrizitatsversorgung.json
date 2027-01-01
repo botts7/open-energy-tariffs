@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-balgach-elektrizitatsversorgung",
+  "name": "Gemeinde Balgach, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112851614"
+    }
+  ]
+}

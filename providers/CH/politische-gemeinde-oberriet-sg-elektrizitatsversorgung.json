@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-oberriet-sg-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Oberriet SG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.oberriet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112843477"
+    }
+  ]
+}

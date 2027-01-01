@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Oberwil bei Büren, Energieversorgung",
     "provider": "Gemeinde Oberwil bei Büren, Energieversorgung",
+    "providerId": "ch-gemeinde-oberwil-bei-buren-energieversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

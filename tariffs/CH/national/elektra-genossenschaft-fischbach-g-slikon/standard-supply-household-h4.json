@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Genossenschaft, Fischbach-Göslikon",
     "provider": "Elektra-Genossenschaft, Fischbach-Göslikon",
+    "providerId": "ch-elektra-genossenschaft-fischbach-goslikon",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

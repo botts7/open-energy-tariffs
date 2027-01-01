@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-genossenschaft-kaiserstuhl",
+  "name": "Elektra Genossenschaft Kaiserstuhl",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE196566964"
+    }
+  ]
+}

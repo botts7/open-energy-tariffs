@@ -1,0 +1,20 @@
+{
+  "id": "dk-trefor-el-net",
+  "name": "TREFOR El-net",
+  "legalName": "TREFOR El-net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "20806397"
+    },
+    {
+      "scheme": "LEI",
+      "value": "213800IMTCSQHIF5JE92"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000392261"
+    }
+  ]
+}

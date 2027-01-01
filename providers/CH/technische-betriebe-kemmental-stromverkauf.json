@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-kemmental-stromverkauf",
+  "name": "Technische Betriebe Kemmental, Stromverkauf",
+  "country": "CH",
+  "website": "https://www.kemmental.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114147710"
+    }
+  ]
+}

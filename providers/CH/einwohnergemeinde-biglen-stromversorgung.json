@@ -1,0 +1,11 @@
+{
+  "id": "ch-einwohnergemeinde-biglen-stromversorgung",
+  "name": "Einwohnergemeinde Biglen, Stromversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112614511"
+    }
+  ]
+}

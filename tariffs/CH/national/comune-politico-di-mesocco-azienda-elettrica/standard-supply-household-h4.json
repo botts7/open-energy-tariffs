@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune Politico di Mesocco, Azienda Elettrica",
     "provider": "Comune Politico di Mesocco, Azienda Elettrica",
+    "providerId": "ch-comune-politico-di-mesocco-azienda-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

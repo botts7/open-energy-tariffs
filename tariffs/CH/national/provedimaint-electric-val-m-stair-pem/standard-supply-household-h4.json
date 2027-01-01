@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Provedimaint electric Val Müstair (PEM)",
     "provider": "Provedimaint electric Val Müstair (PEM)",
+    "providerId": "ch-provedimaint-electric-val-mustair-pem",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

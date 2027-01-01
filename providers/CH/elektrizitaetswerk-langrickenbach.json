@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitaetswerk-langrickenbach",
+  "name": "Elektrizitaetswerk Langrickenbach",
+  "country": "CH",
+  "website": "https://www.langrickenbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108962593"
+    }
+  ]
+}

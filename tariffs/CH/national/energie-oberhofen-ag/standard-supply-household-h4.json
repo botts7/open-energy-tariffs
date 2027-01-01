@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Oberhofen AG",
     "provider": "Energie Oberhofen AG",
+    "providerId": "ch-energie-oberhofen-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

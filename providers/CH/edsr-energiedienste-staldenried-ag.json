@@ -1,0 +1,12 @@
+{
+  "id": "ch-edsr-energiedienste-staldenried-ag",
+  "name": "EDSR Energiedienste Staldenried AG",
+  "country": "CH",
+  "website": "https://www.staldenried.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115304952"
+    }
+  ]
+}

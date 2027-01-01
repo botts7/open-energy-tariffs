@@ -1,0 +1,12 @@
+{
+  "id": "ch-ebl-genossenschaft-elektra-baselland",
+  "name": "EBL (Genossenschaft Elektra Baselland)",
+  "country": "CH",
+  "website": "https://www.ebl.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105966413"
+    }
+  ]
+}

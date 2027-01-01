@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-wohlenschwil-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Wohlenschwil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wohlenschwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112546631"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Untereggen",
     "provider": "Elektra Untereggen",
+    "providerId": "ch-elektra-untereggen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

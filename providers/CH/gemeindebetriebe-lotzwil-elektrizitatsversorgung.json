@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeindebetriebe-lotzwil-elektrizitatsversorgung",
+  "name": "Gemeindebetriebe Lotzwil, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112543147"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-arni-energie-ag",
+  "name": "Arni Energie AG",
+  "country": "CH",
+  "website": "https://www.arnibe.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE269783672"
+    }
+  ]
+}

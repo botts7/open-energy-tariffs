@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts - Genossenschaft Mülligen",
     "provider": "Elektrizitäts - Genossenschaft Mülligen",
+    "providerId": "ch-elektrizitats-genossenschaft-mulligen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

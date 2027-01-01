@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatswerk-schindellegi",
+  "name": "Elektrizitätswerk Schindellegi",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112557623"
+    }
+  ]
+}

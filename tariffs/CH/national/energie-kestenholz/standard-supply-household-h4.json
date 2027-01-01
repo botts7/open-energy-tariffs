@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Kestenholz",
     "provider": "Energie Kestenholz",
+    "providerId": "ch-energie-kestenholz",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

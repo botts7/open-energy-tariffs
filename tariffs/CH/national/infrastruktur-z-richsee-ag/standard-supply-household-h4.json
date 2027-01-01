@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Infrastruktur Zürichsee AG",
     "provider": "Infrastruktur Zürichsee AG",
+    "providerId": "ch-infrastruktur-zurichsee-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

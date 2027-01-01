@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "rwt Regionalwerk Toggenburg AG",
     "provider": "rwt Regionalwerk Toggenburg AG",
+    "providerId": "ch-rwt-regionalwerk-toggenburg-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

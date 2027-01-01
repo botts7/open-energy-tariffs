@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "KR",
     "provider": "KEPCO",
+    "providerId": "kr-kepco",
     "plan": "Residential progressive (tier 1)",
     "currency": "KRW",
     "unit": "kWh",

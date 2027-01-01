@@ -1,0 +1,12 @@
+{
+  "id": "ch-eniwa-ag",
+  "name": "Eniwa AG",
+  "country": "CH",
+  "website": "https://www.eniwa.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105522039"
+    }
+  ]
+}

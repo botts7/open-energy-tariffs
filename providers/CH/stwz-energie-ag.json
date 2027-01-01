@@ -1,0 +1,12 @@
+{
+  "id": "ch-stwz-energie-ag",
+  "name": "StWZ Energie AG",
+  "country": "CH",
+  "website": "https://www.stwz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109339741"
+    }
+  ]
+}

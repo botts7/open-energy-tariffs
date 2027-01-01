@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Burgergemeinde Eischoll, Elektrizitätswerk",
     "provider": "Burgergemeinde Eischoll, Elektrizitätswerk",
+    "providerId": "ch-burgergemeinde-eischoll-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

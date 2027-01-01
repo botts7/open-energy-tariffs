@@ -1,0 +1,12 @@
+{
+  "id": "ch-service-des-energies-commune-d-yverdon-les-bains",
+  "name": "Service des Energies, Commune d'Yverdon-les-Bains",
+  "country": "CH",
+  "website": "https://www.yverdon-les-bains.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954292"
+    }
+  ]
+}

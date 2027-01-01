@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Genossenschaft Künten",
     "provider": "Elektra-Genossenschaft Künten",
+    "providerId": "ch-elektra-genossenschaft-kunten",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

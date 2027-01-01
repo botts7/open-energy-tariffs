@@ -1,0 +1,12 @@
+{
+  "id": "ch-st-gallisch-appenzellische-kraftwerke-ag",
+  "name": "St. Gallisch-Appenzellische Kraftwerke AG",
+  "country": "CH",
+  "website": "https://www.sak.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114776923"
+    }
+  ]
+}

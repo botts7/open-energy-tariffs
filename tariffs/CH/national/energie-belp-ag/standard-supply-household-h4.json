@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Belp AG",
     "provider": "Energie Belp AG",
+    "providerId": "ch-energie-belp-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

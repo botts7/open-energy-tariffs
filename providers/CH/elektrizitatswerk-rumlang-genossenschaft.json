@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-rumlang-genossenschaft",
+  "name": "Elektrizitätswerk Rümlang Genossenschaft",
+  "country": "CH",
+  "website": "https://www.ewruemlang.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106954795"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-oberes-fricktal-ag",
+  "name": "Energie Oberes Fricktal AG",
+  "country": "CH",
+  "website": "https://www.eof-ag.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE384428919"
+    }
+  ]
+}

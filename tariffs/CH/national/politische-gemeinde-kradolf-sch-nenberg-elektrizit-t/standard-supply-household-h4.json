@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Kradolf-Schönenberg, Elektrizität",
     "provider": "Politische Gemeinde Kradolf-Schönenberg, Elektrizität",
+    "providerId": "ch-politische-gemeinde-kradolf-schonenberg-elektrizitat",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

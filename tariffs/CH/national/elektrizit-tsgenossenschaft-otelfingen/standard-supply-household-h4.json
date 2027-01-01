@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Otelfingen",
     "provider": "Elektrizitätsgenossenschaft Otelfingen",
+    "providerId": "ch-elektrizitatsgenossenschaft-otelfingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

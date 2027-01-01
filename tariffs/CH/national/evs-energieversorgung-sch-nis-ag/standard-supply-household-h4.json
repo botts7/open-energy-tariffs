@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVS Energieversorgung Schänis AG",
     "provider": "EVS Energieversorgung Schänis AG",
+    "providerId": "ch-evs-energieversorgung-schanis-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

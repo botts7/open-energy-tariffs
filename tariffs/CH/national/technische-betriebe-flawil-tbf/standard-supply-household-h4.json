@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Flawil (TBF)",
     "provider": "Technische Betriebe Flawil (TBF)",
+    "providerId": "ch-technische-betriebe-flawil-tbf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

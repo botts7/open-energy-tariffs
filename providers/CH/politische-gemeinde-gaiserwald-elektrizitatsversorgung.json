@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-gaiserwald-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Gaiserwald, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.gaiserwald.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108963210"
+    }
+  ]
+}

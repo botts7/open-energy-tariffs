@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-andelfingen-stromversorgung",
+  "name": "Gemeinde Andelfingen, Stromversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112540663"
+    }
+  ]
+}

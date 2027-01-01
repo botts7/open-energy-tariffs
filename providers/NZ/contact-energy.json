@@ -1,0 +1,13 @@
+{
+  "id": "nz-contact-energy",
+  "name": "Contact Energy",
+  "legalName": "Contact Energy Limited",
+  "country": "NZ",
+  "website": "https://contact.co.nz",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "549300FT5JOXS1PZ1I32"
+    }
+  ]
+}

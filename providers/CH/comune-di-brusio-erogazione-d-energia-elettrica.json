@@ -1,0 +1,12 @@
+{
+  "id": "ch-comune-di-brusio-erogazione-d-energia-elettrica",
+  "name": "Comune di Brusio, Erogazione d'Energia Elettrica",
+  "country": "CH",
+  "website": "https://www.brusio.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113514467"
+    }
+  ]
+}

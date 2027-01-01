@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Vores Elnet A/S",
     "provider": "Vores Elnet",
+    "providerId": "dk-vores-elnet",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

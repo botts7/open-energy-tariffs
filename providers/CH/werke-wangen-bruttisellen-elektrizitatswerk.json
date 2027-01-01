@@ -1,0 +1,12 @@
+{
+  "id": "ch-werke-wangen-bruttisellen-elektrizitatswerk",
+  "name": "Werke Wangen-Brüttisellen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.werkewb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113515509"
+    }
+  ]
+}

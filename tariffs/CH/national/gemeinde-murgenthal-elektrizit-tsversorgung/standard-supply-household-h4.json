@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Murgenthal, Elektrizitätsversorgung",
     "provider": "Gemeinde Murgenthal, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-murgenthal-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

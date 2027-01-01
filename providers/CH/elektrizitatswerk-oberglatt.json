@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-oberglatt",
+  "name": "Elektrizitätswerk Oberglatt",
+  "country": "CH",
+  "website": "https://www.oberglatt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112496826"
+    }
+  ]
+}

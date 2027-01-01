@@ -1,0 +1,12 @@
+{
+  "id": "ch-azienda-elettrica-di-massagno-aem-sa",
+  "name": "AZIENDA ELETTRICA DI MASSAGNO (AEM) SA",
+  "country": "CH",
+  "website": "https://www.aemsa.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109070415"
+    }
+  ]
+}

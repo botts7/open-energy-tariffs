@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "St. Moritz Energie",
     "provider": "St. Moritz Energie",
+    "providerId": "ch-st-moritz-energie",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "TB Gränichen Energie AG",
     "provider": "TB Gränichen Energie AG",
+    "providerId": "ch-tb-granichen-energie-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

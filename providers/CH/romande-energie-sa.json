@@ -1,0 +1,11 @@
+{
+  "id": "ch-romande-energie-sa",
+  "name": "Romande Energie SA",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105952948"
+    }
+  ]
+}

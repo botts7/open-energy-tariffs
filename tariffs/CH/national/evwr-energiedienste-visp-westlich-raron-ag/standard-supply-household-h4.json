@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EVWR Energiedienste Visp - Westlich Raron AG",
     "provider": "EVWR Energiedienste Visp - Westlich Raron AG",
+    "providerId": "ch-evwr-energiedienste-visp-westlich-raron-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

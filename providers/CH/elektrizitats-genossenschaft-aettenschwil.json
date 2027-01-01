@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-aettenschwil",
+  "name": "Elektrizitäts-Genossenschaft Aettenschwil",
+  "country": "CH",
+  "website": "https://www.elektra-aettenschwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104092438"
+    }
+  ]
+}

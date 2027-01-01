@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-schafisheim-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

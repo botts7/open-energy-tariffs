@@ -10,6 +10,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchElcom } from './fetch.mjs';
 import { mapElcom, slug } from './map.mjs';
+import { loadProviderIds } from '../_lib/providers.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -29,10 +30,11 @@ const records = await fetchElcom(period ? { period } : {});
 console.log(`fetched ${records.length} operator tariff(s)`);
 const work = limit ? records.slice(0, limit) : records;
 
+const providerIds = await loadProviderIds('CH');
 const seen = new Set();
 let written = 0, skipped = 0, unchanged = 0;
 for (const rec of work) {
-  const entry = mapElcom(rec, updated ? { updated } : {});
+  const entry = mapElcom(rec, { ...(updated ? { updated } : {}), providerIds });
   if (seen.has(entry.meta.id)) { skipped++; continue; }
   seen.add(entry.meta.id);
   const file = join(root, 'tariffs', 'CH', 'national', slug(entry.meta.provider), `${slug(entry.meta.plan)}.json`);

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Energie Gossau AG",
     "provider": "Energie Gossau AG",
+    "providerId": "ch-energie-gossau-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

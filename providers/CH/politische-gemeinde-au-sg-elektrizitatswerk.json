@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-au-sg-elektrizitatswerk",
+  "name": "Politische Gemeinde Au SG, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.au.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112848954"
+    }
+  ]
+}

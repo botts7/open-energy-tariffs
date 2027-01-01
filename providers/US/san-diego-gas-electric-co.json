@@ -1,0 +1,16 @@
+{
+  "id": "us-san-diego-gas-electric-co",
+  "name": "San Diego Gas & Electric Co",
+  "legalName": "San Diego Gas & Electric Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "16609"
+    },
+    {
+      "scheme": "LEI",
+      "value": "KNIRVXKVNJJ4P8OTMS63"
+    }
+  ]
+}

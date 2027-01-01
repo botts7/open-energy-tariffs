@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "NOE Net A/S",
     "provider": "NOE Net",
+    "providerId": "dk-noe-net",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

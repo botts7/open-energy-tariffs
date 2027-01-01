@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Industrielle Betriebe Interlaken (IBI) AG",
     "provider": "Industrielle Betriebe Interlaken (IBI) AG",
+    "providerId": "ch-industrielle-betriebe-interlaken-ibi-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

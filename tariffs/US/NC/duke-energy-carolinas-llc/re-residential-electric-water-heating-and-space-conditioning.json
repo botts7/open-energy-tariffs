@@ -5,6 +5,7 @@
     "country": "US",
     "region": "NC",
     "provider": "Duke Energy Carolinas, LLC",
+    "providerId": "us-duke-energy-carolinas-llc",
     "plan": "RE (Residential Electric Water Heating and Space Conditioning)",
     "currency": "USD",
     "unit": "kWh",

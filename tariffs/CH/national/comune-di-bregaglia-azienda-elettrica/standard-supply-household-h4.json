@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune di Bregaglia, Azienda Elettrica",
     "provider": "Comune di Bregaglia, Azienda Elettrica",
+    "providerId": "ch-comune-di-bregaglia-azienda-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Gondo-Zwischenberg, Stromversorgung",
     "provider": "Gemeinde Gondo-Zwischenberg, Stromversorgung",
+    "providerId": "ch-gemeinde-gondo-zwischenberg-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Braunau, Elektrizitätsversorgung",
     "provider": "Politische Gemeinde Braunau, Elektrizitätsversorgung",
+    "providerId": "ch-politische-gemeinde-braunau-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

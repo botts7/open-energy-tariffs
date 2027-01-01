@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "InfraWerkeMünsingen (IWM)",
     "provider": "InfraWerkeMünsingen (IWM)",
+    "providerId": "ch-infrawerkemunsingen-iwm",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

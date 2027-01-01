@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-buchen-teuffenthal-ebt",
+  "name": "Genossenschaft \"Elektra\" Buchen-Teuffenthal (EBT)",
+  "country": "CH",
+  "website": "https://www.netzulg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101949410"
+    }
+  ]
+}

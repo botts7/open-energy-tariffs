@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-saas-almagell-stromversorgung",
+  "name": "Gemeinde Saas Almagell, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.saas-almagell.org",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112550070"
+    }
+  ]
+}

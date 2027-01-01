@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-fischbach-goslikon",
+  "name": "Elektra-Genossenschaft, Fischbach-Göslikon",
+  "country": "CH",
+  "website": "https://www.elektra-figoe.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102120437"
+    }
+  ]
+}

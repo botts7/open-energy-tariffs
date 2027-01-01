@@ -1,0 +1,12 @@
+{
+  "id": "ch-wasser-und-elektrizitatswerk-steinhausen-ag",
+  "name": "Wasser- und Elektrizitätswerk Steinhausen AG",
+  "country": "CH",
+  "website": "http://www.west-steinhausen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE346799007"
+    }
+  ]
+}

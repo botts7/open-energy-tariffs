@@ -1,0 +1,12 @@
+{
+  "id": "ch-energia-samedan",
+  "name": "Energia Samedan",
+  "country": "CH",
+  "website": "https://www.samedan.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE403681208"
+    }
+  ]
+}

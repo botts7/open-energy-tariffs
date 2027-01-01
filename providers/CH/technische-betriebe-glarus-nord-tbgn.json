@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-glarus-nord-tbgn",
+  "name": "Technische Betriebe Glarus Nord (TBGN)",
+  "country": "CH",
+  "website": "https://www.tbgn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116402439"
+    }
+  ]
+}

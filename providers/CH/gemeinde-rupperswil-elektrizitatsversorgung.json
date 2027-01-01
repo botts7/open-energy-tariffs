@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-rupperswil-elektrizitatsversorgung",
+  "name": "Gemeinde Rupperswil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.rupperswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112545962"
+    }
+  ]
+}

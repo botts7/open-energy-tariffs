@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätswerk Göschenen",
     "provider": "Elektrizitätswerk Göschenen",
+    "providerId": "ch-elektrizitatswerk-goschenen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

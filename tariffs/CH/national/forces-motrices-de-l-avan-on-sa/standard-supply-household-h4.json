@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Forces Motrices de l'Avançon SA",
     "provider": "Forces Motrices de l'Avançon SA",
+    "providerId": "ch-forces-motrices-de-l-avancon-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,11 @@
+{
+  "id": "ch-genossenschaft-elektra-roggwil-freidorf",
+  "name": "Genossenschaft Elektra Roggwil-Freidorf",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE374453181"
+    }
+  ]
+}

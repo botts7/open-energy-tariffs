@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde S-chanf Energia S-chanf",
     "provider": "Gemeinde S-chanf Energia S-chanf",
+    "providerId": "ch-gemeinde-s-chanf-energia-s-chanf",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

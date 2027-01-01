@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-galgenen-elektrizitatsversorgung",
+  "name": "Gemeinde Galgenen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.galgenen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114770636"
+    }
+  ]
+}

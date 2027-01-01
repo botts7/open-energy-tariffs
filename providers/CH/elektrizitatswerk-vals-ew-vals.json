@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-vals-ew-vals",
+  "name": "Elektrizitätswerk Vals (EW Vals)",
+  "country": "CH",
+  "website": "https://www.vals.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112610105"
+    }
+  ]
+}

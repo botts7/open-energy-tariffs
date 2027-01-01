@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-rumikon-egr",
+  "name": "Elektrizitätsgenossenschaft Rümikon EGR",
+  "country": "CH",
+  "website": "https://www.egruemikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103310288"
+    }
+  ]
+}

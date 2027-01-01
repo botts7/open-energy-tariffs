@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-wangen-sz-elektrizitatswerk",
+  "name": "Gemeinde Wangen SZ, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.ewwangensz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115249566"
+    }
+  ]
+}

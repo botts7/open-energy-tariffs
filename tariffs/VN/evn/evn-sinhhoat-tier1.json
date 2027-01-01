@@ -4,6 +4,7 @@
     "schemaVersion": "1",
     "country": "VN",
     "provider": "EVN",
+    "providerId": "vn-evn",
     "plan": "Sinh ho\u1ea1t (tier, base step)",
     "currency": "VND",
     "unit": "kWh",

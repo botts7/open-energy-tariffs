@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Romande Energie SA",
     "provider": "Romande Energie SA",
+    "providerId": "ch-romande-energie-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

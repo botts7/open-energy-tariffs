@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Würenlingen, Elektrizitätsversorgung",
     "provider": "Einwohnergemeinde Würenlingen, Elektrizitätsversorgung",
+    "providerId": "ch-einwohnergemeinde-wurenlingen-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

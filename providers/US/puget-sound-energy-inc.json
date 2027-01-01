@@ -1,0 +1,16 @@
+{
+  "id": "us-puget-sound-energy-inc",
+  "name": "Puget Sound Energy Inc",
+  "legalName": "Puget Sound Energy, Inc.",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "15500"
+    },
+    {
+      "scheme": "LEI",
+      "value": "8MNFJR7KOMBQ7X62LK44"
+    }
+  ]
+}

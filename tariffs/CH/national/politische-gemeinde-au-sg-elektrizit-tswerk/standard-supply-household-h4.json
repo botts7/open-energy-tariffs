@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Au SG, Elektrizitätswerk",
     "provider": "Politische Gemeinde Au SG, Elektrizitätswerk",
+    "providerId": "ch-politische-gemeinde-au-sg-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

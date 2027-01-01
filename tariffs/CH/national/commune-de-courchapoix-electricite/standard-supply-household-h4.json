@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Commune de Courchapoix, electricite",
     "provider": "Commune de Courchapoix, electricite",
+    "providerId": "ch-commune-de-courchapoix-electricite",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

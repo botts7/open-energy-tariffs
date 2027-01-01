@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-herrliberg-elektrizitatsversorgung",
+  "name": "Gemeinde Herrliberg, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.herrliberg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112847618"
+    }
+  ]
+}

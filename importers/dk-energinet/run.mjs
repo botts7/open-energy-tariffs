@@ -11,6 +11,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchPricelist } from './fetch.mjs';
 import { mapPricelistRecord, slug } from './map.mjs';
+import { loadProviderIds } from '../_lib/providers.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -34,11 +35,12 @@ process.stdout.write('\n');
 console.log(`found ${records.length} current tariff(s)`);
 const work = limit ? records.slice(0, limit) : records;
 
+const providerIds = await loadProviderIds('DK');
 const seen = new Set();
 let written = 0, skipped = 0, unchanged = 0;
 for (const rec of work) {
   try {
-    const entry = mapPricelistRecord(rec, updated ? { updated } : {});
+    const entry = mapPricelistRecord(rec, { ...(updated ? { updated } : {}), providerIds });
     if (seen.has(entry.meta.id)) { skipped++; continue; }
     seen.add(entry.meta.id);
 

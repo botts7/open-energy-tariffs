@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeindewerke Villmergen",
     "provider": "Gemeindewerke Villmergen",
+    "providerId": "ch-gemeindewerke-villmergen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

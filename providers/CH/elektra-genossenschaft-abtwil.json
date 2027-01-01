@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-genossenschaft-abtwil",
+  "name": "ELEKTRA Genossenschaft Abtwil",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102196593"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Konstant Net A/S - 151",
     "provider": "Konstant Net A/S - 151",
+    "providerId": "dk-konstant-net",
     "plan": "Nettarif C",
     "currency": "DKK",
     "unit": "kWh",

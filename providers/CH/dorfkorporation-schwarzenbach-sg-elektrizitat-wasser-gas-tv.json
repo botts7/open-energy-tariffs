@@ -1,0 +1,12 @@
+{
+  "id": "ch-dorfkorporation-schwarzenbach-sg-elektrizitat-wasser-gas-tv",
+  "name": "Dorfkorporation Schwarzenbach SG, Elektrizität Wasser Gas TV",
+  "country": "CH",
+  "website": "https://www.dk-schwarzenbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961033"
+    }
+  ]
+}

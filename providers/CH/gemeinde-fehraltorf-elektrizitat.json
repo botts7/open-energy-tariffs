@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-fehraltorf-elektrizitat",
+  "name": "Gemeinde Fehraltorf, Elektrizität",
+  "country": "CH",
+  "website": "https://www.fehraltorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114765919"
+    }
+  ]
+}

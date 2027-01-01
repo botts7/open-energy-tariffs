@@ -1,0 +1,12 @@
+{
+  "id": "ch-primeo-netz-ag",
+  "name": "Primeo Netz AG",
+  "country": "CH",
+  "website": "https://www.primeo-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109319939"
+    }
+  ]
+}

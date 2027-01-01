@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Politische Gemeinde Hohentannen, Stromversorgung",
     "provider": "Politische Gemeinde Hohentannen, Stromversorgung",
+    "providerId": "ch-politische-gemeinde-hohentannen-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

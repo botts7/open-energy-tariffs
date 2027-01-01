@@ -1,0 +1,12 @@
+{
+  "id": "ch-commune-de-develier-service-electrique",
+  "name": "Commune de Develier, service éléctrique",
+  "country": "CH",
+  "website": "https://www.develier.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114921349"
+    }
+  ]
+}

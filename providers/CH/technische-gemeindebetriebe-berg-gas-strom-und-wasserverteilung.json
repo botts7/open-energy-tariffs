@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-gemeindebetriebe-berg-gas-strom-und-wasserverteilung",
+  "name": "Technische Gemeindebetriebe Berg, Gas-Strom-Und Wasserverteilung",
+  "country": "CH",
+  "website": "https://www.berg-tg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108963173"
+    }
+  ]
+}

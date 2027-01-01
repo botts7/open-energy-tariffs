@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-jegenstorf",
+  "name": "Genossenschaft Elektra, Jegenstorf",
+  "country": "CH",
+  "website": "https://www.elektra.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102426304"
+    }
+  ]
+}

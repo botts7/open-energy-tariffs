@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Mümliswil-Ramiswil Genossenschaft",
     "provider": "Elektra Mümliswil-Ramiswil Genossenschaft",
+    "providerId": "ch-elektra-mumliswil-ramiswil-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

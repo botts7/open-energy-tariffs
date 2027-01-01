@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Bargen BE, Elektrizitätsversorgung",
     "provider": "Gemeinde Bargen BE, Elektrizitätsversorgung",
+    "providerId": "ch-gemeinde-bargen-be-elektrizitatsversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

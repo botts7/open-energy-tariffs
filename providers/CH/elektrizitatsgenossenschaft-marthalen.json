@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-marthalen",
+  "name": "Elektrizitätsgenossenschaft Marthalen",
+  "country": "CH",
+  "website": "https://www.eg-m.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103298345"
+    }
+  ]
+}

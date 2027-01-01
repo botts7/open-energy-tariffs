@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatswerk-urnasch-ag",
+  "name": "Elektrizitätswerk Urnäsch AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107073265"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EnBAG Netze AG",
     "provider": "EnBAG Netze AG",
+    "providerId": "ch-enbag-netze-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

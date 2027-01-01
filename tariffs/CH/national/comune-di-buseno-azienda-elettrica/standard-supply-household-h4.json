@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Comune di Buseno, Azienda Elettrica",
     "provider": "Comune di Buseno, Azienda Elettrica",
+    "providerId": "ch-comune-di-buseno-azienda-elettrica",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

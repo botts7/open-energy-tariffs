@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-steinach-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Steinach, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.steinach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114802472"
+    }
+  ]
+}

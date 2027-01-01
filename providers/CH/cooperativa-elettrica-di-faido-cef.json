@@ -1,0 +1,11 @@
+{
+  "id": "ch-cooperativa-elettrica-di-faido-cef",
+  "name": "Cooperativa Elettrica di Faido (CEF)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106887271"
+    }
+  ]
+}

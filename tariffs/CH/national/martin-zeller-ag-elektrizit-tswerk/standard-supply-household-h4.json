@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Martin Zeller AG, Elektrizitätswerk",
     "provider": "Martin Zeller AG, Elektrizitätswerk",
+    "providerId": "ch-martin-zeller-ag-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

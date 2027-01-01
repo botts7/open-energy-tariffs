@@ -1,0 +1,12 @@
+{
+  "id": "ch-groupe-e-sa",
+  "name": "Groupe E SA",
+  "country": "CH",
+  "website": "https://www.groupe-e.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954582"
+    }
+  ]
+}

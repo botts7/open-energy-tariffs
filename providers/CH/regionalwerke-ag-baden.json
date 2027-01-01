@@ -1,0 +1,12 @@
+{
+  "id": "ch-regionalwerke-ag-baden",
+  "name": "Regionalwerke AG Baden",
+  "country": "CH",
+  "website": "https://www.regionalwerke.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106843428"
+    }
+  ]
+}

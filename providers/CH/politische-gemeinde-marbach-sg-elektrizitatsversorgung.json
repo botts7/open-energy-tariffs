@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-marbach-sg-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Marbach SG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.marbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961636"
+    }
+  ]
+}

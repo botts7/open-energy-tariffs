@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-buttikon-abt-elektrizitatsversorgung",
+  "name": "Gemeinde Büttikon, Abt. Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115935897"
+    }
+  ]
+}

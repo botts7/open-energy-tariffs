@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "DransGrid SA",
     "provider": "DransGrid SA",
+    "providerId": "ch-dransgrid-sa",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewd-elektrizitatswerk-davos-ag",
+  "name": "EWD Elektrizitätswerk Davos AG",
+  "country": "CH",
+  "website": "https://www.ewd.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103187651"
+    }
+  ]
+}

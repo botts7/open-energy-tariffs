@@ -1,0 +1,12 @@
+{
+  "id": "ch-arbon-energie-ag",
+  "name": "Arbon Energie AG",
+  "country": "CH",
+  "website": "https://www.arbonenergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102722524"
+    }
+  ]
+}

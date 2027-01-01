@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-oberdiessbach-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Oberdiessbach, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.oberdiessbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100628535"
+    }
+  ]
+}

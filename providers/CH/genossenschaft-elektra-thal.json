@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-thal",
+  "name": "Genossenschaft Elektra Thal",
+  "country": "CH",
+  "website": "https://www.elektrathal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106627497"
+    }
+  ]
+}

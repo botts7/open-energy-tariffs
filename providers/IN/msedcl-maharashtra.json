@@ -1,0 +1,13 @@
+{
+  "id": "in-msedcl-maharashtra",
+  "name": "MSEDCL",
+  "legalName": "Maharashtra State Electricity Distribution Company Limited",
+  "country": "IN",
+  "website": "https://www.mahadiscom.in",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "3358009KHW8A26UBSS62"
+    }
+  ]
+}

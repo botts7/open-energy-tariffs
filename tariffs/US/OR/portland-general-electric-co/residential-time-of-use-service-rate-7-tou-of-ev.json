@@ -5,6 +5,7 @@
     "country": "US",
     "region": "OR",
     "provider": "Portland General Electric Co",
+    "providerId": "us-portland-general-electric-co",
     "plan": "Residential Time-Of-Use Service (Rate 7-TOU of EV)",
     "currency": "USD",
     "unit": "kWh",

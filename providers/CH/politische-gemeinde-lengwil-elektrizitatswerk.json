@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-lengwil-elektrizitatswerk",
+  "name": "Politische Gemeinde Lengwil, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.lengwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108957729"
+    }
+  ]
+}

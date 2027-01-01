@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Technische Betriebe Glarus Nord (TBGN)",
     "provider": "Technische Betriebe Glarus Nord (TBGN)",
+    "providerId": "ch-technische-betriebe-glarus-nord-tbgn",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

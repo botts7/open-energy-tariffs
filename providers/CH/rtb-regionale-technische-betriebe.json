@@ -1,0 +1,12 @@
+{
+  "id": "ch-rtb-regionale-technische-betriebe",
+  "name": "RTB Regionale Technische Betriebe",
+  "country": "CH",
+  "website": "https://www.rtb-wildegg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112789719"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-genossenschaft-elektrizitatsversorgung-saas-grund",
+  "name": "Genossenschaft Elektrizitätsversorgung Saas-Grund",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103926785"
+    }
+  ]
+}

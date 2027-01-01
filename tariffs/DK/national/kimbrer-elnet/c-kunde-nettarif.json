@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "Kimbrer Elnet A/S",
     "provider": "Kimbrer Elnet",
+    "providerId": "dk-kimbrer-elnet",
     "plan": "C-Kunde Nettarif",
     "currency": "DKK",
     "unit": "kWh",

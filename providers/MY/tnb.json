@@ -1,0 +1,13 @@
+{
+  "id": "my-tnb",
+  "name": "TNB",
+  "legalName": "Tenaga Nasional Berhad",
+  "country": "MY",
+  "website": "https://www.tnb.com.my",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "549300FV8X6UID6I1413"
+    }
+  ]
+}

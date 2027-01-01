@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerke-des-kantons-zurich-ekz",
+  "name": "Elektrizitätswerke des Kantons Zürich (EKZ)",
+  "country": "CH",
+  "website": "https://www.ekz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954688"
+    }
+  ]
+}

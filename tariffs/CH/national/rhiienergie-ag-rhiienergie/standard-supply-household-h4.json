@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Rhiienergie AG (rhiienergie)",
     "provider": "Rhiienergie AG (rhiienergie)",
+    "providerId": "ch-rhiienergie-ag-rhiienergie",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

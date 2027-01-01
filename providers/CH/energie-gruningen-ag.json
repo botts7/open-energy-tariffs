@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-gruningen-ag",
+  "name": "Energie Grüningen AG",
+  "country": "CH",
+  "website": "https://www.grueningen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE432239470"
+    }
+  ]
+}

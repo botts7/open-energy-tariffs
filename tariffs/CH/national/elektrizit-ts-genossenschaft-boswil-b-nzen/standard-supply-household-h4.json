@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitäts-Genossenschaft Boswil-Bünzen",
     "provider": "Elektrizitäts-Genossenschaft Boswil-Bünzen",
+    "providerId": "ch-elektrizitats-genossenschaft-boswil-bunzen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

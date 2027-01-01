@@ -1,0 +1,13 @@
+{
+  "id": "kr-kepco",
+  "name": "KEPCO",
+  "legalName": "Korea Electric Power Corporation",
+  "country": "KR",
+  "website": "https://home.kepco.co.kr",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "988400QG33WS7JEIV602"
+    }
+  ]
+}

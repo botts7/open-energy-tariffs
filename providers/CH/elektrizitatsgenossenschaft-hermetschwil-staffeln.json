@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-hermetschwil-staffeln",
+  "name": "Elektrizitätsgenossenschaft Hermetschwil-Staffeln",
+  "country": "CH",
+  "website": "https://www.elektra-hermetschwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102266791"
+    }
+  ]
+}

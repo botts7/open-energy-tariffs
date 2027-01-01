@@ -5,6 +5,7 @@
     "country": "US",
     "region": "GA",
     "provider": "Georgia Power Co",
+    "providerId": "us-georgia-power-co",
     "plan": "Schedule TOU-PEV-6 - Plug-in Electric Vehicle",
     "currency": "USD",
     "unit": "kWh",

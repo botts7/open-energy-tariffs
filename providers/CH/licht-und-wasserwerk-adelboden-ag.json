@@ -1,0 +1,12 @@
+{
+  "id": "ch-licht-und-wasserwerk-adelboden-ag",
+  "name": "Licht- und Wasserwerk Adelboden AG",
+  "country": "CH",
+  "website": "https://www.lwa.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108094726"
+    }
+  ]
+}

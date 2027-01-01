@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EnerCom Kirchberg AG",
     "provider": "EnerCom Kirchberg AG",
+    "providerId": "ch-enercom-kirchberg-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

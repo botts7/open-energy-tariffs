@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-service-biel-bienne-esb",
+  "name": "Energie Service Biel/Bienne (ESB)",
+  "country": "CH",
+  "website": "https://www.esb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112788105"
+    }
+  ]
+}

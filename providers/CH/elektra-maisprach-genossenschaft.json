@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-maisprach-genossenschaft",
+  "name": "Elektra Maisprach, Genossenschaft",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102466077"
+    }
+  ]
+}

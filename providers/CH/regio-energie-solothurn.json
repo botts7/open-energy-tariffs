@@ -1,0 +1,12 @@
+{
+  "id": "ch-regio-energie-solothurn",
+  "name": "Regio Energie Solothurn",
+  "country": "CH",
+  "website": "https://www.regioenergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954760"
+    }
+  ]
+}

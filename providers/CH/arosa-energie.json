@@ -1,0 +1,12 @@
+{
+  "id": "ch-arosa-energie",
+  "name": "Arosa Energie",
+  "country": "CH",
+  "website": "https://www.arosaenergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE458596026"
+    }
+  ]
+}

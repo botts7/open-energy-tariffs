@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohner-ortsburgergemeinde-niederwil-ag-elektrizitatsversorgung",
+  "name": "Einwohner- & Ortsbürgergemeinde Niederwil AG, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.niederwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105334727"
+    }
+  ]
+}

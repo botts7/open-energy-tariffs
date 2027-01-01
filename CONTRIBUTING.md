@@ -36,6 +36,9 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
   `identifiers` describe the company behind it. Two brands of one company are two
   records with the same number.
 - Take company numbers from the official register or the retailer's legal notice.
+- The Swiss, Danish and US importers find the record from the provider's name
+  (`importers/_lib/providers.mjs`). After adding a record for entries that already exist, run
+  `node scripts/backfill-provider-id.mjs`.
 - `logo` is a link. Don't copy logo files into the repo.
 - `energyMixes` is where the electricity comes from, for everything the retailer sells, with
   one item per year. Add a year, don't replace the previous one. Copy the published shares

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft Elektra Itingen",
     "provider": "Genossenschaft Elektra Itingen",
+    "providerId": "ch-genossenschaft-elektra-itingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

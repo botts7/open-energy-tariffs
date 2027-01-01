@@ -1,0 +1,12 @@
+{
+  "id": "ch-societe-electrique-des-forces-de-l-aubonne-sa-sefa",
+  "name": "Société Electrique des Forces de l'Aubonne SA (SEFA)",
+  "country": "CH",
+  "website": "https://www.sefa.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105733725"
+    }
+  ]
+}

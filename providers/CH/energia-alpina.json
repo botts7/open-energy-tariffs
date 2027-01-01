@@ -1,0 +1,12 @@
+{
+  "id": "ch-energia-alpina",
+  "name": "energia alpina",
+  "country": "CH",
+  "website": "https://www.energia-alpina.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112166151"
+    }
+  ]
+}

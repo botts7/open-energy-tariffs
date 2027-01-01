@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Leibstadt",
     "provider": "Elektra Genossenschaft Leibstadt",
+    "providerId": "ch-elektra-genossenschaft-leibstadt",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Maisprach, Genossenschaft",
     "provider": "Elektra Maisprach, Genossenschaft",
+    "providerId": "ch-elektra-maisprach-genossenschaft",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

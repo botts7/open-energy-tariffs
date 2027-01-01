@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Dorfkorporation Ebnat-Kappel",
     "provider": "Dorfkorporation Ebnat-Kappel",
+    "providerId": "ch-dorfkorporation-ebnat-kappel",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

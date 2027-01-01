@@ -1,0 +1,13 @@
+{
+  "id": "mx-cfe",
+  "name": "CFE",
+  "legalName": "Comisión Federal de Electricidad",
+  "country": "MX",
+  "website": "https://www.cfe.mx",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "4469000001BFPONMPF32"
+    }
+  ]
+}

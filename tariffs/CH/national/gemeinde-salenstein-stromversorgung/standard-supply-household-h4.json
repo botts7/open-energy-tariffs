@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Salenstein, Stromversorgung",
     "provider": "Gemeinde Salenstein, Stromversorgung",
+    "providerId": "ch-gemeinde-salenstein-stromversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

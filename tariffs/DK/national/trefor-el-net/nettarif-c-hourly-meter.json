@@ -5,6 +5,7 @@
     "country": "DK",
     "distributor": "TREFOR El-net A/S",
     "provider": "TREFOR El-net",
+    "providerId": "dk-trefor-el-net",
     "plan": "Nettarif C (hourly meter)",
     "currency": "DKK",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Eniwa AG",
     "provider": "Eniwa AG",
+    "providerId": "ch-eniwa-ag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Services industriels de Delémont",
     "provider": "Services industriels de Delémont",
+    "providerId": "ch-services-industriels-de-delemont",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

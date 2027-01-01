@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-siggenthal",
+  "name": "Elektrizitäts-Genossenschaft Siggenthal",
+  "country": "CH",
+  "website": "https://www.egs-strom.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100082211"
+    }
+  ]
+}

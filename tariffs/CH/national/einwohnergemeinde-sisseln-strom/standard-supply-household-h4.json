@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Einwohnergemeinde Sisseln, Strom",
     "provider": "Einwohnergemeinde Sisseln, Strom",
+    "providerId": "ch-einwohnergemeinde-sisseln-strom",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

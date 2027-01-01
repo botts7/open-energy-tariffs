@@ -1,0 +1,12 @@
+{
+  "id": "ch-municipalite-de-la-neuveville",
+  "name": "Municipalité de La Neuveville",
+  "country": "CH",
+  "website": "https://www.laneuveville.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108962676"
+    }
+  ]
+}

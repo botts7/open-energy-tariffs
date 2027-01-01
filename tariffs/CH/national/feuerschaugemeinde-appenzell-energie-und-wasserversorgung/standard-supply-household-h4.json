@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung",
     "provider": "Feuerschaugemeinde Appenzell, Energie- und Wasserversorgung",
+    "providerId": "ch-feuerschaugemeinde-appenzell-energie-und-wasserversorgung",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

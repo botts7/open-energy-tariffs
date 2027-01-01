@@ -1,0 +1,12 @@
+{
+  "id": "ch-thurplus",
+  "name": "Thurplus",
+  "country": "CH",
+  "website": "https://www.thurplus.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108960329"
+    }
+  ]
+}

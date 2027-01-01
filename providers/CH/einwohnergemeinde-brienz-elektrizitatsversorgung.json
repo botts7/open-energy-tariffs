@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-brienz-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Brienz, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://brienz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114830988"
+    }
+  ]
+}
