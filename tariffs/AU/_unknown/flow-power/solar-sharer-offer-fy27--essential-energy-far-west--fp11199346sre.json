@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "id": "au-essential-energy-far-west-flow-power-solar-sharer-offer-fy27-fp11199346sre",
+    "schemaVersion": "1",
+    "country": "AU",
+    "distributor": "Essential Energy Far West",
+    "provider": "Flow Power",
+    "plan": "Solar Sharer Offer FY27",
+    "customerType": "residential",
+    "currency": "AUD",
+    "unit": "kWh",
+    "timezone": "Australia/Sydney",
+    "source": "cdr",
+    "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
+    "license": "other",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
+    "coverage": {
+      "postcodes": [
+        "2648",
+        "2715",
+        "2717",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ]
+    },
+    "sourceId": "FP11199346SRE1@EME",
+    "sourceUpdated": "2026-09-30T14:08:00.972Z"
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "peak",
+          "name": "Peak",
+          "rate": 0.41427091,
+          "role": "peak"
+        },
+        {
+          "id": "other-usage",
+          "name": "Other usage",
+          "rate": 0.25087091,
+          "role": "shoulder"
+        },
+        {
+          "id": "free-period",
+          "name": "Free Period",
+          "rate": 0,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "07:00",
+          "to": "10:00",
+          "band": "peak"
+        },
+        {
+          "days": "all",
+          "from": "15:00",
+          "to": "22:00",
+          "band": "peak"
+        },
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "other-usage"
+        },
+        {
+          "days": "all",
+          "from": "10:00",
+          "to": "11:00",
+          "band": "other-usage"
+        },
+        {
+          "days": "all",
+          "from": "14:00",
+          "to": "15:00",
+          "band": "other-usage"
+        },
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "24:00",
+          "band": "other-usage"
+        },
+        {
+          "days": "all",
+          "from": "11:00",
+          "to": "14:00",
+          "band": "free-period"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 2.47469818
+    },
+    "validFrom": "2026-10-01"
+  }
+}

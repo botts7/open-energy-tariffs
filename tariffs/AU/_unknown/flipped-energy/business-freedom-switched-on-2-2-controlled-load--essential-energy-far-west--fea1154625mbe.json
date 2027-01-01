@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "id": "au-essential-energy-far-west-flipped-energy-business-freedom-switched-on-2-2-controlled-load-fea1154625mbe",
+    "schemaVersion": "1",
+    "country": "AU",
+    "distributor": "Essential Energy Far West",
+    "provider": "Flipped Energy",
+    "plan": "Business Freedom Switched On 2.2! Controlled Load",
+    "customerType": "business",
+    "currency": "AUD",
+    "unit": "kWh",
+    "timezone": "Australia/Sydney",
+    "source": "cdr",
+    "sourceUrl": "https://www.aer.gov.au/energy-product-reference-data",
+    "license": "other",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.",
+    "coverage": {
+      "postcodes": [
+        "2648",
+        "2715",
+        "2717",
+        "2732",
+        "2733",
+        "2735",
+        "2736",
+        "2737",
+        "2738",
+        "2739",
+        "2790",
+        "2817",
+        "2818",
+        "2822",
+        "2826",
+        "2836",
+        "2838",
+        "2878",
+        "2879",
+        "2880"
+      ]
+    },
+    "sourceId": "FEA1154625MBE2@EME",
+    "sourceUpdated": "2026-09-15T01:51:49.686Z"
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "day",
+          "name": "Day",
+          "rate": 0.226175,
+          "role": "offpeak"
+        },
+        {
+          "id": "evening",
+          "name": "Evening",
+          "rate": 0.537949,
+          "role": "peak"
+        },
+        {
+          "id": "overnight",
+          "name": "Overnight",
+          "rate": 0.317878,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "08:00",
+          "to": "16:00",
+          "band": "day"
+        },
+        {
+          "days": "all",
+          "from": "16:00",
+          "to": "20:00",
+          "band": "evening"
+        },
+        {
+          "days": "all",
+          "from": "20:00",
+          "to": "08:00",
+          "band": "overnight"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 3.133047
+    },
+    "export": {
+      "flatRate": 0.02
+    },
+    "controlledLoad": [
+      {
+        "id": "controlled-load-1",
+        "name": "Controlled Load 1",
+        "rate": 0.21172
+      }
+    ],
+    "validFrom": "2026-09-15"
+  }
+}
