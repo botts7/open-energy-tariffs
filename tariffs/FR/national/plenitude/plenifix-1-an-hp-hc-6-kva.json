@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "id": "fr-plenitude-plenifix-1-an-hp-hc-6-kva",
+    "schemaVersion": "1",
+    "country": "FR",
+    "provider": "Plenitude",
+    "plan": "Plenifix 1 an HP/HC 6 kVA",
+    "customerType": "residential",
+    "currency": "EUR",
+    "unit": "kWh",
+    "timezone": "Europe/Paris",
+    "source": "other",
+    "sourceUrl": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
+    "license": "CC-BY-4.0",
+    "sourceSha256": "6ccf003f833a1c2dc2515fabb8f356384cf88e9ed05ae1220fcab749ad1ac8c2",
+    "updated": "2026-12-31",
+    "verified": false,
+    "notes": "Source: MyElectricalData (https://www.myelectricaldata.fr), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), modified: monthly subscription converted to a daily charge. The licence does not cover the rights of the supplier. Prices read in the supplier's price sheet (meta.sourceUrl) on 2026-12-31. Tax included. Prices for contracts signed from 2026-12-01 to 2027-01-04. Off-peak hours (heures creuses) here, 22:00-06:00, are a default: the source does not state them, and the grid operator usually sets them for each connection. Check your bill or your supplier before relying on them.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.60032877
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "hp",
+          "name": "Heures Pleines",
+          "rate": 0.22133,
+          "role": "peak"
+        },
+        {
+          "id": "hc",
+          "name": "Heures Creuses",
+          "rate": 0.16379,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "22:00",
+          "to": "06:00",
+          "band": "hc"
+        },
+        {
+          "days": "all",
+          "from": "06:00",
+          "to": "22:00",
+          "band": "hp"
+        }
+      ],
+      "scheduleIsDefault": true
+    }
+  }
+}

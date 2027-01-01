@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/botts7/open-energy-tariffs/schema/v1/provider.schema.json",
+  "title": "Provider record",
+  "description": "Who a retailer is: the brand customers see and the company behind it. Stored in providers/<COUNTRY>/<slug>.json. Tariff entries point to it with the optional meta.providerId.",
+  "type": "object",
+  "required": ["id", "name"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]{2}-[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "country-slug, e.g. fr-edf, where country is the market the brand sells in. Decides the file path: fr-edf is providers/FR/edf.json."
+    },
+    "name": { "type": "string", "pattern": "\\S", "description": "Brand customers see, e.g. EDF. Two brands of one company are two records." },
+    "legalName": { "type": "string", "pattern": "\\S", "description": "Registered name of the company behind the brand." },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2 country where that company is registered." },
+    "website": { "type": "string", "format": "uri", "pattern": "^https?://" },
+    "logo": { "type": "string", "format": "uri", "pattern": "^https?://", "description": "Link to a logo. Do not copy the image into this repo: logos are usually trademarks." },
+    "identifiers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Official numbers of the company. Brands of one company share the same number.",
+      "items": {
+        "type": "object",
+        "required": ["scheme", "value"],
+        "additionalProperties": false,
+        "properties": {
+          "scheme": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9]*(-[A-Z0-9]+)*$",
+            "description": "Register the number comes from: country code + register for a national one (FR-SIREN, AU-ABN), or an international one (LEI)."
+          },
+          "value": { "type": "string", "pattern": "^\\S+$", "description": "The number without spaces, e.g. 552081317." }
+        },
+        "allOf": [
+          { "if": { "properties": { "scheme": { "const": "FR-SIREN" } } }, "then": { "properties": { "value": { "pattern": "^[0-9]{9}$" } } } },
+          { "if": { "properties": { "scheme": { "const": "AU-ABN" } } }, "then": { "properties": { "value": { "pattern": "^[0-9]{11}$" } } } },
+          { "if": { "properties": { "scheme": { "const": "LEI" } } }, "then": { "properties": { "value": { "pattern": "^[A-Z0-9]{18}[0-9]{2}$" } } } }
+        ]
+      }
+    }
+  }
+}

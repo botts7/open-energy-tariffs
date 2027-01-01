@@ -50,7 +50,9 @@ no account, no personal data leaves the browser.
 ```
 schema/v1/tariff.schema.json      # canonical entry shape (interval-based, JSON Schema)
 schema/adapters/wallbox.schema.json  # shape the wallbox adapter EMITS (not the source)
+schema/v1/provider.schema.json    # provider record: brand + company behind it
 tariffs/<COUNTRY>/<REGION>/<provider>/<plan>.json
+providers/<COUNTRY>/<slug>.json   # optional records, referenced by meta.providerId
 dist/canonical/tariffs.json       # CI-compiled canonical bundle (generated, gitignored)
 dist/canonical/tariffs.<CC>.json  # per-country chunks (generated)
 dist/canonical/<kind>/            # opt-in: plans of kinds other than flat/tou (generated)

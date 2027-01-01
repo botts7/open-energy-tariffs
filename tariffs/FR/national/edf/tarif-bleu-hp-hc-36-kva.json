@@ -5,6 +5,7 @@
     "country": "FR",
     "distributor": "Enedis",
     "provider": "EDF",
+    "providerId": "fr-edf",
     "plan": "Tarif Bleu HP/HC 36 kVA",
     "currency": "EUR",
     "unit": "kWh",

@@ -25,6 +25,21 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
 5. Set `meta.verified: true` only if you confirmed the rates against an
    authoritative source/bill, and add `meta.verifiedAgainst`; otherwise leave `false`.
 
+## Describe a provider (optional)
+
+`meta.provider` is the retailer's name as free text. To say which company it is, add
+`providers/<COUNTRY>/<slug>.json` (see `schema/v1/provider.schema.json` and
+`providers/FR/edf.json`) and point to it with `meta.providerId`, e.g. `"fr-edf"`.
+
+- The id is the country and the slug, so `fr-edf` is always `providers/FR/edf.json`.
+- Only `id` and `name` are required. `name` is the brand; `legalName`, `country` and
+  `identifiers` describe the company behind it. Two brands of one company are two
+  records with the same number.
+- Take company numbers from the official register or the retailer's legal notice.
+- `logo` is a link. Don't copy logo files into the repo.
+
+`npm run validate` fails if a `meta.providerId` has no matching record.
+
 ## Rules
 
 - One plan per file. `meta.id` is unique across the repo; file path mirrors

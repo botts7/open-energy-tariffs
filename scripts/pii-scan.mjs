@@ -44,6 +44,10 @@ async function walk(dir) {
   return out;
 }
 
+// The one place a long hex string is expected: the checksum of a public price sheet.
+// Exactly this field and 64 lowercase hex digits; anywhere else it is still flagged.
+const SOURCE_CHECKSUM = /^\s*"sourceSha256": "[0-9a-f]{64}",?$/;
+
 function redact(s) {
   if (s.length <= 4) return '*'.repeat(s.length);
   return s.slice(0, 2) + '*'.repeat(Math.min(s.length - 4, 8)) + s.slice(-2);
@@ -56,6 +60,7 @@ for (const f of files) {
   const rel = relative(root, f).split('\\').join('/');
   const lines = (await readFile(f, 'utf8')).split(/\r?\n/);
   lines.forEach((line, i) => {
+    if (SOURCE_CHECKSUM.test(line)) return;
     for (const rule of RULES) {
       const target = rule.notInUrl ? line.replace(/https?:\/\/[^\s"']+/g, ' ') : line;
       const m = rule.re.exec(target);

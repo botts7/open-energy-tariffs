@@ -1,5 +1,5 @@
-// Validate every tariffs/**/*.json against schema/v1/tariff.schema.json,
-// enforce unique meta.id, and re-check the licence/source compliance rules.
+// Validate every tariffs/**/*.json against schema/v1/tariff.schema.json and every
+// providers/**/*.json against schema/v1/provider.schema.json, enforce unique meta.id, and re-check the licence/source compliance rules.
 // Run with:  npm run validate   (CI runs it on every PR)
 // NOTE: this repo's host has a "don't run node" constraint for the assistant —
 // authored here, executed by CI / the user.
@@ -10,6 +10,7 @@ import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { dayTypeIssues } from '../packages/sdk-js/daytype.mjs';
 import { historyIssues } from './history-issues.mjs';
+import { providerIssues, providerRefIssues } from './provider-issues.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -28,8 +29,29 @@ const ajv = new Ajv({ allErrors: true, strict: false });
 addFormats(ajv);
 const validate = ajv.compile(schema);
 
-const files = await walk(join(root, 'tariffs'));
 const errors = [];
+
+const validateProvider = ajv.compile(JSON.parse(await readFile(join(root, 'schema/v1/provider.schema.json'), 'utf8')));
+const providerIds = new Set();
+for (const f of await walk(join(root, 'providers'))) {
+  const rel = relative(root, f).split('\\').join('/');
+  let provider;
+  try {
+    provider = JSON.parse(await readFile(f, 'utf8'));
+  } catch (e) {
+    errors.push(`${rel}: invalid JSON — ${e.message}`);
+    continue;
+  }
+  if (!validateProvider(provider)) {
+    for (const e of validateProvider.errors) errors.push(`${rel}: ${e.instancePath || '/'} ${e.message}`);
+    continue;
+  }
+  const issues = providerIssues(rel, provider);
+  if (issues.length) errors.push(...issues.map((i) => `${rel}: ${i}`));
+  else providerIds.add(provider.id);
+}
+
+const files = await walk(join(root, 'tariffs'));
 const ids = new Map();
 
 for (const f of files) {
@@ -86,6 +108,7 @@ for (const f of files) {
   for (const t of tariffs)
     for (const issue of dayTypeIssues(t)) errors.push(`${rel}: ${issue}`);
   for (const issue of historyIssues(entry)) errors.push(`${rel}: ${issue}`);
+  for (const issue of providerRefIssues(m, providerIds)) errors.push(`${rel}: ${issue}`);
 
   for (const cl of tariffs.flatMap((t) => t.controlledLoad || [])) {
     if (Array.isArray(cl.schedule))
@@ -105,4 +128,4 @@ if (errors.length) {
   for (const e of errors) console.error('  - ' + e);
   process.exit(1);
 }
-console.log(`✓ ${files.length} tariff(s) valid; ${ids.size} unique id(s).`);
+console.log(`✓ ${files.length} tariff(s) valid; ${ids.size} unique id(s); ${providerIds.size} provider record(s).`);

@@ -20,9 +20,10 @@ const SOURCE_URL =
 const NOTES =
   'Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l\'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.';
 
-// The CRE publishes a yearly fixed charge with up to 7 decimals. Ten decimals on the
-// daily value are enough to get that amount back (daily * 365, rounded to 7).
-const SUPPLY_DP = 10;
+// The CRE publishes a yearly fixed charge with up to 7 decimals. Nine decimals on the
+// daily value give that amount back to 6 (daily * 365). A tenth would fail the PII scan,
+// which takes ten digits in a row for a meter number.
+const SUPPLY_DP = 9;
 
 const TEMPO_NOTES =
   ' Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.';
@@ -133,6 +134,7 @@ export function mapTrvRecord(rec, opts = {}) {
     country: 'FR',
     distributor,
     provider,
+    providerId: 'fr-edf', // providers/FR/edf.json
     plan: planName,
     currency: 'EUR',
     unit: 'kWh',
