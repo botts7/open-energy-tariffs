@@ -115,6 +115,7 @@ export function mapOffer(row, provider, { updated } = {}) {
       plan: planName,
       customerType: 'residential',
       currency: 'EUR',
+      taxBasis: 'included', // checkConventions() requires TAX_INCLUDED
       unit: 'kWh',
       timezone: 'Europe/Paris',
       source: 'other',

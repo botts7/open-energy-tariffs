@@ -106,3 +106,8 @@ test('helpers', () => {
   assert.equal(slug('Night Saver EV'), 'night-saver-ev');
   assert.equal(money('0.0800'), 0.08);
 });
+
+test('prices are marked as excluding GST', () => {
+  const got = mapPlanDetail(read('fixtures/ergon-tariff12d.detail.json'), { updated: '2026-06-20' });
+  assert.equal(got.meta.taxBasis, 'excluded');
+});
