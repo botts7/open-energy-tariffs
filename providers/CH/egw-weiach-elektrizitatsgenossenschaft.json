@@ -1,0 +1,11 @@
+{
+  "id": "ch-egw-weiach-elektrizitatsgenossenschaft",
+  "name": "EGW Weiach Elektrizitätsgenossenschaft",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100664442"
+    }
+  ]
+}

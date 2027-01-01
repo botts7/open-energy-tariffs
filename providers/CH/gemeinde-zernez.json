@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-zernez",
+  "name": "Gemeinde Zernez",
+  "country": "CH",
+  "website": "https://www.ee-energia-engiadina.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE228101985"
+    }
+  ]
+}

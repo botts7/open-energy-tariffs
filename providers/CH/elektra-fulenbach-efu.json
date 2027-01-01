@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-fulenbach-efu",
+  "name": "Elektra Fulenbach (EFU)",
+  "country": "CH",
+  "website": "https://www.elektrafulenbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114670785"
+    }
+  ]
+}

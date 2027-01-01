@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-torbel-elektrizitatsversorgung",
+  "name": "Gemeinde Törbel, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112577181"
+    }
+  ]
+}

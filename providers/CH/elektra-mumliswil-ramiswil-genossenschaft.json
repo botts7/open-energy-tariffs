@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-mumliswil-ramiswil-genossenschaft",
+  "name": "Elektra Mümliswil-Ramiswil Genossenschaft",
+  "country": "CH",
+  "website": "https://www.elektra-muemliswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103285360"
+    }
+  ]
+}

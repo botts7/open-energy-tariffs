@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-benzenschwil",
+  "name": "Elektrizitäts-Genossenschaft Benzenschwil",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100603133"
+    }
+  ]
+}

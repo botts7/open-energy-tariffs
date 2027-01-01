@@ -1,0 +1,12 @@
+{
+  "id": "ch-rwt-regionalwerk-toggenburg-ag",
+  "name": "rwt Regionalwerk Toggenburg AG",
+  "country": "CH",
+  "website": "https://www.rwt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953890"
+    }
+  ]
+}

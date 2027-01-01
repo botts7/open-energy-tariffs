@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-widnau-elektra-stromversorgung",
+  "name": "Politische Gemeinde Widnau, Elektra / Stromversorgung",
+  "country": "CH",
+  "website": "https://www.widnau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112853145"
+    }
+  ]
+}

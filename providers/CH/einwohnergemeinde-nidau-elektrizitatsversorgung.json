@@ -1,0 +1,11 @@
+{
+  "id": "ch-einwohnergemeinde-nidau-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Nidau, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113518198"
+    }
+  ]
+}

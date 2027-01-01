@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-untervaz-elektroversorgung",
+  "name": "Gemeinde Untervaz, Elektroversorgung",
+  "country": "CH",
+  "website": "http://www.untervaz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115256945"
+    }
+  ]
+}

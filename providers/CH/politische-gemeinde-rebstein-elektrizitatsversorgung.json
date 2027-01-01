@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-rebstein-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Rebstein, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.rebstein.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105597853"
+    }
+  ]
+}

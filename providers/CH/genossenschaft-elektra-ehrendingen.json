@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-ehrendingen",
+  "name": "Genossenschaft Elektra Ehrendingen",
+  "country": "CH",
+  "website": "https://www.elektra-ehrendingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104092651"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-wolfwil-ag",
+  "name": "Elektra Wolfwil AG",
+  "country": "CH",
+  "website": "https://www.elektra-wolfwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103975045"
+    }
+  ]
+}

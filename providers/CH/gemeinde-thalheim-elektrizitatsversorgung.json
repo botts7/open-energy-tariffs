@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-thalheim-elektrizitatsversorgung",
+  "name": "Gemeinde Thalheim, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112571304"
+    }
+  ]
+}

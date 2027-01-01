@@ -1,0 +1,12 @@
+{
+  "id": "ch-commune-de-lutry-electricite",
+  "name": "Commune de Lutry, Electricité",
+  "country": "CH",
+  "website": "https://www.lutry.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105626437"
+    }
+  ]
+}

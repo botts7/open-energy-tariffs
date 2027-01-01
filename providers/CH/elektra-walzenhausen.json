@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-walzenhausen",
+  "name": "Elektra Walzenhausen",
+  "country": "CH",
+  "website": "https://www.elektra-walzenhausen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954145"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-s-chanf-energia-s-chanf",
+  "name": "Gemeinde S-chanf Energia S-chanf",
+  "country": "CH",
+  "website": "https://www.s-chanf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE278510400"
+    }
+  ]
+}

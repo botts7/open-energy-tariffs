@@ -1,0 +1,12 @@
+{
+  "id": "ch-evn-energieversorgung-nikolai-ag",
+  "name": "EVN Energieversorgung Nikolai AG",
+  "country": "CH",
+  "website": "https://www.evnikolai.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112348953"
+    }
+  ]
+}

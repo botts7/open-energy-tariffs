@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-riniken-egr",
+  "name": "Elektrizitäts-Genossenschaft Riniken (EGR)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103369695"
+    }
+  ]
+}

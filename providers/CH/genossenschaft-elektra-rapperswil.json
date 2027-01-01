@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-rapperswil",
+  "name": "Genossenschaft Elektra Rapperswil",
+  "country": "CH",
+  "website": "https://www.elektra-rapperswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101883461"
+    }
+  ]
+}

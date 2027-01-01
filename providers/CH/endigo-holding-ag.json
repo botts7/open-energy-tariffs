@@ -1,0 +1,12 @@
+{
+  "id": "ch-endigo-holding-ag",
+  "name": "endigo Holding AG",
+  "country": "CH",
+  "website": "https://www.ewgoms.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107893647"
+    }
+  ]
+}

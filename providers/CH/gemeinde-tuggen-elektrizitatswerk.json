@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-tuggen-elektrizitatswerk",
+  "name": "Gemeinde Tuggen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.tuggen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961642"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ekz-einsiedeln-ag-dietikon",
+  "name": "EKZ Einsiedeln AG, Dietikon",
+  "country": "CH",
+  "website": "https://www.ekz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE304858957"
+    }
+  ]
+}

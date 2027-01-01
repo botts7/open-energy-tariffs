@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-energie-genossenschaft",
+  "name": "ELEKTRA ENERGIE Genossenschaft",
+  "country": "CH",
+  "website": "https://www.elektra-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107208097"
+    }
+  ]
+}

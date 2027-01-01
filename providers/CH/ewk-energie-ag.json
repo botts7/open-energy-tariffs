@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewk-energie-ag",
+  "name": "EWK Energie AG",
+  "country": "CH",
+  "website": "https://www.ewk-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115185475"
+    }
+  ]
+}

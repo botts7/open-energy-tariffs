@@ -1,0 +1,12 @@
+{
+  "id": "ch-sie-sa",
+  "name": "SIE SA",
+  "country": "CH",
+  "website": "https://www.sie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106840789"
+    }
+  ]
+}

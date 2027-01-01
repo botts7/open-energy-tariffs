@@ -1,0 +1,12 @@
+{
+  "id": "ch-commune-de-saint-imier",
+  "name": "Commune de Saint-Imier",
+  "country": "CH",
+  "website": "https://www.saint-imier.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114925241"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-uznach-ag",
+  "name": "Elektrizitätswerk Uznach AG",
+  "country": "CH",
+  "website": "https://www.ewu.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107286938"
+    }
+  ]
+}

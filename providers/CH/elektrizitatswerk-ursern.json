@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-ursern",
+  "name": "Elektrizitätswerk Ursern",
+  "country": "CH",
+  "website": "https://www.ew-ursern.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956291"
+    }
+  ]
+}

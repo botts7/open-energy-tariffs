@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-berg-sg-stromversorgung",
+  "name": "Elektra Berg SG, Stromversorgung",
+  "country": "CH",
+  "website": "http://www.bergsg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108964698"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-luthern-genossenschaft",
+  "name": "Elektra Luthern Genossenschaft",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102425799"
+    }
+  ]
+}

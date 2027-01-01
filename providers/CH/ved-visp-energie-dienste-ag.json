@@ -1,0 +1,12 @@
+{
+  "id": "ch-ved-visp-energie-dienste-ag",
+  "name": "VED Visp Energie Dienste AG",
+  "country": "CH",
+  "website": "https://www.enalpin.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE110362333"
+    }
+  ]
+}

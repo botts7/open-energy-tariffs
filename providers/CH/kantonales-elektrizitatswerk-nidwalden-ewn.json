@@ -1,0 +1,12 @@
+{
+  "id": "ch-kantonales-elektrizitatswerk-nidwalden-ewn",
+  "name": "Kantonales Elektrizitätswerk Nidwalden (EWN)",
+  "country": "CH",
+  "website": "https://www.ewn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953967"
+    }
+  ]
+}

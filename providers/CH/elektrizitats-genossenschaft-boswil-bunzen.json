@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-genossenschaft-boswil-bunzen",
+  "name": "Elektrizitäts-Genossenschaft Boswil-Bünzen",
+  "country": "CH",
+  "website": "https://www.egbb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107114757"
+    }
+  ]
+}

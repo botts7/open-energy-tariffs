@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-ew-romanshorn",
+  "name": "Genossenschaft EW Romanshorn",
+  "country": "CH",
+  "website": "https://www.ewromanshorn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE110050738"
+    }
+  ]
+}

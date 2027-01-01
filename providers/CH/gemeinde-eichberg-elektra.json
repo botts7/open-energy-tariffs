@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-eichberg-elektra",
+  "name": "Gemeinde Eichberg, Elektra",
+  "country": "CH",
+  "website": "https://www.eichberg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961671"
+    }
+  ]
+}

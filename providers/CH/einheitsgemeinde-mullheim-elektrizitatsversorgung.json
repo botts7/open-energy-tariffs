@@ -1,0 +1,12 @@
+{
+  "id": "ch-einheitsgemeinde-mullheim-elektrizitatsversorgung",
+  "name": "Einheitsgemeinde Müllheim, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.muellheim.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100616845"
+    }
+  ]
+}

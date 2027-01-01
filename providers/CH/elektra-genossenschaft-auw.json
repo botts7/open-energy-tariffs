@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-auw",
+  "name": "Elektra Genossenschaft Auw",
+  "country": "CH",
+  "website": "https://www.elektra-auw.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101947807"
+    }
+  ]
+}

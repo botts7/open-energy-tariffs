@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-glarus-sud",
+  "name": "Technische Betriebe Glarus Süd",
+  "country": "CH",
+  "website": "https://www.tbgs.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116387219"
+    }
+  ]
+}

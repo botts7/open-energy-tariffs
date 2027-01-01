@@ -1,0 +1,12 @@
+{
+  "id": "ch-wwz-energie-ag",
+  "name": "WWZ Energie AG",
+  "country": "CH",
+  "website": "https://www.wwz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109070390"
+    }
+  ]
+}

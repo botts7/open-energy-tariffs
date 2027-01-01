@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-aarwangen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Aarwangen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.aarwangen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114764877"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-simplon-dorf-elektrizitatsversorgung",
+  "name": "Gemeinde Simplon Dorf, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.gemeinde-simplon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112571132"
+    }
+  ]
+}

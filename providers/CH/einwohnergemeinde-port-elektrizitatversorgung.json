@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-port-elektrizitatversorgung",
+  "name": "Einwohnergemeinde Port, Elektrizitätversorgung",
+  "country": "CH",
+  "website": "https://www.port.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113524661"
+    }
+  ]
+}

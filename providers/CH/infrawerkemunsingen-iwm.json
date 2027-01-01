@@ -1,0 +1,12 @@
+{
+  "id": "ch-infrawerkemunsingen-iwm",
+  "name": "InfraWerkeMünsingen (IWM)",
+  "country": "CH",
+  "website": "https://www.inframuensingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109834319"
+    }
+  ]
+}

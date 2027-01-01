@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-andwil-stromversorgung",
+  "name": "Elektra Andwil Stromversorgung",
+  "country": "CH",
+  "website": "https://www.andwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955972"
+    }
+  ]
+}

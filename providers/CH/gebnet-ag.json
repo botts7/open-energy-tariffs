@@ -1,0 +1,12 @@
+{
+  "id": "ch-gebnet-ag",
+  "name": "GEBNET AG",
+  "country": "CH",
+  "website": "https://www.gebnet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114961656"
+    }
+  ]
+}

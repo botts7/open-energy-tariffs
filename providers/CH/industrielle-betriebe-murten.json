@@ -1,0 +1,12 @@
+{
+  "id": "ch-industrielle-betriebe-murten",
+  "name": "Industrielle Betriebe Murten",
+  "country": "CH",
+  "website": "https://www.ibmurten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953246"
+    }
+  ]
+}

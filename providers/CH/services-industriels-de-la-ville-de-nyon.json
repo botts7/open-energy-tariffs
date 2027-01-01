@@ -1,0 +1,12 @@
+{
+  "id": "ch-services-industriels-de-la-ville-de-nyon",
+  "name": "Services industriels de la Ville de Nyon",
+  "country": "CH",
+  "website": "https://www.sinyon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954903"
+    }
+  ]
+}

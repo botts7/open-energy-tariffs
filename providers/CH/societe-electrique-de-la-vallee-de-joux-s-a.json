@@ -1,0 +1,12 @@
+{
+  "id": "ch-societe-electrique-de-la-vallee-de-joux-s-a",
+  "name": "Société Electrique de la Vallée de Joux S.A.",
+  "country": "CH",
+  "website": "https://www.sevj.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106385472"
+    }
+  ]
+}

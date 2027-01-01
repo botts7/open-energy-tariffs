@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-versorgung-riggisberg-evr-ag",
+  "name": "Energie Versorgung Riggisberg (EVR) AG",
+  "country": "CH",
+  "website": "https://www.evrag.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE414229031"
+    }
+  ]
+}

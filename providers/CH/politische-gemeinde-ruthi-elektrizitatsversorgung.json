@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-ruthi-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Rüthi, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.ruethi.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114802495"
+    }
+  ]
+}

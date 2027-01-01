@@ -1,0 +1,12 @@
+{
+  "id": "ch-aziende-industriali-mendrisio-sezione-elettricita",
+  "name": "Aziende Industriali Mendrisio, Sezione Elettricità",
+  "country": "CH",
+  "website": "https://www.aim.mendrisio.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114866176"
+    }
+  ]
+}

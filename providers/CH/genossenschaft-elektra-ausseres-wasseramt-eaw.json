@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-ausseres-wasseramt-eaw",
+  "name": "Genossenschaft Elektra Äusseres Wasseramt EAW",
+  "country": "CH",
+  "website": "https://www.eawenergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102170990"
+    }
+  ]
+}

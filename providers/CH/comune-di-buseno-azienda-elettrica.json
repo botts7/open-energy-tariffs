@@ -1,0 +1,12 @@
+{
+  "id": "ch-comune-di-buseno-azienda-elettrica",
+  "name": "Comune di Buseno, Azienda Elettrica",
+  "country": "CH",
+  "website": "https://www.aemoesano.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE208244558"
+    }
+  ]
+}

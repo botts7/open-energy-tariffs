@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-niederburen-stromversorgung",
+  "name": "Elektra Niederbüren Stromversorgung",
+  "country": "CH",
+  "website": "https://www.niederbueren.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955877"
+    }
+  ]
+}

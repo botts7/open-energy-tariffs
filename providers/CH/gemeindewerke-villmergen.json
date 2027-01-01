@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeindewerke-villmergen",
+  "name": "Gemeindewerke Villmergen",
+  "country": "CH",
+  "website": "https://www.gwv.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956405"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsversorgung-geltwil",
+  "name": "Elektrizitätsversorgung Geltwil",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100202780"
+    }
+  ]
+}

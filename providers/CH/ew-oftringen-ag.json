@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-oftringen-ag",
+  "name": "EW Oftringen AG",
+  "country": "CH",
+  "website": "https://www.ewoftringen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114618945"
+    }
+  ]
+}

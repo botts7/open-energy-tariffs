@@ -1,0 +1,12 @@
+{
+  "id": "ch-societe-electrique-intercommunale-de-la-cote-sa",
+  "name": "Société Electrique Intercommunale de la Côte SA",
+  "country": "CH",
+  "website": "https://www.seicgland.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102056905"
+    }
+  ]
+}

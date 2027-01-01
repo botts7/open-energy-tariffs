@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektragenossenschaft-mellikon",
+  "name": "Elektragenossenschaft Mellikon",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104043575"
+    }
+  ]
+}

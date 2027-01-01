@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-flawil-tbf",
+  "name": "Technische Betriebe Flawil (TBF)",
+  "country": "CH",
+  "website": "https://www.tbflawil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114918790"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-bussnang-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Bussnang, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.bussnang.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108965309"
+    }
+  ]
+}

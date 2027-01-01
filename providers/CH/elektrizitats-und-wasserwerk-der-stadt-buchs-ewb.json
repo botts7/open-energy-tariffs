@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-und-wasserwerk-der-stadt-buchs-ewb",
+  "name": "Elektrizitäts- und Wasserwerk der Stadt Buchs (EWB)",
+  "country": "CH",
+  "website": "https://www.ewbuchs.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113521711"
+    }
+  ]
+}

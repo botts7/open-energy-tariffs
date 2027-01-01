@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-zihlschlacht-riet",
+  "name": "Elektra Zihlschlacht-Riet",
+  "country": "CH",
+  "website": "https://www.elektra-zihlschlacht-riet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108963977"
+    }
+  ]
+}

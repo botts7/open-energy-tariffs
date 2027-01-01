@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-vaz-obervaz-elektrizitatswerk-versorgung",
+  "name": "Politische Gemeinde Vaz/Obervaz, Elektrizitätswerk / -Versorgung",
+  "country": "CH",
+  "website": "https://www.vazobervaz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113560645"
+    }
+  ]
+}

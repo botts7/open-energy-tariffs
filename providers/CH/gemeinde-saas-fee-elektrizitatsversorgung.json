@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-saas-fee-elektrizitatsversorgung",
+  "name": "Gemeinde Saas-Fee, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.3906.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113525494"
+    }
+  ]
+}

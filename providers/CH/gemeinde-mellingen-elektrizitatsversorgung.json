@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-mellingen-elektrizitatsversorgung",
+  "name": "Gemeinde Mellingen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.mellingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112798440"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-hunzenschwil-ag-enh",
+  "name": "Energie Hunzenschwil AG (ENH)",
+  "country": "CH",
+  "website": "https://www.enh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE378786227"
+    }
+  ]
+}

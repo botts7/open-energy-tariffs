@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-busslingen",
+  "name": "genossenschaft elektra busslingen",
+  "country": "CH",
+  "website": "https://www.elektra-busslingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100572780"
+    }
+  ]
+}

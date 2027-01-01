@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatswerk-der-stadt-zurich",
+  "name": "Elektrizitätswerk der Stadt Zürich",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954978"
+    }
+  ]
+}

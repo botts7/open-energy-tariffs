@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-bargen-be-elektrizitatsversorgung",
+  "name": "Gemeinde Bargen BE, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108964103"
+    }
+  ]
+}

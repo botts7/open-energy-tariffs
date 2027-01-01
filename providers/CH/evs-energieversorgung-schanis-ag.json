@@ -1,0 +1,12 @@
+{
+  "id": "ch-evs-energieversorgung-schanis-ag",
+  "name": "EVS Energieversorgung Schänis AG",
+  "country": "CH",
+  "website": "https://www.ev-schaenis.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109495418"
+    }
+  ]
+}

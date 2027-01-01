@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-seon-ag",
+  "name": "Technische Betriebe Seon AG",
+  "country": "CH",
+  "website": "https://www.tbseon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE280163354"
+    }
+  ]
+}

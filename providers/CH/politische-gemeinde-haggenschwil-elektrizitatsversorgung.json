@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-haggenschwil-elektrizitatsversorgung",
+  "name": "Politische Gemeinde, Häggenschwil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.haeggenschwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112568845"
+    }
+  ]
+}

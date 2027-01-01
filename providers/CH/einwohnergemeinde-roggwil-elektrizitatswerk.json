@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-roggwil-elektrizitatswerk",
+  "name": "Einwohnergemeinde Roggwil, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.gbr-roggwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112558025"
+    }
+  ]
+}

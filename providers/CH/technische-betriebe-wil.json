@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-wil",
+  "name": "Technische Betriebe Wil",
+  "country": "CH",
+  "website": "https://www.tb-wil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953789"
+    }
+  ]
+}

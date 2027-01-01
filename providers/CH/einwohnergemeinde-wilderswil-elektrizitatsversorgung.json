@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-wilderswil-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Wilderswil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.wilderswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112577057"
+    }
+  ]
+}

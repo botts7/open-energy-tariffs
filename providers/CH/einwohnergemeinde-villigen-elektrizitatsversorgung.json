@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-villigen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Villigen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.villigen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112540568"
+    }
+  ]
+}

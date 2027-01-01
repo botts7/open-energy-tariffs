@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-sisseln-strom",
+  "name": "Einwohnergemeinde Sisseln, Strom",
+  "country": "CH",
+  "website": "https://www.sisseln.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112537164"
+    }
+  ]
+}

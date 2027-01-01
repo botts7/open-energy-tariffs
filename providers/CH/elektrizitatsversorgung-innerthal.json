@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsversorgung-innerthal",
+  "name": "Elektrizitätsversorgung Innerthal",
+  "country": "CH",
+  "website": "https://www.innerthal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115436281"
+    }
+  ]
+}

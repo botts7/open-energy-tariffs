@@ -1,0 +1,12 @@
+{
+  "id": "ch-dorfkorporation-ebnat-kappel",
+  "name": "Dorfkorporation Ebnat-Kappel",
+  "country": "CH",
+  "website": "https://www.dk-ebnat-kappel.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113559412"
+    }
+  ]
+}

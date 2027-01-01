@@ -1,0 +1,12 @@
+{
+  "id": "ch-regio-energie-amriswil-rea",
+  "name": "Regio Energie Amriswil (REA)",
+  "country": "CH",
+  "website": "https://www.rea.swiss",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE302980932"
+    }
+  ]
+}

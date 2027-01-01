@@ -1,0 +1,12 @@
+{
+  "id": "ch-glattwerk-ag",
+  "name": "Glattwerk AG",
+  "country": "CH",
+  "website": "https://www.glattwerk.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102714559"
+    }
+  ]
+}

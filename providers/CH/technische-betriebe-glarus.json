@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-glarus",
+  "name": "Technische Betriebe Glarus",
+  "country": "CH",
+  "website": "http://www.tb.glarus.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116363153"
+    }
+  ]
+}

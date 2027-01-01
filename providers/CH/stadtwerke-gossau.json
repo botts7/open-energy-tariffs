@@ -1,0 +1,12 @@
+{
+  "id": "ch-stadtwerke-gossau",
+  "name": "Stadtwerke Gossau",
+  "country": "CH",
+  "website": "https://www.stadtgossau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114834012"
+    }
+  ]
+}

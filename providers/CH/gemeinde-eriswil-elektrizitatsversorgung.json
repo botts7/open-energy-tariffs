@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-eriswil-elektrizitatsversorgung",
+  "name": "Gemeinde Eriswil, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112843365"
+    }
+  ]
+}

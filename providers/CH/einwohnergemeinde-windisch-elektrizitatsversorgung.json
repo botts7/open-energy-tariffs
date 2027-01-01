@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-windisch-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Windisch, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.windisch.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114795435"
+    }
+  ]
+}

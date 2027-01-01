@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-waldi-werkbetrieb",
+  "name": "Politische Gemeinde Wäldi, Werkbetrieb",
+  "country": "CH",
+  "website": "https://www.waeldi.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115977022"
+    }
+  ]
+}

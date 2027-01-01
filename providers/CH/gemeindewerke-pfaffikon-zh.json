@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeindewerke-pfaffikon-zh",
+  "name": "Gemeindewerke Pfäffikon ZH",
+  "country": "CH",
+  "website": "https://www.gwpzh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116292323"
+    }
+  ]
+}

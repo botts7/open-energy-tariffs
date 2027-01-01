@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-beinwil-freiamt",
+  "name": "Elektrizitätsgenossenschaft Beinwil/Freiamt",
+  "country": "CH",
+  "website": "https://www.elektra-beinwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100202550"
+    }
+  ]
+}

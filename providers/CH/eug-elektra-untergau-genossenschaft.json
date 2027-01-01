@@ -1,0 +1,12 @@
+{
+  "id": "ch-eug-elektra-untergau-genossenschaft",
+  "name": "eug Elektra Untergäu Genossenschaft",
+  "country": "CH",
+  "website": "https://www.eug.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106923903"
+    }
+  ]
+}

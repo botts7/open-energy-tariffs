@@ -1,0 +1,12 @@
+{
+  "id": "ch-ib-wohlen-ag",
+  "name": "IB Wohlen AG",
+  "country": "CH",
+  "website": "https://www.ibw.ag",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109340477"
+    }
+  ]
+}

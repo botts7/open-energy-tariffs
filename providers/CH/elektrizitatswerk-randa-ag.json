@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatswerk-randa-ag",
+  "name": "Elektrizitätswerk Randa AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114830072"
+    }
+  ]
+}

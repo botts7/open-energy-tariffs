@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-ew-munchwilen-ewm",
+  "name": "Genossenschaft EW Münchwilen (EWM)",
+  "country": "CH",
+  "website": "https://www.ewmuenchwilen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107095580"
+    }
+  ]
+}

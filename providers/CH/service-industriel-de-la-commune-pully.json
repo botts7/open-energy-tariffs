@@ -1,0 +1,11 @@
+{
+  "id": "ch-service-industriel-de-la-commune-pully",
+  "name": "Service Industriel de la Commune, Pully",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105618946"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-leibstadt",
+  "name": "Elektra Genossenschaft Leibstadt",
+  "country": "CH",
+  "website": "http://www.leibstadt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102467444"
+    }
+  ]
+}

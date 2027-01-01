@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-salenstein-stromversorgung",
+  "name": "Gemeinde Salenstein, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.salenstein.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961435"
+    }
+  ]
+}

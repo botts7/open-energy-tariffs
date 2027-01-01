@@ -1,0 +1,12 @@
+{
+  "id": "ch-ews-ag",
+  "name": "EWS AG",
+  "country": "CH",
+  "website": "https://www.ews.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105925851"
+    }
+  ]
+}

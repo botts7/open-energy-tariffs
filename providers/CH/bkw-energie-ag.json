@@ -1,0 +1,12 @@
+{
+  "id": "ch-bkw-energie-ag",
+  "name": "BKW Energie AG",
+  "country": "CH",
+  "website": "https://www.bkw.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103258498"
+    }
+  ]
+}

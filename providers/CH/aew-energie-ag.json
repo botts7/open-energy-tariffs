@@ -1,0 +1,12 @@
+{
+  "id": "ch-aew-energie-ag",
+  "name": "AEW Energie AG",
+  "country": "CH",
+  "website": "https://www.aew.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105981944"
+    }
+  ]
+}

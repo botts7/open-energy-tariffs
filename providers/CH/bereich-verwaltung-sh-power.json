@@ -1,0 +1,12 @@
+{
+  "id": "ch-bereich-verwaltung-sh-power",
+  "name": "Bereich Verwaltung, SH POWER",
+  "country": "CH",
+  "website": "https://www.shpower.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE130340240"
+    }
+  ]
+}

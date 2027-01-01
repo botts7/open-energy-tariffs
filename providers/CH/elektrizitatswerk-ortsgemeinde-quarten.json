@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-ortsgemeinde-quarten",
+  "name": "Elektrizitätswerk, Ortsgemeinde Quarten",
+  "country": "CH",
+  "website": "https://www.og-quarten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953884"
+    }
+  ]
+}

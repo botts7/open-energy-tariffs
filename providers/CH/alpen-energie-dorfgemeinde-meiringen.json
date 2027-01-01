@@ -1,0 +1,12 @@
+{
+  "id": "ch-alpen-energie-dorfgemeinde-meiringen",
+  "name": "Alpen Energie Dorfgemeinde Meiringen",
+  "country": "CH",
+  "website": "https://www.alpenenergie.swiss",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100303375"
+    }
+  ]
+}

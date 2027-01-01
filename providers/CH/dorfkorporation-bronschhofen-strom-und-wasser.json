@@ -1,0 +1,12 @@
+{
+  "id": "ch-dorfkorporation-bronschhofen-strom-und-wasser",
+  "name": "Dorfkorporation Bronschhofen Strom und Wasser",
+  "country": "CH",
+  "website": "https://www.dk-bronschhofen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956397"
+    }
+  ]
+}

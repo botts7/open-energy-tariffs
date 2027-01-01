@@ -1,0 +1,12 @@
+{
+  "id": "ch-thurwerke-ag",
+  "name": "Thurwerke AG",
+  "country": "CH",
+  "website": "https://www.thurwerke.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102727800"
+    }
+  ]
+}

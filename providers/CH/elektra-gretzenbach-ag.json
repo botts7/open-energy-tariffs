@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-gretzenbach-ag",
+  "name": "Elektra Gretzenbach AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113695647"
+    }
+  ]
+}

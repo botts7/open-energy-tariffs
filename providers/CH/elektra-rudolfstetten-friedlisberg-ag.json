@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-rudolfstetten-friedlisberg-ag",
+  "name": "Elektra Rudolfstetten-Friedlisberg AG",
+  "country": "CH",
+  "website": "https://www.elektra-rf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102773415"
+    }
+  ]
+}

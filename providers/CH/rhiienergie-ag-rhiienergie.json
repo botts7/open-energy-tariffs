@@ -1,0 +1,12 @@
+{
+  "id": "ch-rhiienergie-ag-rhiienergie",
+  "name": "Rhiienergie AG (rhiienergie)",
+  "country": "CH",
+  "website": "https://www.rhiienergie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101486806"
+    }
+  ]
+}

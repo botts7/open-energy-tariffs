@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsversorgung-kaltbrunn-ag",
+  "name": "Elektrizitätsversorgung Kaltbrunn AG",
+  "country": "CH",
+  "website": "https://www.evk.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107286513"
+    }
+  ]
+}

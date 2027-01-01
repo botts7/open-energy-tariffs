@@ -1,0 +1,12 @@
+{
+  "id": "ch-age-sa",
+  "name": "AGE SA",
+  "country": "CH",
+  "website": "https://www.age-sa.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955110"
+    }
+  ]
+}

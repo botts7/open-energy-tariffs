@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-mammern-elektrizitat",
+  "name": "Politische Gemeinde Mammern, Elektrizität",
+  "country": "CH",
+  "website": "https://www.mammern.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113525790"
+    }
+  ]
+}

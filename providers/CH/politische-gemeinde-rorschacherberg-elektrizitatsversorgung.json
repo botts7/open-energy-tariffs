@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-rorschacherberg-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Rorschacherberg, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.rorschacherberg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114802532"
+    }
+  ]
+}

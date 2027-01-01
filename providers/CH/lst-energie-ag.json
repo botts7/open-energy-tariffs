@@ -1,0 +1,11 @@
+{
+  "id": "ch-lst-energie-ag",
+  "name": "LST Energie AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE228489784"
+    }
+  ]
+}

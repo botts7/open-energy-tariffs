@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-reichenburg",
+  "name": "Elektrizitätswerk Reichenburg",
+  "country": "CH",
+  "website": "https://www.reichenburg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108963049"
+    }
+  ]
+}

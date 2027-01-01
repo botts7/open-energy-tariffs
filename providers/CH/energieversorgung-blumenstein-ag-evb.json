@@ -1,0 +1,12 @@
+{
+  "id": "ch-energieversorgung-blumenstein-ag-evb",
+  "name": "Energieversorgung Blumenstein AG (EVB)",
+  "country": "CH",
+  "website": "https://www.netzulg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE173103122"
+    }
+  ]
+}

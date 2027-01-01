@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-rietheim",
+  "name": "Elektra Genossenschaft Rietheim",
+  "country": "CH",
+  "website": "https://www.egs-strom.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE480319350"
+    }
+  ]
+}

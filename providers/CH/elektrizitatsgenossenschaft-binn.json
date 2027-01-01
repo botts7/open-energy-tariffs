@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-binn",
+  "name": "Elektrizitätsgenossenschaft Binn",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102331477"
+    }
+  ]
+}

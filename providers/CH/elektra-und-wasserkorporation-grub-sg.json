@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-und-wasserkorporation-grub-sg",
+  "name": "Elektra- und Wasserkorporation Grub SG",
+  "country": "CH",
+  "website": "https://www.ewgrubsg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103903235"
+    }
+  ]
+}

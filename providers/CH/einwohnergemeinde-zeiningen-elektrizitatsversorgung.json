@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-zeiningen-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Zeiningen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.zeiningen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112795878"
+    }
+  ]
+}

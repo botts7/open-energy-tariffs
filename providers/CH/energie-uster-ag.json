@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-uster-ag",
+  "name": "ENERGIE USTER AG",
+  "country": "CH",
+  "website": "https://www.energieuster.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103486473"
+    }
+  ]
+}

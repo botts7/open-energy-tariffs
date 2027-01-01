@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-kesswil",
+  "name": "Elektra Kesswil",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100497061"
+    }
+  ]
+}

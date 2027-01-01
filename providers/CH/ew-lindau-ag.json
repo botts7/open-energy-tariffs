@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-lindau-ag",
+  "name": "EW Lindau AG",
+  "country": "CH",
+  "website": "https://www.ewlindau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE151808792"
+    }
+  ]
+}

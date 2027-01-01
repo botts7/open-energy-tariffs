@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeindewerke-ruti-zh",
+  "name": "Gemeindewerke Rüti (ZH)",
+  "country": "CH",
+  "website": "https://www.gwrueti.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955593"
+    }
+  ]
+}

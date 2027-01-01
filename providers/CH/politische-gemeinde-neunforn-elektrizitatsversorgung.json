@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-neunforn-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Neunforn, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.neunforn.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108961990"
+    }
+  ]
+}

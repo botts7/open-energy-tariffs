@@ -1,0 +1,12 @@
+{
+  "id": "ch-rabiosa-energie",
+  "name": "Rabiosa Energie",
+  "country": "CH",
+  "website": "https://www.rabiosa-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113521958"
+    }
+  ]
+}

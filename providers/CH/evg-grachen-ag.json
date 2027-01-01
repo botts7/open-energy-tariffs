@@ -1,0 +1,12 @@
+{
+  "id": "ch-evg-grachen-ag",
+  "name": "EVG Grächen AG",
+  "country": "CH",
+  "website": "https://www.evg-graechen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE111699605"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-ufhusen-genossenschaft",
+  "name": "ELEKTRA UFHUSEN Genossenschaft",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106628060"
+    }
+  ]
+}

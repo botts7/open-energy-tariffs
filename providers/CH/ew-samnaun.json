@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-samnaun",
+  "name": "EW - Samnaun",
+  "country": "CH",
+  "website": "https://www.ewsamnaun.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE412827971"
+    }
+  ]
+}

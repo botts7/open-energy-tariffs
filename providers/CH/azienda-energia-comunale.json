@@ -1,0 +1,12 @@
+{
+  "id": "ch-azienda-energia-comunale",
+  "name": "Azienda energia comunale",
+  "country": "CH",
+  "website": "https://www.comuneairolo.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE496470952"
+    }
+  ]
+}

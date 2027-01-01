@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-niederbuchsiten-eni",
+  "name": "Elektra Niederbuchsiten (ENI)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE385653695"
+    }
+  ]
+}

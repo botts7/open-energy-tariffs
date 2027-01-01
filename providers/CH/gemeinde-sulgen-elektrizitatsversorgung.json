@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-sulgen-elektrizitatsversorgung",
+  "name": "Gemeinde Sulgen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.sulgen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956954"
+    }
+  ]
+}

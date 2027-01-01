@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-und-wasser-gemeindewerke-stafa",
+  "name": "Energie und Wasser, Gemeindewerke Stäfa",
+  "country": "CH",
+  "website": "https://www.gws.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953335"
+    }
+  ]
+}

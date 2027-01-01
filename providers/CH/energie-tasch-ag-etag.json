@@ -1,0 +1,11 @@
+{
+  "id": "ch-energie-tasch-ag-etag",
+  "name": "Energie Täsch AG (ETAG)",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE144926972"
+    }
+  ]
+}

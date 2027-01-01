@@ -1,0 +1,12 @@
+{
+  "id": "ch-industrielle-betriebe-interlaken-ibi-ag",
+  "name": "Industrielle Betriebe Interlaken (IBI) AG",
+  "country": "CH",
+  "website": "https://www.ibi.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954754"
+    }
+  ]
+}

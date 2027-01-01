@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-und-wasserwerk-ew-sevelen",
+  "name": "Elektrizitäts- und Wasserwerk (EW Sevelen)",
+  "country": "CH",
+  "website": "https://www.sevelen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113005616"
+    }
+  ]
+}

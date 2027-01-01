@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitats-und-wasser-versorgung-politische-gemeinde-thal",
+  "name": "Elektrizitäts- und Wasser- Versorgung, Politische Gemeinde Thal",
+  "country": "CH",
+  "website": "https://www.thal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955995"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-tbs-strom-ag",
+  "name": "TBS Strom AG",
+  "country": "CH",
+  "website": "https://www.tbsuhr.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE203025931"
+    }
+  ]
+}

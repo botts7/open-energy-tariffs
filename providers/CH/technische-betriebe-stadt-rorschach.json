@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-stadt-rorschach",
+  "name": "Technische Betriebe, Stadt Rorschach",
+  "country": "CH",
+  "website": "https://www.rorschach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953909"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ibc-energie-wasser-chur-ibc",
+  "name": "IBC Energie Wasser Chur (IBC)",
+  "country": "CH",
+  "website": "https://www.ibc-chur.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953938"
+    }
+  ]
+}

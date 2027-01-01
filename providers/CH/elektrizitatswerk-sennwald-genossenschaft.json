@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-sennwald-genossenschaft",
+  "name": "Elektrizitätswerk Sennwald Genossenschaft",
+  "country": "CH",
+  "website": "https://www.ewsennwald.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105900762"
+    }
+  ]
+}

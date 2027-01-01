@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-obwalden",
+  "name": "Elektrizitätswerk Obwalden",
+  "country": "CH",
+  "website": "https://www.ewo.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108954530"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-einheitsgemeinde-raperswilen-elektrizitat",
+  "name": "Einheitsgemeinde Raperswilen, Elektrizität",
+  "country": "CH",
+  "website": "https://www.raperswilen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115973461"
+    }
+  ]
+}

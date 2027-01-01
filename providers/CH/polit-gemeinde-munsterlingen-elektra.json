@@ -1,0 +1,12 @@
+{
+  "id": "ch-polit-gemeinde-munsterlingen-elektra",
+  "name": "Polit. Gemeinde Münsterlingen, Elektra",
+  "country": "CH",
+  "website": "https://www.muensterlingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106270739"
+    }
+  ]
+}

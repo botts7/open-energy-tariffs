@@ -1,0 +1,12 @@
+{
+  "id": "ch-egh-elektro-genossenschaft-hunenberg",
+  "name": "EGH Elektro-Genossenschaft Hünenberg",
+  "country": "CH",
+  "website": "https://www.egh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106915039"
+    }
+  ]
+}

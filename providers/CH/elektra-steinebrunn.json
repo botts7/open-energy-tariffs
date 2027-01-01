@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-steinebrunn",
+  "name": "Elektra Steinebrunn",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100577062"
+    }
+  ]
+}

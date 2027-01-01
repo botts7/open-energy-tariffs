@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-tobel-tagerschen-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Tobel-Tägerschen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.tobel-taegerschen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE313302682"
+    }
+  ]
+}

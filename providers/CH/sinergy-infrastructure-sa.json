@@ -1,0 +1,12 @@
+{
+  "id": "ch-sinergy-infrastructure-sa",
+  "name": "Sinergy Infrastructure SA",
+  "country": "CH",
+  "website": "https://www.sinergy.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109405438"
+    }
+  ]
+}

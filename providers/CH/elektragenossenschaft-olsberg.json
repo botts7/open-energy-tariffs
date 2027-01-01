@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektragenossenschaft-olsberg",
+  "name": "ELEKTRAGENOSSENSCHAFT OLSBERG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100375794"
+    }
+  ]
+}

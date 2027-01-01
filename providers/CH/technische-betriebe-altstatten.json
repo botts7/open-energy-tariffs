@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-betriebe-altstatten",
+  "name": "Technische Betriebe Altstätten",
+  "country": "CH",
+  "website": "https://www.altstaetten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115690626"
+    }
+  ]
+}

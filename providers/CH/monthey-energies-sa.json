@@ -1,0 +1,12 @@
+{
+  "id": "ch-monthey-energies-sa",
+  "name": "Monthey Energies SA",
+  "country": "CH",
+  "website": "https://www.monthey.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE264518200"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-murgenthal-elektrizitatsversorgung",
+  "name": "Gemeinde Murgenthal, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.murgenthal.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113563885"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-martin-zeller-ag-elektrizitatswerk",
+  "name": "Martin Zeller AG, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.ewmzag.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE100009444"
+    }
+  ]
+}

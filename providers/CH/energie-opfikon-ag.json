@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-opfikon-ag",
+  "name": "Energie Opfikon AG",
+  "country": "CH",
+  "website": "https://www.energieopfikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109691468"
+    }
+  ]
+}

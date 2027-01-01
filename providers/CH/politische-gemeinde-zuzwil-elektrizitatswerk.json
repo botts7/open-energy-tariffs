@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-zuzwil-elektrizitatswerk",
+  "name": "Politische Gemeinde Zuzwil, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.zuzwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114914094"
+    }
+  ]
+}

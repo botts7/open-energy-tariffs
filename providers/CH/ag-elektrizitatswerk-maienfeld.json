@@ -1,0 +1,11 @@
+{
+  "id": "ch-ag-elektrizitatswerk-maienfeld",
+  "name": "AG Elektrizitätswerk Maienfeld",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108732136"
+    }
+  ]
+}

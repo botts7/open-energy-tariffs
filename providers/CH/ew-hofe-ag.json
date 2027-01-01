@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-hofe-ag",
+  "name": "EW Höfe AG",
+  "country": "CH",
+  "website": "https://www.ewh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105979568"
+    }
+  ]
+}

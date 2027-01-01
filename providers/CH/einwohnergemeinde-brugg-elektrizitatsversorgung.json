@@ -1,0 +1,11 @@
+{
+  "id": "ch-einwohnergemeinde-brugg-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Brügg, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114765836"
+    }
+  ]
+}

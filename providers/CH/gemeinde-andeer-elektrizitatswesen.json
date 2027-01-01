@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-andeer-elektrizitatswesen",
+  "name": "Gemeinde Andeer, Elektrizitätswesen",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112577212"
+    }
+  ]
+}

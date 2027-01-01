@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-thun-ag",
+  "name": "Energie Thun AG",
+  "country": "CH",
+  "website": "https://www.energiethun.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102720608"
+    }
+  ]
+}

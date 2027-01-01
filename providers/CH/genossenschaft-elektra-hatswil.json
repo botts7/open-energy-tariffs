@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-hatswil",
+  "name": "Genossenschaft Elektra Hatswil",
+  "country": "CH",
+  "website": "https://www.elektra-hatswil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102095236"
+    }
+  ]
+}

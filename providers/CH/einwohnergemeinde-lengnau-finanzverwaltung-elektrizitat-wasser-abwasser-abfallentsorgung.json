@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-lengnau-finanzverwaltung-elektrizitat-wasser-abwasser-abfallentsorgung",
+  "name": "Einwohnergemeinde Lengnau, Finanzverwaltung, Elektrizität-, Wasser-, Abwasser-, Abfallentsorgung",
+  "country": "CH",
+  "website": "https://www.lengnau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115249709"
+    }
+  ]
+}

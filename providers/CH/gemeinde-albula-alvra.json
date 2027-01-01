@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-albula-alvra",
+  "name": "Gemeinde Albula/Alvra",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE261007541"
+    }
+  ]
+}

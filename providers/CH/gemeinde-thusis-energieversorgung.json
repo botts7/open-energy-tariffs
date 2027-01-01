@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-thusis-energieversorgung",
+  "name": "Gemeinde Thusis, Energieversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113208148"
+    }
+  ]
+}

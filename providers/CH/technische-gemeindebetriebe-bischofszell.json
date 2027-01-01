@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-gemeindebetriebe-bischofszell",
+  "name": "Technische Gemeindebetriebe Bischofszell",
+  "country": "CH",
+  "website": "https://www.tgb.swiss",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955452"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-energiegenossenschaft-diemtigtal",
+  "name": "Energiegenossenschaft Diemtigtal",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE429785708"
+    }
+  ]
+}

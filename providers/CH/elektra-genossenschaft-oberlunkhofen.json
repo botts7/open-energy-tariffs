@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-genossenschaft-oberlunkhofen",
+  "name": "Elektra Genossenschaft Oberlunkhofen",
+  "country": "CH",
+  "website": "https://www.oberlunkhofen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102125452"
+    }
+  ]
+}

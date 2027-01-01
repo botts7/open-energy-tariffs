@@ -1,0 +1,11 @@
+{
+  "id": "ch-genossenschaft-energie-fischingen",
+  "name": "Genossenschaft Energie Fischingen",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE209750321"
+    }
+  ]
+}

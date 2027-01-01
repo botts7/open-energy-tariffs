@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-zufikon-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Zufikon, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.zufikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105627425"
+    }
+  ]
+}

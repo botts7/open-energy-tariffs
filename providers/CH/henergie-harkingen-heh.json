@@ -1,0 +1,12 @@
+{
+  "id": "ch-henergie-harkingen-heh",
+  "name": "HEnergie Härkingen HEH",
+  "country": "CH",
+  "website": "https://www.heh.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112279298"
+    }
+  ]
+}

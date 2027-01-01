@@ -1,0 +1,11 @@
+{
+  "id": "ch-evolon-ag",
+  "name": "Evolon AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE292911353"
+    }
+  ]
+}

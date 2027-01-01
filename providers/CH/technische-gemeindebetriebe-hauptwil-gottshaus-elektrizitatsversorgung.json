@@ -1,0 +1,12 @@
+{
+  "id": "ch-technische-gemeindebetriebe-hauptwil-gottshaus-elektrizitatsversorgung",
+  "name": "Technische Gemeindebetriebe Hauptwil-Gottshaus, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.pghg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108960022"
+    }
+  ]
+}

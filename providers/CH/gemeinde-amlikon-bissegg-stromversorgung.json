@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-amlikon-bissegg-stromversorgung",
+  "name": "Gemeinde Amlikon-Bissegg, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.amlikon-bissegg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108965692"
+    }
+  ]
+}

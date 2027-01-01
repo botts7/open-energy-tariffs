@@ -1,0 +1,12 @@
+{
+  "id": "ch-iwb-industrielle-werke-basel",
+  "name": "IWB Industrielle Werke Basel",
+  "country": "CH",
+  "website": "https://www.iwb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108955038"
+    }
+  ]
+}

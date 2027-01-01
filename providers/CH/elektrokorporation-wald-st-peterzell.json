@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrokorporation-wald-st-peterzell",
+  "name": "Elektrokorporation Wald - St. Peterzell",
+  "country": "CH",
+  "website": "https://www.ek-wald.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE116273975"
+    }
+  ]
+}

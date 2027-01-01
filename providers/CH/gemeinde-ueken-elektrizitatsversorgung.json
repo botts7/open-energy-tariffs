@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-ueken-elektrizitatsversorgung",
+  "name": "Gemeinde Ueken, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.ueken.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112537767"
+    }
+  ]
+}

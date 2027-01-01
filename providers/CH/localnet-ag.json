@@ -1,0 +1,12 @@
+{
+  "id": "ch-localnet-ag",
+  "name": "Localnet AG",
+  "country": "CH",
+  "website": "https://www.localnet.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105705864"
+    }
+  ]
+}

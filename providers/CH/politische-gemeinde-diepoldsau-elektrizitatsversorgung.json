@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-diepoldsau-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Diepoldsau, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.diepoldsau.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112843201"
+    }
+  ]
+}

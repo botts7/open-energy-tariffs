@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-laufenburg-stadt-elektrizitatsversorung",
+  "name": "Einwohnergemeinde Laufenburg, Städt. Elektrizitätsversorung",
+  "country": "CH",
+  "website": "https://www.laufenburg.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113563135"
+    }
+  ]
+}

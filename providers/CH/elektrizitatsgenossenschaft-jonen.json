@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-jonen",
+  "name": "Elektrizitätsgenossenschaft Jonen",
+  "country": "CH",
+  "website": "https://www.elektra-jonen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104092473"
+    }
+  ]
+}

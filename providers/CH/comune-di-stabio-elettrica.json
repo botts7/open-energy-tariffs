@@ -1,0 +1,12 @@
+{
+  "id": "ch-comune-di-stabio-elettrica",
+  "name": "Comune di Stabio, Elettrica",
+  "country": "CH",
+  "website": "https://www.amstabio.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114866325"
+    }
+  ]
+}

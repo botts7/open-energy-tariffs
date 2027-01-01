@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-schafisheim-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Schafisheim, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.schafisheim.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112558462"
+    }
+  ]
+}

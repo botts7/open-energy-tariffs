@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-wasser-bern",
+  "name": "Energie Wasser Bern",
+  "country": "CH",
+  "website": "https://www.ewb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109954395"
+    }
+  ]
+}

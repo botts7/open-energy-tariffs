@@ -1,0 +1,12 @@
+{
+  "id": "ch-energie-wettingen-ag",
+  "name": "Energie Wettingen AG",
+  "country": "CH",
+  "website": "https://www.energiewettingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE336863075"
+    }
+  ]
+}

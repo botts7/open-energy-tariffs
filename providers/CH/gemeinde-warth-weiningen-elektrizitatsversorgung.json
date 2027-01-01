@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-warth-weiningen-elektrizitatsversorgung",
+  "name": "Gemeinde Warth-Weiningen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.warth-weiningen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115985139"
+    }
+  ]
+}

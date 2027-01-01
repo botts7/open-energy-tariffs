@@ -1,0 +1,12 @@
+{
+  "id": "ch-genedis-sa",
+  "name": "Genedis SA",
+  "country": "CH",
+  "website": "https://www.seic-teledis.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105901230"
+    }
+  ]
+}

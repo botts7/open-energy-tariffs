@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeindewerk-beckenried",
+  "name": "Gemeindewerk Beckenried",
+  "country": "CH",
+  "website": "https://www.gemeindewerk-beckenried.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113835523"
+    }
+  ]
+}

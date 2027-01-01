@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-lantsch-lenz-elektrizitatsversorgung",
+  "name": "Gemeinde Lantsch/Lenz, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.lantsch-lenz.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112549960"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-genossenschaft-riedbach",
+  "name": "Elektrizitätswerk-Genossenschaft Riedbach",
+  "country": "CH",
+  "website": "https://www.ewriedbach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE104111314"
+    }
+  ]
+}

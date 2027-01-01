@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-mettauertal-und-umgebung-genossenschaft-emu",
+  "name": "Elektra Mettauertal und Umgebung Genossenschaft (EMU)",
+  "country": "CH",
+  "website": "https://www.emu-hottwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE101353513"
+    }
+  ]
+}

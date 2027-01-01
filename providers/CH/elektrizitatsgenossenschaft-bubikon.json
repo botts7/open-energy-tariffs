@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-bubikon",
+  "name": "Elektrizitätsgenossenschaft Bubikon",
+  "country": "CH",
+  "website": "https://www.eg-bubikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103305347"
+    }
+  ]
+}

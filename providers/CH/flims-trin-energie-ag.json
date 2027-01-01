@@ -1,0 +1,12 @@
+{
+  "id": "ch-flims-trin-energie-ag",
+  "name": "Flims Trin Energie AG",
+  "country": "CH",
+  "website": "https://www.ft-energie.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE416802131"
+    }
+  ]
+}

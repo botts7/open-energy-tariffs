@@ -1,0 +1,12 @@
+{
+  "id": "ch-provedimaint-electric-val-mustair-pem",
+  "name": "Provedimaint electric Val Müstair (PEM)",
+  "country": "CH",
+  "website": "https://www.pemenergia.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956204"
+    }
+  ]
+}

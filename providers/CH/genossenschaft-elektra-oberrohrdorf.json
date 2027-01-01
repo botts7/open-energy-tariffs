@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-oberrohrdorf",
+  "name": "Genossenschaft ELEKTRA Oberrohrdorf",
+  "country": "CH",
+  "website": "https://www.eor.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103375891"
+    }
+  ]
+}

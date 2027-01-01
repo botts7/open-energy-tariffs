@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-korporation-ekw",
+  "name": "Elektra Korporation EKW",
+  "country": "CH",
+  "website": "https://www.ekw.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108923104"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-energieuri-ag",
+  "name": "energieUri AG",
+  "country": "CH",
+  "website": "https://www.energieuri.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105966488"
+    }
+  ]
+}

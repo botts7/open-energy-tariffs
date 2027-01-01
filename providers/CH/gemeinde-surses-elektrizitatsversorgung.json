@@ -1,0 +1,11 @@
+{
+  "id": "ch-gemeinde-surses-elektrizitatsversorgung",
+  "name": "Gemeinde Surses, Elektrizitätsversorgung",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE174753334"
+    }
+  ]
+}

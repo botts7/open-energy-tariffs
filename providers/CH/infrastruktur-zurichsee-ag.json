@@ -1,0 +1,12 @@
+{
+  "id": "ch-infrastruktur-zurichsee-ag",
+  "name": "Infrastruktur Zürichsee AG",
+  "country": "CH",
+  "website": "https://www.infra-z.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102141965"
+    }
+  ]
+}

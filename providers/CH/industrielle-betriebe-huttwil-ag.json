@@ -1,0 +1,12 @@
+{
+  "id": "ch-industrielle-betriebe-huttwil-ag",
+  "name": "Industrielle Betriebe Huttwil AG",
+  "country": "CH",
+  "website": "https://www.ibhag.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109809190"
+    }
+  ]
+}

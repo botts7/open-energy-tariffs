@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-kallnach-stromversorgung",
+  "name": "Einwohnergemeinde Kallnach, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.ewkallnach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112610097"
+    }
+  ]
+}

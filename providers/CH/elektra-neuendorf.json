@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektra-neuendorf",
+  "name": "Elektra Neuendorf",
+  "country": "CH",
+  "website": "https://www.neuendorf.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE272236554"
+    }
+  ]
+}

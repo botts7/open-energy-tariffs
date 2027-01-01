@@ -1,0 +1,12 @@
+{
+  "id": "ch-repower-ag",
+  "name": "Repower AG",
+  "country": "CH",
+  "website": "https://www.repower.com",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE103176251"
+    }
+  ]
+}

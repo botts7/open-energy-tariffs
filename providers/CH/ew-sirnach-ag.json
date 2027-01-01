@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-sirnach-ag",
+  "name": "EW Sirnach AG",
+  "country": "CH",
+  "website": "https://www.ewsirnach.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109564522"
+    }
+  ]
+}

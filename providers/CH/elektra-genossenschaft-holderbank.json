@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektra-genossenschaft-holderbank",
+  "name": "Elektra Genossenschaft Holderbank",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE106145844"
+    }
+  ]
+}

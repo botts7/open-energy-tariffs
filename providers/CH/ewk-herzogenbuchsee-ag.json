@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewk-herzogenbuchsee-ag",
+  "name": "EWK Herzogenbuchsee AG",
+  "country": "CH",
+  "website": "https://www.ewk.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105334294"
+    }
+  ]
+}

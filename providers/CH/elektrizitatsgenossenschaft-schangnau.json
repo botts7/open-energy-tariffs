@@ -1,0 +1,11 @@
+{
+  "id": "ch-elektrizitatsgenossenschaft-schangnau",
+  "name": "Elektrizitätsgenossenschaft Schangnau",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102451621"
+    }
+  ]
+}

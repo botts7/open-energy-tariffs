@@ -1,0 +1,11 @@
+{
+  "id": "ch-enercom-kirchberg-ag",
+  "name": "EnerCom Kirchberg AG",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE109287239"
+    }
+  ]
+}

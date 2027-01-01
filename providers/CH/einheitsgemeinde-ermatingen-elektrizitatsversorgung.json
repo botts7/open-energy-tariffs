@@ -1,0 +1,12 @@
+{
+  "id": "ch-einheitsgemeinde-ermatingen-elektrizitatsversorgung",
+  "name": "Einheitsgemeinde Ermatingen, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.ermatingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114799226"
+    }
+  ]
+}

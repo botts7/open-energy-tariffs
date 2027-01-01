@@ -1,0 +1,11 @@
+{
+  "id": "ch-services-industriels-de-lausanne",
+  "name": "Services Industriels de Lausanne",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108956664"
+    }
+  ]
+}

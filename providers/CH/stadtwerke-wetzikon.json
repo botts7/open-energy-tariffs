@@ -1,0 +1,11 @@
+{
+  "id": "ch-stadtwerke-wetzikon",
+  "name": "Stadtwerke Wetzikon",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953341"
+    }
+  ]
+}

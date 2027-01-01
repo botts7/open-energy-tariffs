@@ -1,0 +1,12 @@
+{
+  "id": "ch-einwohnergemeinde-bettwil-elektrizitatsversorgung",
+  "name": "Einwohnergemeinde Bettwil, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.bettwil.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112563977"
+    }
+  ]
+}

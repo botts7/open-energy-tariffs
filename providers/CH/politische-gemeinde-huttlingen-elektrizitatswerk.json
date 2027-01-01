@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-huttlingen-elektrizitatswerk",
+  "name": "Politische Gemeinde Hüttlingen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.huettlingen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112553045"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-azienda-multiservizi-bellinzona-amb",
+  "name": "Azienda Multiservizi Bellinzona (AMB)",
+  "country": "CH",
+  "website": "https://www.amb.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE483066777"
+    }
+  ]
+}

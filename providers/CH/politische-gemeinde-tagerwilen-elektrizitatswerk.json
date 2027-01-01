@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-tagerwilen-elektrizitatswerk",
+  "name": "Politische Gemeinde Tägerwilen, Elektrizitätswerk",
+  "country": "CH",
+  "website": "https://www.taegerwilen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114799491"
+    }
+  ]
+}

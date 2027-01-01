@@ -1,0 +1,12 @@
+{
+  "id": "ch-elektrizitatswerk-jona-rapperswil-ag",
+  "name": "Elektrizitätswerk Jona-Rapperswil AG",
+  "country": "CH",
+  "website": "https://www.ewjr.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE105973181"
+    }
+  ]
+}

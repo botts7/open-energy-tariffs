@@ -1,0 +1,12 @@
+{
+  "id": "ch-wasser-und-elektrizitatswerk-walenstadt",
+  "name": "Wasser- und Elektrizitätswerk Walenstadt",
+  "country": "CH",
+  "website": "https://www.ew-walenstadt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953134"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ewz-elektrizitatswerk-zermatt-ag",
+  "name": "EWZ Elektrizitätswerk Zermatt AG",
+  "country": "CH",
+  "website": "https://www.ewzermatt.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE102485991"
+    }
+  ]
+}

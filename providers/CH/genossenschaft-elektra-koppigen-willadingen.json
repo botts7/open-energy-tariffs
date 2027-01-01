@@ -1,0 +1,12 @@
+{
+  "id": "ch-genossenschaft-elektra-koppigen-willadingen",
+  "name": "Genossenschaft Elektra Koppigen-Willadingen",
+  "country": "CH",
+  "website": "https://www.elektra-koppigen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107154521"
+    }
+  ]
+}

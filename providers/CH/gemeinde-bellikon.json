@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-bellikon",
+  "name": "Gemeinde Bellikon",
+  "country": "CH",
+  "website": "https://www.elektra-bellikon.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE115072807"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-politische-gemeinde-marstetten-elektrizitatsversorgung",
+  "name": "Politische Gemeinde Märstetten, Elektrizitätsversorgung",
+  "country": "CH",
+  "website": "https://www.maerstetten.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE112546559"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-ew-lachen-ag",
+  "name": "EW Lachen AG",
+  "country": "CH",
+  "website": "https://www.ewlachen.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE108953387"
+    }
+  ]
+}

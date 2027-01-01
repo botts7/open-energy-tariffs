@@ -1,0 +1,12 @@
+{
+  "id": "ch-viteos-sa",
+  "name": "Viteos SA",
+  "country": "CH",
+  "website": "https://www.viteos.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113989623"
+    }
+  ]
+}

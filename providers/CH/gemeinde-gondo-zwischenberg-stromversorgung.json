@@ -1,0 +1,12 @@
+{
+  "id": "ch-gemeinde-gondo-zwischenberg-stromversorgung",
+  "name": "Gemeinde Gondo-Zwischenberg, Stromversorgung",
+  "country": "CH",
+  "website": "https://www.gondo.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE113274843"
+    }
+  ]
+}

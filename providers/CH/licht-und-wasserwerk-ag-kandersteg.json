@@ -1,0 +1,12 @@
+{
+  "id": "ch-licht-und-wasserwerk-ag-kandersteg",
+  "name": "Licht- und Wasserwerk AG Kandersteg",
+  "country": "CH",
+  "website": "https://www.lwk.ch",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE107189904"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-einwohnergemeinde-pieterlen-stromverkauf",
+  "name": "Einwohnergemeinde Pieterlen, Stromverkauf",
+  "country": "CH",
+  "identifiers": [
+    {
+      "scheme": "CH-UID",
+      "value": "CHE114916644"
+    }
+  ]
+}
