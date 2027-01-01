@@ -41,7 +41,7 @@ npm run build       # regenerate dist/ + index.json
 
 `run-au.mjs` imports every code in the AER's list that returns electricity plans. Plans
 whose price follows the wholesale market are left out, because the feed only holds an
-estimate for them: Flow Power's market plans and Ezi Power's "Ezi Market" plans.
+estimate for them: Amber Electric's and Flow Power's market plans and Ezi Power's "Ezi Market" plans.
 
 ## Which plan is which
 
