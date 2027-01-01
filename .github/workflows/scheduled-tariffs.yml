@@ -66,6 +66,9 @@ jobs:
       - name: Iceland (Hagstofa)
         continue-on-error: true
         run: node importers/statice-is/run.mjs --updated "$UPDATED"
+      - name: Peru (OSINERGMIN)
+        continue-on-error: true
+        run: node importers/pe-osinergmin/run.mjs --updated "$UPDATED"
 
       # After the two French refreshes: a second reading of EDF's prices, and price sheets that
       # changed at their address. A warning only, it never blocks the refresh.

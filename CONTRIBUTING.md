@@ -87,7 +87,7 @@ feed and we build a reproducible importer (like the AU/CH/DK/FR/TW/CO ones).
 
 | Bucket | Licences | Goes to |
 |---|---|---|
-| **Permissive** | CC0, CC-BY, Etalab 2.0, OGL, OGDL, opendata.swiss open, public-domain | **core** |
+| **Permissive** | CC0, CC-BY, ODC-By, Etalab 2.0, OGL, OGDL, opendata.swiss open, public-domain | **core** |
 | **Share-alike** | CC-BY-SA, ODbL | **extended** repo (opt-in) |
 | **Rejected** | non-commercial, all-rights-reserved, unknown | not accepted |
 

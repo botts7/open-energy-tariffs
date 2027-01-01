@@ -1,0 +1,25 @@
+{
+  "country": "PE",
+  "name": "OSINERGMIN (regulated tariff schedules for final customers)",
+  "sourceUrl": "https://www.datosabiertos.gob.pe/sites/default/files/tarifas_electricidad_0.csv",
+  "docsUrl": "https://www.datosabiertos.gob.pe/dataset/pliegos-tarifarios-electricidad-aplicables-al-cliente-final",
+  "format": "csv",
+  "licence": "ODC-By-1.0",
+  "licenceUrl": "https://www.datosabiertos.gob.pe/dataset/pliegos-tarifarios-electricidad-aplicables-al-cliente-final",
+  "attribution": "Contains information from \"Pliegos Tarifarios Electricidad aplicables al Cliente Final\" by OSINERGMIN, made available under the Open Data Commons Attribution License (https://opendatacommons.org/licenses/by/1-0/).",
+  "fieldMap": {
+    "rate": "MO_C55",
+    "supply": "MO_C53"
+  },
+  "sample": {
+    "CO_EMPRESA": "EDLN",
+    "CO_SECTOR": "1",
+    "NO_PLIEGO": "LIMA NORTE",
+    "TI_INTERCONEXION": "SEIN",
+    "FE_FECHA": "2026-12-04 00:00:00.000",
+    "MO_C53": "2.18",
+    "MO_C55": "64.57"
+  },
+  "contact": "@juherr",
+  "notes": "Maximum regulated prices per distributor and schedule, VAT excluded; energy in céntimos per kWh, fixed charge in soles per month. The dataset page names the licence without a version; 1.0 is the only one published. The metadata file states a monthly update, but some months are missing. Residential BT5B has consumption classes and steps, which v1 cannot store."
+}
