@@ -37,6 +37,11 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
   records with the same number.
 - Take company numbers from the official register or the retailer's legal notice.
 - `logo` is a link. Don't copy logo files into the repo.
+- `energyMixes` is where the electricity comes from, for everything the retailer sells, with
+  one item per year. Add a year, don't replace the previous one. Copy the published shares
+  and link the page in `sourceUrl`. Leave out what is not published: a missing source is
+  unknown, not 0. Use `other-green` and `other-fossil` only for what is not broken down.
+  Don't copy the mix of a single plan here.
 
 `npm run validate` fails if a `meta.providerId` has no matching record.
 

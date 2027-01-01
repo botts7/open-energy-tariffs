@@ -46,3 +46,28 @@ test('meta.providerId is optional but must resolve', () => {
   assert.deepEqual(providerRefIssues({ provider: 'EDF', providerId: 'fr-edf' }, ids), []);
   assert.deepEqual(providerRefIssues({ provider: 'X', providerId: 'fr-x' }, ids), ['meta.providerId "fr-x" has no valid record (expected providers/FR/x.json)']);
 });
+
+const [mix] = edf.energyMixes;
+const withMixes = (...energyMixes) => ({ ...edf, energyMixes });
+
+test('energy mix: needs a year, a source link and at least one share', () => {
+  const share = { source: 'other-green', percentage: 10 };
+  assert.ok(validate(withMixes({ year: 2025, sources: [share], sourceUrl: mix.sourceUrl })), JSON.stringify(validate.errors));
+  for (const key of ['year', 'sources', 'sourceUrl']) {
+    const { [key]: _, ...rest } = mix;
+    assert.equal(validate(withMixes(rest)), false, key);
+  }
+  for (const bad of [{ sources: [] }, { sources: [{ source: 'green', percentage: 10 }] }, { sources: [{ source: 'wind', percentage: 101 }] }, { co2GramsPerKwh: -1 }, { green: true }])
+    assert.equal(validate(withMixes({ ...mix, ...bad })), false, JSON.stringify(bad));
+});
+
+test('energy mix: each year and each source is listed once, and shares cannot exceed 100 % beyond rounding', () => {
+  const issues = (...mixes) => providerIssues('providers/FR/edf.json', withMixes(...mixes));
+  const wind = (percentage) => ({ source: 'wind', percentage });
+  const gas = (percentage) => ({ source: 'gas', percentage });
+  assert.deepEqual(issues(mix, { ...mix, year: 2024 }), []);
+  assert.deepEqual(issues(mix, mix), ['energyMixes: 2025 is listed twice']);
+  assert.deepEqual(issues({ ...mix, sources: [wind(10), wind(20)] }), ['energyMixes 2025: "wind" is listed twice']);
+  assert.deepEqual(issues({ ...mix, sources: [wind(60), gas(40.4)] }), []);
+  assert.deepEqual(issues({ ...mix, sources: [wind(60), gas(60)] }), ['energyMixes 2025: shares add up to 120.00 %']);
+});
