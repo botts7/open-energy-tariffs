@@ -10,6 +10,7 @@
     "plan": "Residential Solar Sharer Offer - No Exit Fee",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

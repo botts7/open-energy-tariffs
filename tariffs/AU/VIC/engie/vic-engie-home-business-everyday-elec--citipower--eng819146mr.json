@@ -10,6 +10,7 @@
     "plan": "VIC -ENGIE Home Business Everyday Elec",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

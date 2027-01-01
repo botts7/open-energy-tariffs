@@ -10,6 +10,7 @@
     "plan": "Origin Business Affinity Variable - Zembl - Oct'26 (TOU 5 Day)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

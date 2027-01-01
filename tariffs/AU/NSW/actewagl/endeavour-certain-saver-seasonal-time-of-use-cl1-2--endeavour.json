@@ -10,6 +10,7 @@
     "plan": "Endeavour Certain Saver - seasonal time-of-use + CL1&2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

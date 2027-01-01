@@ -10,6 +10,7 @@
     "plan": "1st Quartz - Time of Use",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

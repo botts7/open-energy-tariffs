@@ -10,6 +10,7 @@
     "plan": "Business Rewards with CL 2 - 8% off supply & usage",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

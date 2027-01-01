@@ -10,6 +10,7 @@
     "plan": "Basic Home | Free meter exchange | Controlled load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

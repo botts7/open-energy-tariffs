@@ -10,6 +10,7 @@
     "plan": "Business plan with controlled load 2",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

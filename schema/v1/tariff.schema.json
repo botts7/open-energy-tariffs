@@ -40,6 +40,11 @@
         "customerType": { "type": "string", "enum": ["residential", "business"], "description": "Who the plan is sold to. Omit if unknown." },
         "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217, e.g. AUD, GBP, USD." },
         "unit": { "type": "string", "default": "kWh", "description": "Rate denominator." },
+        "taxBasis": {
+          "type": "string",
+          "enum": ["included", "excluded", "mixed"],
+          "description": "Whether the prices of this entry include consumption taxes and levies (VAT, GST, excise). included: all of them. excluded: none. mixed: some prices or some taxes only (say which in notes). Omit when the source does not say: absent = unknown, never a default."
+        },
         "timezone": { "type": "string", "description": "IANA TZ the schedule from/to times are local to, e.g. Australia/Sydney." },
         "source": {
           "type": "string",

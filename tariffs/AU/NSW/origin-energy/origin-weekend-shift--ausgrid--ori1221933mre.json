@@ -10,6 +10,7 @@
     "plan": "Origin Weekend Shift",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

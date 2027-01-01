@@ -10,6 +10,7 @@
     "plan": "QLD Seniors Offer - 7 Day TOU + CL 1 & 2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

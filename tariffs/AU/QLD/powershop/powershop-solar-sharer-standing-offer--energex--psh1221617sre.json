@@ -10,6 +10,7 @@
     "plan": "Powershop Solar Sharer Standing Offer",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

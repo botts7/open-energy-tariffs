@@ -10,6 +10,7 @@
     "plan": "Battery Evening Export TOU + CL 2 - November 2026",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

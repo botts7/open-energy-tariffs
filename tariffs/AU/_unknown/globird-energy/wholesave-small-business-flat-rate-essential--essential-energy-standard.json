@@ -9,6 +9,7 @@
     "plan": "WHOLESAVE Small Business (Flat Rate)-Essential",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

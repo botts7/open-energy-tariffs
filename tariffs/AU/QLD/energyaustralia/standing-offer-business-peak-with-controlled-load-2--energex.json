@@ -10,6 +10,7 @@
     "plan": "Standing Offer Business - Peak with Controlled Load 2",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

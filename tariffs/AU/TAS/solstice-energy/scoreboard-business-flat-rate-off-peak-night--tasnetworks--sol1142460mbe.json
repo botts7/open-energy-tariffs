@@ -10,6 +10,7 @@
     "plan": "Scoreboard Business Flat Rate + Off Peak Night",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

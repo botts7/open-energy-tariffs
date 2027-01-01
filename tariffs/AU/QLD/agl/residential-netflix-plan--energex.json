@@ -10,6 +10,7 @@
     "plan": "Residential Netflix Plan",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Cable Energy  - Endeavour - SME Cable Small Biz 34",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

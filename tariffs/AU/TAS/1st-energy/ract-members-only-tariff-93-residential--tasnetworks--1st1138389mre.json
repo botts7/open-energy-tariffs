@@ -10,6 +10,7 @@
     "plan": "RACT Members Only - Tariff 93, Residential",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

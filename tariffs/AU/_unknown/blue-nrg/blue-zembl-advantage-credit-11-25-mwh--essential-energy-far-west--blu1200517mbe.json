@@ -9,6 +9,7 @@
     "plan": "Blue Zembl Advantage Credit 11-25 Mwh",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

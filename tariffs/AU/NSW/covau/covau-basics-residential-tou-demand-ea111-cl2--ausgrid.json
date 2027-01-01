@@ -10,6 +10,7 @@
     "plan": "CovaU Basics Residential TOU Demand (EA111) CL2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

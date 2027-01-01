@@ -10,6 +10,7 @@
     "plan": "Sumo Solar Sharer",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

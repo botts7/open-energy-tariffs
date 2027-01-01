@@ -10,6 +10,7 @@
     "plan": "FREELUNCH Resi (Flexible Rate)-SAPN",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

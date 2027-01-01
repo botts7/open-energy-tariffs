@@ -137,6 +137,7 @@ export function mapTrvRecord(rec, opts = {}) {
     providerId: 'fr-edf', // providers/FR/edf.json
     plan: planName,
     currency: 'EUR',
+    taxBasis: 'included', // every price is read from a _TTC column
     unit: 'kWh',
     timezone: 'Europe/Paris',
     source: 'provider',

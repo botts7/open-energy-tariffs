@@ -10,6 +10,7 @@
     "plan": "Freedom Residential Flex 1600-2000 + CL2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

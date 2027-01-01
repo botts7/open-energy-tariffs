@@ -10,6 +10,7 @@
     "plan": "Standing Offer - Load Smart TOU + Controlled Load 2",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Victorian Default Offer - Oct'26 (Time of Use with Dedicated Circuit)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

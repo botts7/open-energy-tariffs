@@ -10,6 +10,7 @@
     "plan": "Residential Flat rate with Off-Peak option",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

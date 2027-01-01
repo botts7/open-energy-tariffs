@@ -10,6 +10,7 @@
     "plan": "Origin Affinity Variable - Comparable - Dec'26 (Residential Demand with Dedicated Circuit)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

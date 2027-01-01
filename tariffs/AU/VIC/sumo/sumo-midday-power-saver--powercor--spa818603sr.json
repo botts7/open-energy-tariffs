@@ -10,6 +10,7 @@
     "plan": "Sumo Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

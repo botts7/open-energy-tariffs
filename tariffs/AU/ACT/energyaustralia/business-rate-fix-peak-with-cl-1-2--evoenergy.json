@@ -10,6 +10,7 @@
     "plan": "Business Rate Fix  - Peak with CL 1 & 2",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

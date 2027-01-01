@@ -10,6 +10,7 @@
     "plan": "1st Home - Single Rate + Controlled Load 1 & 2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

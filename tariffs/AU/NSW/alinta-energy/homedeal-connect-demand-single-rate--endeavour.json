@@ -10,6 +10,7 @@
     "plan": "HomeDeal Connect - Demand Single Rate",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

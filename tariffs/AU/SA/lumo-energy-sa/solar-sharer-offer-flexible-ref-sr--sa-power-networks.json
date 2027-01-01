@@ -10,6 +10,7 @@
     "plan": "Solar Sharer Offer (Flexible Ref: SR)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "ULTRAEASY Residential (Flat Rate)-Endeavour",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

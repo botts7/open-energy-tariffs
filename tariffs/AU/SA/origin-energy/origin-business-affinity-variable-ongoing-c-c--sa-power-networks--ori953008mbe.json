@@ -10,6 +10,7 @@
     "plan": "Origin Business Affinity Variable Ongoing - C & C",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

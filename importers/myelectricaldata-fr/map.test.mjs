@@ -26,6 +26,7 @@ test('Base: a flat plan that keeps the source document and the credit line', () 
   const { meta, tariff } = mapOffer(row(), 'Plenitude');
   assert.equal(meta.id, 'fr-plenitude-plenifix-1-an-base-6-kva');
   assert.equal(meta.license, 'CC-BY-4.0');
+  assert.equal(meta.taxBasis, 'included');
   assert.equal(meta.sourceUrl, 'https://www.eniplenitude.fr/grille.pdf');
   assert.equal(meta.updated, '2026-12-31');
   assert.equal(meta.sourceSha256, 'a'.repeat(64));

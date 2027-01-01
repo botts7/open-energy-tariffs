@@ -10,6 +10,7 @@
     "plan": "Next Assured 15% Discount",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "SME Standing Offer - Demand Time of Use 5 Day + CL",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

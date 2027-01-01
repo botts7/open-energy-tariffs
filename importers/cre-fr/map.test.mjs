@@ -100,6 +100,13 @@ test('the yearly fixed charge can be recovered from supply.daily', () => {
   assert.doesNotMatch(String(daily), /\d{10}/, 'the PII scan would reject it');
 });
 
+test('every option is marked as including taxes', () => {
+  const [hphc] = normaliseRows(parseCsv(HPHC_CSV), 'HPHC');
+  const [tempo] = normaliseRows(parseCsv(TEMPO_CSV), 'TEMPO');
+  for (const rec of [{ option: 'BASE', puissance: 6, partVariable: 0.2 }, hphc, tempo])
+    assert.equal(mapTrvRecord(rec).meta.taxBasis, 'included');
+});
+
 test('an unknown option is skipped (null)', () => {
   assert.equal(mapTrvRecord({ option: 'EJP', puissance: 9 }), null);
 });

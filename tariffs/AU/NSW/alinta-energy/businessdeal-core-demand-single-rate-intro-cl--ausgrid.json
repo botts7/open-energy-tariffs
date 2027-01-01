@@ -10,6 +10,7 @@
     "plan": "BusinessDeal Core - Demand Single Rate Intro + CL",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

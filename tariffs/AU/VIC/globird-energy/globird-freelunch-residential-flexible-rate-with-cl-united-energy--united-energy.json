@@ -10,6 +10,7 @@
     "plan": "GloBird  FREELUNCH Residential (Flexible Rate With CL) United Energy",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

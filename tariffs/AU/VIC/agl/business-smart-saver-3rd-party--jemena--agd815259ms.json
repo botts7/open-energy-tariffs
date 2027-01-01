@@ -10,6 +10,7 @@
     "plan": "Business Smart Saver - 3rd Party",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

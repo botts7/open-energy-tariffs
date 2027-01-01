@@ -10,6 +10,7 @@
     "plan": "SA ENGIE -Everyday Plus Elec",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

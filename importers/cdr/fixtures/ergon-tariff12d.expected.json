@@ -8,6 +8,7 @@
     "provider": "Ergon Energy",
     "plan": "Tariff 12D",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

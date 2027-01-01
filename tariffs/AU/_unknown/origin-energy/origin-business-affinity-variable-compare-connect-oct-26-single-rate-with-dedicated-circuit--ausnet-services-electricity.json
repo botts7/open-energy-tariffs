@@ -9,6 +9,7 @@
     "plan": "Origin Business Affinity Variable - Compare & Connect - Oct'26 (Single Rate with Dedicated Circuit)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

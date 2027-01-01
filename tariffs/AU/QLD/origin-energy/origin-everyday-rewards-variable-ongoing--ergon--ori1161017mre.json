@@ -10,6 +10,7 @@
     "plan": "Origin Everyday Rewards Variable Ongoing",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

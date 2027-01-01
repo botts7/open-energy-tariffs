@@ -10,6 +10,7 @@
     "plan": "Select Residential Consumer Energy Resources",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

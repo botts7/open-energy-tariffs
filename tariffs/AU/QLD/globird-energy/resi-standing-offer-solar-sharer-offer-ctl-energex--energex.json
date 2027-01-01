@@ -10,6 +10,7 @@
     "plan": "Resi Standing Offer (Solar Sharer Offer CTL)-Energex",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

@@ -9,6 +9,7 @@
     "plan": "SOLARPLUS Residential (Two Rate)-Essential",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

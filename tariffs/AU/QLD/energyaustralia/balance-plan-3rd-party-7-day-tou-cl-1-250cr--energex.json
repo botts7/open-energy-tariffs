@@ -10,6 +10,7 @@
     "plan": "Balance Plan - 3rd Party - 7 Day TOU + CL 1 - $250CR",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

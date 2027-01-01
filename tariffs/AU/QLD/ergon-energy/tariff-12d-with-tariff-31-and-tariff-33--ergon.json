@@ -10,6 +10,7 @@
     "plan": "Tariff 12D with Tariff 31 and Tariff 33",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "HomeDeal Extra - Demand Single Rate",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

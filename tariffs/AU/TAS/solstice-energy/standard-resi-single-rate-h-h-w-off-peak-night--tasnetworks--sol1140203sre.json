@@ -10,6 +10,7 @@
     "plan": "Standard Resi Single Rate + H&H/W + Off Peak Night",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

@@ -9,6 +9,7 @@
     "plan": "Essential - SME Anytime FY27",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

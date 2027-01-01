@@ -10,6 +10,7 @@
     "plan": "Standard Business Single Rate + Off Peak",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

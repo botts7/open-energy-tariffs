@@ -9,6 +9,7 @@
     "plan": "Business 365 - Peak Only",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

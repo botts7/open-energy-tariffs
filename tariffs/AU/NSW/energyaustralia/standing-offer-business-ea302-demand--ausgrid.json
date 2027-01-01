@@ -10,6 +10,7 @@
     "plan": "Standing Offer Business - EA302 Demand",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

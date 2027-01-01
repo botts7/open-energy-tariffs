@@ -10,6 +10,7 @@
     "plan": "Cable Energy  - Ausgrid - SME Cable Small Biz 25",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

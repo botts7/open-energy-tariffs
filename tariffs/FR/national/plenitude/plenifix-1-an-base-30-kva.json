@@ -8,6 +8,7 @@
     "plan": "Plenifix 1 an Base 30 kVA",
     "customerType": "residential",
     "currency": "EUR",
+    "taxBasis": "included",
     "unit": "kWh",
     "timezone": "Europe/Paris",
     "source": "other",

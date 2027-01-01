@@ -9,6 +9,7 @@
     "plan": "Business Rate Fix - 5 Day Time of Use Demand",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

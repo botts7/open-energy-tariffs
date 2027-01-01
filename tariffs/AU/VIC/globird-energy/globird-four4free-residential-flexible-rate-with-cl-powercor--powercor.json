@@ -10,6 +10,7 @@
     "plan": "GloBird  FOUR4FREE Residential (Flexible Rate With CL) Powercor",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

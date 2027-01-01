@@ -10,6 +10,7 @@
     "plan": "Freedom Switched On 2.3! Controlled Load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

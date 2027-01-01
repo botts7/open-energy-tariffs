@@ -10,6 +10,7 @@
     "plan": "Diamond Standing - Time of Use",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Origin Affinity Variable - One Click Switch - Dec'26 (Time of Use)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

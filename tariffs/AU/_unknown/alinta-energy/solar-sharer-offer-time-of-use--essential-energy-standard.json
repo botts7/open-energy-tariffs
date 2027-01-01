@@ -9,6 +9,7 @@
     "plan": "Solar Sharer Offer - Time of Use",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

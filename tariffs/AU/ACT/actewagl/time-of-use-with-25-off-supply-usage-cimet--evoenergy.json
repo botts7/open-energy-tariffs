@@ -10,6 +10,7 @@
     "plan": "Time-of-use with 25% off supply & usage - CIMET",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

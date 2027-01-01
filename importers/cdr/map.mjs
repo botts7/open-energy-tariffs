@@ -231,6 +231,8 @@ export function mapPlanDetail(detail, opts = {}) {
     plan: planName,
     ...(CUSTOMER_TYPE[plan.customerType] ? { customerType: CUSTOMER_TYPE[plan.customerType] } : {}),
     currency: 'AUD',
+    // The Consumer Data Standards define every price read here as exclusive of GST.
+    taxBasis: 'excluded',
     unit: 'kWh',
     timezone: stateTz(region),
     source: 'cdr',

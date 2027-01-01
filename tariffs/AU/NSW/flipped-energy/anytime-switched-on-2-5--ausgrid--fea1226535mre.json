@@ -10,6 +10,7 @@
     "plan": "Anytime Switched On 2.5!",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

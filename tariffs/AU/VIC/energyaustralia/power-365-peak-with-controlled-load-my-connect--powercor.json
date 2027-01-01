@@ -10,6 +10,7 @@
     "plan": "Power 365 - Peak with Controlled Load - My Connect",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",
