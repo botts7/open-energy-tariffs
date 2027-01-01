@@ -50,6 +50,8 @@ const RETAILERS = [
 // Plans not imported because they follow the wholesale price, so the feed only holds an
 // estimate (CONTRIBUTING.md: no wholesale plans as presets). Per retailer code:
 const WHOLESALE = {
+  // Every market plan charges the wholesale price; its standing offers are "a fixed tariff".
+  'amber': (p) => p.type !== 'STANDING',
   // Every market plan gets a monthly adjustment against 5-minute wholesale prices.
   'flow-power': (p) => p.type !== 'STANDING',
   // Ezi Power's "Ezi Market: Wholesale (estimate only)"; its other plans have set prices.
