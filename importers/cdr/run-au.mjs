@@ -32,14 +32,29 @@ import { withHistory } from '../_lib/history.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const HOST = 'https://cdr.energymadeeasy.gov.au';
 
-// AER Energy Made Easy brand slugs, verified live 2026-06-21 (cdr.energymadeeasy.gov.au/<code>).
-// Note several slugs differ from the brand name (origin, red-energy, ovo-energy, alinta).
-// Simply Energy isn't served here (self-hosted CDR). Re-probe periodically — slugs change.
+// Every code in the AER's "Energy Retailer Base URIs and CDR Brands" list (January 2026)
+// that returned electricity plans on 2027-01-01. Several differ from the brand name
+// (sumo-power, next-business, radian for iO Energy), and one feed can carry several brands
+// (energy-locals and next-business both carry Indigo Power).
+// An unknown code also returns an empty list, so check new codes against the AER's list:
+// https://www.aer.gov.au/documents/consumer-data-right-energy-retailer-base-uris-and-cdr-brands
 const RETAILERS = [
   'agl', 'origin', 'energyaustralia', 'red-energy', 'alinta', 'engie', 'powershop',
   'momentum', 'globird', 'dodo', 'lumo', 'nectr', 'ovo-energy', 'ergon', 'amber',
   'covau', 'kogan', 'actewagl', 'diamond', 'tango', 'arcline', 'radian',
+  '1st-energy', 'arc-energy', 'aurora', 'blue-nrg', 'energy-locals', 'energy-locals-urban',
+  'erc-energy', 'flipped', 'future-x', 'gee-energy', 'next-business', 'real-utilities',
+  'smartestenergy', 'solstice', 'sumo-power', 'flow-power', 'silver-asset',
 ];
+
+// Plans not imported because they follow the wholesale price, so the feed only holds an
+// estimate (CONTRIBUTING.md: no wholesale plans as presets). Per retailer code:
+const WHOLESALE = {
+  // Every market plan gets a monthly adjustment against 5-minute wholesale prices.
+  'flow-power': (p) => p.type !== 'STANDING',
+  // Ezi Power's "Ezi Market: Wholesale (estimate only)"; its other plans have set prices.
+  'silver-asset': (p) => /wholesale/i.test(p.displayName),
+};
 
 function arg(name, def) {
   const i = process.argv.indexOf(`--${name}`);
@@ -128,6 +143,11 @@ for (const code of RETAILERS) {
     const list = await fetchPlans(base, { fuelType: 'ELECTRICITY' });
     plans = currentOffers(list, today);
     ended += list.length - plans.length;
+    if (WHOLESALE[code]) {
+      const all = plans.length;
+      plans = plans.filter((p) => !WHOLESALE[code](p));
+      console.log(`${code}: ignored ${all - plans.length} wholesale-linked plan(s)`);
+    }
   } catch (e) { console.warn(`! ${code}: list failed — ${e.message}`); failed++; continue; }
   for (const p of plans) {
     const { offer } = parsePlanId(p.planId);

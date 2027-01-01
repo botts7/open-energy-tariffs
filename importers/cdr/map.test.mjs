@@ -79,6 +79,12 @@ test('feed-in: zero/positive kept, negative (export charge) omitted', () => {
   assert.equal(withFit('-0.02'), undefined);
 });
 
+test('spaces around a retailer name are dropped ("GEE Energy ")', () => {
+  const padded = read('fixtures/ergon-tariff12d.detail.json');
+  (padded.data ?? padded).brandName = ' GEE Energy ';
+  assert.equal(mapPlanDetail(padded).meta.provider, 'GEE Energy');
+});
+
 test('helpers', () => {
   assert.equal(toHHMM('1500'), '15:00');
   assert.equal(toHHMM('07:00:00'), '07:00');
