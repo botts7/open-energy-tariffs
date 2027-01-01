@@ -34,9 +34,13 @@ export function checkConventions(conventions) {
     if (conventions?.[key] !== expected) throw new Error(`conventions.${key}: expected ${expected}, got ${JSON.stringify(conventions?.[key])}`);
 }
 
+// A dated copy on the Internet Archive keeps the edition that was read, even after the
+// supplier replaces the file. The address it was copied from must still be the supplier's.
+const ARCHIVED = /^https:\/\/web\.archive\.org\/web\/\d{14}(?:id_)?\/(?=https:\/\/)/;
+
 function onSupplierSite(url, provider) {
   let u;
-  try { u = new URL(url); } catch { return false; }
+  try { u = new URL(url.replace(ARCHIVED, '')); } catch { return false; }
   const host = SHEET_HOSTS[provider];
   return u.protocol === 'https:' && (u.hostname === host || u.hostname.endsWith(`.${host}`));
 }
