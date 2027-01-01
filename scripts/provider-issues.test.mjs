@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
-import { providerIssues, providerRefIssues } from './provider-issues.mjs';
+import { energyMixIssues, providerIssues, providerRefIssues } from './provider-issues.mjs';
 
 const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 const ajv = new Ajv({ allErrors: true, strict: false });
@@ -70,4 +70,25 @@ test('energy mix: each year and each source is listed once, and shares cannot ex
   assert.deepEqual(issues({ ...mix, sources: [wind(10), wind(20)] }), ['energyMixes 2025: "wind" is listed twice']);
   assert.deepEqual(issues({ ...mix, sources: [wind(60), gas(40.4)] }), []);
   assert.deepEqual(issues({ ...mix, sources: [wind(60), gas(60)] }), ['energyMixes 2025: shares add up to 120.00 %']);
+});
+
+const planMixes = read('../schema/v1/tariff.schema.json').properties.meta.properties.energyMixes;
+
+test('energy mix of a plan: same sources and figures as that of a provider', () => {
+  const { description: _, ...url } = planMixes.items.properties.sourceUrl;
+  const provider = read('../schema/v1/provider.schema.json').properties.energyMixes.items.properties;
+  assert.deepEqual(planMixes.items.properties.sources, provider.sources);
+  assert.deepEqual(planMixes.items.properties.co2GramsPerKwh, provider.co2GramsPerKwh);
+  assert.deepEqual(planMixes.items.properties.nuclearWasteGramsPerKwh, provider.nuclearWasteGramsPerKwh);
+  assert.deepEqual(url, { type: 'string', format: 'uri', pattern: provider.sourceUrl.pattern });
+});
+
+test('energy mix of a plan: the year is optional, and listed once like the others', () => {
+  const sources = [{ source: 'other-green', percentage: 100 }];
+  const validateMixes = ajv.compile(planMixes);
+  assert.ok(validateMixes([{ sources }, { year: 2025, sources }]), JSON.stringify(validateMixes.errors));
+  for (const bad of [[], [{ year: 2025 }], [{ sources: [] }], [{ sources, green: true }]])
+    assert.equal(validateMixes(bad), false, JSON.stringify(bad));
+  assert.deepEqual(energyMixIssues([{ sources }, { year: 2025, sources }]), []);
+  assert.deepEqual(energyMixIssues([{ sources }, { sources }]), ['energyMixes: without a year is listed twice']);
 });

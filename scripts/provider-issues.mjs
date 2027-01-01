@@ -19,12 +19,14 @@ export function providerIssues(path, provider) {
 // Published shares are rounded, so a full mix can add up to slightly more than 100.
 const MAX_TOTAL_PERCENT = 101;
 
-function energyMixIssues(mixes) {
-  const issues = repeated(mixes.map((m) => m.year)).map((y) => `energyMixes: ${y} is listed twice`);
+/** The same rules for the mixes of a provider and of a plan, where the year is optional. */
+export function energyMixIssues(mixes) {
+  const label = (year) => year ?? 'without a year';
+  const issues = repeated(mixes.map((m) => m.year)).map((y) => `energyMixes: ${label(y)} is listed twice`);
   for (const { year, sources } of mixes) {
-    for (const s of repeated(sources.map((x) => x.source))) issues.push(`energyMixes ${year}: "${s}" is listed twice`);
+    for (const s of repeated(sources.map((x) => x.source))) issues.push(`energyMixes ${label(year)}: "${s}" is listed twice`);
     const total = sources.reduce((sum, s) => sum + s.percentage, 0);
-    if (total > MAX_TOTAL_PERCENT) issues.push(`energyMixes ${year}: shares add up to ${total.toFixed(2)} %`);
+    if (total > MAX_TOTAL_PERCENT) issues.push(`energyMixes ${label(year)}: shares add up to ${total.toFixed(2)} %`);
   }
   return issues;
 }

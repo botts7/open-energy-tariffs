@@ -61,6 +61,40 @@
         "verified": { "type": "boolean", "default": false, "description": "Confirmed against an authoritative source/bill." },
         "verifiedAgainst": { "type": "string", "description": "Evidence for verified=true: source URL or 'own bill'." },
         "notes": { "type": "string" },
+        "energyMixes": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Where the electricity of this plan comes from, as the source states it for the plan itself: one item per year. Omit = unknown, never 0. For everything the retailer sells, use energyMixes in its provider record (provider.schema.json); don't copy it here.",
+          "items": {
+            "type": "object",
+            "required": ["sources"],
+            "additionalProperties": false,
+            "properties": {
+              "year": { "type": "integer", "minimum": 2000, "maximum": 2100, "description": "Year the electricity was supplied. Omit when the source gives a share without a year." },
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "description": "Published share of each source, each listed once. Shares may add up to less than 100.",
+                "items": {
+                  "type": "object",
+                  "required": ["source", "percentage"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "enum": ["nuclear", "coal", "gas", "oil", "other-fossil", "solar", "wind", "water", "biomass", "geothermal", "other-green"],
+                      "description": "other-fossil and other-green hold only what the retailer does not break down."
+                    },
+                    "percentage": { "type": "number", "minimum": 0, "maximum": 100 }
+                  }
+                }
+              },
+              "co2GramsPerKwh": { "type": "number", "minimum": 0 },
+              "nuclearWasteGramsPerKwh": { "type": "number", "minimum": 0, "description": "In grams: 2 mg/kWh is 0.002." },
+              "sourceUrl": { "type": "string", "format": "uri", "pattern": "^https?://", "description": "Page or document that gives this mix. Omit when it is meta.sourceUrl." }
+            }
+          }
+        },
         "coverage": {
           "type": "object",
           "description": "Geographic coverage, for mapping a plan to where it applies. Each field is a join key to published boundary data (postcodes->POA polygons, gsp->DNO areas, utilityId->service territories).",
