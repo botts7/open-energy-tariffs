@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "EWD",
     "provider": "EWD",
+    "providerId": "ch-ewd",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

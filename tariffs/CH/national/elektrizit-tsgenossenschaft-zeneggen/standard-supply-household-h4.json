@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektrizitätsgenossenschaft Zeneggen",
     "provider": "Elektrizitätsgenossenschaft Zeneggen",
+    "providerId": "ch-elektrizitatsgenossenschaft-zeneggen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

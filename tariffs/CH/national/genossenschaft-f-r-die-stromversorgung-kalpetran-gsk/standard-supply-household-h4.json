@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Genossenschaft für die Stromversorgung Kalpetran GSK",
     "provider": "Genossenschaft für die Stromversorgung Kalpetran GSK",
+    "providerId": "ch-genossenschaft-fur-die-stromversorgung-kalpetran-gsk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

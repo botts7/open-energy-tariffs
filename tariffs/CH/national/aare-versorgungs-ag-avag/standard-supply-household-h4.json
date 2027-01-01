@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Aare Versorgungs AG (AVAG)",
     "provider": "Aare Versorgungs AG (AVAG)",
+    "providerId": "ch-aare-versorgungs-ag-avag",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Genossenschaft Baldingen",
     "provider": "Elektra Genossenschaft Baldingen",
+    "providerId": "ch-elektra-genossenschaft-baldingen",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

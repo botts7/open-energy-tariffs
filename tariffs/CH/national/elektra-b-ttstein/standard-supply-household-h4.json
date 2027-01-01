@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra Böttstein",
     "provider": "Elektra Böttstein",
+    "providerId": "ch-elektra-bottstein",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

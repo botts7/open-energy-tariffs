@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektra-Korporation Schachen-Reute",
     "provider": "Elektra-Korporation Schachen-Reute",
+    "providerId": "ch-elektra-korporation-schachen-reute",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

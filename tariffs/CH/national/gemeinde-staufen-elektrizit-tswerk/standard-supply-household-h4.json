@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Gemeinde Staufen, Elektrizitätswerk",
     "provider": "Gemeinde Staufen, Elektrizitätswerk",
+    "providerId": "ch-gemeinde-staufen-elektrizitatswerk",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",

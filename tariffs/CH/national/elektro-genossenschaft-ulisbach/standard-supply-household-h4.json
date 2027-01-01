@@ -5,6 +5,7 @@
     "country": "CH",
     "distributor": "Elektro-Genossenschaft Ulisbach",
     "provider": "Elektro-Genossenschaft Ulisbach",
+    "providerId": "ch-elektro-genossenschaft-ulisbach",
     "plan": "Standard supply (household H4)",
     "currency": "CHF",
     "unit": "kWh",
