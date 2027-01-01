@@ -10,6 +10,7 @@
     "plan": "Indigo Power Retail - Energy Shapers Plan Ausgrid",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

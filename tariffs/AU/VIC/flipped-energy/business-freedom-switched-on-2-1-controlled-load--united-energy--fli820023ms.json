@@ -10,6 +10,7 @@
     "plan": "Business Freedom Switched On 2.1! Controlled Load",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Business Choice",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

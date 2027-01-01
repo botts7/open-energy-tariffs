@@ -10,6 +10,7 @@
     "plan": "Business Balance Plan 12 - Peak Only",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

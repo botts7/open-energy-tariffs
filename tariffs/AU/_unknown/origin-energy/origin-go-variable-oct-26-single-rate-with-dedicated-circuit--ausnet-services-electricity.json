@@ -9,6 +9,7 @@
     "plan": "Origin Go Variable - Oct'26 (Single Rate with Dedicated Circuit)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

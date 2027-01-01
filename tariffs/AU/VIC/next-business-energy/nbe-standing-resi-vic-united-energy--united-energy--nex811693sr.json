@@ -10,6 +10,7 @@
     "plan": "NBE Standing Resi VIC United Energy",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

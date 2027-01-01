@@ -10,6 +10,7 @@
     "plan": "GLOHOME Residential (Flexible RESELE CTL)-SAPN",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

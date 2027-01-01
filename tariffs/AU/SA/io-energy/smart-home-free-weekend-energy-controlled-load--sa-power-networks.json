@@ -10,6 +10,7 @@
     "plan": "Smart Home | Free weekend energy | Controlled load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

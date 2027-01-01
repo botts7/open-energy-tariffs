@@ -10,6 +10,7 @@
     "plan": "Freedom Business Monthly Demand Low Voltage",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

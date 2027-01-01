@@ -10,6 +10,7 @@
     "plan": "Tariff 22E and Tariff 33",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

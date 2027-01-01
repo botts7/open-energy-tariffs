@@ -10,6 +10,7 @@
     "plan": "CovaU Basics Residential TOU (EA025)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

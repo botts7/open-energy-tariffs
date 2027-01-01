@@ -10,6 +10,7 @@
     "plan": "Residential Smart Saver - 3rd Party",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

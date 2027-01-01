@@ -10,6 +10,7 @@
     "plan": "Blue Lightning 2026 0-10",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

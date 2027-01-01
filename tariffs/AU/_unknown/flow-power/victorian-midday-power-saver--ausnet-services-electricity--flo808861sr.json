@@ -9,6 +9,7 @@
     "plan": "Victorian Midday Power Saver",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

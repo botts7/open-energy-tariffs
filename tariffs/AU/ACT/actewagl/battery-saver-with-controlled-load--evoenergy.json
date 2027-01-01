@@ -10,6 +10,7 @@
     "plan": "Battery Saver with controlled load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

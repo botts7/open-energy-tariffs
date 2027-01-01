@@ -10,6 +10,7 @@
     "plan": "CovaU Basics Business TOU 5-Day",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Origin Business Affinity Variable - Electricity Wizard - Oct'26 (Business Transitional Demand)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

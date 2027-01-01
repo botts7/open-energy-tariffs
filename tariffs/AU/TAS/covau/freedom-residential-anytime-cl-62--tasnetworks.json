@@ -10,6 +10,7 @@
     "plan": "Freedom Residential Anytime + CL(62)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

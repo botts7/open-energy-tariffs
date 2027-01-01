@@ -9,6 +9,7 @@
     "plan": "GloBird  STANDING OFFER Small Business (Flat Rate With Controlled Load)-AusNet Services (electricity)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

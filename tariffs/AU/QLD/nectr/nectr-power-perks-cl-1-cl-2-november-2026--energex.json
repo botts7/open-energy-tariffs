@@ -10,6 +10,7 @@
     "plan": "Nectr Power Perks + CL 1 & CL 2 - November 2026",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

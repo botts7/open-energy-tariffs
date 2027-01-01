@@ -10,6 +10,7 @@
     "plan": "Standard Residential Single Rate + Heating & Hot Water",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

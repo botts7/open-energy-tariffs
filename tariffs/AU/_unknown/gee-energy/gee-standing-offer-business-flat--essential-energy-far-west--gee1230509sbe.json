@@ -9,6 +9,7 @@
     "plan": "GEE Standing Offer Business Flat",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "GloBird  STANDING OFFER Small Business (Flat Rate Without Controlled Load)-Jemena",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

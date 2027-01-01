@@ -9,6 +9,7 @@
     "plan": "GLOHOME Residential (Flexible Rate CTL Load)-Essential",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

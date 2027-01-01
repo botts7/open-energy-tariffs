@@ -10,6 +10,7 @@
     "plan": "Business Smart Saver (No Exit Fee)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

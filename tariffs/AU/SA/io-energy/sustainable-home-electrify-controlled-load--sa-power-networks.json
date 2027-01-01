@@ -10,6 +10,7 @@
     "plan": "Sustainable Home (Electrify) | Controlled load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

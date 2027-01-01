@@ -9,6 +9,7 @@
     "plan": "Business TOU daytime economy",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "VIC _ ENGIE Business Essentials Elec",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

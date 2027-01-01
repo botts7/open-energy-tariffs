@@ -10,6 +10,7 @@
     "plan": "Blue Pulse 11-40",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

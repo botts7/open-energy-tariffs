@@ -10,6 +10,7 @@
     "plan": "Freedom Residential Single Demand + CL1CL2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

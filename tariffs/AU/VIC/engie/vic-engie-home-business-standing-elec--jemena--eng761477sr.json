@@ -10,6 +10,7 @@
     "plan": "VIC ENGIE Home Business Standing elec",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

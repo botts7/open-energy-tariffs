@@ -9,6 +9,7 @@
     "plan": "HomeDeal Next - Time of Use + CL",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Solstice Scoreboard Irrigation",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

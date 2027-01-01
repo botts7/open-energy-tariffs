@@ -10,6 +10,7 @@
     "plan": "Home with 25% off supply & usage - Compare & Connect",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

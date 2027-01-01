@@ -9,6 +9,7 @@
     "plan": "Standing Offer Flat Rate (TOU Interval)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

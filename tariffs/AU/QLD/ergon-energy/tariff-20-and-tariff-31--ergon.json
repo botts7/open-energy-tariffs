@@ -10,6 +10,7 @@
     "plan": "Tariff 20 and Tariff 31",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

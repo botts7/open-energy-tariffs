@@ -10,6 +10,7 @@
     "plan": "My Connect - home 15% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

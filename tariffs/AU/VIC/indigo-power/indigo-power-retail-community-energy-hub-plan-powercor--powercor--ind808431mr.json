@@ -10,6 +10,7 @@
     "plan": "Indigo Power Retail - Community Energy Hub Plan Powercor",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

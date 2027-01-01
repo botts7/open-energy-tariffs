@@ -9,6 +9,7 @@
     "plan": "Balance Plan - Resi Connections (5 day TOU Interval)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

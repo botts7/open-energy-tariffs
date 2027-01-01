@@ -9,6 +9,7 @@
     "plan": "Red Qantas Business Plus (TOU Interval)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

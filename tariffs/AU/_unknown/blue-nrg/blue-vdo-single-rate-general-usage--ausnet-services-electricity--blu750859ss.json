@@ -9,6 +9,7 @@
     "plan": "Blue VDO Single Rate (General Usage)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

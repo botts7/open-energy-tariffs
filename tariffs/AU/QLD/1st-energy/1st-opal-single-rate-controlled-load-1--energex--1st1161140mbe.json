@@ -10,6 +10,7 @@
     "plan": "1st Opal - Single Rate + Controlled Load 1",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

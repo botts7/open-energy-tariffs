@@ -10,6 +10,7 @@
     "plan": "Origin Business Affinity Variable - Comparable- Oct'26 (Single Rate)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

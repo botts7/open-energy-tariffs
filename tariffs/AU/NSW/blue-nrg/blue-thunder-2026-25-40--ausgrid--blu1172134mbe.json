@@ -10,6 +10,7 @@
     "plan": "Blue Thunder 2026 25-40",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Standing Offer Business - 7 Day Time of Use",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

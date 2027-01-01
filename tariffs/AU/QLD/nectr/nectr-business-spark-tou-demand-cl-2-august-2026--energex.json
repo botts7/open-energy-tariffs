@@ -10,6 +10,7 @@
     "plan": "Nectr Business Spark TOU Demand + CL 2 - August 2026",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

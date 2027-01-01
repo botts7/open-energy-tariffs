@@ -9,6 +9,7 @@
     "plan": "The Free 4 Plan - OCT2026",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Standing Offer - Tariff 93 and 62, Residential",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

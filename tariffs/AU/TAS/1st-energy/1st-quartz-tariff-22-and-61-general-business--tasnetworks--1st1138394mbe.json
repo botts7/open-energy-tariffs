@@ -10,6 +10,7 @@
     "plan": "1st Quartz - Tariff 22 and 61, General Business",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

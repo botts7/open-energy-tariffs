@@ -10,6 +10,7 @@
     "plan": "Residential Flat rate (Light & Power)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Hobart",
     "source": "cdr",

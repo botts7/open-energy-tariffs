@@ -10,6 +10,7 @@
     "plan": "BusinessDeal Flex - Two Period Time of Use + CL",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

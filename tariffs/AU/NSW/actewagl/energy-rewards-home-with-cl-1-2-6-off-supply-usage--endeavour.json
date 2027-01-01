@@ -10,6 +10,7 @@
     "plan": "Energy Rewards -home with CL 1&2 6% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "Business Electricity Rewards LV KVA demand 12%",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

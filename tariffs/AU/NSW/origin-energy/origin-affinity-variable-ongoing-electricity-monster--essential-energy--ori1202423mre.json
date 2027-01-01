@@ -10,6 +10,7 @@
     "plan": "Origin Affinity Variable Ongoing - Electricity Monster",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

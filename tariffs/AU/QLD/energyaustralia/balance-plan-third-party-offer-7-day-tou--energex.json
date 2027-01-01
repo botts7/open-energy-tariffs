@@ -10,6 +10,7 @@
     "plan": "Balance Plan - Third Party Offer - 7 Day TOU",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

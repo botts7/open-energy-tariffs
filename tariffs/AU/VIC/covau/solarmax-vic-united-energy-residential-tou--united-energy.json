@@ -10,6 +10,7 @@
     "plan": "SolarMax VIC United Energy Residential TOU",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "My Connect - seasonal TOU + CL 2 15% off supply & usage",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

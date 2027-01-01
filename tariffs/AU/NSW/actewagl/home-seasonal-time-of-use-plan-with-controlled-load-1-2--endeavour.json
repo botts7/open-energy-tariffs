@@ -10,6 +10,7 @@
     "plan": "Home seasonal time-of-use plan with controlled load 1&2",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

@@ -10,6 +10,7 @@
     "plan": "VIC Seniors Offer - Peak Only",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

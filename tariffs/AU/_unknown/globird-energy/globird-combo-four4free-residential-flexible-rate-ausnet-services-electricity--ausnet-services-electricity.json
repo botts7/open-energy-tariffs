@@ -9,6 +9,7 @@
     "plan": "GloBird  Combo FOUR4FREE Residential (Flexible Rate) AusNet Services (electricity)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

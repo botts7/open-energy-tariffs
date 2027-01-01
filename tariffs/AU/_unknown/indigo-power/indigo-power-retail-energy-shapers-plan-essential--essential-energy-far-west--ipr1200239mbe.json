@@ -9,6 +9,7 @@
     "plan": "Indigo Power Retail - Energy Shapers Plan Essential",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

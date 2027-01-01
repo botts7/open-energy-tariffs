@@ -10,6 +10,7 @@
     "plan": "SolarBalance Choice - Demand Single Rate + CL",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

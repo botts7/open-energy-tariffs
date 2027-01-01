@@ -10,6 +10,7 @@
     "plan": "1st Quartz - Single Rate + Controlled Load",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

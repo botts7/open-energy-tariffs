@@ -10,6 +10,7 @@
     "plan": "Standing Offer: TOU Small Business",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

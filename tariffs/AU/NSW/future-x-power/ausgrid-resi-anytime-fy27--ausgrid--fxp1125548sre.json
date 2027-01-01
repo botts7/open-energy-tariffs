@@ -10,6 +10,7 @@
     "plan": "Ausgrid - RESI Anytime FY27",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

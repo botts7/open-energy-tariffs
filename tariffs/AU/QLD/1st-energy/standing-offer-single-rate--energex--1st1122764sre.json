@@ -10,6 +10,7 @@
     "plan": "Standing Offer - Single Rate",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",

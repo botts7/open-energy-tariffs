@@ -10,6 +10,7 @@
     "plan": "Business Smart Saver - 3rd Party (No Exit Fee)",
     "customerType": "business",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

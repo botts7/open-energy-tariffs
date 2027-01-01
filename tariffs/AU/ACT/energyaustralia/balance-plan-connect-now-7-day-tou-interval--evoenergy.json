@@ -10,6 +10,7 @@
     "plan": "Balance Plan - Connect Now (7 day TOU Interval)",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Sydney",
     "source": "cdr",

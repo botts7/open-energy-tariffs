@@ -10,6 +10,7 @@
     "plan": "Resi Standing Offer (Flexible Rate Energy CTL)-Energex",
     "customerType": "residential",
     "currency": "AUD",
+    "taxBasis": "excluded",
     "unit": "kWh",
     "timezone": "Australia/Brisbane",
     "source": "cdr",
