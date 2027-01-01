@@ -134,6 +134,7 @@ export function mapTrvRecord(rec, opts = {}) {
     country: 'FR',
     distributor,
     provider,
+    providerId: 'fr-edf', // providers/FR/edf.json
     plan: planName,
     currency: 'EUR',
     unit: 'kWh',
