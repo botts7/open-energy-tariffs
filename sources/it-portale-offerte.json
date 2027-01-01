@@ -1,0 +1,12 @@
+{
+  "country": "IT",
+  "name": "Portale Offerte (Acquirente Unico / ARERA)",
+  "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+  "docsUrl": "https://www.ilportaleofferte.it/portaleOfferte/resources/cms/documents/0454630f91f697f68d9613308b0803dc.pdf",
+  "format": "xml",
+  "licence": "open-gov",
+  "licenceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/informazioni-legali.page",
+  "attribution": "Portale Offerte",
+  "contact": "@juherr",
+  "notes": "Licence value proposed, to be confirmed by the maintainer (issue #140): the legal notice names no standard licence. It says the use of the data in the \"Open data\" section is free and that the source must be cited as \"Portale Offerte\"; logos and trademarks are excluded. sourceUrl is the page that links the daily files, because their names carry the date. Only fixed-price offers for homes, sold nationwide, are imported, and only the seller's own prices: dispatching, network and system charges, excise and VAT are not included."
+}

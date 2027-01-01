@@ -1,0 +1,205 @@
+// Pure mapping: Portale Offerte free-market offers -> canonical v1 entries (Italy).
+//
+// Only fixed-price offers for homes, sold nationwide, whose price is fully described by codes
+// the operator documents (README.md). Everything else is left out and counted by reason.
+//
+// Price scope: the seller's own components. Dispatching, network and system charges, excise
+// and VAT are set by others and are not in these entries.
+
+import { slug as asciiSlug, round, assignRoles } from '../_lib/canonical.mjs';
+import { DATA_PAGE } from './fetch.mjs';
+
+const weekdayF1 = { days: 'weekday', from: '08:00', to: '19:00', band: 'f1' };
+/** TIPOLOGIA_FASCE -> the bands a price per kWh must have (FASCIA_COMPONENTE), and when they apply. */
+const BAND_TYPES = {
+  '01': { label: 'monorario', bands: [['01']] },
+  '91': {
+    label: 'biorario',
+    bands: [['01', 'f1', 'F1'], ['91', 'f23', 'F23']],
+    schedule: [
+      weekdayF1,
+      { days: 'weekday', from: '00:00', to: '08:00', band: 'f23' },
+      { days: 'weekday', from: '19:00', to: '24:00', band: 'f23' },
+      { days: 'weekend', from: '00:00', to: '24:00', band: 'f23' },
+    ],
+  },
+  '03': {
+    label: 'triorario',
+    bands: [['01', 'f1', 'F1'], ['02', 'f2', 'F2'], ['03', 'f3', 'F3']],
+    schedule: [
+      weekdayF1,
+      { days: 'weekday', from: '07:00', to: '08:00', band: 'f2' },
+      { days: 'weekday', from: '19:00', to: '23:00', band: 'f2' },
+      { days: 'weekday', from: '00:00', to: '07:00', band: 'f3' },
+      { days: 'weekday', from: '23:00', to: '24:00', band: 'f3' },
+      { days: ['sat'], from: '07:00', to: '23:00', band: 'f2' },
+      { days: ['sat'], from: '00:00', to: '07:00', band: 'f3' },
+      { days: ['sat'], from: '23:00', to: '24:00', band: 'f3' },
+      { days: ['sun'], from: '00:00', to: '24:00', band: 'f3' },
+    ],
+  },
+};
+
+// MACROAREA -> the unit its price must have: 01 = EUR/year, 03 = EUR/kWh.
+const UNIT = { '01': '01', '02': '03', '04': '03', '06': '03' };
+const ENERGY = new Set(['04', '06']); // energy, and energy from renewable sources
+
+/** kebab-case slug that keeps accented letters. */
+export const slug = (s) => asciiSlug(String(s ?? '').normalize('NFD').replace(/\p{M}/gu, ''));
+
+/** "23/12/2026_00:00:00" -> "2026-12-23" */
+export const day = (s) => {
+  const m = /^(\d{2})\/(\d{2})\/(\d{4})_/.exec(s ?? '');
+  return m ? `${m[3]}-${m[2]}-${m[1]}` : undefined;
+};
+
+/** Every occurrence of the element at a path: at(offer, 'ValiditaOfferta', 'DATA_FINE'). */
+const at = (node, ...path) => path.reduce((nodes, tag) => nodes.flatMap((n) => n?.[tag] ?? []), [node]);
+const limit = (offer, tag) => Number(at(offer, 'CaratteristicheOfferta', tag)[0]) || 0; // 0 = no limit
+
+class Skip extends Error {}
+const skip = (reason) => { throw new Skip(reason); };
+
+/** Yearly fee and price per band. Throws Skip on anything the codes above do not cover. */
+function prices(offer, type) {
+  let yearly = 0, hasFee = false, hasEnergy = false;
+  const perBand = Object.fromEntries(type.bands.map(([b]) => [b, 0]));
+  for (const component of at(offer, 'ComponenteImpresa')) {
+    const [kind] = at(component, 'TIPOLOGIA'), [area] = at(component, 'MACROAREA');
+    const ranges = at(component, 'IntervalloPrezzi');
+    if (kind !== '01') skip(`component type (TIPOLOGIA) ${kind}: meaning not documented in the sources read`);
+    if (!Object.hasOwn(UNIT, area)) skip(`component area (MACROAREA) ${area} not supported`);
+    if (ranges.some((r) => r.CONSUMO_DA || r.CONSUMO_A)) skip('price depends on consumption');
+    if (ranges.some((r) => r.PeriodoValidita)) skip('price changes during the contract');
+    for (const r of ranges) {
+      const raw = at(r, 'PREZZO')[0], price = Number(raw);
+      if (at(r, 'UNITA_MISURA')[0] !== UNIT[area]) skip(`unexpected unit for component area ${area}`);
+      if (!raw || !Number.isFinite(price) || price < 0) skip('missing or negative price');
+      if (UNIT[area] === '01') { yearly += price; hasFee = true; }
+    }
+    if (UNIT[area] === '03') {
+      const bands = ranges.map((r) => at(r, 'FASCIA_COMPONENTE')[0]);
+      if ([...bands].sort().join() !== Object.keys(perBand).sort().join()) skip('bands of a price do not match the band type');
+      ranges.forEach((r, i) => { perBand[bands[i]] += Number(at(r, 'PREZZO')[0]); });
+      if (ENERGY.has(area)) hasEnergy = true;
+    }
+  }
+  const rates = Object.values(perBand);
+  if (!hasEnergy || rates.some((r) => r <= 0)) skip('no energy price');
+  if (!hasFee) skip('no fixed fee');
+  // One band at a fraction of the others is a slip in the seller's file, not a price.
+  if (Math.min(...rates) < Math.max(...rates) / 4) skip('one band far below the others (likely a typing error)');
+  return { yearly, perBand };
+}
+
+/** Map one offer, or throw a Skip whose message is the reason it is left out. */
+function mapOffer(offer, sellers, { today, updated }) {
+  const detail = (tag) => at(offer, 'DettaglioOfferta', tag)[0];
+  if (detail('TIPO_CLIENTE') !== '01') skip('not for homes');
+  if (detail('TIPO_OFFERTA') !== '01') skip('not a fixed price');
+  if (at(offer, 'RiferimentiPrezzoEnergia').length) skip('declared fixed, but refers to a price index');
+  const from = day(at(offer, 'ValiditaOfferta', 'DATA_INIZIO')[0]), to = day(at(offer, 'ValiditaOfferta', 'DATA_FINE')[0]);
+  if (!from || !to) skip('no subscription dates');
+  if (from > today || to < today) skip('not on offer today');
+  if (detail('OFFERTA_SINGOLA') !== 'SI') skip('not sold on its own');
+  if (![undefined, '03'].includes(detail('DOMESTICO_RESIDENTE'))) skip('only for main homes, or only for second homes');
+  if (at(offer, 'ZoneOfferta').some((z) => z !== '')) skip('not nationwide');
+  if (limit(offer, 'CONSUMO_MIN') || limit(offer, 'CONSUMO_MAX')) skip('only for some levels of consumption');
+  if (at(offer, 'ComponentiRegolate', 'CODICE').length) skip('adds a regulated component');
+  const dispatching = at(offer, 'Dispacciamento');
+  if (dispatching.length !== 1 || dispatching[0].TIPO_DISPACCIAMENTO?.[0] !== '14' || Number(dispatching[0].VALORE_DISP?.[0] ?? 0))
+    skip('dispatching charge other than the standard one (type 14)');
+  const code = at(offer, 'TipoPrezzo', 'TIPOLOGIA_FASCE')[0];
+  if (!Object.hasOwn(BAND_TYPES, code)) skip(`band type (TIPOLOGIA_FASCE) ${code} not supported`);
+  const type = BAND_TYPES[code];
+  const { yearly, perBand } = prices(offer, type);
+  const provider = sellers.get(at(offer, 'IdentificativiOfferta', 'PIVA_UTENTE')[0]);
+  if (!provider) skip('seller not named in the files');
+
+  const plan = `${detail('NOME_OFFERTA').replace(/\s+/g, ' ')} (${type.label})`;
+  const months = Number(detail('DURATA'));
+  const power = [['from', limit(offer, 'POTENZA_MIN')], ['up to', limit(offer, 'POTENZA_MAX')]].filter(([, kw]) => kw > 0);
+  const notes = [
+    'Source: Portale Offerte.',
+    "Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses.",
+    'NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff.',
+    `For contracts signed from ${from} to ${to}.`,
+    months > 0 ? `Contract length stated by the seller: ${months} months.` : '',
+    power.length ? `Only for a contracted power ${power.map((p) => p.join(' ')).join(' ')} kW.` : '',
+    at(offer, 'Sconto').length ? 'The seller also lists discounts or bonuses, which are not included.' : '',
+    at(offer, 'ProdottiServiziAggiuntivi').length ? 'The seller also lists additional products or services, which are not included.' : '',
+    type.schedule ? `On Italian national public holidays the whole day is charged at the ${type.bands.at(-1)[2]} price, which the schedule cannot express.` : '',
+  ].filter(Boolean).join(' ');
+
+  const kwh = (n) => round(n, 8);
+  return {
+    meta: {
+      id: ['it', provider, plan].map(slug).join('-'),
+      schemaVersion: '1',
+      country: 'IT',
+      provider,
+      plan,
+      customerType: 'residential',
+      currency: 'EUR',
+      taxBasis: 'excluded',
+      unit: 'kWh',
+      timezone: 'Europe/Rome',
+      source: 'other',
+      sourceUrl: DATA_PAGE,
+      license: 'other',
+      sourceId: at(offer, 'IdentificativiOfferta', 'COD_OFFERTA')[0],
+      updated,
+      verified: false,
+      notes,
+      coverage: { national: true },
+    },
+    tariff: {
+      kind: type.schedule ? 'tou' : 'flat',
+      validFrom: from,
+      // Eight decimals give the yearly fee back; the PII scan takes ten digits for a meter number.
+      supply: { daily: round(yearly / 365, 8) },
+      import: type.schedule
+        ? {
+            bands: assignRoles(type.bands.map(([b, id, name]) => ({ id, name, rate: kwh(perBand[b]) }))),
+            schedule: type.schedule,
+          }
+        : { flatRate: kwh(perBand['01']) },
+    },
+  };
+}
+
+/**
+ * All the entries of the files, and how many offers were left out for each reason.
+ * A seller can have several offers of one name on sale: the one on sale since the latest date
+ * is kept, and none of them when two with different terms start that day.
+ */
+export function mapOffers({ offers, sellers }, { today, updated = today }) {
+  const byId = new Map(), skipped = {};
+  const count = (reason, n = 1) => { if (n) skipped[reason] = (skipped[reason] || 0) + n; };
+  for (const offer of offers) {
+    try {
+      const entry = mapOffer(offer, sellers, { today, updated });
+      byId.set(entry.meta.id, [...(byId.get(entry.meta.id) ?? []), entry]);
+    } catch (e) {
+      if (!(e instanceof Skip)) throw e;
+      count(e.message);
+    }
+  }
+  const entries = [];
+  const terms = ({ meta: { sourceId, ...meta }, tariff }) => JSON.stringify([meta, tariff]);
+  for (const same of byId.values()) {
+    const start = same.map((e) => e.tariff.validFrom).sort().at(-1);
+    const latest = same.filter((e) => e.tariff.validFrom === start).sort((a, b) => (a.meta.sourceId < b.meta.sourceId ? -1 : 1));
+    count('older version of an offer of the same name', same.length - latest.length);
+    if (new Set(latest.map(terms)).size > 1) { count('same name and start date as another offer, different terms', latest.length); continue; }
+    count('same offer listed twice', latest.length - 1);
+    entries.push(latest[0]);
+  }
+  return { entries, skipped };
+}
+
+/** Stored plans of this importer that today's files did not return. */
+export function notReturned(stored, entries) {
+  const returned = new Set(entries.map((e) => e.meta.id));
+  return stored.filter(({ meta }) => meta.sourceUrl === DATA_PAGE && !returned.has(meta.id)).map(({ meta }) => meta.id).sort();
+}
