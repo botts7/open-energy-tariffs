@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
-import { mapCatalogue, mapOffer, parisDay, skipReason, slug } from './map.mjs';
+import { warning } from '../_lib/warn.mjs';
+import { mapCatalogue, mapOffer, notReturned, parisDay, skipReason, slug } from './map.mjs';
 
 // The shape of the real answer, with invented prices.
 const conventions = {
@@ -96,4 +97,16 @@ test('output validates against schema/v1', () => {
   addFormats(ajv);
   const validate = ajv.compile(JSON.parse(readFileSync(new URL('../../schema/v1/tariff.schema.json', import.meta.url), 'utf8')));
   for (const entry of run([row(), hpHc()]).entries) assert.ok(validate(entry), JSON.stringify(validate.errors, null, 2));
+});
+
+test('stored plans that the import no longer returns are listed, and only its own', () => {
+  const stored = [mapOffer(row(), 'Plenitude'), mapOffer(hpHc(), 'Plenitude'), { meta: { id: 'fr-edf', notes: 'Source: CRE' } }, { meta: { id: 'no-notes' } }];
+  assert.deepEqual(notReturned(stored, [stored[0]]), [stored[1].meta.id]);
+  assert.deepEqual(notReturned(stored, run([row(), hpHc()], '2027-01-04').entries), []);
+  assert.equal(notReturned(stored, run([row(), hpHc()], '2027-01-05').entries).length, 2);
+});
+
+test('a warning stays on one line in GitHub Actions', () => {
+  assert.equal(warning('5 %\n::error::x', { actions: true }), '::warning::5 %25%0A::error::x');
+  assert.equal(warning('x', { actions: false }), '  WARNING x');
 });
