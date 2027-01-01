@@ -11,6 +11,7 @@
 // Licence: CC-BY 4.0 (Energinet / Energi Data Service) -> license:"CC-BY-4.0".
 
 import { slug, money, round, hoursToIntervals, assignRoles } from '../_lib/canonical.mjs';
+import { knownProviderId } from '../_lib/providers.mjs';
 
 export { slug, money };
 
@@ -39,7 +40,7 @@ export function buildFromHourlyPrices(prices) {
  * Map one normalised DatahubPricelist record into a canonical v1 entry.
  * @param {object} rec { chargeOwner, chargeOwnerShort, description, chargeTypeCode,
  *                       validFrom, prices:[24] }
- * @param {object} [opts] { updated:'YYYY-MM-DD' }
+ * @param {object} [opts] { updated:'YYYY-MM-DD', providerIds: Set of known record ids }
  */
 export function mapPricelistRecord(rec, opts = {}) {
   const prices = rec.prices || [];
@@ -61,12 +62,14 @@ export function mapPricelistRecord(rec, opts = {}) {
 
   const id = ['dk', owner, planName].map(slug).filter(Boolean).join('-');
 
+  const providerId = knownProviderId('DK', owner, opts.providerIds);
   const meta = {
     id,
     schemaVersion: '1',
     country: 'DK',
     distributor: rec.chargeOwner || owner,
     provider: owner,
+    ...(providerId ? { providerId } : {}),
     plan: planName,
     currency: 'DKK',
     unit: 'kWh',

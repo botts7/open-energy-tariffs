@@ -16,6 +16,11 @@ test('maps the N1 "Nettarif C time" sample to the expected canonical entry', () 
   assert.deepEqual(mapPricelistRecord(sample, { updated: '2026-06-20' }), expected);
 });
 
+test('the grid areas of N1 point to one provider record', () => {
+  const sample = { ...read('fixtures/n1-nettarif-c-time.sample.json'), chargeOwnerShort: 'N1 A/S - 344' };
+  assert.equal(mapPricelistRecord(sample, { providerIds: new Set(['dk-n1']) }).meta.providerId, 'dk-n1');
+});
+
 test('uniform 24h prices collapse to a flat plan', () => {
   const rec = { chargeOwner: 'Radius', description: 'Nettarif C', validFrom: '2024-01-01', prices: Array(24).fill(0.33) };
   const got = mapPricelistRecord(rec, { updated: '2026-06-20' });

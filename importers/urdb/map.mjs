@@ -12,6 +12,7 @@
 // per-month seasonal variation are not modelled yet (a note is added when month
 // rows differ).
 import { slug, money, round, hoursToIntervals, assignRoles } from '../_lib/canonical.mjs';
+import { knownProviderId } from '../_lib/providers.mjs';
 
 const rowsEqual = (rows) => rows.every((r) => JSON.stringify(r) === JSON.stringify(rows[0]));
 
@@ -49,7 +50,7 @@ function mapSupply(item) {
 
 /**
  * @param {object} item  URDB rate item.
- * @param {object} [opts] { state, timezone, updated }
+ * @param {object} [opts] { state, timezone, updated, providerIds: Set of known record ids }
  * @returns {object} canonical entry
  */
 export function mapRate(item, opts = {}) {
@@ -100,12 +101,15 @@ export function mapRate(item, opts = {}) {
   const view = isUS ? 'USURDB' : 'IURDB';
   const coverage = item.eiaid != null ? { utilityId: String(item.eiaid) } : undefined;
 
+  const providerId = knownProviderId(country, provider, opts.providerIds);
+
   const meta = {
     id,
     schemaVersion: '1',
     country,
     ...(region ? { region } : {}),
     provider,
+    ...(providerId ? { providerId } : {}),
     plan: planName,
     currency: opts.currency || 'USD',
     unit: 'kWh',

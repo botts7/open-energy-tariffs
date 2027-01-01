@@ -101,6 +101,7 @@ export function mapTaipowerTou(rec, opts = {}) {
     schemaVersion: '1',
     country: 'TW',
     provider,
+    providerId: 'tw-taipower', // providers/TW/taipower.json
     plan: planName,
     currency: 'TWD',
     unit: 'kWh',

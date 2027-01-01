@@ -11,6 +11,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchRates } from './fetch.mjs';
 import { mapRate } from './map.mjs';
+import { loadProviderIds } from '../_lib/providers.mjs';
 import { slug } from '../_lib/canonical.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -33,11 +34,12 @@ const dry = Boolean(arg('dry', false));
 const items = await fetchRates({ ratesforutility, limit });
 console.log(`fetched ${items.length} URDB item(s)`);
 
+const providerIds = await loadProviderIds('US');
 const seen = new Set();
 let written = 0, skipped = 0;
 for (const item of items) {
   try {
-    const entry = mapRate(item, { state, timezone, currency, updated });
+    const entry = mapRate(item, { state, timezone, currency, updated, providerIds });
     if (seen.has(entry.meta.id)) { skipped++; continue; }
     seen.add(entry.meta.id);
     const region = entry.meta.region || '_unknown';

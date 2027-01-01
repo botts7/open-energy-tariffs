@@ -9,6 +9,7 @@
 // no conditions. Recorded as license:"other"; ElCom attributed as a courtesy.
 
 import { slug, money, round } from '../_lib/canonical.mjs';
+import { knownProviderId } from '../_lib/providers.mjs';
 
 export { slug, money };
 
@@ -18,10 +19,11 @@ const SOURCE_URL = 'https://www.strompreis.elcom.admin.ch/';
  * Map one ElCom operator record into a canonical v1 entry.
  * @param {object} rec { operator, period, category, totalRp, energyRp, gridRp,
  *                       aidfeeRp, fixCostChf, municipalities }  (prices in Rp/kWh)
- * @param {object} [opts] { updated:'YYYY-MM-DD' }
+ * @param {object} [opts] { updated:'YYYY-MM-DD', providerIds: Set of known record ids }
  */
 export function mapElcom(rec, opts = {}) {
   const provider = rec.operator;
+  const providerId = knownProviderId('CH', provider, opts.providerIds);
   const plan = 'Standard supply (household H4)';
 
   // ElCom "total" is the all-in price (energy + grid + surcharge + taxes), so it
@@ -49,6 +51,7 @@ export function mapElcom(rec, opts = {}) {
     country: 'CH',
     distributor: provider,
     provider,
+    ...(providerId ? { providerId } : {}),
     plan,
     currency: 'CHF',
     unit: 'kWh',
