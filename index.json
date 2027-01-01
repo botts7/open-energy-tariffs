@@ -87301,13 +87301,6 @@
   },
   "CH": {
     "": {
-      "Aare Versorgungs AG (AVAG)": [
-        {
-          "id": "ch-aare-versorgungs-ag-avag-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "AEW Energie AG": [
         {
           "id": "ch-aew-energie-ag-standard-supply-household-h4",
@@ -87770,13 +87763,6 @@
           "verified": false
         }
       ],
-      "Einwohnergemeinde Ins, Elektrizitätsversorgung": [
-        {
-          "id": "ch-einwohnergemeinde-ins-elektrizit-tsversorgung-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Einwohnergemeinde Kallnach, Stromversorgung": [
         {
           "id": "ch-einwohnergemeinde-kallnach-stromversorgung-standard-supply-household-h4",
@@ -87875,13 +87861,6 @@
           "verified": false
         }
       ],
-      "Einwohnergemeinde Siselen, Elektrizitätsversorgung": [
-        {
-          "id": "ch-einwohnergemeinde-siselen-elektrizit-tsversorgung-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Einwohnergemeinde Sisseln, Strom": [
         {
           "id": "ch-einwohnergemeinde-sisseln-strom-standard-supply-household-h4",
@@ -87973,13 +87952,6 @@
           "verified": false
         }
       ],
-      "Elektra Böttstein": [
-        {
-          "id": "ch-elektra-b-ttstein-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Elektra Berg SG, Stromversorgung": [
         {
           "id": "ch-elektra-berg-sg-stromversorgung-standard-supply-household-h4",
@@ -88032,13 +88004,6 @@
       "Elektra Genossenschaft Auw": [
         {
           "id": "ch-elektra-genossenschaft-auw-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Elektra Genossenschaft Baldingen": [
-        {
-          "id": "ch-elektra-genossenschaft-baldingen-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
@@ -88169,20 +88134,6 @@
           "verified": false
         }
       ],
-      "Elektra-Korporation Reute, Elektrische Energie": [
-        {
-          "id": "ch-elektra-korporation-reute-elektrische-energie-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Elektra-Korporation Schachen-Reute": [
-        {
-          "id": "ch-elektra-korporation-schachen-reute-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Elektra Luthern Genossenschaft": [
         {
           "id": "ch-elektra-luthern-genossenschaft-standard-supply-household-h4",
@@ -88246,13 +88197,6 @@
           "verified": false
         }
       ],
-      "Elektra Rüderswil Genossenschaft": [
-        {
-          "id": "ch-elektra-r-derswil-genossenschaft-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Elektra Reigoldswil Genossenschaft": [
         {
           "id": "ch-elektra-reigoldswil-genossenschaft-standard-supply-household-h4",
@@ -88277,13 +88221,6 @@
       "Elektra Schwanden i.E. Genossenschaft": [
         {
           "id": "ch-elektra-schwanden-i-e-genossenschaft-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Elektra Seeberg-Grasswil-Riedtwil Genossenschaft": [
-        {
-          "id": "ch-elektra-seeberg-grasswil-riedtwil-genossenschaft-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
@@ -88561,13 +88498,6 @@
           "verified": false
         }
       ],
-      "Elektrizitätsgenossenschaft Zeneggen": [
-        {
-          "id": "ch-elektrizit-tsgenossenschaft-zeneggen-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Elektrizitätsversorgung Altendorf AG": [
         {
           "id": "ch-elektrizit-tsversorgung-altendorf-ag-standard-supply-household-h4",
@@ -88788,13 +88718,6 @@
       "Elektro-Genossenschaft Oberrüti": [
         {
           "id": "ch-elektro-genossenschaft-oberr-ti-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Elektro-Genossenschaft Ulisbach": [
-        {
-          "id": "ch-elektro-genossenschaft-ulisbach-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
@@ -89191,13 +89114,6 @@
           "verified": false
         }
       ],
-      "EWD": [
-        {
-          "id": "ch-ewd-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "EWK Energie AG": [
         {
           "id": "ch-ewk-energie-ag-standard-supply-household-h4",
@@ -89443,13 +89359,6 @@
           "verified": false
         }
       ],
-      "Gemeinde Männedorf, Energieversorung": [
-        {
-          "id": "ch-gemeinde-m-nnedorf-energieversorung-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Gemeinde Mellingen, Elektrizitätsversorgung": [
         {
           "id": "ch-gemeinde-mellingen-elektrizit-tsversorgung-standard-supply-household-h4",
@@ -89569,13 +89478,6 @@
           "verified": false
         }
       ],
-      "Gemeinde Sevelen": [
-        {
-          "id": "ch-gemeinde-sevelen-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "Gemeinde Sils im Domleschg, Elektrizitätswerk": [
         {
           "id": "ch-gemeinde-sils-im-domleschg-elektrizit-tswerk-standard-supply-household-h4",
@@ -89600,13 +89502,6 @@
       "Gemeinde Stalden, Elektrizitätsversorgung": [
         {
           "id": "ch-gemeinde-stalden-elektrizit-tsversorgung-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Gemeinde Staufen, Elektrizitätswerk": [
-        {
-          "id": "ch-gemeinde-staufen-elektrizit-tswerk-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
@@ -89950,13 +89845,6 @@
       "Genossenschaft EW Romanshorn": [
         {
           "id": "ch-genossenschaft-ew-romanshorn-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Genossenschaft für die Stromversorgung Kalpetran GSK": [
-        {
-          "id": "ch-genossenschaft-f-r-die-stromversorgung-kalpetran-gsk-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
@@ -90878,13 +90766,6 @@
           "verified": false
         }
       ],
-      "Steiner Energie AG": [
-        {
-          "id": "ch-steiner-energie-ag-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
       "StWZ Energie AG": [
         {
           "id": "ch-stwz-energie-ag-standard-supply-household-h4",
@@ -91091,13 +90972,6 @@
       "VOé distribution SA": [
         {
           "id": "ch-vo-distribution-sa-standard-supply-household-h4",
-          "plan": "Standard supply (household H4)",
-          "verified": false
-        }
-      ],
-      "Wasser- & Elektrizitätswerk Steinhausen": [
-        {
-          "id": "ch-wasser-elektrizit-tswerk-steinhausen-standard-supply-household-h4",
           "plan": "Standard supply (household H4)",
           "verified": false
         }
