@@ -127,6 +127,20 @@
     "supply": {
       "daily": 1.43
     },
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.225,
+        "per": "day",
+        "unit": "kW",
+        "min": 1.5,
+        "window": {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "24:00"
+        }
+      }
+    ],
     "validFrom": "2026-07-01"
   }
 }

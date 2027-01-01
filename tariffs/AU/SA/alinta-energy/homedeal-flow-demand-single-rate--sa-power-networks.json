@@ -368,6 +368,46 @@
     "export": {
       "flatRate": 0.44
     },
+    "demand": [
+      {
+        "name": "Demand Summer",
+        "rate": 0.4659,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Demand Non-Summer",
+        "rate": 0.2302,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00"
+        },
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
     "validFrom": "2026-07-14"
   }
 }

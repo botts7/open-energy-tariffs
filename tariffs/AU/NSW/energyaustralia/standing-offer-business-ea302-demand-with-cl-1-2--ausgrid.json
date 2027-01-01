@@ -324,6 +324,62 @@
         "rate": 0.209136
       }
     ],
+    "demand": [
+      {
+        "name": "Summer Demand Charge",
+        "rate": 0.49279,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Non Summer/Non Winter Demand Charge",
+        "rate": 0.49279,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          3,
+          4,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Winter Demand Charge",
+        "rate": 0.49279,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
     "validFrom": "2026-11-20"
   }
 }

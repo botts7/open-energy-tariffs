@@ -325,6 +325,19 @@
         "rate": 0.1524
       }
     ],
+    "demand": [
+      {
+        "name": "Peak Monthly Demand Charge",
+        "rate": 0.2423655,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "16:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-10-02"
   }
 }

@@ -236,6 +236,19 @@
     "export": {
       "flatRate": 0.473
     },
+    "demand": [
+      {
+        "name": "Max Demand",
+        "rate": 0.457414,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-10-21"
   }
 }

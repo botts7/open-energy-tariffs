@@ -197,6 +197,46 @@
         "rate": 0.1766
       }
     ],
+    "demand": [
+      {
+        "name": "High-Season Demand - Summer",
+        "rate": 0.2418,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Low Season Demand",
+        "rate": 0.1192,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "20:00"
+        },
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    ],
     "validFrom": "2026-12-09"
   }
 }

@@ -312,6 +312,19 @@
     "export": {
       "flatRate": 0.03
     },
+    "demand": [
+      {
+        "name": "Demand (Bus. Days)",
+        "rate": 0.4834,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

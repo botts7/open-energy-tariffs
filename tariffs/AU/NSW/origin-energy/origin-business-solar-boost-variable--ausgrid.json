@@ -312,6 +312,20 @@
     "export": {
       "flatRate": 0.08
     },
+    "demand": [
+      {
+        "name": "Capacity charge",
+        "rate": 0.4125,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

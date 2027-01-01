@@ -295,6 +295,20 @@
         "rate": 0.17554
       }
     ],
+    "demand": [
+      {
+        "name": "Capacity Charge",
+        "rate": 0.52,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-09-30"
   }
 }

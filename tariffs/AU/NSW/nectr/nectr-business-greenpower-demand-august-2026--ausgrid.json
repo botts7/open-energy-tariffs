@@ -261,6 +261,14 @@
     "export": {
       "flatRate": 0
     },
+    "demand": [
+      {
+        "name": "Demand - High Season",
+        "rate": 0.525436,
+        "per": "day",
+        "unit": "kW"
+      }
+    ],
     "validFrom": "2026-08-07"
   }
 }

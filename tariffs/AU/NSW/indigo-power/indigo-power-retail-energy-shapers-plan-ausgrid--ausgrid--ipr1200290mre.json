@@ -292,6 +292,42 @@
         "rate": 0.182
       }
     ],
+    "demand": [
+      {
+        "name": "Winter Demand",
+        "rate": 0.395,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "15:00",
+          "to": "21:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "Summer Demand",
+        "rate": 0.395,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "15:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      }
+    ],
     "validFrom": "2026-09-30"
   }
 }

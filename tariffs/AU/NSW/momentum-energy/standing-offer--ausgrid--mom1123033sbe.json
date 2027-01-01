@@ -306,6 +306,29 @@
         "rate": 0.22927
       }
     ],
+    "demand": [
+      {
+        "name": "High Season Demand",
+        "rate": 0.44531,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "15:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          11
+        ]
+      }
+    ],
     "validFrom": "2026-07-01"
   }
 }

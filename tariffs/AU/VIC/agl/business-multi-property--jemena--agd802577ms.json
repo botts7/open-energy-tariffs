@@ -136,6 +136,19 @@
     "export": {
       "flatRate": 0.005
     },
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.2134,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "15:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

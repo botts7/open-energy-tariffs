@@ -382,6 +382,19 @@
     "supply": {
       "daily": 2.497
     },
+    "demand": [
+      {
+        "name": "Peak Demand",
+        "rate": 0.171,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-09-30"
   }
 }

@@ -324,6 +324,20 @@
         "rate": 0.1882
       }
     ],
+    "demand": [
+      {
+        "name": "LoadSmart Business Demand Charge",
+        "rate": 0.4833,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-12-09"
   }
 }

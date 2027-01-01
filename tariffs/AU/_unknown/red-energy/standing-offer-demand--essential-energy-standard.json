@@ -385,6 +385,19 @@
     "export": {
       "flatRate": 0.025
     },
+    "demand": [
+      {
+        "name": "Residential Demand",
+        "rate": 0.186,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-12-15"
   }
 }

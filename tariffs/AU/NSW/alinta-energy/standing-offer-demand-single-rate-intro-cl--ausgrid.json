@@ -273,6 +273,42 @@
         "rate": 0.20914
       }
     ],
+    "demand": [
+      {
+        "name": "Demand",
+        "rate": 0.01458,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Demand",
+        "rate": 0.01458,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "21:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
     "validFrom": "2026-07-14"
   }
 }

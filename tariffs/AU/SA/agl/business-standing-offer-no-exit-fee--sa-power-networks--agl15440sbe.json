@@ -408,6 +408,19 @@
         "rate": 0.201967
       }
     ],
+    "demand": [
+      {
+        "name": "Demand Charge Peak",
+        "rate": 0.2739,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "12:00",
+          "to": "21:00"
+        }
+      }
+    ],
     "validFrom": "2026-12-09"
   }
 }

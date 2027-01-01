@@ -319,6 +319,59 @@
         "rate": 0.2287
       }
     ],
+    "demand": [
+      {
+        "name": "Summer Demand",
+        "rate": 0.013817,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Mid Demand",
+        "rate": 0.013817,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          3,
+          4,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Winter Demand",
+        "rate": 0.013817,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
     "validFrom": "2026-10-23"
   }
 }

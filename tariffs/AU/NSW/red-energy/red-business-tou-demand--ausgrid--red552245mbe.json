@@ -312,6 +312,20 @@
     "export": {
       "flatRate": 0.025
     },
+    "demand": [
+      {
+        "name": "Business Time of Use Demand",
+        "rate": 0.5,
+        "per": "day",
+        "unit": "kW",
+        "peakOver": "year",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        }
+      }
+    ],
     "validFrom": "2026-12-15"
   }
 }

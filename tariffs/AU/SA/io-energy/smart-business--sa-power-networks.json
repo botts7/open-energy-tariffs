@@ -407,6 +407,15 @@
     "export": {
       "flatRate": 0
     },
+    "demand": [
+      {
+        "name": "Demand Charges",
+        "rate": 0.086364,
+        "per": "day",
+        "unit": "kVA",
+        "peakOver": "year"
+      }
+    ],
     "validFrom": "2026-11-18"
   }
 }

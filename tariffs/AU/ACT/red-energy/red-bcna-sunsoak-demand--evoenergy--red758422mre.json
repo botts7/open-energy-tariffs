@@ -88,6 +88,84 @@
     "export": {
       "flatRate": 0.025
     },
+    "demand": [
+      {
+        "name": "Summer Peak (01-Sep to 31-May)",
+        "rate": 0.14034,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "17:00",
+          "to": "21:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Summer Off Peak (01-Sep to 31-May)",
+        "rate": 0.033,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "21:00",
+          "to": "09:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Winter Peak (01-Jun to 31-Aug)",
+        "rate": 0.22146,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "17:00",
+          "to": "21:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "Winter Off Peak (01-Jun to 31-Aug)",
+        "rate": 0.033,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "all",
+          "from": "21:00",
+          "to": "09:00"
+        },
+        "months": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
     "validFrom": "2026-12-15"
   }
 }

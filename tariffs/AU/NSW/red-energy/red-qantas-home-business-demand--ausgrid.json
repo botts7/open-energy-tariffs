@@ -312,6 +312,46 @@
     "export": {
       "flatRate": 0.025
     },
+    "demand": [
+      {
+        "name": "High Season (01-Nov to 31-Mar & 01-Jun to 31-Aug)",
+        "rate": 0.27,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Low Season (01-Apr to 31-May & 01-Sep to 31-Oct)",
+        "rate": 0.27,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "20:00"
+        },
+        "months": [
+          3,
+          4,
+          8,
+          9
+        ]
+      }
+    ],
     "validFrom": "2026-12-15"
   }
 }

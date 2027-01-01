@@ -223,6 +223,46 @@
     "export": {
       "flatRate": 0.001
     },
+    "demand": [
+      {
+        "name": "High Season Demand",
+        "rate": 0.4196,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "20:00"
+        },
+        "months": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Low Season Demand",
+        "rate": 0.414,
+        "per": "day",
+        "unit": "kVA",
+        "window": {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "20:00"
+        },
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
     "validFrom": "2026-10-23"
   }
 }

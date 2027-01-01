@@ -147,6 +147,14 @@
     "export": {
       "flatRate": 0.09276
     },
+    "demand": [
+      {
+        "name": "All kVA",
+        "rate": 0.42336,
+        "per": "day",
+        "unit": "kVA"
+      }
+    ],
     "validFrom": "2026-11-11"
   }
 }

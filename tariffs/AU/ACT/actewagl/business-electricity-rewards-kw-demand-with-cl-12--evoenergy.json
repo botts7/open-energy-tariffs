@@ -68,6 +68,19 @@
         "rate": 0.2525
       }
     ],
+    "demand": [
+      {
+        "name": "Demand charge",
+        "rate": 0.44122,
+        "per": "day",
+        "unit": "kW",
+        "window": {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "17:00"
+        }
+      }
+    ],
     "validFrom": "2026-11-09"
   }
 }

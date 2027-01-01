@@ -413,6 +413,15 @@
     "export": {
       "flatRate": 0.01
     },
+    "demand": [
+      {
+        "name": "Time of Use Seasonal Demand",
+        "rate": 0.1298,
+        "per": "day",
+        "unit": "kVA",
+        "peakOver": "year"
+      }
+    ],
     "validFrom": "2026-12-15"
   }
 }
