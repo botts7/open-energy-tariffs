@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "id": "be-flanders-mega-groepsaankoop-wikipower-fixed-single-rate-meter",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Flanders",
+    "provider": "Mega",
+    "plan": "Groepsaankoop Wikipower FIXED (single-rate meter)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "unit": "kWh",
+    "timezone": "Europe/Brussels",
+    "source": "other",
+    "sourceUrl": "https://assets.vlaamsenutsregulator.be/2026-12/202612-v-test-data-exclbtw%20v2_0.xlsx",
+    "license": "other",
+    "sourceUpdated": "2026-12",
+    "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is the energy price plus the supplier's certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Prices are for contracts signed in the month concerned. The source has no usable fixed injection price for this product. The night-only rate is for a separate night meter."
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-11-01",
+    "supply": {
+      "daily": 0
+    },
+    "import": {
+      "flatRate": 0.1889783
+    },
+    "controlledLoad": [
+      {
+        "id": "night-only",
+        "name": "Uitsluitend nachtmeter",
+        "rate": 0.1760883
+      }
+    ]
+  }
+}

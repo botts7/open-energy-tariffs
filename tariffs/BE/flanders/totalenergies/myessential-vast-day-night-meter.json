@@ -1,0 +1,922 @@
+{
+  "meta": {
+    "id": "be-flanders-totalenergies-myessential-vast-day-night-meter",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Flanders",
+    "provider": "TotalEnergies",
+    "plan": "myEssential Vast (day/night meter)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "unit": "kWh",
+    "timezone": "Europe/Brussels",
+    "source": "other",
+    "sourceUrl": "https://assets.vlaamsenutsregulator.be/2026-12/202612-v-test-data-exclbtw%20v2_0.xlsx",
+    "license": "other",
+    "sourceUpdated": "2026-12",
+    "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is the energy price plus the supplier's certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Prices are for contracts signed in the month concerned. The source has no usable fixed injection price for this product. The day/night hours are Fluvius's usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00. The night-only rate is for a separate night meter."
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.09046263
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "day",
+          "name": "Dagtarief",
+          "role": "peak",
+          "rate": 0.2300812
+        },
+        {
+          "id": "night",
+          "name": "Nachttarief",
+          "role": "offpeak",
+          "rate": 0.2022089
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "night"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "22:00",
+          "band": "day"
+        },
+        {
+          "days": "weekday",
+          "from": "22:00",
+          "to": "24:00",
+          "band": "night"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "night"
+        }
+      ],
+      "scheduleIsDefault": true
+    },
+    "controlledLoad": [
+      {
+        "id": "night-only",
+        "name": "Uitsluitend nachtmeter",
+        "rate": 0.2024196
+      }
+    ]
+  },
+  "history": [
+    {
+      "validFrom": "2025-10-01",
+      "validTo": "2025-10-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1549614
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1348962
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1355358
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-11-01",
+      "validTo": "2025-11-30",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1542857
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1347375
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1338056
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-12-01",
+      "validTo": "2025-12-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1464767
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1312024
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1308262
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-01-01",
+      "validTo": "2026-01-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1443354
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1286767
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1285077
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-02-01",
+      "validTo": "2026-02-28",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1544274
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1357073
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.133941
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-03-01",
+      "validTo": "2026-03-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046575
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1474
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1274
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1258
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-04-01",
+      "validTo": "2026-04-30",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1922268
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1696358
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1678629
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-05-01",
+      "validTo": "2026-05-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1713512
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1501958
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1501445
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-06-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.175773
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1542619
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1546155
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.173047
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1503055
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1519706
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-08-01",
+      "validTo": "2026-08-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.1942506
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1699294
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1747045
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-09-01",
+      "validTo": "2026-09-30",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.2087313
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1823261
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1880157
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-10-31",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.2236818
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.1922428
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.197011
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-11-01",
+      "validTo": "2026-11-30",
+      "tariff": {
+        "kind": "tou",
+        "supply": {
+          "daily": 0.09046263
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "rate": 0.2632895
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "rate": 0.2339511
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.2398043
+          }
+        ]
+      }
+    }
+  ]
+}
