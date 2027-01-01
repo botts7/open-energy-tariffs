@@ -91711,6 +91711,93 @@
           "plan": "Tarif Bleu HP/HC 9 kVA",
           "verified": false
         }
+      ],
+      "Plenitude": [
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-12-kva",
+          "plan": "Plenifix 1 an Base 12 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-15-kva",
+          "plan": "Plenifix 1 an Base 15 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-18-kva",
+          "plan": "Plenifix 1 an Base 18 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-24-kva",
+          "plan": "Plenifix 1 an Base 24 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-3-kva",
+          "plan": "Plenifix 1 an Base 3 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-30-kva",
+          "plan": "Plenifix 1 an Base 30 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-36-kva",
+          "plan": "Plenifix 1 an Base 36 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-6-kva",
+          "plan": "Plenifix 1 an Base 6 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-base-9-kva",
+          "plan": "Plenifix 1 an Base 9 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-12-kva",
+          "plan": "Plenifix 1 an HP/HC 12 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-15-kva",
+          "plan": "Plenifix 1 an HP/HC 15 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-18-kva",
+          "plan": "Plenifix 1 an HP/HC 18 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-24-kva",
+          "plan": "Plenifix 1 an HP/HC 24 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-30-kva",
+          "plan": "Plenifix 1 an HP/HC 30 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-36-kva",
+          "plan": "Plenifix 1 an HP/HC 36 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-6-kva",
+          "plan": "Plenifix 1 an HP/HC 6 kVA",
+          "verified": false
+        },
+        {
+          "id": "fr-plenitude-plenifix-1-an-hp-hc-9-kva",
+          "plan": "Plenifix 1 an HP/HC 9 kVA",
+          "verified": false
+        }
       ]
     }
   },

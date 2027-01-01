@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "fr-plenitude-plenifix-1-an-base-3-kva",
+    "schemaVersion": "1",
+    "country": "FR",
+    "provider": "Plenitude",
+    "plan": "Plenifix 1 an Base 3 kVA",
+    "customerType": "residential",
+    "currency": "EUR",
+    "unit": "kWh",
+    "timezone": "Europe/Paris",
+    "source": "other",
+    "sourceUrl": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
+    "license": "CC-BY-4.0",
+    "sourceSha256": "6ccf003f833a1c2dc2515fabb8f356384cf88e9ed05ae1220fcab749ad1ac8c2",
+    "updated": "2026-12-31",
+    "verified": false,
+    "notes": "Source: MyElectricalData (https://www.myelectricaldata.fr), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), modified: monthly subscription converted to a daily charge. The licence does not cover the rights of the supplier. Prices read in the supplier's price sheet (meta.sourceUrl) on 2026-12-31. Tax included. Prices for contracts signed from 2026-12-01 to 2027-01-04.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.47769863
+    },
+    "import": {
+      "flatRate": 0.20659
+    }
+  }
+}
