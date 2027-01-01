@@ -153,11 +153,12 @@ export function notReturned(stored, entries) {
   return stored.filter(({ meta }) => meta.notes?.startsWith(CREDIT) && !returned.has(meta.id)).map(({ meta }) => meta.id).sort();
 }
 
-const notes = (month, tariff) =>
+const notes = (month, tariff, plan) =>
   `${CREDIT} of ${MONTH_NAMES[month % 12]} ${Math.floor(month / 12)} (${PAGE}), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator.` +
   ' Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can\'t be compared with one.' +
   ' The rate is the energy price plus the supplier\'s certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge.' +
   ' Prices are for contracts signed in the month concerned.' +
+  (/groepsaankoop/i.test(plan) ? ' This is a group purchase: only people who signed up for it can take this plan.' : '') +
   (tariff.export ? '' : ' The source has no usable fixed injection price for this product.') +
   (tariff.kind === 'tou' ? ' The day/night hours are Fluvius\'s usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00.' : '') +
   (tariff.controlledLoad ? ' The night-only rate is for a separate night meter.' : '');
@@ -196,6 +197,7 @@ export function mapWorkbook(sheets, { url, sha256, updated }) {
           customerType: 'residential',
           currency: 'EUR',
           taxBasis: 'excluded',
+          priceScope: 'energy',
           unit: 'kWh',
           timezone: 'Europe/Brussels',
           source: 'other',
@@ -205,7 +207,7 @@ export function mapWorkbook(sheets, { url, sha256, updated }) {
           sourceSha256: sha256,
           updated,
           verified: false,
-          notes: notes(latest, tariff),
+          notes: notes(latest, tariff, plan),
         },
         tariff,
         ...(history ? { history } : {}),

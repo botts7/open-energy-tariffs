@@ -44,8 +44,7 @@ The workbook doesn't say what period the fee covers. It is a year: for Bolt Vast
 ## Caveats
 
 - **Energy part only, excluding VAT.** Network tariffs (with the Flemish capacity charge) and levies
-  come on top. `meta.taxBasis` is `excluded` and the notes say the rest, but no field says that
-  network costs are missing.
+  come on top: `meta.priceScope` is `energy` and `meta.taxBasis` is `excluded`.
 - Prices are those of contracts signed in a month. Consecutive months at the same price are one
   period; a month without a usable price is a gap. `history[]` is rebuilt from the workbook on
   each run, so the regulator's corrections get in.
@@ -54,4 +53,6 @@ The workbook doesn't say what period the fee covers. It is a year: for Bolt Vast
   weekdays 07:00-22:00 for day, marked `scheduleIsDefault`: some municipalities use 06:00-21:00.
 - A negative injection price, or one with a yearly fee, is left out. A fixed product can also have a
   variable injection price, which is not imported.
-- Group purchases (`groepsaankoop`) are in the V-test too, and only open to those who signed up.
+- Group purchases (`groepsaankoop`) are in the V-test too, and only open to those who signed up;
+  the notes of those plans say so. Mega's Testaankoop offer is not one of them: it is open to
+  everybody, without membership ([conditions](https://www.test-aankoop.be/woning-energie/gas-elektriciteit-mazout-pellets/simulator/speciale-actie-faq)).

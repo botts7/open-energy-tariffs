@@ -24,6 +24,7 @@ test('one entry per meter: certificate costs are in the rate, the yearly fee is 
   const [single, dual] = entries;
   assert.equal(single.meta.id, 'be-flanders-acme-vast-single-rate-meter');
   assert.equal(single.meta.taxBasis, 'excluded');
+  assert.equal(single.meta.priceScope, 'energy');
   assert.match(single.meta.notes, /Vlaamse Nutsregulator.*December 2026.*Energy part only, excluding VAT/);
   assert.deepEqual(single.tariff, {
     kind: 'flat', validFrom: '2026-12-01', supply: { daily: 0.2 }, import: { flatRate: 0.215 }, export: { flatRate: 0.03 },
@@ -120,4 +121,10 @@ test('lists stored plans that are gone, and ignores those of other sources', () 
   const { entries } = run(rows(2026, 'dec', BUY));
   const other = { meta: { id: 'be-other', notes: 'Another source' } };
   assert.deepEqual(notReturned([...entries, other], entries.slice(1)), [entries[0].meta.id]);
+});
+
+test('the notes of a group purchase say who can take it', () => {
+  const notes = (product) => run(rows(2026, 'dec', BUY, { product })).entries[0].meta.notes;
+  assert.match(notes('Groepsaankoop Wikipower FIXED'), /only people who signed up/);
+  assert.doesNotMatch(notes('Vast'), /signed up/);
 });
