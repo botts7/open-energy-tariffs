@@ -1,0 +1,24 @@
+{
+  "country": "BE",
+  "name": "Vlaamse Nutsregulator (V-test data, Flanders)",
+  "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves",
+  "docsUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves",
+  "format": "xlsx",
+  "licence": "open-gov",
+  "licenceUrl": "https://www.vlaamsenutsregulator.be/disclaimer",
+  "attribution": "Source: Vlaamse Nutsregulator, V-test data of <month year>, modified. Not endorsed by the regulator.",
+  "sample": {
+    "Jaar": 2026,
+    "Maand": "dec",
+    "Segment": "Woning",
+    "Energietype": "Elektriciteit",
+    "Contracttype": "Afname",
+    "Handelsnaam": "Elegant",
+    "Productnaam": "Zeker & Vast",
+    "Vast/variabel/dynamisch": "Vast",
+    "Prijsonderdeel": "Enkelvoudige meter dagtarief (c€/kWh)",
+    "Prijs": 19
+  },
+  "contact": "@juherr",
+  "notes": "sourceUrl is the page that links the workbook, whose name changes every month. Licence: Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0), only for the datasets under \"Cijfers\". It allows reuse for any lawful purpose, including publishing, adapting and commercial use, with the source and date named and no suggestion of endorsement. Recorded as open-gov because the list has no value of its own for it. Flanders only; energy part only, excluding VAT, network tariffs and levies. Only fixed household offers are imported (importers/vnr-be)."
+}
