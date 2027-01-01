@@ -23,7 +23,8 @@ window.OET = window.OET || {};
     return r.rate;
   }
   function medianUsd(ps) {
-    const us = ps.map((r) => OET.toUsd(repRate(r), r.meta.currency)).filter((v) => v > 0).sort((a, b) => a - b);
+    // A price that covers only part of the bill can't be held against an all-in reference.
+    const us = ps.filter((r) => !OET.isPartialPrice(r)).map((r) => OET.toUsd(repRate(r), r.meta.currency)).filter((v) => v > 0).sort((a, b) => a - b);
     return us.length ? us[us.length >> 1] : null;
   }
   function verdict(ref, med) {

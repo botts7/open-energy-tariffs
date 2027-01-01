@@ -6,7 +6,8 @@ full time-of-use schedule via the shared `hoursToIntervals` RLE helper.
 
 - **What it is:** the **DSO/TSO network tariff** — the per-kWh grid charge applied
   by hour that every consumer pays. This is the **network charge component, not a
-  full retail plan** (notes say so on every entry).
+  full retail plan** (`meta.priceScope: "network"`, and the
+  notes say so on every entry).
 - **Licence:** **CC-BY 4.0** (Energinet / Energi Data Service) → `meta.license: "CC-BY-4.0"`,
   attribute Energinet in `meta.notes`.
 - **Source / API:** <https://www.energidataservice.dk/tso-electricity/DatahubPricelist>

@@ -72,6 +72,7 @@ export function mapPricelistRecord(rec, opts = {}) {
     ...(providerId ? { providerId } : {}),
     plan: planName,
     currency: 'DKK',
+    priceScope: 'network', // the dataset holds grid tariffs, never the energy itself
     unit: 'kWh',
     timezone: 'Europe/Copenhagen',
     source: 'provider',

@@ -8,6 +8,7 @@
     "providerId": "dk-kimbrer-elnet",
     "plan": "Nettarif 0,4 kV Aars-Hornum Net A/S",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

@@ -8,6 +8,7 @@
     "providerId": "dk-vores-elnet",
     "plan": "Nettarif C",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

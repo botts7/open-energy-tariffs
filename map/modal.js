@@ -82,6 +82,8 @@ window.OET = window.OET || {};
     add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(unit)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(unit)}/kWh`);
     if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${OET.supplyText(t.supply.daily)} ${esc(unit)}/day`);
     if (OET.hasDemand(t)) add('Demand charge', 'yes, see below');
+    if (m.priceScope === 'energy') add('Price covers', 'Energy only, network charges come on top');
+    if (m.priceScope === 'network') add('Price covers', 'Network charges only, the energy comes on top');
     add('Source', esc(sName));
     add('Updated', esc(m.updated) + (OET.freshPill ? ' ' + OET.freshPill(m.updated) : ''));
     add('Verified', (m.verified ? 'yes' : 'no') + (OET.maturityPill ? ' ' + OET.maturityPill(OET.countryMaturity(m.country)) : ''));
@@ -95,7 +97,7 @@ window.OET = window.OET || {};
     const xc = (OET.crossCheckRegion && OET.crossCheckRegion(m.country, m.region)) || (OET.crossCheck && OET.crossCheck(m.country));
     if (xc && xc.ref != null) {
       const refSrc = m.country === 'US' ? 'EIA' : 'Eurostat';
-      const note = xc.ours == null ? '' : (xc.status === 'match' ? ` · ✓ within ${Math.round(xc.ratio * 100)}%` : ` · ⚠ ${Math.round(xc.ratio * 100)}% of ref`);
+      const note = xc.ours == null || OET.isPartialPrice(rec) ? '' : (xc.status === 'match' ? ` · ✓ within ${Math.round(xc.ratio * 100)}%` : ` · ⚠ ${Math.round(xc.ratio * 100)}% of ref`);
       add('Reference (' + refSrc + ')', `${xc.ref.toFixed(3)} USD/kWh${note}`);
     }
     // Deregulated-market flag: in retail-choice states URDB unbundles delivery vs
@@ -133,7 +135,7 @@ window.OET = window.OET || {};
       // Only compare when the baseline shares this plan's currency. A baseline rec
       // with a missing/blank currency (e.g. own-rates entered while the visible set
       // spans currencies) is NOT comparable — don't show a cross-currency saving.
-      if (bl && typeof bl.cost === 'number' && (!bl.rec || bl.rec.meta.currency === cur)) {
+      if (bl && typeof bl.cost === 'number' && OET.baselineComparable(rec) && (!bl.rec || bl.rec.meta.currency === cur)) {
         const diff = bd.total - bl.cost, save = diff < 0;
         body += `<div class="oet-note" style="margin-top:8px;background:${save ? 'rgba(22,163,74,.12)' : 'rgba(220,38,38,.1)'};border-color:${save ? 'rgba(22,163,74,.45)' : 'rgba(220,38,38,.45)'}">`
           + `Your current (${esc(bl.label)}): ~${Math.round(bl.cost).toLocaleString()} ${esc(bl.rec ? OET.priceUnit(bl.rec.meta) : cur)}/yr · `
@@ -149,7 +151,7 @@ window.OET = window.OET || {};
     body += OET.demandHtml(t, unit);
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
-    if (blRec && blRec.tariff && blRec.id !== rec.id && blRec.meta.currency === cur) {
+    if (blRec && blRec.tariff && OET.baselineComparable(rec) && blRec.id !== rec.id && blRec.meta.currency === cur) {
       const bdCur = (bd && OET.costBreakdown && OET._usage) ? OET.costBreakdown(blRec.tariff, OET._usage) : null;
       const feed = (tar) => (tar.export && typeof tar.export.flatRate === 'number') ? tar.export.flatRate : null;
       const supplyOf = (tar) => tar.supply && num(tar.supply.daily) != null ? tar.supply.daily : 0;
@@ -245,10 +247,12 @@ window.OET = window.OET || {};
       const oneCur = new Set(recs.map((r) => r.meta.currency)).size === 1; // cheapest only meaningful within one currency
       // Highlight a winner only when every plan has a value: a day-type plan has neither a
       // single rate nor an annual cost, so "cheapest" against it would be a guess.
-      const rateComparable = oneCur && recs.every((r) => r.rate != null);
+      // Nor between prices that don't cover the same part of the bill.
+      const sameScope = new Set(recs.map((r) => OET.scopeText(r.meta))).size === 1;
+      const rateComparable = oneCur && sameScope && recs.every((r) => r.rate != null);
       const minRate = rateComparable ? Math.min.apply(null, recs.map((r) => r.rate)) : null;
       const costs = recs.map((r) => (usage && OET.estimateAnnualCost) ? OET.estimateAnnualCost(r.tariff, usage) : null);
-      const costComparable = oneCur && usage && costs.every((c) => c != null);
+      const costComparable = oneCur && sameScope && usage && costs.every((c) => c != null);
       const minCost = costComparable ? Math.min.apply(null, costs) : null;
       const row = (label, fn, best) => `<tr><th>${label}</th>${recs.map((r, i) => `<td${best && best(r, i) ? ' class="oet-best"' : ''}>${fn(r, i)}</td>`).join('')}</tr>`;
       let html = '<div style="overflow-x:auto"><table class="oet-tbl oet-cmp"><thead><tr><th></th>'
@@ -270,6 +274,7 @@ window.OET = window.OET || {};
       html += '</tbody></table></div>';
       if (!usage) html += '<div class="oet-note" style="margin-top:10px">Enter your usage in the sidebar (“Compare to my usage”) to add an estimated annual-cost row.</div>';
       if (recs.some((r) => OET.isDayType(r.tariff))) html += '<div class="oet-note" style="margin-top:10px">A day-type plan has no yearly cost estimate, because its price depends on the type of each day. So the cheapest plan is not highlighted.</div>';
+      if (!sameScope) html += '<div class="oet-note" style="margin-top:10px">Some of these prices cover only the energy or only the network. So the cheapest plan is not highlighted.</div>';
       if (usage && !oneCur) html += '<div class="oet-note" style="margin-top:10px">Plans span different currencies — cheapest is not highlighted.</div>';
       body = html;
     }

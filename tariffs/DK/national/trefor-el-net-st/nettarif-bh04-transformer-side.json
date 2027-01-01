@@ -8,6 +8,7 @@
     "providerId": "dk-trefor-el-net-ost",
     "plan": "Nettarif BH04 — transformer side",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",
