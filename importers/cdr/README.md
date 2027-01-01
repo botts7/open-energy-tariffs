@@ -54,6 +54,14 @@ Company names and numbers in `providers/AU/` come from the AER's public register
 authorised retailers. They are left out when a brand belongs to several companies (AGL,
 ENGIE, Lumo, ActewAGL) or when the register doesn't name the brand.
 
+## Green share of a plan
+
+`intrinsicGreenPower.greenPercentage` goes in `meta.energyMixes` as `other-green`. It is a
+fraction, so `"1"` is 100 %. Most GreenPower plans leave it out: that means unknown, not 0 %,
+and the importer doesn't guess it from the plan's name or text. An incremental run doesn't
+re-read unchanged plans, so it only picks up a share the retailer adds when the plan's
+`lastUpdated` changes too.
+
 ## Which plan is which
 
 Rules in `identity.mjs`, used by `run-au.mjs`:

@@ -41,7 +41,9 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
   one item per year. Add a year, don't replace the previous one. Copy the published shares
   and link the page in `sourceUrl`. Leave out what is not published: a missing source is
   unknown, not 0. Use `other-green` and `other-fossil` only for what is not broken down.
-  Don't copy the mix of a single plan here.
+  The mix of a single plan goes in the plan's `meta.energyMixes`, with the same sources; its
+  `year` and `sourceUrl` are optional. Use it only when the source gives a share for that plan:
+  a plan name such as "Green" is not one.
 
 `npm run validate` fails if a `meta.providerId` has no matching record.
 

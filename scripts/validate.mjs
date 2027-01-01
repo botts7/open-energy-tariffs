@@ -10,7 +10,7 @@ import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { dayTypeIssues } from '../packages/sdk-js/daytype.mjs';
 import { historyIssues } from './history-issues.mjs';
-import { providerIssues, providerRefIssues } from './provider-issues.mjs';
+import { energyMixIssues, providerIssues, providerRefIssues } from './provider-issues.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -109,6 +109,7 @@ for (const f of files) {
     for (const issue of dayTypeIssues(t)) errors.push(`${rel}: ${issue}`);
   for (const issue of historyIssues(entry)) errors.push(`${rel}: ${issue}`);
   for (const issue of providerRefIssues(m, providerIds)) errors.push(`${rel}: ${issue}`);
+  for (const issue of energyMixIssues(m.energyMixes ?? [])) errors.push(`${rel}: ${issue}`);
 
   for (const cl of tariffs.flatMap((t) => t.controlledLoad || [])) {
     if (Array.isArray(cl.schedule))

@@ -156,6 +156,15 @@ function mapControlledLoad(controlledLoad = []) {
   return out.length ? out : undefined;
 }
 
+// intrinsicGreenPower.greenPercentage is a fraction ("1" is 100 %) without a year or a
+// breakdown. Absent means unknown, even on GreenPower plans. So does anything outside
+// ]0, 1]: a 0 may be a filled-in default, and above 1 the unit is in doubt.
+function mapEnergyMixes(contract) {
+  const share = Number(contract?.intrinsicGreenPower?.greenPercentage);
+  if (!(share > 0 && share <= 1)) return undefined;
+  return [{ sources: [{ source: 'other-green', percentage: Number((share * 100).toFixed(4)) }] }];
+}
+
 /**
  * Map a CDR EnergyPlanDetail into a canonical v1 entry.
  * @param {object} detail  CDR EnergyPlanDetail (or { data: EnergyPlanDetail }).
@@ -209,6 +218,8 @@ export function mapPlanDetail(detail, opts = {}) {
   if (geo.includedPostcodes?.length) coverage.postcodes = geo.includedPostcodes;
   if (geo.excludedPostcodes?.length) coverage.exclude = geo.excludedPostcodes;
 
+  const energyMixes = mapEnergyMixes(contract);
+
   const meta = {
     id,
     schemaVersion: '1',
@@ -228,6 +239,7 @@ export function mapPlanDetail(detail, opts = {}) {
     updated: opts.updated || plan.effectiveFrom?.slice(0, 10) || '1970-01-01',
     verified: false,
     notes: 'Imported via the AER public Consumer Data Right (CDR) Product Reference Data API (cdr.energymadeeasy.gov.au). Public energy plan data from the Australian Energy Regulator and retailers; no formal open licence; used per the CDR public-data framework. Not endorsed by the AER.',
+    ...(energyMixes ? { energyMixes } : {}),
     ...(Object.keys(coverage).length ? { coverage } : {}),
   };
 

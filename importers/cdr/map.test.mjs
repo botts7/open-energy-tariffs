@@ -93,6 +93,19 @@ test('spaces around a retailer name are dropped ("GEE Energy ")', () => {
   assert.equal(mapPlanDetail(padded).meta.provider, 'GEE Energy');
 });
 
+test('the green share of a plan is kept as its energy mix, and an absent one is not 0 %', () => {
+  const mixesOf = (intrinsicGreenPower) => {
+    const d = read('fixtures/ergon-tariff12d.detail.json');
+    Object.assign((d.data ?? d).electricityContract, { intrinsicGreenPower });
+    return mapPlanDetail(d).meta.energyMixes;
+  };
+  const green = (percentage) => [{ sources: [{ source: 'other-green', percentage }] }];
+  assert.deepEqual(mixesOf({ greenPercentage: '1' }), green(100));
+  assert.deepEqual(mixesOf({ greenPercentage: '0.07' }), green(7));
+  for (const unknown of [undefined, {}, { greenPercentage: '' }, { greenPercentage: '0' }, { greenPercentage: '100' }])
+    assert.equal(mixesOf(unknown), undefined, JSON.stringify(unknown));
+});
+
 test('helpers', () => {
   assert.equal(toHHMM('1500'), '15:00');
   assert.equal(toHHMM('07:00:00'), '07:00');
