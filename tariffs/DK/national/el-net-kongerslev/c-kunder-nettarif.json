@@ -8,6 +8,7 @@
     "providerId": "dk-el-net-kongerslev",
     "plan": "C-Kunder Nettarif",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

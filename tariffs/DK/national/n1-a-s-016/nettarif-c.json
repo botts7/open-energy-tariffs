@@ -8,6 +8,7 @@
     "providerId": "dk-n1",
     "plan": "Nettarif C",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

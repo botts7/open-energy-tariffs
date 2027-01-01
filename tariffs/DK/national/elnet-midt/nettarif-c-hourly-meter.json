@@ -8,6 +8,7 @@
     "providerId": "dk-elnet-midt",
     "plan": "Nettarif C (hourly meter)",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

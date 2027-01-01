@@ -8,6 +8,7 @@
     "providerId": "dk-aal-el-net",
     "plan": "Nettarif C skabelon (annual meter)",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

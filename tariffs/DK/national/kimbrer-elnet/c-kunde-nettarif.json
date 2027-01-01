@@ -8,6 +8,7 @@
     "providerId": "dk-kimbrer-elnet",
     "plan": "C-Kunde Nettarif",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",
