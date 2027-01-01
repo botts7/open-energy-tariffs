@@ -9,6 +9,7 @@
     "customerType": "residential",
     "currency": "EUR",
     "taxBasis": "excluded",
+    "priceScope": "energy",
     "unit": "kWh",
     "timezone": "Europe/Brussels",
     "source": "other",
@@ -18,7 +19,7 @@
     "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
     "updated": "2027-01-01",
     "verified": false,
-    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is the energy price plus the supplier's certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Prices are for contracts signed in the month concerned. The night-only rate is for a separate night meter."
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is the energy price plus the supplier's certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Prices are for contracts signed in the month concerned. This is a group purchase: only people who signed up for it can take this plan. The night-only rate is for a separate night meter."
   },
   "tariff": {
     "kind": "flat",

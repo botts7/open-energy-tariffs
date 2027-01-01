@@ -9,6 +9,7 @@
     "customerType": "residential",
     "currency": "EUR",
     "taxBasis": "excluded",
+    "priceScope": "energy",
     "unit": "kWh",
     "timezone": "Europe/Brussels",
     "source": "other",
