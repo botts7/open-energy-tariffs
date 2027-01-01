@@ -7,7 +7,9 @@
 // historical AND future-dated — so a naive fetch returns stale/duplicate rows.
 // We want each DSO's CURRENT per-kWh network tariff (ChargeType "D03") that has
 // 24 hourly columns Price1..Price24 (DKK/kWh). Strategy:
-//   - `end=<today>` caps ValidFrom to today (drops future-dated schedules),
+//   - `end=<tomorrow>` caps ValidFrom to today (drops future-dated schedules): the API
+//     leaves out rows that start at `end` itself, and prices often change on the 1st,
+//     the day the monthly refresh runs,
 //   - `sort=ValidFrom desc` so the first row we see per tariff is the latest,
 //   - page in small batches (large pages get connection-reset) with retry,
 //   - keep the first <=today row per (owner, code, note) if it's active + 24h,
@@ -72,9 +74,9 @@ function backoffMs(attempt, retryAfter) {
   return Math.min(2000 * 2 ** attempt, 60000);
 }
 
-async function getPage(off, pageSize, filter, today, attempt = 0) {
+async function getPage(off, pageSize, filter, end, attempt = 0) {
   const f = encodeURIComponent(JSON.stringify(filter));
-  const url = `${BASE}?limit=${pageSize}&offset=${off}&end=${today}T00:00&sort=${encodeURIComponent('ValidFrom desc')}&filter=${f}`;
+  const url = `${BASE}?limit=${pageSize}&offset=${off}&end=${end}T00:00&sort=${encodeURIComponent('ValidFrom desc')}&filter=${f}`;
   let retryAfter;
   try {
     const res = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(60000) });
@@ -87,7 +89,7 @@ async function getPage(off, pageSize, filter, today, attempt = 0) {
   } catch (e) {
     if (attempt < MAX_ATTEMPTS - 1) {
       await sleep(backoffMs(attempt, retryAfter));
-      return getPage(off, pageSize, filter, today, attempt + 1);
+      return getPage(off, pageSize, filter, end, attempt + 1);
     }
     throw e;
   }
@@ -120,10 +122,11 @@ export async function fetchPricelist({
   onProgress,
 } = {}) {
   const filter = { ChargeType: [chargeType] };
+  const tomorrow = new Date(Date.parse(today) + 864e5).toISOString().slice(0, 10);
   const seen = new Map(); // key -> raw record (latest active 24h) or null (seen, not eligible)
   let off = 0;
   for (;;) {
-    const recs = await getPage(off, pageSize, filter, today);
+    const recs = await getPage(off, pageSize, filter, tomorrow);
     if (!recs.length) break;
     let belowCutoff = false;
     for (const x of recs) {
