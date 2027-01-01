@@ -29,6 +29,11 @@ Writes `tariffs/CH/national/<operator>/standard-supply-household-h4.json`. Defau
 to the **latest** period, so re-running each year refreshes prices to stable ids.
 Then `npm run validate && npm run build`.
 
+A run on the latest year also **removes** the entries whose operator is no longer listed (it merged
+or stopped), since ElCom has no current price for them. Nothing is removed with `--period` or
+`--limit`, nor when the list is empty or covers less than 90 % of the stored entries. Provider
+records are kept.
+
 ## Provider records
 
 ```
