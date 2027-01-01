@@ -1,0 +1,12 @@
+{
+  "id": "dk-noe-net",
+  "name": "NOE Net",
+  "legalName": "NOE Net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000395620"
+    }
+  ]
+}

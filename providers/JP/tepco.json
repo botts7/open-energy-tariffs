@@ -1,0 +1,13 @@
+{
+  "id": "jp-tepco",
+  "name": "TEPCO",
+  "legalName": "TEPCO Energy Partner, Inc.",
+  "country": "JP",
+  "website": "https://www.tepco.co.jp",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "35380020G89YZNZ7B960"
+    }
+  ]
+}

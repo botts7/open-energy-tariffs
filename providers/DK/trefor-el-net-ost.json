@@ -1,0 +1,20 @@
+{
+  "id": "dk-trefor-el-net-ost",
+  "name": "TREFOR El-net Øst",
+  "legalName": "TREFOR El-net Øst A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "32268498"
+    },
+    {
+      "scheme": "LEI",
+      "value": "6367004V759IERUVSD03"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000706686"
+    }
+  ]
+}

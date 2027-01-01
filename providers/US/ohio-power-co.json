@@ -1,0 +1,16 @@
+{
+  "id": "us-ohio-power-co",
+  "name": "Ohio Power Co",
+  "legalName": "Ohio Power Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "14006"
+    },
+    {
+      "scheme": "LEI",
+      "value": "06ZODLC132CY1O2Y7D77"
+    }
+  ]
+}

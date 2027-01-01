@@ -1,0 +1,16 @@
+{
+  "id": "us-georgia-power-co",
+  "name": "Georgia Power Co",
+  "legalName": "Georgia Power Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "7140"
+    },
+    {
+      "scheme": "LEI",
+      "value": "D981X4Z4RWS7PDMJUZ03"
+    }
+  ]
+}

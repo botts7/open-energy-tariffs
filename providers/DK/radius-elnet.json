@@ -1,0 +1,20 @@
+{
+  "id": "dk-radius-elnet",
+  "name": "Radius Elnet",
+  "legalName": "Radius Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "29915458"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300XTFLD47K2IWD79"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000705689"
+    }
+  ]
+}

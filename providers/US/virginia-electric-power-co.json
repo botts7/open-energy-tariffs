@@ -1,0 +1,16 @@
+{
+  "id": "us-virginia-electric-power-co",
+  "name": "Virginia Electric & Power Co",
+  "legalName": "Virginia Electric and Power Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "19876"
+    },
+    {
+      "scheme": "LEI",
+      "value": "CQKUMNNZVDJLRYV2PT43"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "us-southern-california-edison-co",
+  "name": "Southern California Edison Co",
+  "legalName": "Southern California Edison Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "17609"
+    },
+    {
+      "scheme": "LEI",
+      "value": "9R1Z5I36FERIBVKW4P77"
+    }
+  ]
+}

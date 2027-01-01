@@ -1,0 +1,13 @@
+{
+  "id": "ph-meralco",
+  "name": "Meralco",
+  "legalName": "Manila Electric Company",
+  "country": "PH",
+  "website": "https://www.meralco.com.ph",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "254900RDFLCM12O8SK69"
+    }
+  ]
+}

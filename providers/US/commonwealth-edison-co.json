@@ -1,0 +1,16 @@
+{
+  "id": "us-commonwealth-edison-co",
+  "name": "Commonwealth Edison Co",
+  "legalName": "Commonwealth Edison Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "4110"
+    },
+    {
+      "scheme": "LEI",
+      "value": "D8YOXB8L2ZDC8P7Q0771"
+    }
+  ]
+}

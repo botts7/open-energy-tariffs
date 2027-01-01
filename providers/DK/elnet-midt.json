@@ -1,0 +1,20 @@
+{
+  "id": "dk-elnet-midt",
+  "name": "Elnet Midt",
+  "legalName": "Elnet Midt A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "10036461"
+    },
+    {
+      "scheme": "LEI",
+      "value": "54930071UXWBXOYOCH05"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001100520"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "us-nevada-power-co",
+  "name": "Nevada Power Co",
+  "legalName": "Nevada Power Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "13407"
+    },
+    {
+      "scheme": "LEI",
+      "value": "MJZFGXRJ52U8U4MKJ519"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dk-aal-el-net",
+  "name": "Aal El-Net",
+  "legalName": "Aal El-Net A M B A",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "22188410"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300VPJ4N51NGC0U71"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001095451"
+    }
+  ]
+}

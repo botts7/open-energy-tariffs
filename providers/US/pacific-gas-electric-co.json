@@ -1,0 +1,16 @@
+{
+  "id": "us-pacific-gas-electric-co",
+  "name": "Pacific Gas & Electric Co",
+  "legalName": "Pacific Gas and Electric Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "14328"
+    },
+    {
+      "scheme": "LEI",
+      "value": "1HNPXZSMMB7HMBMVBS46"
+    }
+  ]
+}

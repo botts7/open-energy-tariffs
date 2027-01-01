@@ -1,0 +1,20 @@
+{
+  "id": "dk-flow-elnet",
+  "name": "FLOW Elnet",
+  "legalName": "FLOW Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "25119150"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300RLL5KMHG76FD87"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000392551"
+    }
+  ]
+}

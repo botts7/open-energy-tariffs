@@ -1,0 +1,20 @@
+{
+  "id": "dk-netselskabet-elvaerk",
+  "name": "Netselskabet Elværk",
+  "legalName": "Netselskabet Elværk A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "21085200"
+    },
+    {
+      "scheme": "LEI",
+      "value": "2138001DW9JDZTMKIM22"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000681358"
+    }
+  ]
+}

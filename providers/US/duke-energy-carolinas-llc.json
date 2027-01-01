@@ -1,0 +1,16 @@
+{
+  "id": "us-duke-energy-carolinas-llc",
+  "name": "Duke Energy Carolinas, LLC",
+  "legalName": "Duke Energy Carolinas, LLC",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "5416"
+    },
+    {
+      "scheme": "LEI",
+      "value": "MWIUSDMN17TCR56VW396"
+    }
+  ]
+}

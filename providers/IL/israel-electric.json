@@ -1,0 +1,13 @@
+{
+  "id": "il-israel-electric",
+  "name": "Israel Electric",
+  "legalName": "Israel Electric Corporation Ltd.",
+  "country": "IL",
+  "website": "https://www.iec.co.il",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "254900JW7GE35YNJGJ55"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "us-alabama-power-co",
+  "name": "Alabama Power Co",
+  "legalName": "Alabama Power Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "195"
+    },
+    {
+      "scheme": "LEI",
+      "value": "0RL818ELFOHP5JHOFU19"
+    }
+  ]
+}

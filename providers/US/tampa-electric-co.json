@@ -1,0 +1,16 @@
+{
+  "id": "us-tampa-electric-co",
+  "name": "Tampa Electric Co",
+  "legalName": "Tampa Electric Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "18454"
+    },
+    {
+      "scheme": "LEI",
+      "value": "WS423EPRKJIIJUITXD73"
+    }
+  ]
+}

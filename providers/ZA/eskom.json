@@ -1,0 +1,13 @@
+{
+  "id": "za-eskom",
+  "name": "Eskom",
+  "legalName": "Eskom Holdings",
+  "country": "ZA",
+  "website": "https://www.eskom.co.za",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "3789001900ED06F65111"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dk-hammel-elforsyning-net",
+  "name": "Hammel Elforsyning Net",
+  "legalName": "Hammel Elforsyning Net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "32479243"
+    },
+    {
+      "scheme": "LEI",
+      "value": "254900N1UCK9H4XR9C48"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001090166"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "br-enel-sp",
+  "name": "Enel SP",
+  "legalName": "Eletropaulo Metropolitana Eletricidade de São Paulo S.A.",
+  "country": "BR",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "549300X1QD5USXGDKD88"
+    }
+  ]
+}

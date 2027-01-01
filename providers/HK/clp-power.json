@@ -1,0 +1,13 @@
+{
+  "id": "hk-clp-power",
+  "name": "CLP Power",
+  "legalName": "中華電力有限公司",
+  "country": "HK",
+  "website": "https://www.clp.com.hk",
+  "identifiers": [
+    {
+      "scheme": "LEI",
+      "value": "2549000BCUSHGY6SZW33"
+    }
+  ]
+}

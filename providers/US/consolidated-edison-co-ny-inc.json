@@ -1,0 +1,16 @@
+{
+  "id": "us-consolidated-edison-co-ny-inc",
+  "name": "Consolidated Edison Co-NY Inc",
+  "legalName": "Consolidated Edison Company of New York, Inc.",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "4226"
+    },
+    {
+      "scheme": "LEI",
+      "value": "VZFZPMWDHTQCFKYOBP05"
+    }
+  ]
+}

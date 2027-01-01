@@ -1,0 +1,16 @@
+{
+  "id": "us-peco-energy-co",
+  "name": "PECO Energy Co",
+  "legalName": "PECO Energy Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "14940"
+    },
+    {
+      "scheme": "LEI",
+      "value": "YH65D4JBECK76IFEJ279"
+    }
+  ]
+}

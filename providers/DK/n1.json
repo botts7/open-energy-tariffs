@@ -1,0 +1,28 @@
+{
+  "id": "dk-n1",
+  "name": "N1",
+  "legalName": "N1 A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "25154150"
+    },
+    {
+      "scheme": "LEI",
+      "value": "2549009RH3EFNE1P4O30"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790002502699"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001089030"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790000611003"
+    }
+  ]
+}

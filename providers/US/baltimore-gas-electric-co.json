@@ -1,0 +1,16 @@
+{
+  "id": "us-baltimore-gas-electric-co",
+  "name": "Baltimore Gas & Electric Co",
+  "legalName": "Baltimore Gas and Electric Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "1167"
+    },
+    {
+      "scheme": "LEI",
+      "value": "88V8C2WYSOD1SPSSLH72"
+    }
+  ]
+}

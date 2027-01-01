@@ -1,0 +1,20 @@
+{
+  "id": "dk-forsyning-elnet",
+  "name": "Forsyning Elnet",
+  "legalName": "Forsyning Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "21599182"
+    },
+    {
+      "scheme": "LEI",
+      "value": "213800EU3MFIGP8E7J70"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001088309"
+    }
+  ]
+}

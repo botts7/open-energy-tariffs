@@ -1,0 +1,12 @@
+{
+  "id": "dk-nord-energi-net",
+  "name": "Nord Energi Net",
+  "legalName": "Nord Energi Net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000610877"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "us-arizona-public-service-co",
+  "name": "Arizona Public Service Co",
+  "legalName": "Arizona Public Service Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "803"
+    },
+    {
+      "scheme": "LEI",
+      "value": "YG6VT0TPHRH4TFVAQV64"
+    }
+  ]
+}

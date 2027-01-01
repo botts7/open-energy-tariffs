@@ -1,0 +1,16 @@
+{
+  "id": "us-portland-general-electric-co",
+  "name": "Portland General Electric Co",
+  "legalName": "Portland General Electric Company",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "15248"
+    },
+    {
+      "scheme": "LEI",
+      "value": "GJOUP9M7C39GLSK9R870"
+    }
+  ]
+}

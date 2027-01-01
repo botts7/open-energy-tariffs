@@ -1,0 +1,20 @@
+{
+  "id": "dk-zeanet",
+  "name": "Zeanet",
+  "legalName": "Zeanet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "26863899"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300CYR2900UTLR513"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001089375"
+    }
+  ]
+}

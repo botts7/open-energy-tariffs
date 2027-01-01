@@ -1,0 +1,16 @@
+{
+  "id": "us-salt-river-project",
+  "name": "Salt River Project",
+  "legalName": "Salt River Project Agricultural Improvement and Power District",
+  "country": "US",
+  "identifiers": [
+    {
+      "scheme": "US-EIA",
+      "value": "16572"
+    },
+    {
+      "scheme": "LEI",
+      "value": "SHB8HO6GKXJ83RX5OV39"
+    }
+  ]
+}

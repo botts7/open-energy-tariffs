@@ -1,0 +1,16 @@
+{
+  "id": "dk-kimbrer-elnet",
+  "name": "Kimbrer Elnet",
+  "legalName": "Kimbrer Elnet A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "25724062"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300IUZ8ZLDO2VHG11"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dk-l-net",
+  "name": "L-Net",
+  "legalName": "L-Net A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "DK-CVR",
+      "value": "10076951"
+    },
+    {
+      "scheme": "LEI",
+      "value": "549300ZM371LWI71SM26"
+    },
+    {
+      "scheme": "GLN",
+      "value": "5790001090111"
+    }
+  ]
+}

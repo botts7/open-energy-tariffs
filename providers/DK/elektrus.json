@@ -1,0 +1,12 @@
+{
+  "id": "dk-elektrus",
+  "name": "Elektrus",
+  "legalName": "Elektrus A/S",
+  "country": "DK",
+  "identifiers": [
+    {
+      "scheme": "GLN",
+      "value": "5790000836239"
+    }
+  ]
+}
