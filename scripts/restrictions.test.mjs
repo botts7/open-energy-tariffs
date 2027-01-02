@@ -72,7 +72,7 @@ test('the compare view shows the conditions and highlights only a plan without a
   const made = [];
   const element = () => { const e = { style: {}, innerHTML: '', addEventListener() {}, querySelector: () => null, querySelectorAll: () => [], appendChild() {}, remove() {} }; made.push(e); return e; };
   const document = { createElement: element, head: element(), body: element(), addEventListener() {}, removeEventListener() {}, getElementById: () => null };
-  const OET = load(document, 'modal');
+  const OET = load(document, 'price-history', 'modal');
   OET.PLANS = [members, open, dear];
   OET.compareSet = OET.PLANS.map((p) => p.id);
   OET.showCompareModal();
