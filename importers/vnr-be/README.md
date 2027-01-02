@@ -11,7 +11,7 @@ month as one workbook with every product of its comparison tool since January 20
   without suggesting that it endorses the result.
 - **Imported:** fixed products of the latest month. One entry for a single-rate meter, and one for a
   day/night meter when its two rates differ or once did. Earlier months go in `history[]`.
-- **Left out:** variable and dynamic products (the schema can't hold an index formula), business
+- **Left out:** variable and dynamic products (they have a price formula, not a price), business
   products, the social tariff and Fluvius's supply of last resort, and injection-only products.
 
 ## Run

@@ -11,6 +11,11 @@
       "description": "daytype plans need meta.timezone: dayStartsAt and every interval are local times.",
       "if": { "properties": { "tariff": { "properties": { "kind": { "const": "daytype" } }, "required": ["kind"] } } },
       "then": { "properties": { "meta": { "required": ["timezone"] } } }
+    },
+    {
+      "description": "indexed plans need meta.timezone (index periods and intervals are local times) and prices without taxes, like the index itself.",
+      "if": { "properties": { "tariff": { "properties": { "kind": { "const": "indexed" } }, "required": ["kind"] } } },
+      "then": { "properties": { "meta": { "required": ["timezone", "taxBasis"], "properties": { "taxBasis": { "const": "excluded" } } } } }
     }
   ],
   "properties": {
@@ -135,8 +140,8 @@
       "properties": {
         "kind": {
           "type": "string",
-          "enum": ["flat", "tou", "daytype"],
-          "description": "flat: one rate. tou: bands painted by a weekly schedule. daytype: like tou, but intervals may also depend on the value of a named day calendar (e.g. EDF Tempo blue/white/red) announced day by day. A client that does not implement a kind must not price the plan: the unknown kind is how a v1 client detects it."
+          "enum": ["flat", "tou", "daytype", "indexed"],
+          "description": "flat: one rate. tou: bands painted by a weekly schedule. daytype: like tou, but intervals may also depend on the value of a named day calendar (e.g. EDF Tempo blue/white/red) announced day by day. indexed: like tou, but the rate of a band may be a formula on a monthly or quarterly price index. A client that does not implement a kind must not price the plan: the unknown kind is how a v1 client detects it."
         },
         "validFrom": { "type": "string", "format": "date", "description": "YYYY-MM-DD the current rates took effect. Omit = always." },
         "supply": {
@@ -204,6 +209,23 @@
             }
           }
         },
+        "indices": {
+          "type": "array",
+          "minItems": 1,
+          "description": "kind=indexed only: the price indices the formulas refer to. Declares each index, never its values: clients get those from the index's publisher.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "unit", "period"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Key referenced by band.formula.index. Plans that follow the same index use the same id, and another averaging method is another index." },
+              "name": { "type": "string", "description": "Display name, as the supplier writes it." },
+              "unit": { "type": "string", "pattern": "^[A-Z]{3}/(kWh|MWh)$", "description": "Unit in which the index is published, e.g. EUR/MWh. Its currency is meta.currency." },
+              "period": { "type": "string", "enum": ["month", "quarter"], "description": "The index has one value per local calendar month or quarter (meta.timezone), which prices the consumption of that same period." },
+              "sourceUrl": { "type": "string", "description": "Where the index values are published." }
+            }
+          }
+        },
         "demand": {
           "type": "array",
           "minItems": 1,
@@ -261,6 +283,16 @@
           "description": "calendars belong to daytype plans only.",
           "if": { "required": ["calendars"] },
           "then": { "properties": { "kind": { "const": "daytype" } } }
+        },
+        {
+          "description": "indexed plans need indices + import.bands + import.schedule.",
+          "if": { "properties": { "kind": { "const": "indexed" } } },
+          "then": { "required": ["indices"], "properties": { "import": { "required": ["bands", "schedule"] } } }
+        },
+        {
+          "description": "indices belong to indexed plans only.",
+          "if": { "required": ["indices"] },
+          "then": { "properties": { "kind": { "const": "indexed" } } }
         }
       ]
     },
@@ -294,7 +326,8 @@
           "description": "Named rate bands referenced by the schedule.",
           "items": {
             "type": "object",
-            "required": ["id", "name", "rate"],
+            "required": ["id", "name"],
+            "oneOf": [{ "required": ["rate"] }, { "required": ["formula"] }],
             "additionalProperties": false,
             "properties": {
               "id": { "type": "string", "description": "Stable key referenced by schedule[].band." },
@@ -305,6 +338,17 @@
                 "description": "Audience-neutral SEMANTIC tier for app LOGIC (colouring, sorting, cost comparison) — independent of the display name/language. Importers must map each band into this controlled vocabulary."
               },
               "rate": { "type": "number", "minimum": 0, "description": "Default per-unit rate." },
+              "formula": {
+                "type": "object",
+                "required": ["index", "factor", "constant"],
+                "additionalProperties": false,
+                "description": "kind=indexed only, in place of rate: rate = factor x index + constant, with the index converted to the plan's unit first (EUR/MWh to EUR/kWh: divided by 1000). While the index has no final value for the period, the rate is unknown (a gap): never 0, never the value of another period. The result can be negative.",
+                "properties": {
+                  "index": { "type": "string", "description": "tariff.indices[].id" },
+                  "factor": { "type": "number", "exclusiveMinimum": 0, "description": "Multiplies the converted index, so it has no unit. A price sheet that writes 0.116 x index in EUR/MWh = c/kWh means 1.16." },
+                  "constant": { "type": "number", "description": "Native unit per kWh. Often negative in export formulas. Write 0 when the formula has none." }
+                }
+              },
               "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "description": "Hex colour for the UI." },
               "seasonRates": {
                 "type": "object",

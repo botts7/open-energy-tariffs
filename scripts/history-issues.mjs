@@ -1,3 +1,5 @@
+import { sameBundle } from './kinds.mjs';
+
 /**
  * Rules on history[] that the JSON Schema cannot express; [] when it is sound.
  * Dates are YYYY-MM-DD strings, so they compare chronologically.
@@ -16,8 +18,7 @@ export function historyIssues(entry) {
     if (current && h.validTo >= current) issues.push(`${label}: overlaps the current tariff (validFrom ${current})`);
     if (i && h.validFrom <= sorted[i - 1].validTo) issues.push(`${label}: overlaps ${sorted[i - 1].validFrom}..${sorted[i - 1].validTo}`);
     if (h.tariff.validFrom && h.tariff.validFrom !== h.validFrom) issues.push(`${label}: tariff.validFrom is ${h.tariff.validFrom}`);
-    // The build publishes daytype entries apart, by the kind of the current tariff.
-    if ((h.tariff.kind === 'daytype') !== (entry.tariff.kind === 'daytype')) issues.push(`${label}: kind "${h.tariff.kind}" cannot be mixed with "${entry.tariff.kind}"`);
+    if (!sameBundle(h.tariff.kind, entry.tariff.kind)) issues.push(`${label}: kind "${h.tariff.kind}" cannot be mixed with "${entry.tariff.kind}"`);
   });
   return issues;
 }
