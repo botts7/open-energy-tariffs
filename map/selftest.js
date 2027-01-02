@@ -21,7 +21,8 @@ OET.selfTest = async function (opts) {
   // ---- DATA INTEGRITY (per country) --------------------------------------
   ok('data: plans loaded', P.length > 0, 'no plans');
   // A day-type plan has no single rate; every one of its bands must be priced instead.
-  const priced = (r) => (OET.isDayType(r.tariff) ? r.rate == null && r.tariff.import.bands.every(b => b.rate > 0)
+  // An indexed plan has a formula per band, and no rate either.
+  const priced = (r) => (OET.isIndexed(r.tariff) ? r.rate == null && !!OET.indexedText(r) : OET.isDayType(r.tariff) ? r.rate == null && r.tariff.import.bands.every(b => b.rate > 0)
     : typeof r.rate === 'number' && isFinite(r.rate) && r.rate > 0);
   ok('data: every plan has a finite rate > 0', P.every(priced),
     P.filter(r => !priced(r)).slice(0, 3).map(r => r.id).join(', '));
@@ -63,6 +64,8 @@ OET.selfTest = async function (opts) {
   const dayType = P.filter(r => OET.isDayType(r.tariff));
   ok('daytype: never given an annual cost', dayType.every(r => OET.estimateAnnualCost(r.tariff, usage) === null && OET.costBreakdown(r.tariff, usage) === null));
   ok('daytype: every day type is priced in every window', dayType.every(r => OET.dayTypePrices(r.tariff).every(c => c.rows.length > 1 && c.rows.every(x => x.bands.every(Boolean)))));
+  const indexed = P.filter(r => OET.isIndexed(r.tariff));
+  ok('indexed: never given an annual cost', indexed.every(r => OET.estimateAnnualCost(r.tariff, usage) === null && OET.costBreakdown(r.tariff, usage) === null));
 
   // ---- FX (dated snapshot) -----------------------------------------------
   ok('fx: dated snapshot present (YYYY-MM-DD)', /^\d{4}-\d{2}-\d{2}$/.test(OET.FX_AS_OF || ''), OET.FX_AS_OF);

@@ -60,7 +60,7 @@ window.OET = window.OET || {};
 
       + '<div class="oet-gsec">2 · Browse &amp; filter</div>'
       + '<ul>'
-      + '<li>Narrow by <b>country → distributor → provider</b>, <b>flat, time-of-use or day-type</b> plans (such as Tempo), and <b>sort cheapest-first</b> for your usage.</li>'
+      + '<li>Narrow by <b>country → distributor → provider</b>, <b>flat, time-of-use, day-type</b> (such as Tempo) or <b>indexed</b> plans, and <b>sort cheapest-first</b> for your usage.</li>'
       + '<li>Search the box for an <b>address, postcode, suburb or provider</b> — the map zooms and lists the plans serving that spot.</li>'
       + '</ul>'
 
