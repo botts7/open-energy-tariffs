@@ -88,8 +88,9 @@ test('dayTypeIssues: seasons, seasonRates, tiers and dayType outside import are 
 
 test('package.json files ships every module index.mjs imports', () => {
   const pkg = read('./package.json');
-  const index = readFileSync(new URL('./index.mjs', import.meta.url), 'utf8');
-  const imported = [...index.matchAll(/from '\.\/([^']+)'/g)].map((m) => m[1]);
-  assert.ok(imported.includes('daytype.mjs'));
+  const importsOf = (file) => [...readFileSync(new URL(file, import.meta.url), 'utf8').matchAll(/from '\.\/([^']+)'/g)].map((m) => m[1]);
+  const imported = new Set(importsOf('./index.mjs'));
+  for (const file of imported) for (const f of importsOf(`./${file}`)) imported.add(f); // the Set grows while it is read
+  for (const file of ['daytype.mjs', 'indexed.mjs', 'schedule.mjs']) assert.ok(imported.has(file), file);
   for (const file of imported) assert.ok(pkg.files.includes(file), `${file} missing from files`);
 });

@@ -11,7 +11,8 @@ window.OET = window.OET || {};
 const WEEKDAY_DAYS = 261, WEEKEND_DAYS = 104; // ~per year
 
 // Kinds the weekly-profile engine can price; a daytype plan needs each day's
-// calendar value, so it is refused (null). Mirrors packages/sdk-js/cost.mjs.
+// calendar value and an indexed plan each month's index, so they are refused (null).
+// Mirrors packages/sdk-js/cost.mjs.
 OET.canEstimate = function (tariff) { return !!tariff && (tariff.kind === 'flat' || tariff.kind === 'tou'); };
 
 // Canonical tariff -> { weekday:[24 rates], weekend:[24 rates], supplyDaily }.

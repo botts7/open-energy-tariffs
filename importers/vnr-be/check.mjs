@@ -42,6 +42,7 @@ export function compareSheets({ sheets, prices }, entries, products) {
 
   const out = { same: [], different: [], notCompared: [], maxGap: 0 };
   for (const entry of entries) {
+    if (entry.tariff.kind === 'indexed') continue; // a formula, not a price
     const { provider, plan, sourceUpdated: month } = entry.meta;
     const name = `${provider} ${plan}`, key = offerKey(provider, plan.replace(METER, ''));
     const read = sheetOf.get(`${key} ${month}`);

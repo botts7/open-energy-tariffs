@@ -1,0 +1,1304 @@
+{
+  "meta": {
+    "id": "be-flanders-engie-flow-variable-single-rate-meter",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Flanders",
+    "provider": "ENGIE",
+    "plan": "Flow (variable, single-rate meter)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "unit": "kWh",
+    "timezone": "Europe/Brussels",
+    "source": "other",
+    "sourceUrl": "https://assets.vlaamsenutsregulator.be/2026-12/202612-v-test-data-exclbtw%20v2_0.xlsx",
+    "license": "other",
+    "sourceUpdated": "2026-12",
+    "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is a formula on a price index, which is the one of the month or quarter of consumption; the index values are not included. The constant is the supplier's fixed amount plus its certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Formulas are for contracts signed in the month concerned. The price of a separate night-only meter is not included."
+  },
+  "tariff": {
+    "kind": "indexed",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.15249315
+    },
+    "indices": [
+      {
+        "id": "belpex-month-mean-daily",
+        "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+        "unit": "EUR/MWh",
+        "period": "month",
+        "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+      }
+    ],
+    "import": {
+      "bands": [
+        {
+          "id": "all",
+          "name": "Alle uren",
+          "formula": {
+            "index": "belpex-month-mean-daily",
+            "factor": 1.173,
+            "constant": 0.034485
+          }
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "all"
+        }
+      ]
+    },
+    "export": {
+      "bands": [
+        {
+          "id": "all",
+          "name": "Alle uren",
+          "formula": {
+            "index": "belpex-month-mean-daily",
+            "factor": 0.475,
+            "constant": 0.0003
+          }
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "all"
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "validFrom": "2025-01-01",
+      "validTo": "2025-01-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.164,
+                "constant": 0.044913
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.59,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-02-01",
+      "validTo": "2025-02-28",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.169,
+                "constant": 0.045811
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.586,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-03-01",
+      "validTo": "2025-03-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.178,
+                "constant": 0.045584
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.554,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-04-01",
+      "validTo": "2025-04-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.193,
+                "constant": 0.044973
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.517,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-05-01",
+      "validTo": "2025-05-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.185,
+                "constant": 0.03903
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.526,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-06-01",
+      "validTo": "2025-06-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.179,
+                "constant": 0.039667
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.543,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-07-01",
+      "validTo": "2025-07-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.182,
+                "constant": 0.039624
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.539,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-08-01",
+      "validTo": "2025-08-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.183,
+                "constant": 0.040286
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.534,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-09-01",
+      "validTo": "2025-09-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.183,
+                "constant": 0.040046
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.527,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-10-01",
+      "validTo": "2025-10-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.184,
+                "constant": 0.039997
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.519,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-11-01",
+      "validTo": "2025-11-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.187,
+                "constant": 0.039888
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.516,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-12-01",
+      "validTo": "2025-12-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.191,
+                "constant": 0.038138
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.499,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-04-01",
+      "validTo": "2026-04-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.171,
+                "constant": 0.0397
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.528,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-05-01",
+      "validTo": "2026-05-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.165,
+                "constant": 0.038201
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.532,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-06-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.164,
+                "constant": 0.041091
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.531,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.16,
+                "constant": 0.039136
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.535,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-08-01",
+      "validTo": "2026-08-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.154,
+                "constant": 0.035821
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.548,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-09-01",
+      "validTo": "2026-09-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.178,
+                "constant": 0.033783
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.449,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-10-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.169,
+                "constant": 0.036586
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.466,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-11-01",
+      "validTo": "2026-11-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.15249315
+        },
+        "indices": [
+          {
+            "id": "belpex-month-mean-daily",
+            "name": "M EPEX Spot Belgium/Belpex rek gem dagprijzen",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 1.167,
+                "constant": 0.035214
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "belpex-month-mean-daily",
+                "factor": 0.477,
+                "constant": 0.0003
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

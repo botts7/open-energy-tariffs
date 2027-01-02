@@ -9,6 +9,9 @@ by country, and "a plan" comes in two fundamentally different shapes:
   the price is read **live**. These should be consumed from the user's existing
   Home Assistant price entity, **not** stored here.
 
+A contract whose price follows a **monthly or quarterly** index is not DYNAMIC: its
+formula is fixed and can be stored (`kind: "indexed"`). The index values are not stored.
+
 ## STATIC sources — importable into presets
 
 | Source | Coverage | Auth | Shape | Licence / redistribution |

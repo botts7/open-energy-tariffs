@@ -78,6 +78,18 @@ test('a start date corrected backwards cuts recorded periods short', () => {
   assert.equal(withHistory(old, plan(flat(0.33, '2025-12-01'))).history, undefined);
 });
 
+test('an indexed plan records its old formula, and a renamed index is not a new price', () => {
+  const indexed = (constant, validFrom, name = 'Example index') => ({
+    kind: 'indexed', validFrom, indices: [{ id: 'example', name, unit: 'EUR/MWh', period: 'month' }],
+    import: { bands: [{ id: 'all', name: 'All', formula: { index: 'example', factor: 1.1, constant } }], schedule: [{ days: 'all', from: '00:00', to: '24:00', band: 'all' }] },
+  });
+  const old = plan(indexed(0.02, '2026-01-01'));
+  const got = withHistory(old, plan(indexed(0.03, '2026-07-01')));
+  assert.deepEqual(got.history.map((h) => [h.validTo, h.tariff.import.bands[0].formula.constant]), [['2026-06-30', 0.02]]);
+  assert.equal(withHistory(old, plan(indexed(0.02, '2026-07-01', 'Renamed'))).history, undefined);
+  assert.equal(withHistory(plan(flat(0.3, '2026-01-01')), plan(indexed(0.03, '2026-07-01'))).history, undefined);
+});
+
 test('an entry never mixes daytype and other kinds', () => {
   const day = plan({ kind: 'daytype', import: { bands: [], schedule: [] }, validFrom: '2026-07-01' });
   assert.equal(withHistory(plan(flat(0.3, '2026-01-01')), day).history, undefined);

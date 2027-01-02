@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "id": "be-vlaanderen-synthetic-variable-day-night",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Vlaanderen",
+    "provider": "Synthetic",
+    "plan": "Synthetic Variable day/night",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "timezone": "Europe/Brussels",
+    "source": "manual",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "notes": "Synthetic fixture with invented prices, formulas and indices, not a real offer."
+  },
+  "tariff": {
+    "kind": "indexed",
+    "validFrom": "2026-12-01",
+    "supply": { "daily": 0.1 },
+    "indices": [
+      { "id": "example-month", "name": "Example monthly average", "unit": "EUR/MWh", "period": "month" },
+      { "id": "example-quarter", "name": "Example quarterly average", "unit": "EUR/kWh", "period": "quarter" }
+    ],
+    "import": {
+      "bands": [
+        { "id": "day", "name": "Dag", "role": "peak", "formula": { "index": "example-month", "factor": 1.2, "constant": 0.03 } },
+        { "id": "night", "name": "Nacht", "role": "offpeak", "formula": { "index": "example-quarter", "factor": 0.9, "constant": 0.02 } },
+        { "id": "weekend", "name": "Weekend", "role": "offpeak", "rate": 0.11 }
+      ],
+      "schedule": [
+        { "days": "weekday", "from": "07:00", "to": "22:00", "band": "day" },
+        { "days": "weekday", "from": "22:00", "to": "07:00", "band": "night" },
+        { "days": "weekend", "from": "00:00", "to": "24:00", "band": "weekend" }
+      ]
+    },
+    "export": {
+      "bands": [{ "id": "all", "name": "Injectie", "formula": { "index": "example-month", "factor": 0.8, "constant": -0.02 } }],
+      "schedule": [{ "days": "all", "from": "00:00", "to": "24:00", "band": "all" }]
+    }
+  }
+}

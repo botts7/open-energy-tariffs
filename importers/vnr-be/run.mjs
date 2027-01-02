@@ -1,4 +1,4 @@
-// Build-time importer CLI: fixed household electricity offers of the Flemish V-test -> tariffs/BE/.
+// Build-time importer CLI: fixed and variable household electricity offers of the Flemish V-test -> tariffs/BE/.
 //
 //   node importers/vnr-be/run.mjs [--updated 2027-01-01] [--dry]
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -8,7 +8,8 @@ import { isDeepStrictEqual } from 'node:util';
 import { warning } from '../_lib/warn.mjs';
 import { readEntries } from '../myelectricaldata-fr/fetch.mjs';
 import { fetchWorkbook } from './fetch.mjs';
-import { isFixedSheet, mapWorkbook, notReturned, slug } from './map.mjs';
+import { FIXED, isFixedSheet, mapWorkbook, notReturned, slug } from './map.mjs';
+import { VARIABLE, isVariableSheet } from './variable.mjs';
 import { readSheets } from './xlsx.mjs';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'tariffs', 'BE', 'flanders');
@@ -17,7 +18,14 @@ const updated = at === -1 ? new Date().toISOString().slice(0, 10) : process.argv
 const dry = process.argv.includes('--dry');
 
 const { url, sha256, file } = await fetchWorkbook();
-const { month, firstDay, entries, skipped } = mapWorkbook(readSheets(file, isFixedSheet), { url, sha256, updated });
+const source = { url, sha256, updated };
+const fixed = mapWorkbook(readSheets(file, isFixedSheet), source, FIXED);
+const variable = mapWorkbook(readSheets(file, isVariableSheet), source, VARIABLE);
+const { month } = fixed;
+if (variable.month !== month) throw new Error(`the workbook has fixed prices up to ${month} and variable ones up to ${variable.month}`);
+const firstDay = fixed.firstDay > variable.firstDay ? fixed.firstDay : variable.firstDay;
+const entries = [...fixed.entries, ...variable.entries];
+const skipped = [...fixed.skipped, ...variable.skipped.map((s) => `variable: ${s}`)];
 
 await mkdir(dir, { recursive: true });
 const stored = await readEntries(dir);
@@ -38,7 +46,7 @@ for (const entry of entries) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, JSON.stringify(entry, null, 2) + '\n');
 }
-console.log(`${dry ? '[dry] ' : ''}V-test of ${month}: ${entries.length} entries, ${written} written`);
+console.log(`${dry ? '[dry] ' : ''}V-test of ${month}: ${fixed.entries.length} fixed and ${variable.entries.length} variable entries, ${written} written`);
 for (const line of skipped) console.log(`  skipped ${line}`);
 // Listed, not removed: a contract signed earlier can still run on these prices.
 const gone = notReturned(stored, entries);

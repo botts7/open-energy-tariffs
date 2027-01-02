@@ -14,6 +14,9 @@ export * from './cost.mjs';
 // Day-type plans (kind "daytype", e.g. EDF Tempo): band at an instant from observed calendar values.
 export * from './daytype.mjs';
 
+// Indexed plans (kind "indexed"): price at an instant from monthly or quarterly index values.
+export * from './indexed.mjs';
+
 // Set to the real Pages/Release base at publish (schema $id OWNER too).
 export const DEFAULT_BASE = 'https://botts7.github.io/open-energy-tariffs';
 

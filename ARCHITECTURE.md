@@ -131,6 +131,7 @@ documented as a hand-off, never stored.
   | Tiered / block (stepped by kWh) | v1.1 | `band.tiers[]` `{ upTo, rate }` |
   | Demand charges (price per kW of highest use) | ✅ optional | `tariff.demand[]` `{ rate, per, unit, min, peakOver, months, window }`. They add to the energy cost: a client that ignores them shows the plan too cheap |
   | **Day-type / colour days** (e.g. FR EDF **Tempo**: blue/white/red) | proposed | `tariff.kind: "daytype"` + `tariff.calendars[]` `{ id, values, dayStartsAt }` + `interval.dayType` `{ calendar, values }`. A new kind, not an extra field, so a v1 client detects the plan instead of ignoring the condition. Observed colours stay out of tariff files; an unknown or undeclared colour, or a date before `validFrom`, is a gap, never a default. Each value prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/daytype.mjs`) |
+  | **Indexed prices** (monthly or quarterly, e.g. BE variable contracts) | proposed | `tariff.kind: "indexed"` + `tariff.indices[]` `{ id, name, unit, period }` + `band.formula` `{ index, factor, constant }` in place of `band.rate`, for import and export. Rate = factor × index + constant, before taxes. Index values stay out of tariff files; a missing one is a gap, never 0 nor another period's value. Each direction prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/indexed.mjs`) |
 
 - Rationale. Path-based major versioning lets old and new coexist on a CDN with
   zero ambiguity; strict-in/tolerant-out is the standard contract that lets the
