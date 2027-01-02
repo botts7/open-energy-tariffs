@@ -15,6 +15,20 @@ const WEEKDAY_DAYS = 261, WEEKEND_DAYS = 104; // ~per year
 // Mirrors packages/sdk-js/cost.mjs.
 OET.canEstimate = function (tariff) { return !!tariff && (tariff.kind === 'flat' || tariff.kind === 'tou'); };
 
+// Band id of each half hour (48) of a weekday and of a weekend day; null where none applies.
+function halfHourBands(schedule) {
+  const weekday = Array(48).fill(null), weekend = Array(48).fill(null);
+  const slotOf = (t) => { const p = String(t).split(':'); return Number(p[0]) * 2 + Number(p[1] || 0) / 30; };
+  for (const s of schedule) {
+    const d = s.days, list = Array.isArray(d);
+    const from = slotOf(s.from), to = slotOf(s.to) || 48;
+    const paint = (arr) => { for (let i = 0; i < 48; i++) if (from < to ? (i >= from && i < to) : (i >= from || i < to)) arr[i] = s.band; };
+    if (d === 'all' || d === 'weekday' || (list && d.some((x) => ['mon', 'tue', 'wed', 'thu', 'fri'].indexOf(x) !== -1))) paint(weekday);
+    if (d === 'all' || d === 'weekend' || (list && d.some((x) => ['sat', 'sun'].indexOf(x) !== -1))) paint(weekend);
+  }
+  return { weekday, weekend };
+}
+
 // Canonical tariff -> { weekday:[24 rates], weekend:[24 rates], supplyDaily }.
 OET.hourlyRates = function (tariff) {
   const imp = tariff.import || {};
@@ -26,26 +40,11 @@ OET.hourlyRates = function (tariff) {
   const rateById = {};
   for (const b of imp.bands) rateById[b.id] = b.rate;
   const fallback = imp.bands.length ? imp.bands[0].rate : 0;
-  const wd = Array(24).fill(null), we = Array(24).fill(null);
-  const hourOf = (t) => { const p = String(t).split(':'); return Number(p[0]) + Number(p[1] || 0) / 60; };
-  for (const s of imp.schedule) {
-    const d = s.days;
-    const isList = Array.isArray(d);
-    const applyWd = d === 'all' || d === 'weekday' || (isList && d.some((x) => ['mon', 'tue', 'wed', 'thu', 'fri'].indexOf(x) !== -1));
-    const applyWe = d === 'all' || d === 'weekend' || (isList && d.some((x) => ['sat', 'sun'].indexOf(x) !== -1));
-    let from = hourOf(s.from), to = hourOf(s.to);
-    if (to === 0) to = 24;
-    const paint = (arr) => {
-      for (let h = 0; h < 24; h++) {
-        const inRange = from < to ? (h >= from && h < to) : (h >= from || h < to);
-        if (inRange) arr[h] = s.band;
-      }
-    };
-    if (applyWd) paint(wd);
-    if (applyWe) paint(we);
-  }
-  const toRate = (arr) => arr.map((b) => (b != null && rateById[b] != null ? rateById[b] : fallback));
-  return { weekday: toRate(wd), weekend: toRate(we), supplyDaily };
+  const { weekday, weekend } = halfHourBands(imp.schedule);
+  const rateOf = (id) => (id != null && rateById[id] != null ? rateById[id] : fallback);
+  // A rate can change on the half hour, so an hour costs the average of its two halves.
+  const toRate = (halves) => Array.from({ length: 24 }, (_, h) => (rateOf(halves[2 * h]) + rateOf(halves[2 * h + 1])) / 2);
+  return { weekday: toRate(weekday), weekend: toRate(weekend), supplyDaily };
 };
 
 // Estimate annual cost (currency major units). usage may include exportKwh.
@@ -162,27 +161,19 @@ function peaksFromReadings(readings) {
   return table.peaks;
 }
 
-// Band id painted onto each hour (weekday/weekend) + rate/name by band id. Used
+// Band id of each half hour (weekday/weekend, 48) + rate/name by band id. Used
 // for the detailed per-band cost breakdown.
 OET.bandHours = function (tariff) {
   const imp = tariff.import || {};
   if (tariff.kind === 'flat' || !imp.bands || !imp.schedule || !imp.schedule.length) {
-    return { weekday: Array(24).fill('flat'), weekend: Array(24).fill('flat'), rateById: { flat: imp.flatRate || 0 }, nameById: { flat: 'Flat rate' } };
+    return { weekday: Array(48).fill('flat'), weekend: Array(48).fill('flat'), rateById: { flat: imp.flatRate || 0 }, nameById: { flat: 'Flat rate' } };
   }
   const rateById = {}, nameById = {};
   for (const b of imp.bands) { rateById[b.id] = b.rate; nameById[b.id] = b.name || b.id; }
   const fallback = imp.bands[0].id;
-  const wd = Array(24).fill(fallback), we = Array(24).fill(fallback);
-  const hourOf = (t) => { const p = String(t).split(':'); return Number(p[0]) + Number(p[1] || 0) / 60; };
-  for (const s of imp.schedule) {
-    const d = s.days, isList = Array.isArray(d);
-    const applyWd = d === 'all' || d === 'weekday' || (isList && d.some((x) => ['mon', 'tue', 'wed', 'thu', 'fri'].indexOf(x) !== -1));
-    const applyWe = d === 'all' || d === 'weekend' || (isList && d.some((x) => ['sat', 'sun'].indexOf(x) !== -1));
-    let from = hourOf(s.from), to = hourOf(s.to); if (to === 0) to = 24;
-    const paint = (arr) => { for (let h = 0; h < 24; h++) { const inR = from < to ? (h >= from && h < to) : (h >= from || h < to); if (inR) arr[h] = s.band; } };
-    if (applyWd) paint(wd); if (applyWe) paint(we);
-  }
-  return { weekday: wd, weekend: we, rateById, nameById };
+  const halves = halfHourBands(imp.schedule);
+  const fill = (arr) => arr.map((id) => (id == null ? fallback : id));
+  return { weekday: fill(halves.weekday), weekend: fill(halves.weekend), rateById, nameById };
 };
 
 // Detailed annual breakdown for a usage profile: per-band {kWh, cost}, supply,
@@ -195,10 +186,7 @@ OET.costBreakdown = function (tariff, usage) {
   const acc = {};
   let energy = 0;
   const addb = (band, kwh) => { const rate = bh.rateById[band] != null ? bh.rateById[band] : 0; (acc[band] = acc[band] || { kwh: 0, cost: 0 }); acc[band].kwh += kwh; acc[band].cost += kwh * rate; energy += kwh * rate; };
-  for (let h = 0; h < 24; h++) {
-    addb(bh.weekday[h], (usage.weekday[h] || 0) * WD);
-    addb(bh.weekend[h], (usage.weekend[h] || 0) * WE);
-  }
+  for (let i = 0; i < 48; i++) { const h = i >> 1; addb(bh.weekday[i], (usage.weekday[h] || 0) / 2 * WD); addb(bh.weekend[i], (usage.weekend[h] || 0) / 2 * WE); }
   const supply = (tariff.supply ? tariff.supply.daily || 0 : 0) * 365;
   let exportCredit = 0;
   if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') exportCredit = usage.exportKwh * tariff.export.flatRate;
@@ -312,9 +300,10 @@ OET.parseWideCsv = function (text) {
 // days?, duplicates?, hasExport? }. Add a new distributor format by calling
 // OET.registerUsageParser({...}) (see docs/USAGE_CSV_PARSERS.md) — then a PR.
 OET.USAGE_PARSERS = OET.USAGE_PARSERS || [];
-OET.registerUsageParser = function (p) { if (p && p.detect && p.parse) OET.USAGE_PARSERS.push(p); };
+OET.registerUsageParser = function (p) { if (p && p.detect && p.parse) OET.USAGE_PARSERS.unshift(p); };
 
-// Run registered parsers in order; the first whose detect() matches wins.
+// Run registered parsers, the last registered first, so that one written for a single
+// retailer's format goes before the general reader. The first that can read the file wins.
 OET.parseUsageFile = function (text) {
   for (const p of OET.USAGE_PARSERS) {
     try { if (p.detect(text)) { const r = p.parse(text); if (r && r.profile) { r.parser = p.label; return r; } } } catch (_) {}
@@ -322,19 +311,7 @@ OET.parseUsageFile = function (text) {
   return null;
 };
 
-// Built-in: distributor "wide" 48-column interval export (AusNet / NEM style).
-OET.registerUsageParser({
-  id: 'wide-interval', label: 'Distributor 48-column interval export',
-  detect: (text) => ((String(text).split(/\r?\n/)[0] || '').match(/\d{1,2}:\d{2}\s*-\s*\d{1,2}:\d{2}/g) || []).length >= 20,
-  parse: (text) => { const w = OET.parseWideCsv(text); return w ? { profile: w.profile, annualKwh: w.annualKwh, exportKwh: w.exportKwh, days: w.days, duplicates: w.duplicates, hasExport: w.hasExport } : null; },
-});
-
-// Built-in: long format (timestamp,kWh per row) — profile + exact-replay intervals.
-OET.registerUsageParser({
-  id: 'long-interval', label: 'Interval CSV (timestamp, kWh)',
-  detect: (text) => String(text).split(/\r?\n/).some((line) => { const c = line.split(','); return c.length >= 2 && !isNaN(new Date(c[0].trim()).getTime()) && !isNaN(parseFloat(c[1])); }),
-  parse: (text) => { const r = OET.parseUsageCsv(text); if (!r || !r.profile) return null; const iv = OET.parseIntervals ? OET.parseIntervals(text) : null; return { profile: r.profile, annualKwh: r.annualKwh, intervals: (iv && iv.intervals.length) ? iv : null, days: iv ? iv.days : undefined }; },
-});
+// The built-in reader for meter and retailer files is usage-file.js.
 
 // Parse interval CSV into the raw series for an exact HISTORICAL replay.
 OET.parseIntervals = function (text) {

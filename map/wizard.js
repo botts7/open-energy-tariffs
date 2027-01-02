@@ -85,7 +85,7 @@ window.OET = window.OET || {};
         + '<div class="oet-wzlbl">When do you use it?</div>'
         + '<select class="oet-wzin" id="wz-shape">' + SHAPES.map(([v, l]) => `<option value="${v}"${shape === v ? ' selected' : ''}>${esc(l)}</option>`).join('') + '</select>'
         + '<div class="oet-wzlbl">Most accurate: upload your last 12 months</div>'
-        + '<input class="oet-wzin" id="wz-file" type="file" accept=".csv,.pdf" />'
+        + '<input class="oet-wzin" id="wz-file" type="file" accept=".csv,.txt,.nem12,.pdf" />'
         + `<div class="oet-wznote" id="wz-filenote"${fileNote ? '' : ' style="display:none"'}>${esc(fileNote)}</div>`;
       foot.innerHTML = '<button class="oet-wzg" id="wz-back">← Back</button><button class="oet-wzg primary" id="wz-next2">Next →</button>';
       body.querySelectorAll('[data-kwh]').forEach((b) => b.addEventListener('click', () => { kwh = b.dataset.kwh; usageMode = 'preset'; render(); }));
@@ -97,12 +97,11 @@ window.OET = window.OET || {};
         const isPdf = /\.pdf$/i.test(f.name);
         const p = isPdf ? (OET.loadBillFile ? OET.loadBillFile(f) : Promise.resolve(null)) : (OET.loadUsageFile ? OET.loadUsageFile(f) : Promise.resolve(null));
         p.then((res) => {
-          if (res && (res.profile || res.totalKwh || res.annualKwh)) {
-            usageMode = 'file';
-            const k = res.annualKwh || (res.intervals && res.intervals.totalKwh) || res.totalKwh;
-            fileNote = '✓ Loaded' + (k ? ` ~${Math.round(k).toLocaleString()} kWh/yr` : '') + (res.totalCost ? ` · bill ~${Math.round(res.totalCost).toLocaleString()}` : '');
-            note.style.color = '#15803d'; note.textContent = fileNote;
-          } else { note.style.color = '#dc2626'; note.textContent = 'Could not read that file — use the quick estimate above'; }
+          const ok = !!res && (isPdf ? res.used : true);
+          const text = isPdf ? (res ? res.text : 'This PDF can’t be read.') : (res ? OET.usageFileText(res) : OET.usageFileError);
+          if (ok) { usageMode = 'file'; fileNote = '✓ ' + text; }
+          note.style.color = ok ? '#15803d' : '#dc2626';
+          note.textContent = ok ? fileNote : `${text} Or use the quick estimate above.`;
         });
       });
       foot.querySelector('#wz-back').addEventListener('click', () => { step = 1; render(); });
