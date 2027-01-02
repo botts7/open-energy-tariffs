@@ -18,6 +18,20 @@ const WE = ['sat', 'sun'];
 const PRICED_KINDS = new Set(['flat', 'tou']);
 export const canEstimate = (tariff) => Boolean(tariff) && PRICED_KINDS.has(tariff.kind);
 
+// Band id of each half hour (48) of a weekday and of a weekend day; null where none applies.
+function halfHourBands(schedule) {
+  const weekday = Array(48).fill(null), weekend = Array(48).fill(null);
+  const slotOf = (t) => { const p = String(t).split(':'); return Number(p[0]) * 2 + Number(p[1] || 0) / 30; };
+  for (const s of schedule) {
+    const d = s.days, list = Array.isArray(d);
+    const from = slotOf(s.from), to = slotOf(s.to) || 48;
+    const paint = (arr) => { for (let i = 0; i < 48; i++) if (from < to ? (i >= from && i < to) : (i >= from || i < to)) arr[i] = s.band; };
+    if (d === 'all' || d === 'weekday' || (list && d.some((x) => ['mon', 'tue', 'wed', 'thu', 'fri'].indexOf(x) !== -1))) paint(weekday);
+    if (d === 'all' || d === 'weekend' || (list && d.some((x) => ['sat', 'sun'].indexOf(x) !== -1))) paint(weekend);
+  }
+  return { weekday, weekend };
+}
+
 /** Canonical tariff -> { weekday:[24 rates], weekend:[24 rates], supplyDaily }. */
 export function hourlyRates(tariff) {
   const imp = (tariff && tariff.import) || {};
@@ -29,26 +43,11 @@ export function hourlyRates(tariff) {
   const rateById = {};
   for (const b of imp.bands) rateById[b.id] = b.rate;
   const fallback = imp.bands.length ? imp.bands[0].rate : 0;
-  const wd = Array(24).fill(null), we = Array(24).fill(null);
-  const hourOf = (t) => { const p = String(t).split(':'); return Number(p[0]) + Number(p[1] || 0) / 60; };
-  for (const s of imp.schedule) {
-    const d = s.days;
-    const isList = Array.isArray(d);
-    const applyWd = d === 'all' || d === 'weekday' || (isList && d.some((x) => WD.indexOf(x) !== -1));
-    const applyWe = d === 'all' || d === 'weekend' || (isList && d.some((x) => WE.indexOf(x) !== -1));
-    let from = hourOf(s.from), to = hourOf(s.to);
-    if (to === 0) to = 24;
-    const paint = (arr) => {
-      for (let h = 0; h < 24; h++) {
-        const inRange = from < to ? (h >= from && h < to) : (h >= from || h < to);
-        if (inRange) arr[h] = s.band;
-      }
-    };
-    if (applyWd) paint(wd);
-    if (applyWe) paint(we);
-  }
-  const toRate = (arr) => arr.map((b) => (b != null && rateById[b] != null ? rateById[b] : fallback));
-  return { weekday: toRate(wd), weekend: toRate(we), supplyDaily };
+  const { weekday, weekend } = halfHourBands(imp.schedule);
+  const rateOf = (id) => (id != null && rateById[id] != null ? rateById[id] : fallback);
+  // A rate can change on the half hour, so an hour costs the average of its two halves.
+  const toRate = (halves) => Array.from({ length: 24 }, (_, h) => (rateOf(halves[2 * h]) + rateOf(halves[2 * h + 1])) / 2);
+  return { weekday: toRate(weekday), weekend: toRate(weekend), supplyDaily };
 }
 
 /** Estimate annual cost (currency major units). usage may include exportKwh. */
@@ -165,26 +164,18 @@ function peaksFromReadings(readings) {
   return table.peaks;
 }
 
-/** Band id per hour (weekday/weekend) + rate/name by band id (for breakdowns). */
+/** Band id per half hour (weekday/weekend, 48) + rate/name by band id (for breakdowns). */
 export function bandHours(tariff) {
   const imp = tariff.import || {};
   if (tariff.kind === 'flat' || !imp.bands || !imp.schedule || !imp.schedule.length) {
-    return { weekday: Array(24).fill('flat'), weekend: Array(24).fill('flat'), rateById: { flat: imp.flatRate || 0 }, nameById: { flat: 'Flat rate' } };
+    return { weekday: Array(48).fill('flat'), weekend: Array(48).fill('flat'), rateById: { flat: imp.flatRate || 0 }, nameById: { flat: 'Flat rate' } };
   }
   const rateById = {}, nameById = {};
   for (const b of imp.bands) { rateById[b.id] = b.rate; nameById[b.id] = b.name || b.id; }
   const fallback = imp.bands[0].id;
-  const wd = Array(24).fill(fallback), we = Array(24).fill(fallback);
-  const hourOf = (t) => { const p = String(t).split(':'); return Number(p[0]) + Number(p[1] || 0) / 60; };
-  for (const s of imp.schedule) {
-    const d = s.days, isList = Array.isArray(d);
-    const applyWd = d === 'all' || d === 'weekday' || (isList && d.some((x) => ['mon', 'tue', 'wed', 'thu', 'fri'].indexOf(x) !== -1));
-    const applyWe = d === 'all' || d === 'weekend' || (isList && d.some((x) => ['sat', 'sun'].indexOf(x) !== -1));
-    let from = hourOf(s.from), to = hourOf(s.to); if (to === 0) to = 24;
-    const paint = (arr) => { for (let h = 0; h < 24; h++) { const inR = from < to ? (h >= from && h < to) : (h >= from || h < to); if (inR) arr[h] = s.band; } };
-    if (applyWd) paint(wd); if (applyWe) paint(we);
-  }
-  return { weekday: wd, weekend: we, rateById, nameById };
+  const halves = halfHourBands(imp.schedule);
+  const fill = (arr) => arr.map((id) => (id == null ? fallback : id));
+  return { weekday: fill(halves.weekday), weekend: fill(halves.weekend), rateById, nameById };
 }
 
 /** Detailed annual cost breakdown: per-band {kWh,cost}, supply, export credit, total. */
@@ -194,7 +185,7 @@ export function costBreakdown(tariff, usage) {
   const WD = 261, WE = 104;
   const acc = {}; let energy = 0;
   const addb = (band, kwh) => { const rate = bh.rateById[band] != null ? bh.rateById[band] : 0; (acc[band] = acc[band] || { kwh: 0, cost: 0 }); acc[band].kwh += kwh; acc[band].cost += kwh * rate; energy += kwh * rate; };
-  for (let h = 0; h < 24; h++) { addb(bh.weekday[h], (usage.weekday[h] || 0) * WD); addb(bh.weekend[h], (usage.weekend[h] || 0) * WE); }
+  for (let i = 0; i < 48; i++) { const h = i >> 1; addb(bh.weekday[i], (usage.weekday[h] || 0) / 2 * WD); addb(bh.weekend[i], (usage.weekend[h] || 0) / 2 * WE); }
   const supply = (tariff.supply ? tariff.supply.daily || 0 : 0) * 365;
   let exportCredit = 0;
   if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') exportCredit = usage.exportKwh * tariff.export.flatRate;

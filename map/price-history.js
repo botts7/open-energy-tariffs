@@ -167,7 +167,8 @@ window.OET = window.OET || {};
       ['small', `Half of that (${whole(typical.kwh / 2)} kWh)`, { kwh: typical.kwh / 2, load: load / 2 }],
       ['large', `Double (${whole(typical.kwh * 2)} kWh)`, { kwh: typical.kwh * 2, load: load * 2 }],
     ];
-    if (mine) sets.unshift(['mine', `My usage (${whole(mine.annualKwh)} kWh)`, { kwh: Math.round(mine.annualKwh), load, solar: Math.round(OET._usage.exportKwh || 0) }]);
+    // No controlled load on top: what the person entered or uploaded is all they use.
+    if (mine) sets.unshift(['mine', `My usage (${whole(mine.annualKwh)} kWh)`, { kwh: Math.round(mine.annualKwh), load: 0, solar: Math.round(OET._usage.exportKwh || 0) }]);
     sets.push(['own', 'Another amount', null]);
     const field = (name, label, title) => `<label title="${title}">${label}<input type="number" min="0" step="100" data-f="${name}"></label>`;
     const past = periods.slice(0, -1);
