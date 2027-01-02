@@ -293,6 +293,70 @@
     "supply": {
       "daily": 1.3792
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.3792
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.1879,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.3792
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.1879,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },
@@ -300,12 +364,14 @@
       {
         "id": "controlled-load",
         "name": "Controlled load",
-        "rate": 0.151
+        "rate": 0.151,
+        "daily": 0.037
       },
       {
         "id": "controlled-load",
         "name": "Controlled load",
-        "rate": 0.1799
+        "rate": 0.1799,
+        "daily": 0.0694
       }
     ],
     "validFrom": "2026-11-24"

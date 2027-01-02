@@ -252,6 +252,81 @@
     "supply": {
       "daily": 1.683045
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.683045
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak-usage",
+              "name": "Peak Usage",
+              "rate": 0.428526,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak-usage",
+              "name": "Off Peak Usage",
+              "rate": 0.324461,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder-usage",
+              "name": "Shoulder Usage",
+              "rate": 0.112251,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "peak-usage"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "16:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "shoulder-usage"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },

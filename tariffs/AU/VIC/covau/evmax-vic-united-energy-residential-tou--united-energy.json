@@ -128,6 +128,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -139,6 +140,15 @@
           "id": "ev-off-peak",
           "name": "EV Off-Peak",
           "rate": 0.05,
+          "tiers": [
+            {
+              "upTo": 30,
+              "rate": 0.05
+            },
+            {
+              "rate": 0.2518
+            }
+          ],
           "role": "offpeak"
         },
         {

@@ -1,5 +1,5 @@
 // Pure mapping: the V-test workbook -> canonical v1 entries (Flanders). This file has what the
-// two kinds of sheets share, and the fixed prices; the variable ones are in variable.mjs.
+// two kinds of sheets share, and the fixed prices; the variable and dynamic ones are in variable.mjs.
 //
 // Licence: Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0),
 // https://www.vlaamsenutsregulator.be/disclaimer. Recorded as license:"other"; see LICENSING.md §2.
@@ -51,12 +51,18 @@ export function checkHeader(name, header, titles) {
   });
 }
 
+export const METERS = {
+  single: { label: 'single-rate meter', needs: ['single'] },
+  dual: { label: 'day/night meter', needs: ['day', 'night'] },
+};
+
 /**
  * How to read one kind of sheets:
  * - label, type: what it holds, and its value in the column Vast/variabel/dynamisch
  * - components: title in the workbook -> id
  * - reader(name, header, rows): checks the layout, and returns (row, id) -> the value of a component
  * - mapMonth(prices, meter): { tariff } or { reason }
+ * - meters: id -> { label, needs }, one entry each
  * - meter(label): the end of the plan name, price: what the notes say about the rate
  */
 export const FIXED = {
@@ -65,6 +71,7 @@ export const FIXED = {
   components: COMPONENTS,
   reader: (name, header) => { checkHeader(name, header, HEADER); return (row) => row[9]; },
   mapMonth,
+  meters: METERS,
   meter: (label) => label,
   price: ' The rate is the energy price plus the supplier\'s certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge.' +
     ' Prices are for contracts signed in the month concerned.',
@@ -100,11 +107,6 @@ export function readProducts(sheets, layout = FIXED) {
   }
   return products;
 }
-
-export const METERS = {
-  single: { label: 'single-rate meter', needs: ['single'] },
-  dual: { label: 'day/night meter', needs: ['day', 'night'] },
-};
 
 // Fluvius, two-rate meters on the low-voltage grid. Some municipalities start and end an hour earlier.
 // https://www.fluvius.be/nl/aansluitingen/uren-van-het-dag-en-nachttarief
@@ -203,7 +205,7 @@ const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'Ju
  * All the entries of a workbook's latest month, with the earlier prices in history[].
  * @param {Map} sheets  the sheets of one kind (readSheets with isFixedSheet or isVariableSheet)
  * @param {object} source  { url, sha256, updated:'YYYY-MM-DD' }
- * @param {object} [layout]  FIXED or VARIABLE
+ * @param {object} [layout]  FIXED, VARIABLE or DYNAMIC
  * @returns {{ month: string, firstDay: string, entries: object[], skipped: string[] }}
  */
 export function mapWorkbook(sheets, { url, sha256, updated }, layout = FIXED) {
@@ -214,8 +216,8 @@ export function mapWorkbook(sheets, { url, sha256, updated }, layout = FIXED) {
   const entries = [], skipped = [];
   for (const { provider, plan, months } of products.values()) {
     if (!months.has(latest)) continue;
-    for (const meter of Object.keys(METERS)) {
-      const name = `${plan} (${layout.meter(METERS[meter].label)})`;
+    for (const [meter, { label }] of Object.entries(layout.meters)) {
+      const name = `${plan} (${layout.meter(label)})`;
       const { reason } = layout.mapMonth(months.get(latest), meter);
       if (reason) { skipped.push(`${provider} ${name}: ${reason}`); continue; }
       const { tariff, history } = buildPeriods(months, meter, layout);

@@ -352,6 +352,107 @@
     "supply": {
       "daily": 1.2955
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.2955
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "PEAK",
+              "rate": 0.3398,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "OFF PEAK",
+              "rate": 0.259,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.2955
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "offpeak",
+              "name": "OFFPEAK",
+              "rate": 0.259,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "offpeak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "11-30",
+        "supply": {
+          "daily": 1.2955
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "OFF PEAK",
+              "rate": 0.259,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },

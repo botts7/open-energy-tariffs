@@ -75,6 +75,13 @@
         "rate": 0.2525
       }
     ],
+    "discounts": [
+      {
+        "name": "Discount off supply charges",
+        "percent": 50,
+        "on": "supply"
+      }
+    ],
     "validFrom": "2026-11-11"
   },
   "history": [

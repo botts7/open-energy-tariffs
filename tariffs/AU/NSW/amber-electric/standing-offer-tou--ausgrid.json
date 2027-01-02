@@ -287,6 +287,82 @@
     "supply": {
       "daily": 1.603733
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.603733
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "ausgrid-time-of-use-off-peak-am",
+              "name": "Ausgrid Time of Use Off Peak (AM)",
+              "rate": 0.218534,
+              "role": "offpeak"
+            },
+            {
+              "id": "ausgrid-time-of-use-off-peak-pm",
+              "name": "Ausgrid Time of Use Off Peak (PM)",
+              "rate": 0.218534,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "ausgrid-time-of-use-off-peak-am"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "ausgrid-time-of-use-off-peak-pm"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.603733
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "ausgrid-time-of-use-off-peak-am",
+              "name": "Ausgrid Time of Use Off Peak (AM)",
+              "rate": 0.218534,
+              "role": "offpeak"
+            },
+            {
+              "id": "ausgrid-time-of-use-off-peak-pm",
+              "name": "Ausgrid Time of Use Off Peak (PM)",
+              "rate": 0.218534,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "ausgrid-time-of-use-off-peak-am"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "ausgrid-time-of-use-off-peak-pm"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },

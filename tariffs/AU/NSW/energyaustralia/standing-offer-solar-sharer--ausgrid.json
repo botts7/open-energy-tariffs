@@ -255,6 +255,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -266,6 +267,15 @@
           "id": "free-usage-period",
           "name": "Free Usage Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250462
+            }
+          ],
           "role": "offpeak"
         },
         {
@@ -305,6 +315,102 @@
     "supply": {
       "daily": 1.64562
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.64562
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "free-usage-period",
+              "name": "Free Usage Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250462
+                }
+              ],
+              "role": "offpeak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.250462,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "free-usage-period"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.64562
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "free-usage-period",
+              "name": "Free Usage Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250462
+                }
+              ],
+              "role": "offpeak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.250462,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "free-usage-period"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },

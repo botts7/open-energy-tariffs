@@ -9,8 +9,10 @@ by country, and "a plan" comes in two fundamentally different shapes:
   the price is read **live**. These should be consumed from the user's existing
   Home Assistant price entity, **not** stored here.
 
-A contract whose price follows a **monthly or quarterly** index is not DYNAMIC: its
-formula is fixed and can be stored (`kind: "indexed"`). The index values are not stored.
+A contract whose price is a **formula on an index** (monthly, quarterly, hourly or
+quarter-hourly) can be stored as that formula (`kind: "indexed"`), when a source we may
+redistribute publishes it. The index values are not stored: a client gets them live and
+applies the formula. One index per band, without floor, cap or extra term.
 
 ## STATIC sources — importable into presets
 
@@ -59,6 +61,8 @@ nothing for non-US). International coverage needs the IURDB **bulk dump**
 data path isn't wired to the live API.
 
 ## DYNAMIC sources — consume live, do NOT store as presets
+
+These give market prices. They stay out, also for a plan whose formula is stored.
 
 | Source | Coverage | Consume via |
 |---|---|---|
@@ -129,7 +133,7 @@ The repo holds **two kinds of static data**:
    for bulk redistribution, the consuming app runs the import **on-device** at
    runtime (fetch from the source's API directly) rather than us republishing it.
 
-Dynamic providers are **out of scope for presets** — document them so apps offer
+Dynamic prices are **out of scope for presets** — document them so apps offer
 "use my live HA price entity" instead.
 
 ## Resolved (Phase 1, 2026-06-20)

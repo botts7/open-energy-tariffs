@@ -255,6 +255,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -272,6 +273,15 @@
           "id": "super-off-peak",
           "name": "Super Off Peak",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250543
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -311,6 +321,167 @@
     "supply": {
       "daily": 1.602
     },
+    "seasonal": [
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.602
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.250543,
+              "role": "shoulder"
+            },
+            {
+              "id": "super-off-peak",
+              "name": "Super Off Peak",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250543
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "super-off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.602
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.579251,
+              "role": "peak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.250543,
+              "role": "shoulder"
+            },
+            {
+              "id": "super-off-peak",
+              "name": "Super Off Peak",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250543
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "11:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "15:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "super-off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.602
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.250543,
+              "role": "shoulder"
+            },
+            {
+              "id": "super-off-peak",
+              "name": "Super Off Peak",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250543
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "super-off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },
@@ -318,12 +489,14 @@
       {
         "id": "single-rate-controlled-load",
         "name": "Single Rate Controlled Load",
-        "rate": 0.175539
+        "rate": 0.175539,
+        "daily": 0.043011
       },
       {
         "id": "single-rate-controlled-load",
         "name": "Single Rate Controlled Load",
-        "rate": 0.209136
+        "rate": 0.209136,
+        "daily": 0.080712
       }
     ],
     "validFrom": "2026-12-10"

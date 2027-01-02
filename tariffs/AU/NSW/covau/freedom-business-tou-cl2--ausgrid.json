@@ -321,6 +321,13 @@
         "rate": 0.2471
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount on total usages",
+        "percent": 10,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-07-24"
   }
 }

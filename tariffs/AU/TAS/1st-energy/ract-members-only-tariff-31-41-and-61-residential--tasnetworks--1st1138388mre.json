@@ -153,12 +153,14 @@
       {
         "id": "tariff-41",
         "name": "Tariff 41",
-        "rate": 0.191
+        "rate": 0.191,
+        "daily": 0.166
       },
       {
         "id": "tariff-61",
         "name": "Tariff 61",
-        "rate": 0.133
+        "rate": 0.133,
+        "daily": 0.222
       }
     ],
     "validFrom": "2026-07-07"

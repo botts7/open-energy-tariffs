@@ -299,6 +299,82 @@
     "supply": {
       "daily": 3.1007
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 3.1007
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.1984,
+              "role": "offpeak"
+            },
+            {
+              "id": "off-peak-eme-split",
+              "name": "Off-peak - EME split",
+              "rate": 0.1984,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "off-peak-eme-split"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 3.1007
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.1984,
+              "role": "offpeak"
+            },
+            {
+              "id": "off-peak-eme-split",
+              "name": "Off-peak - EME split",
+              "rate": 0.1984,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "12:00",
+              "to": "24:00",
+              "band": "off-peak-eme-split"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },

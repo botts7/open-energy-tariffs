@@ -129,6 +129,12 @@
     "export": {
       "flatRate": 0
     },
+    "fees": [
+      {
+        "name": "Membership fee",
+        "perYear": 240
+      }
+    ],
     "validFrom": "2026-11-20"
   }
 }

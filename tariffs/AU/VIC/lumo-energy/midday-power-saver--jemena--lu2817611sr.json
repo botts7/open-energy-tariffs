@@ -91,6 +91,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -114,6 +115,15 @@
           "id": "mps",
           "name": "MPS",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.18027
+            }
+          ],
           "role": "offpeak"
         }
       ],

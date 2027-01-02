@@ -128,6 +128,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -139,6 +140,15 @@
           "id": "free-period-up-to-28kwh",
           "name": "FREE PERIOD UP TO 28KWH",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 28,
+              "rate": 0
+            },
+            {
+              "rate": 0.2818182
+            }
+          ],
           "role": "offpeak"
         },
         {

@@ -362,6 +362,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "sa-power-solar-sharer-peak",
@@ -379,6 +380,15 @@
           "id": "sa-power-solar-sharer-free-period",
           "name": "SA Power Solar Sharer Free Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.178756
+            }
+          ],
           "role": "offpeak"
         },
         {

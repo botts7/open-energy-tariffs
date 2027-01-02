@@ -1,6 +1,7 @@
 // What a plan's past and current prices cost in a year, for the "Price over time" section
 // (price-history.js). One number that counts every charge we store: the rates at the hours
-// they apply, the daily charge, controlled load, demand charges and solar feed-in.
+// they apply, the daily charge, controlled load, demand charges, guaranteed discounts, yearly
+// fees and solar feed-in.
 window.OET = window.OET || {};
 
 (function () {
@@ -25,13 +26,13 @@ window.OET = window.OET || {};
     return { kwh: 4000, loadKwh: 0, source: 'the map’s usual figure for a home' };
   };
 
-  const loadRates = (t) => (t.controlledLoad || []).map((c) => c.rate).filter(num);
+  const loadRates = (t) => (t.controlledLoad || []).filter((c) => num(c.rate));
   const feedIn = (t) => (t.export && num(t.export.flatRate) ? t.export.flatRate : null);
 
   /**
    * Yearly cost of one tariff, or null when it can't be priced.
    * usage: a profile of cost.js, with exportKwh, plus loadKwh for the controlled load.
-   * { total, energy, load, supply, demand, solar } where solar is negative.
+   * { total, energy, load, supply, demand, discount, fees, solar }; discount and solar are negative.
    */
   OET.yearlyCost = function (tariff, usage) {
     const b = OET.costBreakdown(tariff, usage);
@@ -40,17 +41,23 @@ window.OET = window.OET || {};
     if (kwh && !rates.length) return null;
     if (usage.exportKwh && feedIn(tariff) == null) return null;
     // Several circuits or times of day: we don't know the split, so take their average.
-    const load = kwh ? kwh * rates.reduce((a, r) => a + r, 0) / rates.length : 0;
+    const mean = (get) => (kwh ? rates.reduce((a, c) => a + (get(c) || 0), 0) / rates.length : 0);
+    const loadUse = kwh * mean((c) => c.rate), loadDaily = 365 * mean((c) => c.daily), load = loadUse + loadDaily;
+    // A discount on the bill, the usage or the daily charges covers the controlled load's too.
+    const off = (tariff.discounts || []).reduce((a, d) => a + d.percent / 100 * (d.on === 'usage' ? loadUse : d.on === 'supply' ? loadDaily : load), 0);
     const demand = b.demand ? b.demand.total : 0;
-    return { total: b.total + load, energy: b.energy, load, supply: b.supply, demand, solar: -b.exportCredit };
+    return { total: b.total + load - off, energy: b.energy, load, supply: b.supply, demand, discount: -(b.discount || 0) - off, fees: b.fees || 0, solar: -b.exportCredit };
   };
 
   /**
    * The cost of each tariff for one usage. A tariff that lacks a charge the current one has
-   * (or the other way round) is null: it is more likely missing in our data than free.
+   * (or the other way round) is null: it is more likely missing in our data than free. Prices
+   * stored before January 2027 have no seasons, steps, discounts or fees, even if the plan had.
    */
   OET.yearlyCosts = function (tariffs, usage) {
-    const now = tariffs[tariffs.length - 1], has = (t) => `${!!t.supply}|${OET.hasDemand(t)}`;
+    const now = tariffs[tariffs.length - 1], steps = (t) => [t.import, ...((t.import || {}).bands || [])].some((b) => b && b.tiers);
+    const loadDaily = (t) => !!usage.loadKwh && loadRates(t).some((c) => c.daily);
+    const has = (t) => [t.supply, OET.hasDemand(t), t.seasonal, t.discounts, t.fees, steps(t), loadDaily(t)].map(Boolean).join();
     return tariffs.map((t) => (has(t) === has(now) ? OET.yearlyCost(t, usage) : null));
   };
 })();

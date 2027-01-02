@@ -348,6 +348,18 @@
     "supply": {
       "daily": 1.312989
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "11-30",
+        "supply": {
+          "daily": 1.312989
+        },
+        "import": {
+          "flatRate": 0.174776
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

@@ -89,3 +89,21 @@ test('a rate that changes on the half hour splits that hour', () => {
   assert.ok(Math.abs(b.total - estimateAnnualCost(half, usage)) < 1e-9);
   assert.ok(Math.abs(b.annualKwh - 3650) < 1e-6);
 });
+
+test('seasons, step prices, discounts and fees all count', () => {
+  const flatUse = usageFromAnnual(3650, 'flat'); // 10 kWh a day
+  const near = (t, expected) => assert.ok(Math.abs(estimateAnnualCost(t, flatUse) - expected) < 0.01, `${estimateAnnualCost(t, flatUse)} is not ${expected}`);
+  const base = { kind: 'flat', supply: { daily: 1 }, import: { flatRate: 0.2 } };
+  near(base, 730 + 365);
+  // 1 Jun to 31 Aug is 92 days.
+  near({ ...base, seasonal: [{ from: '06-01', to: '08-31', supply: { daily: 2 }, import: { flatRate: 0.5 } }] }, 2730 * 0.2 + 920 * 0.5 + 273 + 184);
+  near({ ...base, seasonal: [{ from: '11-01', to: '03-31', import: { flatRate: 0.4 } }] }, 2140 * 0.2 + 1510 * 0.4 + 365);
+  const tiers = (first) => [{ upTo: first, rate: 0.2 }, { rate: 0.1 }];
+  near({ ...base, import: { flatRate: 0.2, tiers: tiers(4), tierPeriod: 'day' } }, 365 * (0.8 + 0.6) + 365);
+  near({ ...base, import: { flatRate: 0.2, tiers: tiers(365), tierPeriod: 'quarter' } }, 4 * (365 * 0.2 + 547.5 * 0.1) + 365);
+  near({ ...base, discounts: [{ percent: 10, on: 'bill' }] }, 0.9 * 1095);
+  near({ ...base, discounts: [{ percent: 10, on: 'usage' }, { percent: 50, on: 'supply' }] }, 657 + 182.5);
+  near({ ...base, fees: [{ name: 'Membership', perYear: 240 }] }, 1095 + 240);
+  const b = costBreakdown({ ...base, import: { flatRate: 0.2, tiers: tiers(4) } }, flatUse);
+  assert.deepEqual(b.bands.map((x) => [x.rate, Math.round(x.kwh)]), [[0.2, 1460], [0.1, 2190]]);
+});

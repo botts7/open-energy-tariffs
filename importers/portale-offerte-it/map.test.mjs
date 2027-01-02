@@ -37,6 +37,8 @@ test('one band: a flat plan that states its scope and its source', () => {
   assert.equal(meta.sourceId, 'A1');
   assert.equal(meta.license, 'other');
   assert.equal(meta.taxBasis, 'excluded');
+  assert.equal(meta.priceScope, 'energy');
+  assert.equal(meta.restrictions, undefined);
   for (const text of ['Source: Portale Offerte', 'NOT included', 'CDISPd', 'VAT', 'from 2026-12-01 to 2027-01-31', '12 months']) assert.ok(meta.notes.includes(text), text);
   assert.deepEqual(tariff, { kind: 'flat', validFrom: '2026-12-01', supply: { daily: 0.4 }, import: { flatRate: 0.2 } });
 });
@@ -70,10 +72,8 @@ test('whatever the model or the documented codes do not cover is left out, with 
     [{ client: '02' }, /not for homes/],
     [{ type: '02' }, /not a fixed price/],
     [{ extra: '<RiferimentiPrezzoEnergia><IDX_PREZZO_ENERGIA>12</IDX_PREZZO_ENERGIA></RiferimentiPrezzoEnergia>' }, /price index/],
-    [{ alone: 'NO' }, /not sold on its own/],
     [{ extra: '<ZoneOfferta><REGIONE>01</REGIONE></ZoneOfferta>' }, /not nationwide/],
     [{ extra: '<ZoneOfferta><PROVINCIA>021</PROVINCIA></ZoneOfferta>' }, /not nationwide/],
-    [{ extra: '<CaratteristicheOfferta><CONSUMO_MAX>2000</CONSUMO_MAX></CaratteristicheOfferta>' }, /levels of consumption/],
     [{ extra: '<ComponentiRegolate><CODICE>01</CODICE></ComponentiRegolate>' }, /regulated component/],
     [{ dispatching: '<TIPO_DISPACCIAMENTO>99</TIPO_DISPACCIAMENTO><VALORE_DISP>0.01</VALORE_DISP>' }, /dispatching/],
     [{ bands: '07' }, /TIPOLOGIA_FASCE\) 07/],
@@ -97,34 +97,62 @@ test('whatever the model or the documented codes do not cover is left out, with 
   }
 });
 
-test('conditions stated only in the name or the description leave the offer out', () => {
+test('an offer whose text contradicts its price, or states an unclear limit, is left out', () => {
   const cases = [
-    [{ name: 'DOM FIX 24m - 5000kWh' }, /level of consumption/],
-    [{ name: 'FIX Smart - Max 5 Mwh/anno' }, /level of consumption/],
-    [{ name: 'SECONDA CASA LUCE' }, /second homes/],
+    [{ name: 'DOM FIX 24m - 5000kWh' }, /without saying what it limits/],
     [{ name: 'LUCE DOMENICA GRATIS' }, /free energy/],
     [{ text: 'La domenica il prezzo della componente energia è scontato del 100% e pertanto pari a 0 €/kWh.' }, /free energy/],
-    [{ text: 'Offerta riservata ai Soci Coop.' }, /members/],
-    [{ text: 'Offerta per clienti che aderiscono alla Fondazione X' }, /members/],
-    [{ text: 'Offerta dedicata ai soli clienti domestici che acquistano il prodotto assicurativo X' }, /another product/],
-    [{ text: "Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV" }, /another product/],
-    [{ text: 'Offerta riservata ai clienti che sottoscrivono contestualmente il contratto Fibra.' }, /another product/],
-    [{ text: 'offerta destinata ai clienti che desiderano rinegoziare le loro condizioni' }, /some customers/],
+    [{ text: "È l'offerta a rata fissa mensile comprensiva di tutte le voci di spesa, nonché a IVA e imposte." }, /one monthly payment/],
   ];
   for (const [o, reason] of cases) {
     const { entries, skipped } = run([o]);
     assert.equal(entries.length, 0, String(reason));
     assert.match(Object.keys(skipped).join(), reason);
   }
-  one({ text: 'Energia 100% da fonti rinnovabili, prezzo pari a 0,209 €/kWh, riservata ai clienti finali domestici. Sconto per chi acquista online.' });
 });
 
-test('only offers on sale that day; zero limits mean no limit, a power limit is in the notes', () => {
+test('who can take an offer: from its fields, its name and its description', () => {
+  const limits = (s) => ({ extra: `<CaratteristicheOfferta>${s}</CaratteristicheOfferta>` });
+  const cases = [
+    [limits('<CONSUMO_MIN>875</CONSUMO_MIN><CONSUMO_MAX>1200</CONSUMO_MAX>'), [{ type: 'min-consumption', value: 875, unit: 'kWh/year' }, { type: 'max-consumption', value: 1200, unit: 'kWh/year' }]],
+    [limits('<POTENZA_MIN>1.5</POTENZA_MIN><POTENZA_MAX>6.0</POTENZA_MAX>'), [{ type: 'min-power', value: 1.5, unit: 'kW' }, { type: 'max-power', value: 6, unit: 'kW' }]],
+    [{ text: 'Potenza impegnata massima entro 6kW.' }, [{ type: 'max-power', value: 6, unit: 'kW' }]],
+    [{ name: 'FIX Smart - Max 5 Mwh/anno' }, [{ type: 'max-consumption', value: 5000, unit: 'kWh/year' }]],
+    [{ name: 'SECONDA CASA LUCE' }, [{ type: 'second-home' }]],
+    [{ text: 'Prezzo fisso. Offerta riservata ai Soci Coop 3.0 e Coop Reno. Posti limitati.' }, [{ type: 'membership', description: 'Offerta riservata ai Soci Coop 3.0 e Coop Reno.' }]],
+    [{ text: 'Offerta per clienti che aderiscono alla Fondazione X' }, [{ type: 'membership', description: 'Offerta per clienti che aderiscono alla Fondazione X' }]],
+    [{ text: 'Offerta riservata ai clienti che sottoscrivono contestualmente il contratto Fibra.' }, [{ type: 'other-purchase', description: 'Offerta riservata ai clienti che sottoscrivono contestualmente il contratto Fibra.' }]],
+    [{ text: "Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV" }, [{ type: 'new-customer' }, { type: 'other-purchase', description: "Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV" }]],
+    [{ text: "La sottoscrizione dell'Offerta e' subordinata alla condizione che sia gia' attivo un prodotto X." }, [{ type: 'other-purchase', description: "La sottoscrizione dell'Offerta e' subordinata alla condizione che sia gia' attivo un prodotto X." }]],
+    [{ text: "L'offerta è riservata a Clienti che non sono già sul mercato libero con noi." }, [{ type: 'new-customer' }]],
+    [{ text: 'offerta destinata ai clienti che desiderano rinegoziare le loro condizioni' }, [{ type: 'existing-customer' }]],
+    [{ text: 'riservata ai nuovi clienti esclusivamente per nuova attivazione e ai già clienti che si trasferiscono' }, [{ type: 'other', description: 'riservata ai nuovi clienti esclusivamente per nuova attivazione e ai già clienti che si trasferiscono' }]],
+  ];
+  for (const [o, expected] of cases) {
+    const { meta } = one(o);
+    assert.deepEqual(meta.restrictions, expected);
+    assert.match(meta.notes, /Who can take it, all conditions together: /);
+  }
+  // New and existing customers alike, a discount for some, or a home in general: nothing to state.
+  for (const text of [
+    'riservata a nuovi clienti finali domestici e per i clienti vivi energia che desiderano rinegoziare la propria offerta',
+    'Energia 100% da fonti rinnovabili, prezzo pari a 0,209 €/kWh, riservata ai clienti finali domestici. Sconto per chi acquista online.',
+    'Sono previsti sconti riservati ai soci di X',
+  ]) assert.equal(one({ text }).meta.restrictions, undefined, text);
+});
+
+test('an offer sold only with another one says so, and is not taken for the one sold alone', () => {
+  const { entries } = run([{ code: 'A' }, { code: 'B', alone: 'NO', components: FEE + component('04', price('0.18', '03', '01')) }]);
+  assert.deepEqual(entries.map((e) => e.meta.restrictions?.map((r) => r.type)), [undefined, ['other-purchase']]);
+  assert.notEqual(entries[0].meta.id, entries[1].meta.id);
+});
+
+test('only offers on sale that day; zero limits mean no limit, the others are in the notes', () => {
   assert.equal(run([{}], '2026-11-30').entries.length, 0);
   assert.equal(run([{}], '2027-01-31').entries.length, 1);
   assert.equal(run([{}], '2027-02-01').entries.length, 0);
   const limits = (min, max) => one({ extra: `<CaratteristicheOfferta><CONSUMO_MIN>0</CONSUMO_MIN><POTENZA_MIN>${min}</POTENZA_MIN><POTENZA_MAX>${max}</POTENZA_MAX></CaratteristicheOfferta>` }).meta.notes;
-  assert.match(limits('1.5', '6.0'), /power from 1\.5 up to 6 kW/);
+  assert.match(limits('1.5', '6.0'), /power of at least 1\.5 kW; a contracted power of at most 6 kW/);
   assert.doesNotMatch(limits('0', '0'), /contracted power/);
 });
 
@@ -151,7 +179,7 @@ test('output validates against schema/v1', () => {
   const ajv = new Ajv({ allErrors: true, strict: false });
   addFormats(ajv);
   const validate = ajv.compile(JSON.parse(readFileSync(new URL('../../schema/v1/tariff.schema.json', import.meta.url), 'utf8')));
-  for (const o of [{}, BI, TRI]) assert.ok(validate(one(o)), JSON.stringify(validate.errors, null, 2));
+  for (const o of [{}, BI, TRI, { alone: 'NO', name: 'Max 5 Mwh/anno', text: 'Offerta riservata ai Soci Coop.' }]) assert.ok(validate(one(o)), JSON.stringify(validate.errors, null, 2));
 });
 
 test('a plan nobody can sign any more is withdrawn, and only from this importer', () => {
@@ -165,4 +193,8 @@ test('a plan nobody can sign any more is withdrawn, and only from this importer'
   assert.deepEqual(withdrawn(stored, { today: '2027-01-31' }), []);
   assert.deepEqual(withdrawn(stored, { today: '2027-02-01' }), [id]);
   assert.deepEqual(withdrawn([{ meta: { ...stored[0].meta, notes: 'edited' } }], { today: TODAY }), [id]);
+});
+
+test('gives the text of each offer, for the person who reviews the import', () => {
+  assert.equal(run([{ text: 'Prezzo  bloccato &amp; verde' }]).texts.A1, 'Prezzo bloccato & verde');
 });

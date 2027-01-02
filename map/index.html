@@ -65,7 +65,8 @@
     .tv-name { white-space:normal; overflow-wrap:anywhere; }
     .tv-sub { font-size:11px; color:var(--muted); margin-top:2px; }
     .tv-cost { font-weight:700; }
-    .tv-table td.tv-range { white-space:normal; } /* "0.136–0.730 EUR" is too long for one line */
+    .tv-table td.tv-range { white-space:normal; overflow-wrap:anywhere; } /* "0.136–0.730 EUR" or a formula is too long for one line */
+    .tv-table .tv-formula { font-size:11px; } /* keeps a constant such as 0.0315716 on one line */
     .tv-table tr.tv-exgst td[data-label] { white-space:normal; } /* "0.292 AUD ex GST" is too long too */
     .tv-table tr.tv-best { background:rgba(22,163,74,.09); }
     .tv-badge { display:inline-block; font-size:10px; font-weight:700; color:#fff; background:#16a34a; border-radius:5px; padding:0 5px; vertical-align:middle; }
@@ -237,7 +238,9 @@
   <script src="cost.js"></script>
   <script src="usage-file.js"></script>
   <script src="demand.js"></script>
+  <script src="charges.js"></script>
   <script src="daytype.js"></script>
+  <script src="indexed.js"></script>
   <script src="bill-pdf.js"></script>
   <script src="render.js"></script>
   <script src="history-cost.js"></script>

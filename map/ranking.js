@@ -29,7 +29,7 @@ window.OET = window.OET || {};
     const P = OET.PLANS || [];
     const by = {};
     for (const r of P) {
-      if (r.rate == null) continue; // day-type plan: no single rate to rank
+      if (r.rate == null) continue; // day-type or indexed plan: no single rate to rank
       if (OET.isPartialPrice(r)) continue; // only the energy or the network part of the bill
       const cc = r.meta.country;
       (by[cc] = by[cc] || { rates: [], cur: r.meta.currency, unit: OET.priceUnit(r.meta), srcs: new Set() }).rates.push(r.rate);

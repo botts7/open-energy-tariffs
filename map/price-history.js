@@ -124,11 +124,15 @@ window.OET = window.OET || {};
     const notes = [];
     if (varies(periods, (p) => p.hours)) notes.push('The hours of the rates changed during this time.');
     if (varies(periods, (p) => p.export) || varies(periods, (p) => p.load)) notes.push('The feed-in or controlled load price changed too, see the table.');
+    const now = rec.tariff;
+    if (now.discounts) notes.push('These rates are before the guaranteed discount.');
+    if (now.seasonal) notes.push('Rates for other parts of the year are not on the chart.');
     const cost = OET.yearlyCosts(periods.map((p) => p.tariff), OET.usageFromAnnual(1000, 'flat'));
     const comparable = num((cost[cost.length - 1] || {}).total) && cost.slice(0, -1).some(Boolean);
     // With a cost chart these stand under it, where the dates are first seen.
     const dates = dateNotes(h, rec);
     if (!comparable) notes.push(...dates);
+    if (!comparable && num((cost[cost.length - 1] || {}).total)) notes.push('We can’t compare yearly costs, because the old and the current price don’t list the same charges in our data.');
     if (notes.length) html += `<div class="oet-note" style="margin-top:8px">${notes.join(' ')}</div>`;
 
     const cols = series.map((s) => [s.name, (p) => p.rates[s.key]]);
@@ -202,7 +206,7 @@ window.OET = window.OET || {};
       if (!now || !then || i === costs.length - 1) { out.innerHTML = '<div class="oet-note">These two prices can’t be compared for this usage, because one of them lacks a charge in our data.</div>'; return; }
       const diff = now.total - then.total, pct = then.total > 0 ? Math.round(diff / then.total * 100) : 0;
       const verdict = Math.abs(diff) < 1 ? 'The same as' : `<b>${whole(Math.abs(diff))} ${unit} ${diff > 0 ? 'more' : 'less'}</b>${pct ? ` (${diff > 0 ? '+' : '−'}${Math.abs(pct)}%)` : ''} a year than`;
-      const rows = [['Energy', 'energy'], ['Controlled load', 'load'], ['Daily charge', 'supply'], ['Demand charge', 'demand'], ['Solar sold', 'solar'], ['Total', 'total']]
+      const rows = [['Energy', 'energy'], ['Controlled load', 'load'], ['Daily charge', 'supply'], ['Demand charge', 'demand'], ['Yearly fee', 'fees'], ['Guaranteed discount', 'discount'], ['Solar sold', 'solar'], ['Total', 'total']]
         .filter(([, k]) => k === 'total' || k === 'energy' || then[k] || now[k]);
       const cell = (v) => (Math.round(v) < 0 ? '−' : '') + whole(Math.abs(v));
       const scope = OET.scopeText(rec.meta);
@@ -214,7 +218,7 @@ window.OET = window.OET || {};
         }).join('') + '</tbody></table>'
         + `<div class="oet-note" style="margin-top:8px">${f('set').value === 'typical' ? `Typical usage is ${esc(typical.source)}. ` : ''}`
         + `${then.load || now.load ? 'Controlled load is priced at the average of its rates. ' : ''}`
-        + `${now.demand ? esc(OET.demandBasisText(OET.demandCost(rec.tariff, usage))) + ' ' : ''}An estimate for a full year at each price, without discounts or one-off fees.</div>`;
+        + `${now.demand ? esc(OET.demandBasisText(OET.demandCost(rec.tariff, usage))) + ' ' : ''}An estimate for a full year at each price, without one-off fees or discounts that have a condition.${rec.meta.source === 'cdr' ? ' For old prices we have no record of discounts, so a past price may have been lower than shown.' : ''}</div>`;
       const byPeriod = new Map(periods.map((p, n) => [p, costs[n] ? Math.round(costs[n].total) : null]));
       const line = [{ name: `${OET.priceUnit(rec.meta)} a year`, color: '#2563eb', get: (p) => byPeriod.get(p) }];
       responsive(out.querySelector('.oet-ph'), (box) => draw(box, h, line, `Yearly cost over time. Use the left and right arrow keys to read each period.`));

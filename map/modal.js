@@ -51,13 +51,13 @@ window.OET = window.OET || {};
 
   const fmtDays = (d) => Array.isArray(d) ? d.join(', ') : esc(d);
 
-  function rateStructHtml(rs, currency) {
+  function rateStructHtml(rs, currency, tariff) {
     if (!rs) return '';
-    if (num(rs.flatRate) != null) return `<div>Flat: <b>${rs.flatRate} ${esc(currency)}/kWh</b></div>`;
+    if (num(rs.flatRate) != null) return `<div>Flat: <b>${OET.stepsHtml(rs.tiers, rs.tierPeriod, currency) || `${rs.flatRate} ${esc(currency)}/kWh`}</b></div>`;
     let html = '';
     if (Array.isArray(rs.bands) && rs.bands.length) {
       html += '<table class="oet-tbl"><thead><tr><th>Band</th><th>Rate</th></tr></thead><tbody>'
-        + rs.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name || b.id)}</td><td>${num(b.rate) != null ? b.rate + ' ' + esc(currency) : '—'}</td></tr>`).join('')
+        + rs.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name || b.id)}</td><td>${OET.isIndexed(tariff) ? OET.indexedBandHtml(tariff, b, currency) : b.tiers ? OET.stepsHtml(b.tiers, rs.tierPeriod, currency) : num(b.rate) != null ? b.rate + ' ' + esc(currency) : '—'}</td></tr>`).join('')
         + '</tbody></table>';
     }
     if (Array.isArray(rs.schedule) && rs.schedule.length) {
@@ -88,8 +88,8 @@ window.OET = window.OET || {};
     add('Country', esc(cName) + (m.region ? ' / ' + esc(m.region) : ''));
     add('Distributor', m.distributor ? esc(m.distributor) : null);
     add('Retailer', esc(m.provider));
-    add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : OET.isDayType(t) ? 'Day type' : esc(t.kind));
-    add('Rate', rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(unit)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(unit)}/kWh`);
+    add('Type', (OET.isDynamic && OET.isDynamic(rec)) ? '<span style="color:#f97316">Wholesale / spot</span>' : OET.isDayType(t) ? 'Day type' : OET.isIndexed(t) ? 'Indexed' : esc(t.kind));
+    add('Rate', OET.isIndexed(t) ? esc(OET.indexedText(rec)) : rec.rate == null ? (OET.rateText(rec) ? `${OET.rateText(rec)} ${esc(unit)}/kWh` : '—') : `<span class="oet-sw" style="background:${swatch}"></span>${rec.rate} ${esc(unit)}/kWh`);
     if (t.supply && num(t.supply.daily) != null) add('Daily supply', `${OET.supplyText(t.supply.daily)} ${esc(unit)}/day`);
     if (OET.hasDemand(t)) add('Demand charge', 'yes, see below');
     if (m.priceScope === 'energy') add('Price covers', 'Energy only, network charges come on top');
@@ -138,6 +138,7 @@ window.OET = window.OET || {};
         + bd.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name)} <span style="color:#94a3b8">${Math.round(b.kwh).toLocaleString()} kWh @ ${b.rate} ${esc(unit)}</span></td><td>${Math.round(b.cost).toLocaleString()} ${esc(unit)}</td></tr>`).join('')
         + `<tr><td>Daily supply × 365</td><td>${Math.round(bd.supply).toLocaleString()} ${esc(unit)}</td></tr>`
         + OET.demandCostRows(bd.demand, unit)
+        + OET.chargeCostRows(bd, unit)
         + (bd.exportCredit ? `<tr><td>Solar export credit <span style="color:#94a3b8">${Math.round(bd.exportKwh).toLocaleString()} kWh</span></td><td>−${Math.round(bd.exportCredit).toLocaleString()} ${esc(unit)}</td></tr>` : '')
         + `<tr style="font-weight:700;border-top:2px solid #e2e8f0"><td>Total / year</td><td>${Math.round(bd.total).toLocaleString()} ${esc(unit)}</td></tr>`
         + '</tbody></table>';
@@ -158,7 +159,9 @@ window.OET = window.OET || {};
     }
     body += OET.isDayType(t)
       ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, unit)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
-      : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, unit) || '—'}`;
+      : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, unit, t) || '—'}`;
+    body += OET.seasonalHtml(t, unit, (buy) => rateStructHtml(buy, unit, t));
+    body += OET.discountsHtml(t, unit);
     body += OET.demandHtml(t, unit);
     const today = new Date().toISOString().slice(0, 10);
     body += OET.priceHistoryHtml(rec, today);
@@ -174,7 +177,9 @@ window.OET = window.OET || {};
       rows.push(['Daily supply', supplyOf(t), supplyOf(blRec.tariff), true, 3]);
       if (bd && bdCur && (bd.demand || bdCur.demand)) rows.push(['Demand charge / year', bd.demand ? bd.demand.total : 0, bdCur.demand ? bdCur.demand.total : 0, true, 0]);
       const fT = feed(t), fC = feed(blRec.tariff);
-      if (fT != null || fC != null) rows.push(['Solar feed-in /kWh', fT || 0, fC || 0, false, 3]);
+      // An indexed feed-in has no value to compare, and must not count as 0.
+      const noFeed = [t, blRec.tariff].some((tar) => OET.isIndexed(tar) && tar.export);
+      if (!noFeed && (fT != null || fC != null)) rows.push(['Solar feed-in /kWh', fT || 0, fC || 0, false, 3]);
       if (bd && bdCur) rows.push(['Total / year', bd.total, bdCur.total, true, 0]);
       const fnum = (v, dp) => !isFinite(v) ? '—' : (dp === 0 ? Math.round(v).toLocaleString() : v.toFixed(dp));
       const cellRow = (label, a, b, lowerBetter, dp) => {
@@ -191,10 +196,11 @@ window.OET = window.OET || {};
       body += `<table class="oet-tbl"><thead><tr><th></th><th>This plan</th><th>Current</th><th>Diff</th></tr></thead><tbody>`
         + rows.map((r) => cellRow.apply(null, r)).join('') + '</tbody></table>';
     }
-    if (t.export) body += `<div class="oet-sec">Export (feed-in)</div>${rateStructHtml(t.export, unit)}`;
+    if (t.export) body += `<div class="oet-sec">Export (feed-in)</div>${rateStructHtml(t.export, unit, t)}`;
+    if (OET.isIndexed(t)) body += `<div style="margin-top:8px">${OET.indexedNoteHtml(t)}</div>`;
     if (Array.isArray(t.controlledLoad) && t.controlledLoad.length) {
       body += '<div class="oet-sec">Controlled load</div><table class="oet-tbl"><tbody>'
-        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(unit) : '—'}</td></tr>`).join('')
+        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(unit) : '—'}${c.daily ? ` + ${esc(c.daily)} a day` : ''}</td></tr>`).join('')
         + '</tbody></table>';
     }
     if (pcCount) body += `<div class="oet-sec">Coverage on map</div><div class="oet-note">The map shows an approximate coverage outline. <b>Exact boundary</b> fetches the real ABS postcode shapes${heavy ? ` — this plan serves <b>${pcCount}</b> postcodes, so it can take a few seconds and briefly lag the map.` : '.'}</div>`;
@@ -261,6 +267,7 @@ window.OET = window.OET || {};
       const oneCur = new Set(recs.map((r) => r.meta.currency)).size === 1; // cheapest only meaningful within one currency
       // Highlight a winner only when every plan has a value: a day-type plan has neither a
       // single rate nor an annual cost, so "cheapest" against it would be a guess.
+      // The same goes for an indexed plan, whose price is a formula.
       // Nor between prices that don't cover the same part of the bill.
       const sameScope = new Set(recs.map((r) => OET.scopeText(r.meta))).size === 1;
       const rateComparable = oneCur && sameScope && recs.every((r) => r.rate != null);
@@ -275,15 +282,15 @@ window.OET = window.OET || {};
         + recs.map((r) => `<th><div>${esc(r.meta.provider)}</div><div style="font-weight:400;color:#64748b">${esc(r.meta.plan)}${OET.variantText(r) ? '<br>' + esc(OET.variantText(r)) : ''}</div><button class="oet-rm" data-rm="${esc(r.id)}" title="Remove">×</button></th>`).join('')
         + '</tr></thead><tbody>';
       html += row('Country', (r) => esc(cName(r)) + (r.meta.region ? ' / ' + esc(r.meta.region) : ''));
-      html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : esc(r.tariff.kind));
-      html += row('Rate /kWh', (r) => r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => open(r) && r.rate === minRate : null);
+      html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : OET.isIndexed(r.tariff) ? 'Indexed' : esc(r.tariff.kind));
+      html += row('Rate /kWh', (r) => OET.isIndexed(r.tariff) ? `${esc(OET.indexedText(r))}<div style="color:#64748b">${OET.indexedIndicesHtml(r.tariff)}</div>` : r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => open(r) && r.rate === minRate : null);
       html += row('Daily supply', (r) => (r.tariff.supply && num(r.tariff.supply.daily) != null) ? `${OET.supplyText(r.tariff.supply.daily)} ${cur(r)}` : '—');
       if (recs.some((r) => OET.hasDemand(r.tariff))) html += row('Demand charge', (r, i) => {
         if (!OET.hasDemand(r.tariff)) return 'none';
         const d = usage ? OET.demandCost(r.tariff, usage) : null;
         return d ? `~${Math.round(d.total).toLocaleString()} ${cur(r)}/yr` : 'yes';
       });
-      html += row('Export', (r) => (r.tariff.export && r.tariff.export.flatRate != null) ? `${r.tariff.export.flatRate} ${cur(r)}` : '—');
+      html += row('Export', (r) => (r.tariff.export && r.tariff.export.flatRate != null) ? `${r.tariff.export.flatRate} ${cur(r)}` : esc(OET.indexedText(r, 'export') || '—'));
       html += row('Coverage', (r) => { const c = r.meta.coverage || {}; return c.national ? 'National' : (c.postcodes ? c.postcodes.length + ' pc' : (c.gsp ? 'GSP ' + esc(c.gsp) : (c.utilityId ? 'utility' : '—'))); });
       if (recs.some(OET.isRestricted)) html += row('Who can take it', (r) => OET.restrictionTexts(r.meta).map(esc).join('<br>') || 'not stated');
       html += row('Source', (r) => esc(sName(r)));
@@ -291,6 +298,7 @@ window.OET = window.OET || {};
       html += '</tbody></table></div>';
       if (!usage) html += '<div class="oet-note" style="margin-top:10px">Enter your usage in the sidebar (“Compare to my usage”) to add an estimated annual-cost row.</div>';
       if (recs.some((r) => OET.isDayType(r.tariff))) html += '<div class="oet-note" style="margin-top:10px">A day-type plan has no yearly cost estimate, because its price depends on the type of each day. So the cheapest plan is not highlighted.</div>';
+      if (recs.some((r) => OET.isIndexed(r.tariff))) html += '<div class="oet-note" style="margin-top:10px">An indexed plan has no yearly cost estimate, because its price follows an index. So the cheapest plan is not highlighted.</div>';
       if (!sameScope) html += '<div class="oet-note" style="margin-top:10px">Some of these prices cover only the energy or only the network. So the cheapest plan is not highlighted.</div>';
       if (recs.some(OET.isRestricted)) html += '<div class="oet-note" style="margin-top:10px">Only some customers can take a plan with conditions, so it is never highlighted as cheapest.</div>';
       if (usage && !oneCur) html += '<div class="oet-note" style="margin-top:10px">Plans span different currencies — cheapest is not highlighted.</div>';

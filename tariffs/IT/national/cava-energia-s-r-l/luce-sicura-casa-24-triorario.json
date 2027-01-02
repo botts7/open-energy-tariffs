@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "id": "it-cava-energia-s-r-l-luce-sicura-casa-24-triorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Cava Energia S.r.l.",
+    "plan": "Luce sicura casa 24 (triorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "new-customer"
+      },
+      {
+        "type": "max-consumption",
+        "value": 3000,
+        "unit": "kWh/year"
+      },
+      {
+        "type": "max-power",
+        "value": 6,
+        "unit": "kW"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "027241ESFFL01XX20270101EE3FADOM1",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-18 to 2027-01-31. The seller may set other conditions. Contract length stated by the seller: 24 months. Who can take it, all conditions together: new customers of the seller; at most 3000 kWh/year; a contracted power of at most 6 kW. On Italian national public holidays the whole day is charged at the F3 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-18",
+    "supply": {
+      "daily": 0.39452055
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.17,
+          "role": "peak"
+        },
+        {
+          "id": "f2",
+          "name": "F2",
+          "rate": 0.16,
+          "role": "shoulder"
+        },
+        {
+          "id": "f3",
+          "name": "F3",
+          "rate": 0.15,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "08:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "07:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sun"
+          ],
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f3"
+        }
+      ]
+    }
+  }
+}

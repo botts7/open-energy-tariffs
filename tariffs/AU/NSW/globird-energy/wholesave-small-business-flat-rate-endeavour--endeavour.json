@@ -184,7 +184,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.2289
+      "flatRate": 0.2289,
+      "tiers": [
+        {
+          "upTo": 328.77,
+          "rate": 0.2289
+        },
+        {
+          "rate": 0.2529
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.35
@@ -192,6 +202,12 @@
     "export": {
       "flatRate": 0
     },
+    "fees": [
+      {
+        "name": "Membership fee",
+        "perYear": 240
+      }
+    ],
     "validFrom": "2026-11-20"
   }
 }

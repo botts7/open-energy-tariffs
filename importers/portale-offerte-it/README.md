@@ -8,26 +8,43 @@ the official Italian comparator run by Acquirente Unico for ARERA, into canonica
   of the "Open data" section is free ("il cui uso è libero"), and asks to cite the source as
   "Portale Offerte". Entries carry `license: other` and the credit in `meta.notes`.
 - **Imported:** free-market electricity offers at a fixed price, for homes, sold nationwide.
+- **Who can take an offer:** members, new customers, second homes, a yearly consumption or a contracted power, or
+  buying something else too: in `meta.restrictions`, and in the notes.
 - **Price scope:** the seller's own prices only, as the file gives them: the yearly fee and the price
   per kWh, which already includes grid losses. Dispatching (CDISPd), network and system charges, excise
-  and VAT are billed on top and are **not** included (`taxBasis: excluded`). Each entry says so in its notes.
+  and VAT are billed on top and are **not** included (`priceScope: energy`, `taxBasis: excluded`). Each entry says so in its notes.
 
-## Run
+## Refresh, every week or two
+
+The site answers 403 to cloud servers, GitHub's runners included, so no workflow can add plans. Run the
+importer on your own computer: from a home connection in France, it needed no manual step.
 
 ```
-node importers/portale-offerte-it/run.mjs --updated 2027-01-01
-node importers/portale-offerte-it/run.mjs --updated 2027-01-01 --dir <folder>
+git switch main && git pull
+git switch -c data/it-refresh
+npm install
+node importers/portale-offerte-it/run.mjs > it-run.txt
+npm run check
 ```
 
-The site refuses some automated clients. When it does, download the three files in a browser (free-market
-electricity XML, and the two PLACET offer CSVs, electricity and gas) and pass their folder with `--dir`.
-The importer is not in the monthly refresh for that reason. Use the files as published: a shortened copy
-can lose a condition, such as the provinces of an offer.
+1. Read `it-run.txt`. For each new or changed plan it gives the conditions found and the seller's own text.
+   If the text states a condition that is not listed, or a price that the entry doesn't show, add the phrase to
+   `restrictions()` or `WRONG_PRICE` in `map.mjs` and run again. At the end come the offers left out, and why.
+2. Commit `tariffs/IT` and `index.json`, not `it-run.txt`, and open the pull request.
+
+If the site answers 403 to you too, open the [data page](https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page)
+in a browser, download the three files of the day into one folder (`PO_Offerte_E_MLIBERO_*.xml`,
+`PO_Offerte_E_PLACET_*.csv`, `PO_Offerte_G_PLACET_*.csv`) and add `--dir <folder>` to the command. Use them as
+published: a shortened copy can lose a condition, such as the provinces of an offer.
+
+`--dry` writes nothing. `--updated 2027-01-01` runs for another day than today.
 
 ## Withdrawing plans
 
-Offers close to new customers after a few weeks. A run removes the stored plans of this importer that it
-did not import again. Between two runs, this removes those whose subscription period is over, and downloads nothing:
+Offers close to new customers after a few weeks: on 1 January 2027, half of the plans imported closed
+within ten days and all of them within a month. A refresh removes the stored plans of this importer that it did
+not import again. Between two refreshes, the `italy-closed-plans` workflow removes those whose subscription
+period is over, every Monday. It downloads nothing:
 
 ```
 node importers/portale-offerte-it/run.mjs --expired
@@ -50,6 +67,9 @@ Meanings come from the operator's own documents, linked on the site:
 | `UNITA_MISURA` | 01, 03 | EUR/year, EUR/kWh | A §3.3.1; 01 also from the sellers' descriptions |
 | `TIPO_DISPACCIAMENTO` | 14 | the regulated CDISPd charge | B §6.1 |
 | `TIPO_CLIENTE`, `TIPO_OFFERTA` | 01, 01 | home; fixed price | read from the offers' descriptions |
+| `OFFERTA_SINGOLA` | SI, NO | sold on its own; only with another offer | the field's name, and the descriptions of electricity and gas offers |
+| `CONSUMO_MIN`, `CONSUMO_MAX` | | yearly consumption in kWh, 0 = no limit | the descriptions that repeat it |
+| `POTENZA_MIN`, `POTENZA_MAX` | | contracted power in kW, 0 = no limit | read from the values |
 | F1, F2, F3 | | hours of each band | A §3 |
 
 The operator's technical specification of the file, which lists every code, was not reachable on
@@ -58,9 +78,9 @@ The operator's technical specification of the file, which lists every code, was 
 ## Left out
 
 A run prints how many offers it left out, and why: variable prices; prices that depend on consumption or
-change during the contract; regional and local offers; offers for some levels of consumption, or sold only
-with another product; free energy, limits on consumption and limits on who can sign that a seller states only in the offer's
-name or description; `TIPOLOGIA` 02 components, whose meaning is in none of the documents above; sellers the
+change during the contract; regional and local offers; free energy, or one monthly payment that covers everything,
+that a seller states only in the offer's name or description; a level of consumption in the name that doesn't say
+what it limits; `TIPOLOGIA` 02 components, whose meaning is in none of the documents above; sellers the
 files name only by VAT number; a band priced at a fraction of the others.
 
 When a seller has several offers of one name on sale, the one with the latest start date is kept. If two start
@@ -71,6 +91,9 @@ that day with different terms, none is kept.
 - On national public holidays the whole day is charged at F3 (or F23). The schedule cannot express this.
 - `sourceId` is the offer code. It names one version and changes with the price; `meta.id` does not.
 - Discounts and bonuses are not stored; the notes say when a seller lists some.
-- The text rules are a list of phrases found in the files of 1 January 2027 (`IN_NAME` and `IN_TEXT` in `map.mjs`).
-  A seller can word a condition differently, so read the names and descriptions of new offers before committing them.
-- Limits on the contracted power have no field: they are in the notes.
+- Many conditions are only in the offer's name or description. They are found with phrases read in the files of
+  1 January 2027 (`WRONG_PRICE` and `restrictions()` in `map.mjs`), and quoted in Italian when they need a description.
+  A seller can word a condition differently, so read the texts that a run prints before committing.
+- Conditions anybody can meet are not restrictions: signing up online, paying by direct debit, a bill by email.
+- `TIPOLOGIA_ATT_CONTR` seems to say for which kind of activation an offer is open (change of supplier, new
+  connection...), but no document read gives its codes, so it is not used.

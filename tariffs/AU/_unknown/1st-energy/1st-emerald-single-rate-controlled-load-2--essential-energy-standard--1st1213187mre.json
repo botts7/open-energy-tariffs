@@ -299,7 +299,15 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.176
+        "rate": 0.176,
+        "daily": 0.115
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Guaranteed discount off usage and supply charges",
+        "percent": 4,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-10-26"

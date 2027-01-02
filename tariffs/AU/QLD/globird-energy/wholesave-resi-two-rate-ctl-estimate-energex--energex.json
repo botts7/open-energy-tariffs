@@ -278,6 +278,12 @@
         "rate": 0.0841
       }
     ],
+    "fees": [
+      {
+        "name": "Membership fee",
+        "perYear": 240
+      }
+    ],
     "validFrom": "2026-11-20"
   }
 }

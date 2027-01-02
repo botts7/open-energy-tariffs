@@ -42,3 +42,20 @@ test('typical usage follows the network, the customer and the country', () => {
   assert.deepEqual(typical({ country: 'CH' }), [4500, 0]);
   assert.deepEqual(typical({ country: 'DE' }), [4000, 0]);
 });
+
+test('discounts, fees and the daily charge of controlled load count, also on old prices', () => {
+  const full = { ...plan, controlledLoad: [{ rate: 0.1, daily: 0.1 }], fees: [{ name: 'Membership', perYear: 100 }], discounts: [{ percent: 10, on: 'bill' }] };
+  const c = OET.yearlyCost(full, use(4000, { loadKwh: 2000 }));
+  near(c.load, 236.5); near(c.fees, 100); near(c.discount, -(1200 + 365 + 236.5) * 0.1);
+  near(c.total, (1200 + 365 + 236.5) * 0.9 + 100);
+  near(OET.yearlyCost({ ...full, discounts: [{ percent: 10, on: 'usage' }] }, use(4000, { loadKwh: 2000 })).discount, -140);
+  const loads = [OET.yearlyCosts([{ ...full, controlledLoad: plan.controlledLoad }, full], use(4000, { loadKwh: 2000 }))[0], OET.yearlyCosts([{ ...full, controlledLoad: plan.controlledLoad }, full], use(4000))[0]];
+  assert.equal(loads[0], null); assert.ok(loads[1]);
+});
+
+test('an old price without the seasons, steps, discounts or fees of today is not compared', () => {
+  for (const more of [{ seasonal: [{ from: '06-01', to: '08-31', import: { flatRate: 0.4 } }] }, { discounts: [{ percent: 10, on: 'bill' }] }, { fees: [{ name: 'F', perYear: 1 }] }, { import: { flatRate: 0.3, tiers: [{ upTo: 5, rate: 0.3 }, { rate: 0.2 }] } }]) {
+    assert.equal(OET.yearlyCosts([plan, { ...plan, ...more }], use(4000))[0], null);
+    assert.ok(OET.yearlyCosts([{ ...plan, ...more }, { ...plan, ...more }], use(4000))[0]);
+  }
+});

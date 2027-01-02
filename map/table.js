@@ -104,7 +104,7 @@ window.OET = window.OET || {};
     // wholesale/spot plans are excluded (their rate isn't fixed/comparable).
     // So are prices that cover only part of the bill, and plans not open to everyone.
     // Nor is it given while a day-type plan, which has no estimate, could cost less.
-    const { id: cheapestId, rivals } = OET.cheapestPlan(all, (t) => OET.estimateAnnualCost(t, OET._tableUsage));
+    const { id: cheapestId, rivals, notCompared } = OET.cheapestPlan(all, (t) => OET.estimateAnnualCost(t, OET._tableUsage));
     const plbl = PERIODS[period].lbl, div = PERIODS[period].div;
     const arrow = (c) => sortCol === c ? (sortDir > 0 ? ' ▲' : ' ▼') : '';
     const th = (c, label) => `<th data-col="${c}" class="${sortCol === c ? 'sorted' : ''}">${label}${arrow(c)}</th>`;
@@ -121,6 +121,7 @@ window.OET = window.OET || {};
           ? OET.dataWarningHtml(ccs[0], OET.countryName ? OET.countryName(ccs[0]) : ccs[0]) : '';
       })()
       + (rivals.length ? `<div class="tv-baseline">${esc(OET.rivalsText(rivals.length))}</div>` : '')
+      + (notCompared ? `<div class="tv-baseline">${esc(OET.notComparedText(notCompared))}</div>` : '')
       + (hasBaseline() ? `<div class="tv-baseline">Comparing against <b>${esc(OET._baseline.label || 'your current plan')}</b> (~${Math.round(OET._baseline.cost).toLocaleString()}/yr) — <span style="color:#16a34a">green = you save</span>, red = costs more${gstNote ? '<br>' + esc(gstNote) : ''}</div>` : '')
       + '<div class="tv-scroll"><table class="tv-table"><thead><tr>'
       + th('provider', 'Provider · plan') + th('cost', 'Est. cost' + plbl)
@@ -137,13 +138,13 @@ window.OET = window.OET || {};
         + `<td class="tv-name" title="${esc(m.provider + ' · ' + m.plan)}">${r.id === cheapestId ? '<span class="tv-badge">Cheapest</span> ' : ''}<b>${esc(m.provider)}</b> · ${esc(m.plan)}`
         + `<div class="tv-sub">${esc(OET.countryName ? OET.countryName(m.country) : m.country)}${m.region ? '/' + esc(m.region) : ''}${OET.variantText(r) ? ' · ' + esc(OET.variantText(r)) : ''} `
         + `${OET.maturityPill ? OET.maturityPill(OET.countryMaturity(m.country)) : ''} ${OET.freshPill ? OET.freshPill(m.updated) : ''}</div></td>`
-        + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(unit)}</td>`
+        + `<td class="tv-cost" data-label="Est. cost"${OET.isDayType(r.tariff) ? ' title="No estimate: the price depends on the type of each day"' : OET.isIndexed(r.tariff) ? ' title="No estimate: the price follows an index"' : ''}>${cv == null ? '—' : '~' + Math.round(cv).toLocaleString() + ' ' + esc(unit)}</td>`
         + (hasBaseline() ? savingsCell(r) : '')
         + refCell(r)
-        + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(unit)}</td>`
+        + `<td data-label="Rate /kWh"${r.rate == null ? ' class="tv-range"' : ''}>${OET.isIndexed(r.tariff) ? `<span class="tv-formula" title="${esc(OET.indexedIndicesText(r.tariff))}">${esc(OET.indexedText(r))}</span>` : OET.rateText(r) == null ? '—' : OET.rateText(r) + ' ' + esc(unit)}</td>`
         + `<td data-label="Supply /day">${sup == null ? '—' : sup.toFixed(3) + ' ' + esc(unit)}</td>`
-        + `<td data-label="Feed-in">${fin == null ? '—' : fin.toFixed(3) + ' ' + esc(unit)}</td>`
-        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}${OET.hasDemand(r.tariff) ? '<div style="font-size:11px;color:var(--muted,#64748b)" title="Also charges for your highest power use. The estimated cost includes it.">+ demand</div>' : ''}</td>`
+        + `<td data-label="Feed-in"${OET.indexedText(r, 'export') ? ' class="tv-range"' : ''}>${fin == null ? (OET.indexedText(r, 'export') ? `<span class="tv-formula">${esc(OET.indexedText(r, 'export'))}</span>` : '—') : fin.toFixed(3) + ' ' + esc(unit)}</td>`
+        + `<td data-label="Type">${OET.isDynamic && OET.isDynamic(r) ? '<span style="color:#f97316;font-weight:700" title="Wholesale / spot pass-through — the rate tracks the live wholesale price, so the cost is indicative, not fixed.">Wholesale</span>' : (OET.isDayType(r.tariff) ? 'Day type' : OET.isIndexed(r.tariff) ? 'Indexed' : r.tariff.kind === 'tou' ? 'ToU' : 'Flat')}${OET.hasDemand(r.tariff) ? '<div style="font-size:11px;color:var(--muted,#64748b)" title="Also charges for your highest power use. The estimated cost includes it.">+ demand</div>' : ''}</td>`
         + `<td data-label="Compare"><input type="checkbox" data-cmp="${esc(r.id)}"${inCmp ? ' checked' : ''} aria-label="Add to compare"></td>`
         + '</tr>';
     }

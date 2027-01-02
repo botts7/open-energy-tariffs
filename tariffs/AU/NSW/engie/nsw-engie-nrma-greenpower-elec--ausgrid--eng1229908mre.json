@@ -287,6 +287,119 @@
     "supply": {
       "daily": 1.5873
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.5873
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "non-summer-non-winter-off-peak",
+              "name": "Non-Summer Non-Winter Off Peak",
+              "rate": 0.2829,
+              "role": "offpeak"
+            },
+            {
+              "id": "non-summer-non-winter-shoulder",
+              "name": "Non-Summer Non-Winter Shoulder",
+              "rate": 0.2829,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "non-summer-non-winter-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "non-summer-non-winter-shoulder"
+            }
+          ]
+        }
+      },
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.5873
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "winter-peak",
+              "name": "Winter Peak",
+              "rate": 0.34,
+              "role": "peak"
+            },
+            {
+              "id": "winter-off-peak",
+              "name": "Winter Off Peak",
+              "rate": 0.2829,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "winter-peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "winter-off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.5873
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "non-summer-non-winter-off-peak",
+              "name": "Non-Summer Non-Winter Off Peak",
+              "rate": 0.2829,
+              "role": "offpeak"
+            },
+            {
+              "id": "non-summer-non-winter-shoulder",
+              "name": "Non-Summer Non-Winter Shoulder",
+              "rate": 0.2829,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "non-summer-non-winter-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "non-summer-non-winter-shoulder"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },
@@ -318,6 +431,13 @@
           10,
           11
         ]
+      }
+    ],
+    "discounts": [
+      {
+        "name": "20% Guaranteed Discount",
+        "percent": 20,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-12-23"

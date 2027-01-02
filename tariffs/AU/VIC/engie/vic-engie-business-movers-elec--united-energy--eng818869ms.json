@@ -143,6 +143,13 @@
         "rate": 0.1569
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount",
+        "percent": 3,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-12-23"
   }
 }
