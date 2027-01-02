@@ -32,7 +32,8 @@ just open it or serve the folder.
 | `sidebar.js` | browse + filter plans (country / source / provider / price / text); list drives the map; click a plan to zoom; **"compare to my usage"** ranks plans by estimated annual cost |
 | `cost.js` | cost engine (browser mirror of `packages/sdk-js/cost.mjs`): `hourlyRates`, `usageFromAnnual`, `parseUsageCsv`, `estimateAnnualCost` |
 | `daytype.js` | day-type plans (e.g. EDF Tempo): loads their separate bundle, prices per day type; no annual estimate |
-| `price-history.js` | "Price over time" in the plan details, from `history[]`: step charts with gaps left blank, and a table |
+| `price-history.js` | "Price over time" in the plan details, from `history[]`: yearly cost then and now, step charts with gaps left blank, and a table |
+| `history-cost.js` | the yearly cost of past and current prices, and typical usage per network |
 | `bill-pdf.js` | best-effort bill-PDF parser (lazy-loads pdf.js) → extracts total kWh to pre-fill usage |
 | `world-countries.js` / `provinces.js` | country + province polygons (Natural Earth, public domain) for national plans |
 | `au-postcodes.js` / `au-suburbs.js` | G-NAF postcode centroids + suburb→postcode (suburbs lazy-loaded) |

@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const ctx = vm.createContext({ console });
 ctx.window = ctx;
-for (const f of ['data.js', 'price-history.js']) vm.runInContext(readFileSync(new URL(`../map/${f}`, import.meta.url), 'utf8'), ctx);
+for (const f of ['data.js', 'cost.js', 'demand.js', 'history-cost.js', 'price-history.js']) vm.runInContext(readFileSync(new URL(`../map/${f}`, import.meta.url), 'utf8'), ctx);
 const { priceHistory, priceHistoryHtml } = ctx.OET;
 const plain = (v) => JSON.parse(JSON.stringify(v));
 
@@ -77,5 +77,6 @@ test('unchanged rates get a sentence instead of a flat line, and other changes a
   assert.match(html, /rates have not changed since 26 Feb 2026\./);
   assert.match(html, /feed-in/);
   assert.match(html, /<th>Feed-in<\/th>/);
-  assert.doesNotMatch(html, /data-ph/);
+  assert.doesNotMatch(html, /data-ph=/);
+  assert.match(html, /data-phc/); // the yearly cost still shows what the new feed-in means
 });

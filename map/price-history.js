@@ -1,5 +1,6 @@
-// Past prices of one plan (the entry's history[]), drawn in the plan details: a step
-// chart of the rates, a second one for the daily charge if it moved, and a table.
+// Past prices of one plan (the entry's history[]), drawn in the plan details: the
+// yearly cost for a typical or a chosen usage, then the rates, the daily charge if it moved,
+// and a table.
 // Days without a known price stay blank: a line across them would claim a steady price.
 // All names and values are escaped (untrusted input).
 window.OET = window.OET || {};
@@ -76,7 +77,7 @@ window.OET = window.OET || {};
 
     const found = new Map(); // key -> band
     const rates = ratesOf(raw.map((p) => p.tariff), found);
-    const periods = raw.map((p, i) => ({ from: p.from, to: p.to, current: !!p.current, rates: rates[i], hours: hoursOf(p.tariff), ...otherPrices(p.tariff) }));
+    const periods = raw.map((p, i) => ({ from: p.from, to: p.to, current: !!p.current, rates: rates[i], tariff: p.tariff, hours: hoursOf(p.tariff), ...otherPrices(p.tariff) }));
     // Bands that always cost the same are one line ("Peak, Shoulder").
     const merged = new Map();
     for (const s of found.values()) {
@@ -114,7 +115,7 @@ window.OET = window.OET || {};
     const legend = series.map((s) => `<div class="oet-ph-key"><i style="background:${s.color}"></i><span>${esc(s.name)}</span><b>${esc(changeText(periods, (p) => p.rates[s.key]))}</b></div>`).join('');
     const since = `since ${dayText(periods[0].from)}`;
     const moved = series.some((l) => varies(periods, (p) => p.rates[l.key]));
-    let html = '<div class="oet-sec">Price over time</div>' + (moved
+    let html = (moved
       ? `<div class="oet-ph-title">Rate, ${unit}/kWh, ${since}</div>${legend}<div class="oet-ph" data-ph="rate"></div>`
       : `<div>The rates have not changed ${since}${periods.some((p, i) => i && addDays(periods[i - 1].to, 1) < p.from) ? ', as far as we know' : ''}.</div>`);
     if (varies(periods, (p) => p.supply)) {
@@ -123,9 +124,11 @@ window.OET = window.OET || {};
     const notes = [];
     if (varies(periods, (p) => p.hours)) notes.push('The hours of the rates changed during this time.');
     if (varies(periods, (p) => p.export) || varies(periods, (p) => p.load)) notes.push('The feed-in or controlled load price changed too, see the table.');
-    if (periods.some((p, i) => i && addDays(periods[i - 1].to, 1) < p.from)) notes.push('Blank stretches are days for which we have no price.');
-    if (rec.meta.source === 'cdr') notes.push('Past dates are approximate: an old price may have started earlier, or ended some days earlier, than shown.');
-    if (h.average) notes.push('Each average covers one published period. The latest one is not drawn beyond its own period.');
+    const cost = OET.yearlyCosts(periods.map((p) => p.tariff), OET.usageFromAnnual(1000, 'flat'));
+    const comparable = num((cost[cost.length - 1] || {}).total) && cost.slice(0, -1).some(Boolean);
+    // With a cost chart these stand under it, where the dates are first seen.
+    const dates = dateNotes(h, rec);
+    if (!comparable) notes.push(...dates);
     if (notes.length) html += `<div class="oet-note" style="margin-top:8px">${notes.join(' ')}</div>`;
 
     const cols = series.map((s) => [s.name, (p) => p.rates[s.key]]);
@@ -135,8 +138,106 @@ window.OET = window.OET || {};
     html += `<details class="oet-ph-table"><summary>Show as a table</summary><div style="overflow-x:auto"><table class="oet-tbl"><thead><tr><th>From</th><th>To</th>${cols.map(([n]) => `<th>${esc(n)}</th>`).join('')}</tr></thead><tbody>`
       + periods.slice().reverse().map((p) => `<tr><td class="d">${dayText(p.from)}</td><td class="d">${p.current && !h.average ? 'now' : dayText(p.to)}</td>${cols.map(([, get]) => { const v = get(p); return `<td>${esc(typeof v === 'string' ? v : show(v))}</td>`; }).join('')}</tr>`).join('')
       + '</tbody></table></div></details>';
-    return html;
+    return '<div class="oet-sec">Price over time</div>' + (comparable
+      ? `<div data-phc></div>${dates.length ? `<div class="oet-note" style="margin-top:8px">${dates.join(' ')}</div>` : ''}<details class="oet-ph-table"><summary>Show the rates and charges over time</summary>${html}</details>` : html);
   };
+
+  // What a reader must know about the dates on the charts.
+  function dateNotes({ periods, average }, rec) {
+    const notes = [];
+    if (periods.some((p, i) => i && addDays(periods[i - 1].to, 1) < p.from)) notes.push('Blank stretches are days for which we have no price.');
+    if (rec.meta.source === 'cdr') notes.push('Past dates are approximate: an old price may have started earlier, or ended some days earlier, than shown.');
+    if (average) notes.push('Each average covers one published period. The latest one is not drawn beyond its own period.');
+    return notes;
+  }
+
+  // --- Yearly cost: then and now -------------------------------------------
+  const SHAPE_TEXT = { flat: 'Evenly, day and night', daytime: 'Mostly daytime', evening: 'Mostly evening', night_ev: 'Mostly night (EV)' };
+  const whole = (v) => Math.round(v).toLocaleString('en');
+
+  // The usage form and the comparison under it. The choice is kept for the next plan opened.
+  function costSection(el, h, rec) {
+    const { periods } = h, tariffs = periods.map((p) => p.tariff), typical = OET.typicalUse(rec.meta);
+    const mine = OET._usage && OET.costBreakdown(rec.tariff, OET._usage);
+    const hasLoad = tariffs.some((t) => (t.controlledLoad || []).length), hasSolar = tariffs.some((t) => t.export && t.export.flatRate > 0);
+    const byHour = tariffs.some((t) => t.kind === 'tou'), unit = esc(OET.priceUnit(rec.meta));
+    const load = hasLoad ? typical.loadKwh : 0;
+    const sets = [
+      ['typical', `Typical (${whole(typical.kwh)} kWh)`, { kwh: typical.kwh, load }],
+      ['small', `Half of that (${whole(typical.kwh / 2)} kWh)`, { kwh: typical.kwh / 2, load: load / 2 }],
+      ['large', `Double (${whole(typical.kwh * 2)} kWh)`, { kwh: typical.kwh * 2, load: load * 2 }],
+    ];
+    if (mine) sets.unshift(['mine', `My usage (${whole(mine.annualKwh)} kWh)`, { kwh: Math.round(mine.annualKwh), load, solar: Math.round(OET._usage.exportKwh || 0) }]);
+    sets.push(['own', 'Another amount', null]);
+    const field = (name, label, title) => `<label title="${title}">${label}<input type="number" min="0" step="100" data-f="${name}"></label>`;
+    const past = periods.slice(0, -1);
+    el.innerHTML = '<div class="oet-ph-form">'
+      + `<label>Usage in a year<select data-f="set">${sets.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('')}</select></label>`
+      + field('kwh', 'kWh', 'What you use in a year')
+      + (byHour ? `<label>When<select data-f="shape">${Object.entries(SHAPE_TEXT).map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></label>` : '')
+      + (hasLoad ? field('load', 'Controlled load, kWh', 'A separate circuit, usually for hot water. It comes on top of the other usage') : '')
+      + (hasSolar ? field('solar', 'Solar sold, kWh', 'What your panels send to the grid in a year') : '')
+      + (past.length > 1 ? `<label>Compare now with<select data-f="from">${past.map((p, i) => `<option value="${i}">${dayText(p.from)}</option>`).join('')}</select></label>` : '')
+      + '</div><div data-out></div>';
+    const f = (name) => el.querySelector(`[data-f="${name}"]`), val = (name) => (f(name) ? Math.max(0, Number(f(name).value) || 0) : 0);
+    const fill = () => {
+      const set = (sets.find(([v]) => v === f('set').value) || [])[2];
+      if (set) for (const k of ['kwh', 'load', 'solar']) if (f(k)) f(k).value = Math.round(set[k] || 0);
+      if (f('shape')) f('shape').disabled = f('set').value === 'mine';
+    };
+    const kept = OET._historyUse;
+    f('set').value = kept ? (kept.set === 'mine' && !mine ? 'typical' : kept.set) : sets[0][0];
+    fill();
+    if (kept) for (const k of ['kwh', 'load', 'solar', 'shape']) if (f(k) && kept[k] != null && (k === 'shape' || kept.set === 'own')) f(k).value = kept[k];
+
+    const update = () => {
+      const own = f('set').value === 'mine';
+      const usage = { ...(own ? OET._usage : OET.usageFromAnnual(val('kwh'), f('shape') ? f('shape').value : 'flat')), exportKwh: val('solar'), loadKwh: val('load') };
+      const costs = OET.yearlyCosts(tariffs, usage), now = costs[costs.length - 1];
+      // Start from the chosen period, or else the oldest one that can be priced.
+      let i = f('from') ? Number(f('from').value) : 0;
+      if (!costs[i] && !f('from')) i = costs.findIndex(Boolean);
+      const then = costs[i], out = el.querySelector('[data-out]');
+      if (!now || !then || i === costs.length - 1) { out.innerHTML = '<div class="oet-note">These two prices can’t be compared for this usage, because one of them lacks a charge in our data.</div>'; return; }
+      const diff = now.total - then.total, pct = then.total > 0 ? Math.round(diff / then.total * 100) : 0;
+      const verdict = Math.abs(diff) < 1 ? 'The same as' : `<b>${whole(Math.abs(diff))} ${unit} ${diff > 0 ? 'more' : 'less'}</b>${pct ? ` (${diff > 0 ? '+' : '−'}${Math.abs(pct)}%)` : ''} a year than`;
+      const rows = [['Energy', 'energy'], ['Controlled load', 'load'], ['Daily charge', 'supply'], ['Demand charge', 'demand'], ['Solar sold', 'solar'], ['Total', 'total']]
+        .filter(([, k]) => k === 'total' || k === 'energy' || then[k] || now[k]);
+      const cell = (v) => (Math.round(v) < 0 ? '−' : '') + whole(Math.abs(v));
+      const scope = OET.scopeText(rec.meta);
+      out.innerHTML = `<div class="oet-ph-sum">${verdict} the price of ${dayText(periods[i].from)}</div><div class="oet-ph-title">Yearly cost, ${unit}${scope ? `, ${esc(scope)}` : ''}</div><div class="oet-ph"></div>`
+        + `<table class="oet-tbl oet-ph-cost"><thead><tr><th></th><th>${dayText(periods[i].from)}</th><th>${h.average ? 'Latest' : 'Now'}</th><th>Change</th></tr></thead><tbody>`
+        + rows.map(([label, k]) => {
+          const d = Math.round(now[k] - then[k]);
+          return `<tr${k === 'total' ? ' class="t"' : ''}><td>${label}</td><td>${cell(then[k])}</td><td>${cell(now[k])}</td><td style="color:${!d ? 'inherit' : d > 0 ? '#dc2626' : '#16a34a'}">${!d ? '–' : (d > 0 ? '+' : '−') + whole(Math.abs(d))}</td></tr>`;
+        }).join('') + '</tbody></table>'
+        + `<div class="oet-note" style="margin-top:8px">${f('set').value === 'typical' ? `Typical usage is ${esc(typical.source)}. ` : ''}`
+        + `${then.load || now.load ? 'Controlled load is priced at the average of its rates. ' : ''}`
+        + `${now.demand ? esc(OET.demandBasisText(OET.demandCost(rec.tariff, usage))) + ' ' : ''}An estimate for a full year at each price, without discounts or one-off fees.</div>`;
+      const byPeriod = new Map(periods.map((p, n) => [p, costs[n] ? Math.round(costs[n].total) : null]));
+      const line = [{ name: `${OET.priceUnit(rec.meta)} a year`, color: '#2563eb', get: (p) => byPeriod.get(p) }];
+      responsive(out.querySelector('.oet-ph'), (box) => draw(box, h, line, `Yearly cost over time. Use the left and right arrow keys to read each period.`));
+    };
+    // Start at the oldest price that can be compared.
+    if (f('from')) f('from').value = Math.max(0, OET.yearlyCosts(tariffs, { ...OET.usageFromAnnual(1000, 'flat'), exportKwh: val('solar'), loadKwh: val('load') }).slice(0, -1).findIndex(Boolean));
+    const keep = () => { OET._historyUse = { set: f('set').value, kwh: val('kwh'), ...(f('load') ? { load: val('load') } : {}), ...(f('solar') ? { solar: val('solar') } : {}), ...(f('shape') ? { shape: f('shape').value } : {}) }; };
+    el.querySelector('.oet-ph-form').addEventListener('input', (e) => {
+      const name = e.target.dataset.f;
+      if (name === 'set') fill();
+      else if (name !== 'from' && name !== 'shape') { f('set').value = 'own'; if (f('shape')) f('shape').disabled = false; }
+      keep();
+      update();
+    });
+    update();
+  }
+
+  // Draw at the width the element has, and again whenever that changes.
+  function responsive(el, drawIn) {
+    let width = 0;
+    const redraw = () => { if (el.clientWidth && el.clientWidth !== width) { width = el.clientWidth; drawIn(el); } };
+    redraw();
+    if (window.ResizeObserver) new ResizeObserver(redraw).observe(el);
+  }
 
   // About `count` round values from 0 to at least `max`.
   function ticks(max, count) {
@@ -224,17 +325,15 @@ window.OET = window.OET || {};
 
   /** Draw the charts of OET.priceHistoryHtml inside `root`, at the width they have there. */
   OET.drawPriceHistory = function (root, rec, today) {
-    const els = root.querySelectorAll('[data-ph]');
-    if (!els.length) return;
     const h = OET.priceHistory(rec, today);
+    if (!h) return;
+    const els = root.querySelectorAll('[data-ph]'), cost = root.querySelector('[data-phc]');
+    if (cost) costSection(cost, h, rec);
     const span = `from ${dayText(h.periods[0].from)}. Use the left and right arrow keys to read each period, or open the table below.`;
     for (const el of els) {
       const rate = el.dataset.ph === 'rate';
       const lines = rate ? h.series.map((s) => ({ ...s, get: (p) => p.rates[s.key] })) : [{ name: 'Daily charge', color: '#64748b', get: (p) => p.supply }];
-      let width = 0;
-      const redraw = () => { if (el.clientWidth && el.clientWidth !== width) { width = el.clientWidth; draw(el, h, lines, `${rate ? 'Rates' : 'Daily charge'} over time, ${span}`); } };
-      redraw();
-      if (window.ResizeObserver) new ResizeObserver(redraw).observe(el);
+      responsive(el, () => draw(el, h, lines, `${rate ? 'Rates' : 'Daily charge'} over time, ${span}`));
     }
   };
 })();

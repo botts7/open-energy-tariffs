@@ -41,6 +41,9 @@ window.OET = window.OET || {};
       + '.oet-ph-key{display:flex;gap:6px;align-items:baseline;font-size:12.5px;line-height:1.5}.oet-ph-key b{margin-left:auto;text-align:right}'
       + '.oet-ph i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:5px;vertical-align:3px}.oet-ph-key i{flex:none;width:14px;height:3px;border-radius:2px;align-self:center}'
       + '.oet-ph-tip{position:absolute;top:0;pointer-events:none;background:var(--panel,#fff);border:1px solid var(--input-bd,#cbd5e1);border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.2);padding:5px 8px;font-size:12px;line-height:1.5;white-space:nowrap}.oet-ph-tip div:first-child{color:var(--muted,#64748b)}.oet-ph-tip[hidden]{display:none}'
+      + '.oet-ph-form{display:flex;flex-wrap:wrap;gap:8px 12px;margin:4px 0 10px}.oet-ph-form label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--muted,#64748b)}'
+      + '.oet-ph-form select,.oet-ph-form input{font:inherit;font-size:13px;padding:5px 7px;border:1px solid var(--input-bd,#cbd5e1);border-radius:6px;background:var(--input-bg,#fff);color:var(--text,#1a2233)}.oet-ph-form input{width:96px}.oet-ph-form [disabled]{opacity:.5}'
+      + '.oet-ph-sum{font-size:15px}.oet-ph-cost td:not(:first-child),.oet-ph-cost th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.oet-ph-cost .t td{font-weight:700;border-top:2px solid var(--border,#e2e8f0)}'
       + '.oet-ph-table{margin-top:8px;font-size:12.5px}.oet-ph-table .d{white-space:nowrap}.oet-ph-table summary{cursor:pointer;color:var(--accent,#2563eb)}'
       + '.oet-best{background:rgba(22,163,74,.15)}';
     document.head.appendChild(s);
