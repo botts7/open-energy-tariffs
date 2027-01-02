@@ -43,6 +43,13 @@ test('build: a new kind gets its own bundle, country chunks and index', (t) => {
   assert.deepEqual(read('dist/canonical/daytype/index.json'), { FR: { '': { P: [{ id: 'fr-tempo', plan: 'fr-tempo', verified: false }] } } });
 });
 
+test('build: each new kind has its own directory', (t) => {
+  const read = build(t, [entry('be-a', 'BE', 'flat'), entry('be-variable', 'BE', 'indexed'), entry('fr-tempo', 'FR', 'daytype')]);
+  assert.deepEqual(ids(read('dist/canonical/tariffs.json')), ['be-a']);
+  assert.deepEqual(ids(read('dist/canonical/indexed/tariffs.BE.json')), ['be-variable']);
+  assert.deepEqual(ids(read('dist/canonical/daytype/tariffs.json')), ['fr-tempo']);
+});
+
 test('build: a country with only new-kind plans gets no chunk in the default files', (t) => {
   const read = build(t, [entry('au-a', 'AU', 'flat'), entry('fr-tempo', 'FR', 'daytype')]);
   assert.equal(read.exists('dist/canonical/tariffs.FR.json'), false);

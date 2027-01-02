@@ -39,6 +39,30 @@ plan whose `validFrom` is still in the future.
 before you use the result. To read the published tariff whatever the date, use
 `entry.tariff`.
 
+## Indexed plans
+
+The price of a plan of kind `indexed` follows a monthly or quarterly index. These plans
+are published apart, so ask for them with `countryPath` and `indexPath`, and pass the
+index values yourself, in the unit of the index:
+
+```js
+import { createClient, indexedRateAt } from '@open-energy-tariffs/sdk';
+
+const indexed = createClient({
+  indexPath: () => 'dist/canonical/indexed/index.json',
+  countryPath: (cc) => `dist/canonical/indexed/tariffs.${cc}.json`,
+});
+const entry = await indexed.apply(id, 'generic', { at: '2027-01-15' });
+const values = { 'example-month': { '2027-01': 100 } }; // quarters: '2027-Q1'
+
+indexedRateAt(entry, values, '2027-01-15T12:00:00+01:00');           // { band, rate }
+indexedRateAt(entry, values, '2027-01-15T12:00:00+01:00', 'export'); // null if the plan has none
+indexedRateAt(entry, values, '2027-02-15T12:00:00+01:00');           // { gap: true, reason: 'missing-index', ... }
+```
+
+Pass final values only: the average of a period is known when the period is over.
+`estimateAnnualCost` returns `null` for these plans.
+
 ## Adapters
 
 Built-in: `generic` (entry with its effective tariff) and `raw` (just the tariff).

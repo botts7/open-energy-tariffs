@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { dayTypeIssues } from '../packages/sdk-js/daytype.mjs';
+import { indexedIssues } from '../packages/sdk-js/indexed.mjs';
 import { historyIssues } from './history-issues.mjs';
 import { energyMixIssues, providerIssues, providerRefIssues } from './provider-issues.mjs';
 
@@ -104,9 +105,9 @@ for (const f of files) {
           errors.push(`${rel}: schedule references band "${iv.band}" not in bands [${[...bandIds].join(', ')}]`);
     }
   }
-  // Day-type plans: calendar references the schema cannot check.
+  // Day-type and indexed plans: references and coverage the schema cannot check.
   for (const t of tariffs)
-    for (const issue of dayTypeIssues(t)) errors.push(`${rel}: ${issue}`);
+    for (const issue of [...dayTypeIssues(t), ...indexedIssues(t, m.currency)]) errors.push(`${rel}: ${issue}`);
   for (const issue of historyIssues(entry)) errors.push(`${rel}: ${issue}`);
   for (const issue of providerRefIssues(m, providerIds)) errors.push(`${rel}: ${issue}`);
   for (const issue of energyMixIssues(m.energyMixes ?? [])) errors.push(`${rel}: ${issue}`);

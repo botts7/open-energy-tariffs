@@ -37,4 +37,5 @@ test('dates that make a price ambiguous are reported', () => {
   only(entry(version('2026-02-01', '2026-07-31', flat(0.2, { validFrom: '2026-01-01' }))), /tariff.validFrom is 2026-01-01/);
   only({ ...entry(version('2026-02-01', '2026-07-31')), tariff: flat(0.3) }, /history needs tariff.validFrom/);
   only(entry(version('2026-02-01', '2026-07-31', { kind: 'daytype' })), /cannot be mixed/);
+  only(entry(version('2026-02-01', '2026-07-31', { kind: 'indexed' })), /cannot be mixed/);
 });

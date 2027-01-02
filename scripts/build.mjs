@@ -13,13 +13,11 @@
 import { readdir, readFile, writeFile, mkdir, stat } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { BASE_KINDS } from './kinds.mjs';
 
 // Optional argument: another repo root to build (used by the tests).
 const root = process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), '..');
 const SCHEMA_MAJOR = 1;
-// The kinds every released client understands. Do NOT add a kind here: clients that
-// predate it would fetch its plans and misprice them (see ARCHITECTURE.md §5).
-const BASE_KINDS = new Set(['flat', 'tou']);
 
 async function walk(dir) {
   const out = [];

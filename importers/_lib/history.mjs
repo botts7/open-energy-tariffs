@@ -3,6 +3,8 @@
 // recorded for days it is known to have applied. Days in between stay uncovered, and
 // the SDK reports no price for them.
 
+import { sameBundle } from '../../scripts/kinds.mjs';
+
 /** 'YYYY-MM-DD' plus n days / n months (from the 1st of a month). */
 const shift = (day, { days = 0, months = 0 }) => {
   const [y, m, d] = day.split('-').map(Number);
@@ -23,12 +25,13 @@ function priceKey(tariff) {
     const price = new Map((s.bands || []).map(({ id, name, role, color, ...rates }) => [id, rates]));
     return { flatRate: s.flatRate, schedule: (s.schedule || []).map((i) => ({ ...i, band: price.get(i.band) })) };
   };
-  const { validFrom, import: buy, export: sell, controlledLoad, demand, ...rest } = tariff;
+  const { validFrom, import: buy, export: sell, controlledLoad, demand, indices, ...rest } = tariff;
   return JSON.stringify(sorted({
     ...rest,
     import: structure(buy),
     export: structure(sell),
     controlledLoad: (controlledLoad || []).map(({ id, name, ...load }) => load),
+    indices: (indices || []).map(({ name, sourceUrl, ...index }) => index),
     demand: (demand || []).map(({ name, ...charge }) => charge),
   }));
 }
@@ -78,9 +81,7 @@ export function withHistory(old, next, { knownUntil, periodMonths, correction = 
     return finish(start > from || history.length ? from : start);
   }
   if (correction) return finish(from || start);
-  // The build publishes daytype plans apart, so one entry can't hold both kinds.
-  const comparable = (old.tariff.kind === 'daytype') === (next.tariff.kind === 'daytype');
-  if (!comparable) history = [];
+  if (!sameBundle(old.tariff.kind, next.tariff.kind)) history = [];
   else if (from && start && start > from) {
     const validTo = earliest(shift(start, { days: -1 }), knownUntil,
       periodMonths && shift(from, { months: periodMonths, days: -1 }));

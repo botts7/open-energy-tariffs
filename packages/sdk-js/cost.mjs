@@ -13,8 +13,8 @@ const WD = ['mon', 'tue', 'wed', 'thu', 'fri'];
 const WE = ['sat', 'sun'];
 
 // The kinds this weekly-profile engine can price. A daytype plan needs each day's
-// calendar value, which an averaged profile does not have: refuse it (null)
-// rather than price every day with one band.
+// calendar value and an indexed plan each month's index, which an averaged profile
+// does not have: refuse them (null) rather than price the whole year alike.
 const PRICED_KINDS = new Set(['flat', 'tou']);
 export const canEstimate = (tariff) => Boolean(tariff) && PRICED_KINDS.has(tariff.kind);
 
