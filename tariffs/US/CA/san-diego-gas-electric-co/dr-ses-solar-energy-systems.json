@@ -11,9 +11,9 @@
     "unit": "kWh",
     "timezone": "America/Los_Angeles",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/539fb4cfec4f024bc1dbed87",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/6a457f19666a6ad1d40b4d0c",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
     "coverage": {
@@ -27,32 +27,38 @@
         {
           "id": "p0",
           "name": "Period 1",
-          "rate": 0.19778,
-          "role": "shoulder"
+          "rate": 0.34329,
+          "role": "offpeak"
         },
         {
           "id": "p1",
           "name": "Period 2",
-          "rate": 0.20652,
+          "rate": 0.41256,
           "role": "shoulder"
         },
         {
           "id": "p2",
           "name": "Period 3",
-          "rate": 0.19601,
+          "rate": 0.46909,
           "role": "shoulder"
         },
         {
           "id": "p3",
           "name": "Period 4",
-          "rate": 0.21241,
-          "role": "peak"
+          "rate": 0.35066,
+          "role": "shoulder"
         },
         {
           "id": "p4",
           "name": "Period 5",
-          "rate": 0.15213,
-          "role": "offpeak"
+          "rate": 0.4423,
+          "role": "shoulder"
+        },
+        {
+          "id": "p5",
+          "name": "Period 6",
+          "rate": 0.73938,
+          "role": "peak"
         }
       ],
       "schedule": [
@@ -65,22 +71,62 @@
         {
           "days": "weekday",
           "from": "06:00",
-          "to": "18:00",
+          "to": "10:00",
           "band": "p1"
         },
         {
           "days": "weekday",
-          "from": "18:00",
-          "to": "24:00",
+          "from": "10:00",
+          "to": "14:00",
           "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "14:00",
+          "to": "16:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "16:00",
+          "to": "21:00",
+          "band": "p2"
+        },
+        {
+          "days": "weekday",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "p1"
         },
         {
           "days": "weekend",
           "from": "00:00",
-          "to": "24:00",
+          "to": "14:00",
           "band": "p0"
+        },
+        {
+          "days": "weekend",
+          "from": "14:00",
+          "to": "16:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekend",
+          "from": "16:00",
+          "to": "21:00",
+          "band": "p2"
+        },
+        {
+          "days": "weekend",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "p1"
         }
       ]
-    }
+    },
+    "supply": {
+      "daily": 0.79343
+    },
+    "validFrom": "2026-06-01"
   }
 }

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "id": "us-md-baltimore-gas-electric-co-residential-delivery-and-energy-time-of-use-schedule-rd",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "MD",
+    "provider": "Baltimore Gas & Electric Co",
+    "providerId": "us-baltimore-gas-electric-co",
+    "plan": "Residential Delivery and Energy Time of Use (Schedule RD)",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/New_York",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69aeea5603ec5f3218033d1a",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "1167"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.15983,
+          "role": "shoulder"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.46603,
+          "role": "peak"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.14768,
+          "role": "offpeak"
+        },
+        {
+          "id": "p3",
+          "name": "Period 4",
+          "rate": 0.45976,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "06:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "06:00",
+          "to": "09:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "09:00",
+          "to": "17:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "21:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "p0"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.33903
+    },
+    "validFrom": "2026-03-01"
+  }
+}

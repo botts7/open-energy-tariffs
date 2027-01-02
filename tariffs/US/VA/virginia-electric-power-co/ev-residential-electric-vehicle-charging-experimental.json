@@ -11,9 +11,9 @@
     "unit": "kWh",
     "timezone": "America/New_York",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/539f6e1dec4f024411ecbeaf",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/6997cde4d3c1f5b8140d5aac",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill.",
     "coverage": {
@@ -27,19 +27,19 @@
         {
           "id": "p0",
           "name": "Period 1",
-          "rate": 0.04934,
+          "rate": 0.10328,
           "role": "offpeak"
         },
         {
           "id": "p1",
           "name": "Period 2",
-          "rate": 0.08199,
+          "rate": 0.1652,
           "role": "shoulder"
         },
         {
           "id": "p2",
           "name": "Period 3",
-          "rate": 0.17539,
+          "rate": 0.21157,
           "role": "peak"
         }
       ],
@@ -77,7 +77,8 @@
       ]
     },
     "supply": {
-      "daily": 0.09527
-    }
+      "daily": 0.10315
+    },
+    "validFrom": "2026-01-01"
   }
 }

@@ -11,9 +11,9 @@
     "unit": "kWh",
     "timezone": "America/Los_Angeles",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/539fc9ffec4f024d2f53f746",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69ef9bb3cbf94a26ea0fddfa",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
     "coverage": {
@@ -27,13 +27,13 @@
         {
           "id": "p0",
           "name": "Period 1",
-          "rate": 0.08033,
+          "rate": 0.18988,
           "role": "peak"
         },
         {
           "id": "p1",
           "name": "Period 2",
-          "rate": 0.07718,
+          "rate": 0.18668,
           "role": "offpeak"
         }
       ],
@@ -47,7 +47,8 @@
       ]
     },
     "supply": {
-      "daily": 0.33377
-    }
+      "daily": 0.33541
+    },
+    "validFrom": "2026-03-21"
   }
 }

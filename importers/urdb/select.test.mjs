@@ -18,7 +18,7 @@ test('no end date is not enough: an old or undated rate is left out', () => {
 });
 
 test('part of a price, and plans closed to new customers, are left out', () => {
-  assert.deepEqual(kept(rate('full', { servicetype: 'Delivery with Standard Offer' }), rate('wires', { servicetype: 'Delivery' }), rate('E-6; Closed Rate'),
+  assert.deepEqual(kept(rate('full', { servicetype: 'Delivery with Standard Offer' }), rate('wires', { servicetype: 'Delivery' }), rate('E-6; Closed Rate'), rate('ET-2 [Frozen]'),
     rate('demand', { demandratestructure: [[{ rate: 0 }], [{ rate: 12.5 }]] }), rate('flat-demand', { flatdemandstructure: [[{ rate: 8 }]] }), rate('zero-demand', { flatdemandstructure: [[{ rate: 0 }]] })), ['full', 'zero-demand']);
 });
 
@@ -27,5 +27,6 @@ test('one rate per name: the last edition, or none when two start the same day',
   assert.deepEqual(kept(older, newer), ['b']);
   assert.deepEqual(kept(newer, older), ['b']);
   assert.deepEqual(kept(newer, twin), []);
+  assert.deepEqual(kept(newer, { ...twin, is_default: true }), ['c']);
   assert.deepEqual(kept(newer, rate('d', { name: 'R', servicetype: 'Delivery' })), ['b']);
 });

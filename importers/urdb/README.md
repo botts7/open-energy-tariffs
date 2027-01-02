@@ -41,8 +41,8 @@ URDB keeps every rate ever entered. `select.mjs` leaves out:
   reprice about yearly;
 - delivery-only rates (`servicetype: Delivery`). "Delivery with Standard Offer" is a full price;
 - rates with a demand charge, which would look too cheap without it;
-- plans whose name says they are closed;
-- older editions of a name, and both of two rates with one name and one start date.
+- plans whose name says they are closed or frozen;
+- older editions of a name, and of rates with one name and one start date all but the default one.
 
 `run-batch.mjs` removes stored rates that are no longer in this list.
 

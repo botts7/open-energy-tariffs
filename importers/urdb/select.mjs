@@ -19,13 +19,13 @@ export function leftOut(item, now) {
   if (!item.startdate || item.startdate < now - MAX_AGE_YEARS * YEAR) return `no end date, and started over ${MAX_AGE_YEARS} years ago or on an unknown date`;
   if (item.servicetype === 'Delivery' || item.servicetype === 'Energy') return 'only the delivery or the energy part of the price';
   if (hasDemandCharge(item)) return 'a demand charge, which map.mjs cannot price yet';
-  if (/\bclosed\b/i.test(item.name || '')) return 'closed to new customers';
+  if (/\b(closed|frozen)\b/i.test(item.name || '')) return 'closed to new customers';
   return '';
 }
 
 /**
  * The rates to import, one per name: the edition that started last. When two different
- * ones started that day, neither is kept, because nothing says which is right.
+ * ones started that day, the one URDB marks as the utility's default is kept, else neither.
  * @returns {{ current: object[], skipped: Record<string, number> }}
  */
 export function selectCurrent(items, now = Date.now() / 1000) {
@@ -40,8 +40,10 @@ export function selectCurrent(items, now = Date.now() / 1000) {
   const current = [];
   for (const same of byName.values()) {
     const last = Math.max(...same.map((i) => i.startdate));
-    const latest = same.filter((i) => i.startdate === last);
+    let latest = same.filter((i) => i.startdate === last);
     count('replaced by a later edition', same.length - latest.length);
+    const defaults = latest.filter((i) => i.is_default);
+    if (latest.length > 1 && defaults.length === 1) { count('twin of the default rate', latest.length - 1); latest = defaults; }
     if (latest.length === 1) current.push(latest[0]);
     else count('same name and start date as another rate', latest.length);
   }

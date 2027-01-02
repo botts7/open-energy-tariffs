@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "id": "us-va-virginia-electric-power-co-residential-schedule-1g-experimental-service",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "VA",
+    "provider": "Virginia Electric & Power Co",
+    "providerId": "us-virginia-electric-power-co",
+    "plan": "Residential Schedule 1G (Experimental Service)",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/New_York",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/6997cb84c1078d54eb035f8b",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "19876"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.12043,
+          "role": "offpeak"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.13831,
+          "role": "shoulder"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.29736,
+          "role": "peak"
+        },
+        {
+          "id": "p3",
+          "name": "Period 4",
+          "rate": 0.13647,
+          "role": "shoulder"
+        },
+        {
+          "id": "p4",
+          "name": "Period 5",
+          "rate": 0.1427,
+          "role": "shoulder"
+        },
+        {
+          "id": "p5",
+          "name": "Period 6",
+          "rate": 0.25788,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "05:00",
+          "band": "p3"
+        },
+        {
+          "days": "weekday",
+          "from": "05:00",
+          "to": "06:00",
+          "band": "p4"
+        },
+        {
+          "days": "weekday",
+          "from": "06:00",
+          "to": "09:00",
+          "band": "p5"
+        },
+        {
+          "days": "weekday",
+          "from": "09:00",
+          "to": "17:00",
+          "band": "p4"
+        },
+        {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00",
+          "band": "p5"
+        },
+        {
+          "days": "weekday",
+          "from": "20:00",
+          "to": "24:00",
+          "band": "p4"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "05:00",
+          "band": "p3"
+        },
+        {
+          "days": "weekend",
+          "from": "05:00",
+          "to": "24:00",
+          "band": "p4"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.24901
+    },
+    "validFrom": "2026-01-01"
+  }
+}

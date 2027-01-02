@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "id": "us-ca-southern-california-edison-co-tou-d-4-9pm",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "CA",
+    "provider": "Southern California Edison Co",
+    "providerId": "us-southern-california-edison-co",
+    "plan": "TOU-D-4-9PM",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/Los_Angeles",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/66ccb7bfa7d4ef64fc07ad6b",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "17609"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.37846,
+          "role": "shoulder"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.60484,
+          "role": "peak"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.49078,
+          "role": "shoulder"
+        },
+        {
+          "id": "p3",
+          "name": "Period 4",
+          "rate": 0.40501,
+          "role": "shoulder"
+        },
+        {
+          "id": "p4",
+          "name": "Period 5",
+          "rate": 0.53413,
+          "role": "shoulder"
+        },
+        {
+          "id": "p5",
+          "name": "Period 6",
+          "rate": 0.36788,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "08:00",
+          "band": "p3"
+        },
+        {
+          "days": "all",
+          "from": "08:00",
+          "to": "16:00",
+          "band": "p5"
+        },
+        {
+          "days": "all",
+          "from": "16:00",
+          "to": "21:00",
+          "band": "p4"
+        },
+        {
+          "days": "all",
+          "from": "21:00",
+          "to": "24:00",
+          "band": "p3"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.031
+    },
+    "validFrom": "2024-06-01"
+  }
+}
