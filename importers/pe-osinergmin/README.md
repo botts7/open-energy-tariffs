@@ -63,7 +63,19 @@ most 1.33). The file itself explains this by the cost of its networks, which ser
 | Distribution capacity, `MO_C27` (soles/kW-month) | 289.08 to 295.44 | 56.16 to 127.29 |
 
 BT5B puts both in one price per kWh. Adinelsa's prices are at this level in every version since January
-2024. They have not been compared with a schedule published outside this file.
+2024.
+
+Adinelsa publishes its own schedules as spreadsheets on its
+[tariff page](https://qasportal.adinelsa.com.pe/adinelsaweb/gestion-comercial/tarifas/) (filter
+"Pliego Tarifario"; the copy read on 2 January 2027 stops at May 2024). Their regulated sheets ("Reg")
+were compared with the same dates in this file, for the 23 schedules:
+
+- 4 January, 4 February and 4 April 2024: both charges are identical.
+- 1 and 4 May 2024: fixed charges are identical, energy prices differ by at most 0.10 céntimos/kWh.
+
+The same spreadsheets have a second sheet ("MCTER") with much lower prices. They include the
+compensation of [decree 027-2016-EM](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_027-2016-em.pdf),
+which applies to residential customers only, so it does not change the non-residential prices here.
 
 ## Old prices
 
