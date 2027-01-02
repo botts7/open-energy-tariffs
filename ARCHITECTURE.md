@@ -47,8 +47,9 @@ storage format.
 ## 2. Scope & boundaries for v1 — `DECIDED`
 
 **Decision.** v1 ships **one proven vertical end-to-end (AU)** plus
-structure-only examples for GB/US. **STATIC presets only.** DYNAMIC providers are
-documented as a hand-off, never stored.
+structure-only examples for GB/US. **STATIC presets only.** DYNAMIC prices are
+documented as a hand-off, never stored. The contract formula of a dynamic plan can be
+(see below).
 
 - In scope v1:
   - **Countries/sources:** AU via **AU-CDR** (no auth, all retailers incl. AGL,
@@ -62,11 +63,16 @@ documented as a hand-off, never stored.
   - DYNAMIC / wholesale / half-hourly market price (Amber, Tibber, Nord Pool,
     aWATTar, Octopus Agile) — no fixed bands exist; consume the user's live HA
     price entity instead. Documented in `SOURCES.md`.
+    **Amended 2027-01:** the market price stays out, but a contract's own formula
+    (`factor × index + constant`) is as fixed as a band and can be stored as kind
+    `indexed`, with an hourly or quarter-hourly index. Only when a source we may
+    redistribute publishes the formula, and only when one index per band is enough: a
+    price that needs several indices, a floor, a cap or an extra term stays out.
   - Gas, water, demand-response *events*, real-time signals, billing/invoicing,
     network-tariff cost-reflective trials, any account/meter/personal data.
 - Rationale. One vertical proven to the consuming app beats three half-built ones;
   AU-CDR is the lowest-friction (no key, redistributable, covers the reference
-  user). DYNAMIC has no preset to store — pretending otherwise pollutes the model.
+  user). A DYNAMIC price has no preset to store — pretending otherwise pollutes the model.
 - Consequences. CI + importers target AU-CDR first. GB/US examples carry
   `verified: false` and exist to exercise the schema and pick-list UX.
 
@@ -131,7 +137,7 @@ documented as a hand-off, never stored.
   | Tiered / block (stepped by kWh) | v1.1 | `band.tiers[]` `{ upTo, rate }` |
   | Demand charges (price per kW of highest use) | ✅ optional | `tariff.demand[]` `{ rate, per, unit, min, peakOver, months, window }`. They add to the energy cost: a client that ignores them shows the plan too cheap |
   | **Day-type / colour days** (e.g. FR EDF **Tempo**: blue/white/red) | proposed | `tariff.kind: "daytype"` + `tariff.calendars[]` `{ id, values, dayStartsAt }` + `interval.dayType` `{ calendar, values }`. A new kind, not an extra field, so a v1 client detects the plan instead of ignoring the condition. Observed colours stay out of tariff files; an unknown or undeclared colour, or a date before `validFrom`, is a gap, never a default. Each value prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/daytype.mjs`) |
-  | **Indexed prices** (monthly or quarterly, e.g. BE variable contracts) | proposed | `tariff.kind: "indexed"` + `tariff.indices[]` `{ id, name, unit, period }` + `band.formula` `{ index, factor, constant }` in place of `band.rate`, for import and export. Rate = factor × index + constant, before taxes. Index values stay out of tariff files; a missing one is a gap, never 0 nor another period's value. Each direction prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/indexed.mjs`) |
+  | **Indexed prices** (monthly, quarterly, hourly or quarter-hourly, e.g. BE variable and dynamic contracts) | proposed | `tariff.kind: "indexed"` + `tariff.indices[]` `{ id, name, unit, period }` + `band.formula` `{ index, factor, constant }` in place of `band.rate`, for import and export. Rate = factor × index + constant, before taxes. Index values stay out of tariff files; a missing one is a gap, never 0 nor another period's value. An hour or quarter-hour is named by its UTC start (`2027-01-02T13:15Z`). Each direction prices every minute of the week exactly once; no seasons or tiers (`packages/sdk-js/indexed.mjs`) |
 
 - Rationale. Path-based major versioning lets old and new coexist on a CDN with
   zero ambiguity; strict-in/tolerant-out is the standard contract that lets the

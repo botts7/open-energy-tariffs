@@ -28,7 +28,7 @@ source research in [SOURCES.md](SOURCES.md).
 | Vlaamse Nutsregulator V-test (Belgium, Flanders) | `other` | **`other`** — [Gratis Open Data Licentie](https://www.vlaamsenutsregulator.be/disclaimer) (Modellicentie voor gratis hergebruik Vlaanderen v1.0), for its "Cijfers" datasets only | ✅ yes (adapt, publish, commercial use) | **Attribution** regulator's name + date, no suggestion of endorsement | ✅ importer, in `meta.notes` |
 | Community / your own plan | `manual` | **CC0-1.0** | ✅ yes | none | ✅ |
 
-Dynamic providers (Amber, Tibber, Nord Pool, aWATTar, Octopus Agile) are **not
+Dynamic prices (Amber, Tibber, Nord Pool, aWATTar, Octopus Agile) are **not
 stored** — consumed live from the user's HA price entity (not a licence question).
 
 ## 3. Map runtime dependencies (loaded by `map/`)

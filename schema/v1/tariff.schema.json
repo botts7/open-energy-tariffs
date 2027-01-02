@@ -180,7 +180,7 @@
         "kind": {
           "type": "string",
           "enum": ["flat", "tou", "daytype", "indexed"],
-          "description": "flat: one rate. tou: bands painted by a weekly schedule. daytype: like tou, but intervals may also depend on the value of a named day calendar (e.g. EDF Tempo blue/white/red) announced day by day. indexed: like tou, but the rate of a band may be a formula on a monthly or quarterly price index. A client that does not implement a kind must not price the plan: the unknown kind is how a v1 client detects it."
+          "description": "flat: one rate. tou: bands painted by a weekly schedule. daytype: like tou, but intervals may also depend on the value of a named day calendar (e.g. EDF Tempo blue/white/red) announced day by day. indexed: like tou, but the rate of a band may be a formula on a price index that has one value per month, quarter, hour or quarter-hour. A client that does not implement a kind must not price the plan: the unknown kind is how a v1 client detects it."
         },
         "validFrom": { "type": "string", "format": "date", "description": "YYYY-MM-DD the current rates took effect. Omit = always." },
         "supply": {
@@ -260,7 +260,7 @@
               "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Key referenced by band.formula.index. Plans that follow the same index use the same id, and another averaging method is another index." },
               "name": { "type": "string", "description": "Display name, as the supplier writes it." },
               "unit": { "type": "string", "pattern": "^[A-Z]{3}/(kWh|MWh)$", "description": "Unit in which the index is published, e.g. EUR/MWh. Its currency is meta.currency." },
-              "period": { "type": "string", "enum": ["month", "quarter"], "description": "The index has one value per local calendar month or quarter (meta.timezone), which prices the consumption of that same period." },
+              "period": { "type": "string", "enum": ["month", "quarter", "hour", "quarter-hour"], "description": "The index has one value per local calendar month or quarter (meta.timezone), or per hour or quarter-hour (identified by its start in UTC), which prices the consumption of that same period." },
               "sourceUrl": { "type": "string", "description": "Where the index values are published." }
             }
           }
