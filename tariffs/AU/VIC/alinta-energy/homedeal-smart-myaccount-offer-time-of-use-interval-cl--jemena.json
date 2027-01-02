@@ -11,6 +11,7 @@
     "customerType": "residential",
     "currency": "AUD",
     "taxBasis": "excluded",
+    "availableUntil": "2027-01-14",
     "unit": "kWh",
     "timezone": "Australia/Melbourne",
     "source": "cdr",

@@ -94,6 +94,7 @@
             ]
           }
         },
+        "availableUntil": { "type": "string", "format": "date", "description": "Last day a new customer can take this plan, as the source states it, in the plan's timezone. Customers who already have it keep it, and the retailer can renew the offer on other terms. Not the end of the prices, and not the length of a contract. Absent = not stated, never 'no end'." },
         "timezone": { "type": "string", "description": "IANA TZ the schedule from/to times are local to, e.g. Australia/Sydney." },
         "source": {
           "type": "string",

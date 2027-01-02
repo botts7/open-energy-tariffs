@@ -62,6 +62,13 @@ and the importer doesn't guess it from the plan's name or text. An incremental r
 re-read unchanged plans, so it only picks up a share the retailer adds when the plan's
 `lastUpdated` changes too.
 
+## Last day to sign up
+
+`effectiveTo` goes in `meta.availableUntil`, also for unchanged plans. About 6 % of the plans on
+offer have one. It often means "renewed then", not "gone": on 2 January 2027 all 1,276 plans in the lists
+with a past `effectiveTo` had a newer version on sale. So the map shows the date, and only an import
+removes or renews a plan.
+
 ## Which plan is which
 
 Rules in `identity.mjs`, used by `run-au.mjs`:

@@ -387,6 +387,7 @@ timezone**; `days` is a day-set. Lossless; the Wallbox adapter projects it to th
     "restrictions": [                             // who can take the plan; all must hold; absent = not stated
       { "type": "max-consumption", "value": 5000, "unit": "kWh/year" }
     ],
+    "availableUntil": "2027-06-30",               // last day to sign up; absent = not stated
     "unit": "kWh",
     "timezone": "Australia/Sydney",               // meter-local TZ for from/to
     "source": "cdr",                              // manual|cdr|urdb|octopus|provider|other

@@ -69,6 +69,8 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
 - When only some customers can take the plan (members, new customers, homes under 5,000 kWh a
   year), list the conditions in `meta.restrictions`, and in `meta.notes` too. The map then shows them
   and doesn't mark the plan as cheapest. Write a condition that fits no type as `other`, with its text.
+- When the source says until when new customers can take the plan, set `meta.availableUntil`.
+  Don't use it for the end of a price or the length of a contract.
 - **Licensing:** `manual`/`urdb` entries are `CC0-1.0`; `cdr` (AER) entries are
   `other` (public CDR Product Reference Data — see `LICENSING.md`). **Never** paste
   Octopus (or other non-redistributable) data into a stored entry — `source:

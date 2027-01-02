@@ -124,3 +124,11 @@ test('prices are marked as excluding GST', () => {
   const got = mapPlanDetail(read('fixtures/ergon-tariff12d.detail.json'), { updated: '2026-06-20' });
   assert.equal(got.meta.taxBasis, 'excluded');
 });
+
+test('effectiveTo is the last day to sign up, as an Australian date', () => {
+  const detail = read('fixtures/ergon-tariff12d.detail.json');
+  const until = (effectiveTo) => mapPlanDetail({ ...(detail.data || detail), effectiveTo }).meta.availableUntil;
+  assert.equal(until('2027-01-13T00:00:00.000Z'), '2027-01-13');
+  assert.equal(until('2027-06-29T14:00:00.000Z'), '2027-06-30'); // midnight in Victoria
+  assert.equal(until(undefined), undefined);
+});
