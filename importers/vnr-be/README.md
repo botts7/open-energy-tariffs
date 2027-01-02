@@ -1,6 +1,6 @@
 # V-test importer (Belgium, Flanders)
 
-Maps the fixed and variable household electricity offers of the
+Maps the fixed, variable and dynamic household electricity offers of the
 [V-test data](https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves) into
 canonical v1 entries. The Vlaamse Nutsregulator, the Flemish energy regulator, publishes them every
 month as one workbook with every product of its comparison tool since January 2025.
@@ -9,11 +9,11 @@ month as one workbook with every product of its comparison tool since January 20
   the datasets under "Cijfers" ([disclaimer](https://www.vlaamsenutsregulator.be/disclaimer)).
   Adapting, publishing and commercial use are allowed, with the regulator's name and the date, and
   without suggesting that it endorses the result.
-- **Imported:** fixed products of the latest month (`map.mjs`), and variable ones as kind `indexed`
-  (`variable.mjs`). One entry for a single-rate meter, and one for a day/night meter when its two
-  rates or formulas differ or once did. Earlier months go in `history[]`.
-- **Left out:** dynamic products (their price changes every hour or quarter of an hour), business
-  products, the social tariff and Fluvius's supply of last resort, and injection-only products.
+- **Imported:** fixed products of the latest month (`map.mjs`), and variable and dynamic ones
+  as kind `indexed` (`variable.mjs`). One entry for a single-rate meter, and one for a day/night meter
+  when its two rates or formulas differ or once did; a dynamic product has one entry. Earlier months
+  go in `history[]`.
+- **Left out:** business products, the social tariff and Fluvius's supply of last resort, and injection-only products.
 
 ## Run
 
@@ -84,6 +84,19 @@ names the index; its values are not included.
   time bands of ENGIE Empower met Flextime or a block of kWh at a fixed price.
 - The formula of a separate night-only meter is left out: `controlledLoad` has no formula.
 - The plan name says `variable`, because some suppliers sell a fixed and a variable plan under one name.
+
+## Dynamic products
+
+The same, with the day-ahead price of each hour or quarter-hour as the index (`belpex-hour`,
+`belpex-quarter-hour`). Market prices are not included. The workbook has one formula per product,
+`Dynamisch tarief`, whatever the meter, and the plan name says `dynamic`.
+
+- **A dynamic product on a monthly average is skipped:** the workbook contradicts itself there
+  (Mega's `DYNAMIC` in December 2026).
+- Bolt's `Plenty Variabel Online` has a second injection price without an index, and had one for
+  consumption in October and November 2026. What it applies to isn't stated, so that injection price
+  and those two months are left out.
+- The workbook has no column for a floor or a cap. If a contract has one, the workbook doesn't show it.
 
 ## Caveats
 

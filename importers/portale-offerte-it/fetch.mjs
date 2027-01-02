@@ -77,7 +77,7 @@ export async function fetchOffers() {
   return assemble(await Promise.all(links.map(getText)));
 }
 
-/** The same from a folder that holds the three files: the site refuses some automated clients. */
+/** The same from a folder that holds the three files: the site refuses cloud servers. */
 export async function readOffers(dir) {
   const names = (await readdir(dir)).sort().reverse();
   return assemble(await Promise.all(FILES.map((re) => {

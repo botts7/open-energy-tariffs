@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "it-broni-stradella-gas-e-luce-s-r-l-domestico-sicuro-luce-fisso-24-triorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Broni Stradella Gas e Luce S.r.l.",
+    "plan": "DOMESTICO SICURO LUCE FISSO 24 (triorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000398ESFFL02XXBDFIZL24S26120020",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-10 to 2027-01-08. The seller may set other conditions. Contract length stated by the seller: 24 months. On Italian national public holidays the whole day is charged at the F3 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-10",
+    "supply": {
+      "daily": 0.39452055
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.1859
+        },
+        {
+          "id": "f2",
+          "name": "F2",
+          "rate": 0.1859
+        },
+        {
+          "id": "f3",
+          "name": "F3",
+          "rate": 0.1859
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "08:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "07:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sun"
+          ],
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f3"
+        }
+      ]
+    }
+  }
+}

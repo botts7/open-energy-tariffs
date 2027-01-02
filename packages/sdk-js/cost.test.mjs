@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { hourlyRates, estimateAnnualCost, usageFromAnnual, SHAPES, parseUsageCsv, parseIntervals, estimateFromIntervals } from './cost.mjs';
+import { hourlyRates, costBreakdown, estimateAnnualCost, usageFromAnnual, SHAPES, parseUsageCsv, parseIntervals, estimateFromIntervals } from './cost.mjs';
 
 const flat = { kind: 'flat', supply: { daily: 1 }, import: { flatRate: 0.2 } };
 const tou = {
@@ -72,4 +72,20 @@ test('estimateFromIntervals: historical replay costs real intervals against band
   // energy: 2*(1*0.1 + 1*0.4) = 1.0 ; supply 0.5*2 = 1.0 ; period = 2.0
   assert.ok(Math.abs(periodCost - 2.0) < 1e-9, `period ${periodCost}`);
   assert.ok(Math.abs(annual - 2.0 * 365 / 2) < 1e-6, `annual ${annual}`);
+});
+
+test('a rate that changes on the half hour splits that hour', () => {
+  const half = {
+    kind: 'tou',
+    import: {
+      bands: [{ id: 'day', rate: 0.4 }, { id: 'night', rate: 0.2 }],
+      schedule: [{ days: 'all', from: '06:30', to: '20:30', band: 'day' }, { days: 'all', from: '20:30', to: '06:30', band: 'night' }],
+    },
+  };
+  const r = hourlyRates(half);
+  assert.deepEqual([5, 6, 7, 19, 20, 21].map((h) => Number(r.weekday[h].toFixed(4))), [0.2, 0.3, 0.4, 0.4, 0.3, 0.2]);
+  const usage = usageFromAnnual(3650, 'evening');
+  const b = costBreakdown(half, usage);
+  assert.ok(Math.abs(b.total - estimateAnnualCost(half, usage)) < 1e-9);
+  assert.ok(Math.abs(b.annualKwh - 3650) < 1e-6);
 });

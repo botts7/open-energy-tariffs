@@ -80,6 +80,19 @@ OET.loadPlans = async function () {
   return { entries: (OET.SAMPLE || {}).entries || [], source: 'embedded sample' };
 };
 
+// Fetch an opt-in bundle (day-type or indexed plans) that sits beside the main one.
+// Resolves to [] on any failure: the map must still work without these plans.
+OET.loadOptInPlans = async function (mainUrl, kind, ok) {
+  if (!/tariffs\.json$/.test(mainUrl || '')) return []; // embedded sample
+  try {
+    const res = await fetch(mainUrl.replace(/tariffs\.json$/, kind + '/tariffs.json'), { cache: 'no-store' });
+    if (!res.ok) return [];
+    const bundle = await res.json();
+    return ((bundle && bundle.entries) || []).filter((e) => e && e.meta && e.tariff && e.tariff.kind === kind
+      && e.tariff.import && (e.tariff.import.bands || []).length && (!ok || ok(e.tariff)));
+  } catch (_) { return []; }
+};
+
 // Australian CDR prices exclude GST: the Consumer Data Standards define every plan
 // price that way, and the importer copies them unchanged. Say so beside each price.
 OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr';
@@ -162,11 +175,16 @@ OET.planRate = function (tariff) {
   return tariff.import ? tariff.import.flatRate ?? null : null;
 };
 
+// The price follows an index by a formula, see indexed.js.
+OET.isIndexed = (tariff) => !!tariff && tariff.kind === 'indexed';
+
 // Wholesale / spot pass-through plans (Amber, Globird WHOLESAVE, Octopus Agile…)
 // are NOT fixed — the rate tracks the live wholesale price, so a stored rate is a
 // snapshot and the cost estimate is unreliable. Flag them so they're not ranked
 // as fixed (e.g. never crowned 'Cheapest'). Detect by provider + plan name.
+// An indexed plan stores its formula, not a snapshot, whatever its name.
 OET.isDynamic = function (rec) {
+  if (rec && OET.isIndexed(rec.tariff)) return false;
   const m = (rec && rec.meta) || {};
   const p = String(m.provider || '').toLowerCase(), n = String(m.plan || '').toLowerCase();
   return /\bamber\b/.test(p)

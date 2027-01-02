@@ -41,8 +41,8 @@ before you use the result. To read the published tariff whatever the date, use
 
 ## Indexed plans
 
-The price of a plan of kind `indexed` follows a monthly or quarterly index. These plans
-are published apart, so ask for them with `countryPath` and `indexPath`, and pass the
+The price of a plan of kind `indexed` follows an index that has one value per month, quarter,
+hour or quarter-hour. These plans are published apart, so ask for them with `countryPath` and `indexPath`, and pass the
 index values yourself, in the unit of the index:
 
 ```js
@@ -60,7 +60,17 @@ indexedRateAt(entry, values, '2027-01-15T12:00:00+01:00', 'export'); // null if 
 indexedRateAt(entry, values, '2027-02-15T12:00:00+01:00');           // { gap: true, reason: 'missing-index', ... }
 ```
 
-Pass final values only: the average of a period is known when the period is over.
+An hour or a quarter-hour is named by its start in UTC, because local 02:00 comes twice on the
+last Sunday of October:
+
+```js
+const spot = { 'example-15min': { '2027-01-15T11:00Z': 76.4, '2027-01-15T11:15Z': 71.9 } };
+indexedRateAt(dynamicEntry, spot, '2027-01-15T12:07:00+01:00');      // uses 11:00Z
+```
+
+Pass final values only: the average of a month or quarter is known when the period is over, and a
+day-ahead price once the auction has published it. Where a quarter-hourly plan meets a missing
+quarter-hour, the answer is a gap, never the price of the hour.
 `estimateAnnualCost` returns `null` for these plans.
 
 ## Adapters

@@ -14,7 +14,7 @@ export * from './cost.mjs';
 // Day-type plans (kind "daytype", e.g. EDF Tempo): band at an instant from observed calendar values.
 export * from './daytype.mjs';
 
-// Indexed plans (kind "indexed"): price at an instant from monthly or quarterly index values.
+// Indexed plans (kind "indexed"): price at an instant from the values of its indices.
 export * from './indexed.mjs';
 
 // Set to the real Pages/Release base at publish (schema $id OWNER too).

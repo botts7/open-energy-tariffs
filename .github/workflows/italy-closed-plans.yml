@@ -1,0 +1,44 @@
+name: italy-closed-plans
+
+# WEEKLY: remove the Italian plans that closed to new customers, in ONE data PR. Most close
+# within two or three weeks. Downloads nothing: the site refuses GitHub's runners, so new plans
+# come from a run on your own computer (importers/portale-offerte-it/README.md). PR is REVIEWED, not auto-merged.
+on:
+  schedule:
+    - cron: '41 6 * * 1'   # Mondays, 06:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: italy-closed-plans
+  cancel-in-progress: true
+
+jobs:
+  closed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: node importers/portale-offerte-it/run.mjs --expired
+      - run: npm run validate && npm run pii && npm run build
+      - name: Open / update the data PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: data/italy-closed-plans
+          reviewers: botts7
+          commit-message: 'data(IT): remove the plans closed to new customers'
+          title: 'data(IT): remove the plans closed to new customers'
+          body: |
+            These plans of the Portale Offerte can't be signed any more: their subscription period, in
+            `meta.notes`, is over. To add the current ones, run the importer on your own
+            computer (`importers/portale-offerte-it/README.md`, "Refresh").
+          add-paths: |
+            tariffs/IT/**
+            index.json
+          delete-branch: true

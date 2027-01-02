@@ -14,17 +14,7 @@ window.OET = window.OET || {};
 
   OET.isDayType = (tariff) => !!tariff && tariff.kind === 'daytype';
 
-  // Fetch the opt-in bundle that sits beside the main one. Resolves to [] on any
-  // failure: the map must still work without these plans.
-  OET.loadDayTypePlans = async function (mainUrl) {
-    if (!/tariffs\.json$/.test(mainUrl || '')) return []; // embedded sample
-    try {
-      const res = await fetch(mainUrl.replace(/tariffs\.json$/, 'daytype/tariffs.json'), { cache: 'no-store' });
-      if (!res.ok) return [];
-      const bundle = await res.json();
-      return ((bundle && bundle.entries) || []).filter((e) => e && e.meta && OET.isDayType(e.tariff) && bandsOf(e.tariff).length);
-    } catch (_) { return []; }
-  };
+  OET.loadDayTypePlans = (mainUrl) => OET.loadOptInPlans(mainUrl, 'daytype');
 
   // Plain-text price for a list row: one rate, or "0.136–0.730" for a day-type plan.
   OET.rateText = function (rec) {
@@ -99,6 +89,8 @@ window.OET = window.OET || {};
   // The plan that may be called "cheapest", given costOf(tariff) -> annual cost or null.
   // Wholesale plans, partial prices and plans with conditions never qualify. Nobody does while a day-type plan could still cost
   // less in its best case; those plans come back in `rivals`.
+  // An indexed plan has no best case, so it holds nothing back. But `notCompared` counts those with a complete
+  // price, for the user to know that they exist (see OET.notComparedText).
   OET.cheapestPlan = function (recs, costOf) {
     const usdCost = (r, tariff) => {
       const c = costOf(tariff);
@@ -106,12 +98,13 @@ window.OET = window.OET || {};
     };
     let id = null, min = Infinity;
     for (const r of recs) {
-      if (OET.isPartialPrice(r) || OET.isRestricted(r) || OET.hasEnded(r) || OET.isDynamic(r) || OET.isDayType(r.tariff)) continue;
+      if (OET.isPartialPrice(r) || OET.isRestricted(r) || OET.hasEnded(r) || OET.isDynamic(r) || OET.isDayType(r.tariff) || OET.isIndexed(r.tariff)) continue;
       const c = usdCost(r, r.tariff);
       if (c < min) { min = c; id = r.id; }
     }
     const rivals = id == null ? [] : recs.filter((r) => OET.isDayType(r.tariff) && !OET.isPartialPrice(r) && !OET.isRestricted(r) && !OET.hasEnded(r) && usdCost(r, OET.dayTypeFloor(r.tariff)) < min);
-    return { id: rivals.length ? null : id, rivals };
+    const notCompared = recs.filter((r) => OET.isIndexed(r.tariff) && !OET.isPartialPrice(r)).length;
+    return { id: rivals.length ? null : id, rivals, notCompared };
   };
   OET.rivalsText = (n) => `No plan is marked cheapest: ${n} day-type plan${n === 1 ? '' : 's'} (such as Tempo) could cost less, depending on the type of each day.`;
 

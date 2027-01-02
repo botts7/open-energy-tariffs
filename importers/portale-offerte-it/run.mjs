@@ -25,13 +25,20 @@ let entries;
 if (!process.argv.includes('--expired')) {
   const result = mapOffers(arg('dir') ? await readOffers(arg('dir')) : await fetchOffers(), { today });
   entries = result.entries;
-  const count = { added: 0, changed: 0, unchanged: 0 };
+  const count = { added: 0, changed: 0, unchanged: 0 }, toRead = [];
   for (const entry of entries) {
     const file = join(root, slug(entry.meta.provider), `${slug(entry.meta.plan)}.json`);
     if (dry) console.log(`[dry] ${entry.meta.id}`);
-    else count[await writeEntryIfChanged(file, entry)]++;
+    else {
+      const state = await writeEntryIfChanged(file, entry);
+      count[state]++;
+      if (state !== 'unchanged') toRead.push(entry.meta);
+    }
   }
-  console.log(`${tag}${entries.length} plan(s) on offer on ${today}: ${JSON.stringify(count)}`);
+  // The entries don't hold the seller's text, and a condition worded in a new way is only there.
+  for (const { provider, plan, sourceId, restrictions } of toRead)
+    console.log(`\n${provider} | ${plan}\n  conditions: ${restrictions?.map((r) => r.type).join(', ') || 'none'}\n  ${result.texts[sourceId]}`);
+  console.log(`\n${tag}${entries.length} plan(s) on offer on ${today}: ${JSON.stringify(count)}`);
   for (const [reason, n] of Object.entries(result.skipped).sort((a, b) => b[1] - a[1])) console.log(`  skipped ${n}: ${reason}`);
   // Old files, or codes that changed: not a reason to empty the catalogue.
   if (!entries.length) throw new Error('Portale Offerte: no plan to import, so none is removed');

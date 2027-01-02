@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "it-polisenergia-s-r-l-statika-luce-monorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "PolisEnergia S.r.l.",
+    "plan": "STATIKA LUCE (monorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "max-consumption",
+        "value": 4500,
+        "unit": "kWh/year"
+      },
+      {
+        "type": "max-power",
+        "value": 6,
+        "unit": "kW"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "017247ESFML06XX2612073FAFIXSPST1",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-09 to 2027-01-06. The seller may set other conditions. Contract length stated by the seller: 24 months. Who can take it, all conditions together: at most 4500 kWh/year; a contracted power of at most 6 kW.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-09",
+    "supply": {
+      "daily": 0.29589041
+    },
+    "import": {
+      "flatRate": 0.1485
+    }
+  }
+}

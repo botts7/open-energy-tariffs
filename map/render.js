@@ -34,7 +34,8 @@ function popupHtml(meta, tariff, rate) {
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
     + `<span style="color:#555">${esc(cName)}${meta.region ? ' / ' + esc(meta.region) : ''} · ${esc(sName)}</span><br>`
-    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''}${OET.scopeText(meta) ? ', ' + OET.scopeText(meta) : ''})<br>`
+    + `Rate: <strong>${esc(OET.indexedText({ meta, tariff }) || `${OET.rateText({ rate, tariff }) || '—'} ${OET.priceUnit(meta)}/kWh`)}</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''}${OET.scopeText(meta) ? ', ' + OET.scopeText(meta) : ''})<br>`
+    + (OET.isIndexed(tariff) ? OET.indexedIndicesHtml(tariff) + '<br>' : '')
     + (OET.isRestricted({ meta }) ? `Who can take it: ${OET.restrictionTexts(meta).map(esc).join('; ')}<br>` : '')
     + (meta.availableUntil ? `Open to new customers: ${esc(OET.signUpText(meta))}<br>` : '')
     + `Coverage: ${where}`
@@ -415,8 +416,8 @@ OET.renderMap = function (plans, meta) {
 
 OET.main = async function () {
   const { entries, source } = await OET.loadPlans();
-  const dayType = await OET.loadDayTypePlans(source);
-  let all = entries.concat(dayType);
+  const [dayType, indexed] = await Promise.all([OET.loadDayTypePlans(source), OET.loadIndexedPlans(source)]);
+  let all = entries.concat(dayType, indexed);
   if (OET.extendedEnabled && OET.extendedEnabled() && OET.loadExtended) {
     const ext = await OET.loadExtended();
     // Drop any extended entry whose id collides with a core entry (a colliding id
