@@ -73,7 +73,7 @@ window.OET = window.OET || {};
     if (!partial.some(Boolean)) return { tariffs, left: [] };
     const left = [], any = (q) => tariffs.some(q);
     const off = tariffs[tariffs.length - 1].discounts;
-    if (any((t) => t.discounts)) left.push(`the guaranteed discount${off ? ` (now ${off.map((d) => `${d.percent}%`).join(' and ')})` : ''}`);
+    if (any((t) => t.discounts)) left.push(`the guaranteed discount${off ? ` (now ${off.map((d) => `${d.percent}%${{ usage: ' off energy', supply: ' off the daily charge' }[d.on] || ''}`).join(' and ')})` : ''}`);
     if (any((t) => t.fees)) left.push('the yearly fee');
     if (any((t) => (t.controlledLoad || []).some((c) => c.daily))) left.push('the daily charge for controlled load');
     return { left, tariffs: tariffs.map(({ discounts, fees, controlledLoad, ...t }) => ({ ...t, ...(controlledLoad ? { controlledLoad: controlledLoad.map(({ daily, ...c }) => c) } : {}) })) };
