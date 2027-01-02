@@ -6,14 +6,14 @@
     "region": "NV",
     "provider": "Nevada Power Co",
     "providerId": "us-nevada-power-co",
-    "plan": "LRS-Large Residential Service",
+    "plan": "LRS Large Residential Service",
     "currency": "USD",
     "unit": "kWh",
     "timezone": "America/Los_Angeles",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/539fca61ec4f024d2f53fb62",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69ea61c78c2edb557709221f",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill.",
     "coverage": {
@@ -23,10 +23,11 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.11755
+      "flatRate": 0.1076
     },
     "supply": {
-      "daily": 2.20105
-    }
+      "daily": 3.24244
+    },
+    "validFrom": "2026-04-01"
   }
 }

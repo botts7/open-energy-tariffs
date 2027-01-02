@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "id": "us-il-commonwealth-edison-co-bes-residential-single-family-without-electric-space-heat-delivery-class",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "IL",
+    "provider": "Commonwealth Edison Co",
+    "providerId": "us-commonwealth-edison-co",
+    "plan": "BES - Residential Single Family Without Electric Space Heat Delivery Class",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/Chicago",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/679c05efaddfd4b96500e1d4",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "4110"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.12928,
+          "role": "peak"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.12491,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "p1"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.64126
+    },
+    "validFrom": "2025-01-01"
+  }
+}

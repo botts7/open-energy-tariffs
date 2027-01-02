@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "id": "us-ca-pacific-gas-electric-co-e-1-residential-service-baseline-region-w-all-electric-service",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "CA",
+    "provider": "Pacific Gas & Electric Co",
+    "providerId": "us-pacific-gas-electric-co",
+    "plan": "E-1 -Residential Service Baseline Region W (All Electric Service)",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/Los_Angeles",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69d921c9f5706072dc0bb53c",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "14328"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.32561
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.32561
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "p1"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.79343
+    },
+    "validFrom": "2026-03-27"
+  }
+}

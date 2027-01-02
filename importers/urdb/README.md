@@ -33,10 +33,24 @@ Not yet modelled (follow-ups): tiered/block (reserved `band.tiers[]`), demand
 charges, and **per-month seasonal** variation (a note is added when month rows
 differ; January is used).
 
+## Which rates are imported
+
+URDB keeps every rate ever entered. `select.mjs` leaves out:
+- rates that have ended (`enddate`), or not started;
+- rates without an end date that started over 3 years ago: nobody closed them, but utilities
+  reprice about yearly;
+- delivery-only rates (`servicetype: Delivery`). "Delivery with Standard Offer" is a full price;
+- rates with a demand charge, which would look too cheap without it;
+- plans whose name says they are closed or frozen;
+- older editions of a name, and of rates with one name and one start date all but the default one.
+
+`run-batch.mjs` removes stored rates that are no longer in this list.
+
 ## Files
 
 | File | Role |
 |---|---|
+| `select.mjs` | **Pure** choice of the rates in force. |
 | `map.mjs` | **Pure** `mapRate(item, {state,timezone,updated})`. |
 | `fetch.mjs` | `fetchRates(...)` (needs `URDB_API_KEY`). |
 | `run.mjs` | Build-time CLI: fetch → map → write `tariffs/US/`. |
@@ -47,7 +61,7 @@ differ; January is used).
 ```sh
 URDB_API_KEY=... node importers/urdb/run.mjs \
   --utility "Pacific Gas & Electric Co" --state CA --timezone America/Los_Angeles \
-  --updated 2026-06-20 [--limit 50] [--dry]
+  --updated 2026-06-20 [--limit 0] [--dry]
 npm run validate && npm run build
 ```
 
@@ -55,8 +69,8 @@ npm run validate && npm run build
 
 Tested against live Ohio Power TOU + flat items (DEMO_KEY). Real-shape fixes:
 - tier price is **`rate` + `adj`** (the mapper now sums them; was undercounting).
-- `startdate` is a **Unix epoch**, not ISO — `normalizeDate` ignores it, so pass
-  `--updated` (the CLI does) rather than relying on the fallback.
+- `startdate` is a **Unix epoch**, not ISO: it becomes `tariff.validFrom`. Pass
+  `--updated` (the CLI does) for `meta.updated`.
 - the sampled rate is **seasonal** (month rows differ) and weekday≠weekend — the
   importer uses January + splits day-sets, and adds a note.
 

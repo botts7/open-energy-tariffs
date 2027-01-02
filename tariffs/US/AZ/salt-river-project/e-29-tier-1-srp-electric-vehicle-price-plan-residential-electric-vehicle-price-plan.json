@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "id": "us-az-salt-river-project-e-29-tier-1-srp-electric-vehicle-price-plan-residential-electric-vehicle-price-plan",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "AZ",
+    "provider": "Salt River Project",
+    "providerId": "us-salt-river-project",
+    "plan": "E-29 Tier 1 SRP Electric Vehicle Price Plan - Residential Electric Vehicle Price Plan",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/Phoenix",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69a1c1772b09cd00f00239cd",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "16572"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.0792,
+          "role": "offpeak"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.0963,
+          "role": "shoulder"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.1097,
+          "role": "shoulder"
+        },
+        {
+          "id": "p3",
+          "name": "Period 4",
+          "rate": 0.0793,
+          "role": "shoulder"
+        },
+        {
+          "id": "p4",
+          "name": "Period 5",
+          "rate": 0.0964,
+          "role": "shoulder"
+        },
+        {
+          "id": "p5",
+          "name": "Period 6",
+          "rate": 0.2195,
+          "role": "shoulder"
+        },
+        {
+          "id": "p6",
+          "name": "Period 7",
+          "rate": 0.0794,
+          "role": "shoulder"
+        },
+        {
+          "id": "p7",
+          "name": "Period 8",
+          "rate": 0.0965,
+          "role": "shoulder"
+        },
+        {
+          "id": "p8",
+          "name": "Period 9",
+          "rate": 0.2604,
+          "role": "peak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "05:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "05:00",
+          "to": "09:00",
+          "band": "p2"
+        },
+        {
+          "days": "weekday",
+          "from": "09:00",
+          "to": "17:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "21:00",
+          "band": "p2"
+        },
+        {
+          "days": "weekday",
+          "from": "21:00",
+          "to": "23:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "05:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekend",
+          "from": "05:00",
+          "to": "23:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekend",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "p0"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.65703
+    },
+    "validFrom": "2026-01-01"
+  }
+}

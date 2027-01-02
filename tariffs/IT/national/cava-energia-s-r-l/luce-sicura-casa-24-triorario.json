@@ -24,6 +24,7 @@
         "unit": "kW"
       }
     ],
+    "availableUntil": "2027-01-31",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

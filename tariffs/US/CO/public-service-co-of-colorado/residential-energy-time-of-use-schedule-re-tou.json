@@ -11,9 +11,9 @@
     "unit": "kWh",
     "timezone": "America/Denver",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/5ca375625457a31f52b3d45e",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69bd927af5cd25efec0e9aad",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
     "coverage": {
@@ -27,87 +27,58 @@
         {
           "id": "p0",
           "name": "Period 1",
-          "rate": 0.07959,
+          "rate": 0.32832,
           "role": "shoulder"
         },
         {
           "id": "p1",
           "name": "Period 2",
-          "rate": 0.06264,
+          "rate": 0.12165,
           "role": "offpeak"
         },
         {
           "id": "p2",
           "name": "Period 3",
-          "rate": 0.13835,
-          "role": "shoulder"
+          "rate": 0.38109,
+          "role": "peak"
         },
         {
           "id": "p3",
           "name": "Period 4",
-          "rate": 0.09127,
+          "rate": 0.13926,
           "role": "shoulder"
-        },
-        {
-          "id": "p4",
-          "name": "Period 5",
-          "rate": 0.18555,
-          "role": "peak"
         }
       ],
       "schedule": [
         {
           "days": "weekday",
           "from": "00:00",
-          "to": "09:00",
-          "band": "p0"
-        },
-        {
-          "days": "weekday",
-          "from": "09:00",
-          "to": "14:00",
+          "to": "17:00",
           "band": "p1"
         },
         {
           "days": "weekday",
-          "from": "14:00",
-          "to": "18:00",
-          "band": "p2"
-        },
-        {
-          "days": "weekday",
-          "from": "18:00",
+          "from": "17:00",
           "to": "21:00",
-          "band": "p1"
+          "band": "p0"
         },
         {
           "days": "weekday",
           "from": "21:00",
           "to": "24:00",
-          "band": "p0"
+          "band": "p1"
         },
         {
           "days": "weekend",
           "from": "00:00",
-          "to": "09:00",
-          "band": "p0"
-        },
-        {
-          "days": "weekend",
-          "from": "09:00",
-          "to": "21:00",
-          "band": "p1"
-        },
-        {
-          "days": "weekend",
-          "from": "21:00",
           "to": "24:00",
-          "band": "p0"
+          "band": "p1"
         }
       ]
     },
     "supply": {
-      "daily": 0.21978
-    }
+      "daily": 0.26905
+    },
+    "validFrom": "2026-01-01"
   }
 }

@@ -18,6 +18,7 @@
         "description": "Another offer of the same seller, often gas: this one is not sold on its own"
       }
     ],
+    "availableUntil": "2027-01-07",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

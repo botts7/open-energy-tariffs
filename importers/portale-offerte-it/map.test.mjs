@@ -38,6 +38,7 @@ test('one band: a flat plan that states its scope and its source', () => {
   assert.equal(meta.license, 'other');
   assert.equal(meta.taxBasis, 'excluded');
   assert.equal(meta.priceScope, 'energy');
+  assert.equal(meta.availableUntil, '2027-01-31');
   assert.equal(meta.restrictions, undefined);
   for (const text of ['Source: Portale Offerte', 'NOT included', 'CDISPd', 'VAT', 'from 2026-12-01 to 2027-01-31', '12 months']) assert.ok(meta.notes.includes(text), text);
   assert.deepEqual(tariff, { kind: 'flat', validFrom: '2026-12-01', supply: { daily: 0.4 }, import: { flatRate: 0.2 } });
@@ -192,7 +193,11 @@ test('a plan nobody can sign any more is withdrawn, and only from this importer'
   // Without them: what closed, the last day included in the offer.
   assert.deepEqual(withdrawn(stored, { today: '2027-01-31' }), []);
   assert.deepEqual(withdrawn(stored, { today: '2027-02-01' }), [id]);
-  assert.deepEqual(withdrawn([{ meta: { ...stored[0].meta, notes: 'edited' } }], { today: TODAY }), [id]);
+  // The date is in its own field; older entries have it only in their notes. Neither = closed.
+  const edit = (more) => [{ meta: { ...stored[0].meta, ...more } }];
+  assert.deepEqual(withdrawn(edit({ notes: 'edited' }), { today: TODAY }), []);
+  assert.deepEqual(withdrawn(edit({ availableUntil: undefined }), { today: '2027-01-31' }), []);
+  assert.deepEqual(withdrawn(edit({ availableUntil: undefined, notes: 'edited' }), { today: TODAY }), [id]);
 });
 
 test('gives the text of each offer, for the person who reviews the import', () => {

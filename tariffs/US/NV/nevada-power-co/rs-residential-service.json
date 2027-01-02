@@ -11,9 +11,9 @@
     "unit": "kWh",
     "timezone": "America/Los_Angeles",
     "source": "urdb",
-    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/539f74b2ec4f024411ed0b5f",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69ea5f990b9e1bb34f0912de",
     "license": "CC0-1.0",
-    "updated": "2026-12-05",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill.",
     "coverage": {
@@ -23,10 +23,11 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.11289
+      "flatRate": 0.12135
     },
     "supply": {
-      "daily": 0.41886
-    }
+      "daily": 0.59133
+    },
+    "validFrom": "2026-04-01"
   }
 }

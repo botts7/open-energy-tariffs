@@ -15,6 +15,7 @@
         "description": "Offerta riservata ai Soci Coop Alleanza 3.0, Soci Coop Reno e Soci Mastercoop Puglia."
       }
     ],
+    "availableUntil": "2027-01-15",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

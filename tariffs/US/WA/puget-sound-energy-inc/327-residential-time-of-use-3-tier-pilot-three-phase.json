@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "id": "us-wa-puget-sound-energy-inc-327-residential-time-of-use-3-tier-pilot-three-phase",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "WA",
+    "provider": "Puget Sound Energy Inc",
+    "providerId": "us-puget-sound-energy-inc",
+    "plan": "327 (Residential Time of Use 3-tier Pilot) - Three Phase",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/Los_Angeles",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/69efca55e4a94db8a80bfc3a",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "15500"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.17836,
+          "role": "shoulder"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.55484,
+          "role": "peak"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.32311,
+          "role": "shoulder"
+        },
+        {
+          "id": "p3",
+          "name": "Period 4",
+          "rate": 0.12681,
+          "role": "offpeak"
+        },
+        {
+          "id": "p4",
+          "name": "Period 5",
+          "rate": 0.17332,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "p3"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "10:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "10:00",
+          "to": "17:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "17:00",
+          "to": "20:00",
+          "band": "p1"
+        },
+        {
+          "days": "weekday",
+          "from": "20:00",
+          "to": "23:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "p3"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "p0"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.591
+    },
+    "validFrom": "2026-03-21"
+  }
+}

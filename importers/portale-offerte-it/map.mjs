@@ -192,6 +192,7 @@ function mapOffer(offer, sellers, { today, updated }) {
       taxBasis: 'excluded',
       priceScope: 'energy',
       ...(limits.length ? { restrictions: limits } : {}),
+      availableUntil: to,
       unit: 'kWh',
       timezone: 'Europe/Rome',
       source: 'other',
@@ -249,8 +250,8 @@ export function mapOffers({ offers, sellers }, { today, updated = today }) {
   return { entries, skipped, texts };
 }
 
-/** Last day a stored plan could be signed, from the sentence mapOffer writes in its notes. */
-const closesOn = ({ meta }) => /For contracts signed from \S+ to (\d{4}-\d{2}-\d{2})/.exec(meta.notes ?? '')?.[1];
+/** Last day a stored plan can be signed. Entries written before the field say it in their notes. */
+const closesOn = ({ meta }) => meta.availableUntil ?? /For contracts signed from \S+ to (\d{4}-\d{2}-\d{2})/.exec(meta.notes ?? '')?.[1];
 
 /**
  * Ids of this importer's stored plans to remove: closed to new customers before today or, when the

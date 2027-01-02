@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "id": "us-ny-consolidated-edison-co-ny-inc-sc-1-residential-religious-vountary-tod-rate-ii-zone-i-westchester",
+    "schemaVersion": "1",
+    "country": "US",
+    "region": "NY",
+    "provider": "Consolidated Edison Co-NY Inc",
+    "providerId": "us-consolidated-edison-co-ny-inc",
+    "plan": "SC-1 Residential & Religious Vountary TOD (Rate II) - Zone I [Westchester]",
+    "currency": "USD",
+    "unit": "kWh",
+    "timezone": "America/New_York",
+    "source": "urdb",
+    "sourceUrl": "https://apps.openei.org/USURDB/rate/view/67b4ea038ecb3ffc0d029a54",
+    "license": "CC0-1.0",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill. Seasonal variation across months was not modelled (v1); used January.",
+    "coverage": {
+      "utilityId": "4226"
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "import": {
+      "bands": [
+        {
+          "id": "p0",
+          "name": "Period 1",
+          "rate": 0.20361,
+          "role": "offpeak"
+        },
+        {
+          "id": "p1",
+          "name": "Period 2",
+          "rate": 0.82801,
+          "role": "peak"
+        },
+        {
+          "id": "p2",
+          "name": "Period 3",
+          "rate": 0.41421,
+          "role": "shoulder"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "10:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekday",
+          "from": "10:00",
+          "to": "22:00",
+          "band": "p2"
+        },
+        {
+          "days": "weekday",
+          "from": "22:00",
+          "to": "24:00",
+          "band": "p0"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "p0"
+        }
+      ]
+    },
+    "supply": {
+      "daily": 0.65703
+    },
+    "validFrom": "2025-02-01"
+  }
+}
