@@ -42,6 +42,9 @@ test('each index has its period and source, and the import price lists only its 
   const html = OET.indexedIndicesHtml(single.tariff);
   assert.match(html, /^Index: Index &lt;b&gt;m&lt;\/b&gt; \(monthly, EUR\/MWh, <a href="https:\/\/example\.org\/index"[^>]*>source ↗<\/a>\)$/);
   assert.match(OET.indexedBandHtml(single.tariff, single.tariff.export.bands[0], 'EUR'), /quarterly/);
+  const dynamic = (period) => OET.indexedIndicesText({ ...single.tariff, indices: [index('m', period)] });
+  assert.match(dynamic('hour'), /\(hourly, EUR\/MWh\)$/);
+  assert.match(dynamic('quarter-hour'), /\(quarter-hourly, EUR\/MWh\)$/);
   assert.equal(OET.indexedIndicesHtml(flat('a', 0.3).tariff), '');
   const bad = plain(single.tariff);
   bad.indices[0].sourceUrl = 'javascript:alert(1)';

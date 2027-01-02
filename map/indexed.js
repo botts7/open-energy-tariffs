@@ -1,6 +1,7 @@
 // Indexed plans (tariff.kind = "indexed", e.g. Belgian variable contracts): the price is
-// factor × index + constant, and the index changes every month or quarter. They are
-// published in their own bundle, so they are loaded here and added to the normal plans.
+// factor × index + constant, and the index changes every month or quarter, or every hour
+// or quarter-hour (dynamic contracts). They are published in their own bundle, so they are
+// loaded here and added to the normal plans.
 //
 // A tariff file never holds the value of an index. So the map shows the formula and
 // computes no price: no representative rate (rec.rate is null, which keeps these plans out
@@ -12,7 +13,7 @@ window.OET = window.OET || {};
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const num = (v) => typeof v === 'number' && isFinite(v);
   const bandsOf = (side) => (side && side.bands) || [];
-  const PERIOD = { month: 'monthly', quarter: 'quarterly' };
+  const PERIOD = { 'quarter-hour': 'quarter-hourly', hour: 'hourly', month: 'monthly', quarter: 'quarterly' };
   const indexOf = (tariff, band) => (tariff.indices || []).find((i) => band.formula && i.id === band.formula.index);
 
   // A band has a formula or, in an otherwise indexed plan, a fixed rate.
