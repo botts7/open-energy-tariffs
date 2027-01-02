@@ -205,5 +205,35 @@
       }
     ],
     "validFrom": "2026-10-15"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-10",
+      "validTo": "2026-07-01",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.349
+        },
+        "supply": {
+          "daily": 0.839
+        },
+        "export": {
+          "flatRate": 0.03
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-1",
+            "name": "Controlled load 1",
+            "rate": 0.1846
+          },
+          {
+            "id": "controlled-load-2",
+            "name": "Controlled load 2",
+            "rate": 0.1846
+          }
+        ]
+      }
+    }
+  ]
 }

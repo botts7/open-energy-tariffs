@@ -27,6 +27,16 @@
   },
   "history": [
     {
+      "validFrom": "2026-03-01",
+      "validTo": "2026-03-31",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.22935
+        }
+      }
+    },
+    {
       "validFrom": "2026-06-01",
       "validTo": "2026-06-30",
       "tariff": {

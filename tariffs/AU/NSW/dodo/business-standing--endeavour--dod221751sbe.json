@@ -256,5 +256,74 @@
       "flatRate": 0.01
     },
     "validFrom": "2026-10-06"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-10-05",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.4147,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.322,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.322,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "13:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "07:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "13:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "20:00",
+              "to": "22:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "13:00",
+              "to": "20:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.098
+        },
+        "export": {
+          "flatRate": 0.01
+        }
+      }
+    }
+  ]
 }

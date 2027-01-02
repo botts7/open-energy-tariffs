@@ -116,5 +116,81 @@
       }
     ],
     "validFrom": "2026-11-16"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-08-07",
+      "validTo": "2026-11-15",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.33682756,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.193511,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.266174,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "09:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "17:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "07:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "17:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "20:00",
+              "to": "22:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.3898055
+        },
+        "export": {
+          "flatRate": 0
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-2",
+            "name": "Controlled Load 2",
+            "rate": 0.165807
+          }
+        ]
+      }
+    }
+  ]
 }

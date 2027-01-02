@@ -246,5 +246,30 @@
       }
     ],
     "validFrom": "2026-10-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-14",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.32147
+        },
+        "supply": {
+          "daily": 1.286
+        },
+        "export": {
+          "flatRate": 0.04
+        },
+        "controlledLoad": [
+          {
+            "id": "economy-tariff-33",
+            "name": "Economy Tariff 33",
+            "rate": 0.16878
+          }
+        ]
+      }
+    }
+  ]
 }

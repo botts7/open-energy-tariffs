@@ -309,5 +309,220 @@
       }
     ],
     "validFrom": "2026-10-06"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-16",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.518761,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.265801,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.265801,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "07:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "14:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "20:00",
+              "to": "22:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "20:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.198093
+        },
+        "export": {
+          "flatRate": 0.01
+        },
+        "controlledLoad": [
+          {
+            "id": "tou-rate-controlled-load-1",
+            "name": "TOU Rate Controlled Load 1",
+            "rate": 0.239858
+          },
+          {
+            "id": "tou-rate-controlled-load-2",
+            "name": "TOU Rate Controlled Load 2",
+            "rate": 0.257646
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-14",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.547241,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.218533,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.218533,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "07:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "14:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "20:00",
+              "to": "22:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "20:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.5772
+        },
+        "export": {
+          "flatRate": 0.01
+        },
+        "controlledLoad": [
+          {
+            "id": "tou-rate-controlled-load-1",
+            "name": "TOU Rate Controlled Load 1",
+            "rate": 0.053715
+          },
+          {
+            "id": "tou-rate-controlled-load-2",
+            "name": "TOU Rate Controlled Load 2",
+            "rate": 0.053715
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-07-15",
+      "validTo": "2026-10-05",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.547242,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.218534,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.646744
+        },
+        "export": {
+          "flatRate": 0.01
+        },
+        "controlledLoad": [
+          {
+            "id": "tou-rate-controlled-load-1",
+            "name": "TOU Rate Controlled Load 1",
+            "rate": 0.17554
+          },
+          {
+            "id": "tou-rate-controlled-load-2",
+            "name": "TOU Rate Controlled Load 2",
+            "rate": 0.209136
+          }
+        ]
+      }
+    }
+  ]
 }

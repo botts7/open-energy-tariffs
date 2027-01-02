@@ -69,5 +69,62 @@
       ]
     },
     "validFrom": "2026-12-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-11-30",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "b1",
+              "name": "Low",
+              "rate": 0.0947,
+              "role": "offpeak"
+            },
+            {
+              "id": "b2",
+              "name": "High",
+              "rate": 0.284,
+              "role": "shoulder"
+            },
+            {
+              "id": "b3",
+              "name": "Peak",
+              "rate": 0.852,
+              "role": "peak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "06:00",
+              "band": "b1"
+            },
+            {
+              "days": "all",
+              "from": "06:00",
+              "to": "17:00",
+              "band": "b2"
+            },
+            {
+              "days": "all",
+              "from": "17:00",
+              "to": "21:00",
+              "band": "b3"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "24:00",
+              "band": "b2"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }

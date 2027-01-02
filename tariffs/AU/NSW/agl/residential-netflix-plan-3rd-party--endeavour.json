@@ -239,5 +239,74 @@
       "flatRate": 0.03
     },
     "validFrom": "2026-12-09"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-12-01",
+      "validTo": "2026-12-08",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-peak",
+              "name": "Time of Use Peak",
+              "rate": 0.38104,
+              "role": "peak"
+            },
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.29201,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-soak-shoulder",
+              "name": "Solar Soak / Shoulder",
+              "rate": 0.10103,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "time-of-use-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "10:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "16:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "10:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "solar-soak-shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.55562
+        },
+        "export": {
+          "flatRate": 0.03
+        }
+      }
+    }
+  ]
 }
