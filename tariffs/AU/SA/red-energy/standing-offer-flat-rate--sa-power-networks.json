@@ -432,6 +432,86 @@
         "rate": 0.20227
       }
     ],
-    "validFrom": "2026-12-15"
-  }
+    "validFrom": "2026-12-03"
+  },
+  "history": [
+    {
+      "validFrom": "2026-02-26",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.4089,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-Peak",
+              "rate": 0.4089,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.4089,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "06:00",
+              "to": "10:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "01:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "01:00",
+              "to": "06:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "15:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.0875
+        },
+        "export": {
+          "flatRate": 0.02
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-tou",
+            "name": "Controlled Load TOU",
+            "rate": 0.2295
+          },
+          {
+            "id": "controlled-load-tou",
+            "name": "Controlled Load TOU",
+            "rate": 0.2295
+          },
+          {
+            "id": "controlled-load-tou",
+            "name": "Controlled Load TOU",
+            "rate": 0.2295
+          }
+        ]
+      }
+    }
+  ]
 }

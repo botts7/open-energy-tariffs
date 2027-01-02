@@ -58,5 +58,47 @@
       "daily": 1.296337798
     },
     "validFrom": "2026-08-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-02-01",
+      "validTo": "2026-07-31",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "hp",
+              "name": "Heures Pleines",
+              "rate": 0.2065,
+              "role": "peak"
+            },
+            {
+              "id": "hc",
+              "name": "Heures Creuses",
+              "rate": 0.1578,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "06:00",
+              "band": "hc"
+            },
+            {
+              "days": "all",
+              "from": "06:00",
+              "to": "22:00",
+              "band": "hp"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.26658
+        }
+      }
+    }
+  ]
 }

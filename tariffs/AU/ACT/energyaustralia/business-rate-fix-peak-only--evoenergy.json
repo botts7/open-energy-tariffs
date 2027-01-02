@@ -64,5 +64,39 @@
       "flatRate": 0.033
     },
     "validFrom": "2026-10-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-15",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.375
+        },
+        "supply": {
+          "daily": 1.5
+        },
+        "export": {
+          "flatRate": 0.044
+        }
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-30",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.375
+        },
+        "supply": {
+          "daily": 1.5
+        },
+        "export": {
+          "flatRate": 0.033
+        }
+      }
+    }
+  ]
 }

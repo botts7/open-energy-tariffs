@@ -24,5 +24,27 @@
       "flatRate": 1.234
     },
     "validFrom": "2026-07-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-01-01",
+      "validTo": "2026-03-31",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 1.22
+        }
+      }
+    },
+    {
+      "validFrom": "2026-04-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 1.179
+        }
+      }
+    }
+  ]
 }

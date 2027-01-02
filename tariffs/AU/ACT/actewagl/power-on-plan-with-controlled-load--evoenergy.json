@@ -76,5 +76,63 @@
       }
     ],
     "validFrom": "2026-11-11"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-05-13",
+      "validTo": "2026-07-01",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.3
+        },
+        "supply": {
+          "daily": 1.118
+        },
+        "export": {
+          "flatRate": 0.04
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-night",
+            "name": "Controlled Load Night",
+            "rate": 0.202
+          },
+          {
+            "id": "controlled-load-day-night",
+            "name": "Controlled Load Day & Night",
+            "rate": 0.202
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-07-02",
+      "validTo": "2026-08-04",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.3095
+        },
+        "supply": {
+          "daily": 1.118
+        },
+        "export": {
+          "flatRate": 0.025
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-night",
+            "name": "Controlled Load Night",
+            "rate": 0.232
+          },
+          {
+            "id": "controlled-load-day-night",
+            "name": "Controlled Load Day & Night",
+            "rate": 0.232
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -382,5 +382,68 @@
       "flatRate": 0.055
     },
     "validFrom": "2026-07-01"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-29",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak-charge",
+              "name": "Peak Charge",
+              "rate": 0.538,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak-charge",
+              "name": "Off-Peak Charge",
+              "rate": 0.298,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "10:00",
+              "band": "peak-charge"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "22:00",
+              "band": "peak-charge"
+            },
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "off-peak-charge"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "15:00",
+              "band": "off-peak-charge"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "off-peak-charge"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.58
+        },
+        "export": {
+          "flatRate": 0.055
+        }
+      }
+    }
+  ]
 }

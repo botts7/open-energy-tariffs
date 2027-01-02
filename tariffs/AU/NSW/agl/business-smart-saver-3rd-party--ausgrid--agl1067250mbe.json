@@ -297,5 +297,56 @@
       "flatRate": 0.03
     },
     "validFrom": "2026-12-09"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-12-01",
+      "validTo": "2026-12-08",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-peak",
+              "name": "Time of Use Peak",
+              "rate": 0.58479,
+              "role": "peak"
+            },
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.20293,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "time-of-use-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 3.16994
+        },
+        "export": {
+          "flatRate": 0.03
+        }
+      }
+    }
+  ]
 }

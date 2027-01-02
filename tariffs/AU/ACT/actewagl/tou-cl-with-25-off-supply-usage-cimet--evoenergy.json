@@ -127,5 +127,86 @@
       }
     ],
     "validFrom": "2026-11-11"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-01-28",
+      "validTo": "2026-07-01",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.439131,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.264,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.296355,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "07:00",
+              "to": "09:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "17:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "22:00",
+              "to": "07:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "17:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "20:00",
+              "to": "22:00",
+              "band": "shoulder"
+            }
+          ]
+        },
+        "supply": {
+          "daily": 1.21
+        },
+        "export": {
+          "flatRate": 0.044
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-night",
+            "name": "Controlled Load Night",
+            "rate": 0.22
+          },
+          {
+            "id": "controlled-load-day-night",
+            "name": "Controlled Load Day & Night",
+            "rate": 0.22
+          }
+        ]
+      }
+    }
+  ]
 }

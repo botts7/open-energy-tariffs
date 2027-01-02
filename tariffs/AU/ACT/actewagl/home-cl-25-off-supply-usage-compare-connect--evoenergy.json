@@ -76,5 +76,35 @@
       }
     ],
     "validFrom": "2026-11-11"
-  }
+  },
+  "history": [
+    {
+      "validFrom": "2026-01-28",
+      "validTo": "2026-07-01",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.326255
+        },
+        "supply": {
+          "daily": 1.21
+        },
+        "export": {
+          "flatRate": 0.044
+        },
+        "controlledLoad": [
+          {
+            "id": "controlled-load-night",
+            "name": "Controlled Load Night",
+            "rate": 0.22
+          },
+          {
+            "id": "controlled-load-day-night",
+            "name": "Controlled Load Day & Night",
+            "rate": 0.22
+          }
+        ]
+      }
+    }
+  ]
 }
