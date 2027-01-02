@@ -52,13 +52,15 @@ export const samePrice = (a, b) => priceKey(a) === priceKey(b);
  * @param {object|null} old   the stored entry
  * @param {object} next       the freshly imported entry
  * @param {object} [o]
+ * @param {string} [o.endedOn]  last day of the old price according to the source. Even an
+ *   equal new price is then a new period, unless it starts the next day
  * @param {string} [o.knownUntil]  last day the old price is known to have applied, when a
  *   version between `old` and `next` may have been missed
  * @param {number} [o.periodMonths]  the source publishes one price per period of this
  *   length: each is recorded, and ends with its period even if the next one was missed
  * @param {boolean} [o.correction]  same version of the plan: any difference is a fix
  */
-export function withHistory(old, next, { knownUntil, periodMonths, correction = false } = {}) {
+export function withHistory(old, next, { endedOn, knownUntil, periodMonths, correction = false } = {}) {
   if (!old) return next;
   const { history: _, ...entry } = next;
   let history = old.history || [];
@@ -76,14 +78,15 @@ export function withHistory(old, next, { knownUntil, periodMonths, correction = 
 
   // Statistics give every period its own price, so an equal one is still a new period.
   const nextPeriod = periodMonths && from && start > from;
-  if (samePrice(old.tariff, next.tariff) && !nextPeriod) {
+  const interrupted = endedOn && start && start > from && endedOn < shift(start, { days: -1 });
+  if (samePrice(old.tariff, next.tariff) && !nextPeriod && !interrupted) {
     if (!from || !start) return finish(from || start);
     return finish(start > from || history.length ? from : start);
   }
   if (correction) return finish(from || start);
   if (!sameBundle(old.tariff.kind, next.tariff.kind)) history = [];
   else if (from && start && start > from) {
-    const validTo = earliest(shift(start, { days: -1 }), knownUntil,
+    const validTo = earliest(shift(start, { days: -1 }), endedOn, knownUntil,
       periodMonths && shift(from, { months: periodMonths, days: -1 }));
     const { validFrom, ...tariff } = old.tariff;
     if (validTo >= from) history = [...history, { validFrom: from, validTo, tariff }];

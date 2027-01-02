@@ -32,6 +32,8 @@ The dataset holds one row per (DSO, tariff, validity-period) — heavily histori
 - `end=<today>` + `sort=ValidFrom desc`, paged in small batches with retry, so the
   first row seen per tariff is the **current** one (latest `ValidFrom ≤ today`,
   `ValidTo` null/future). Stops at a `cutoff` once rows get too old.
+- A replaced price goes to `history[]` up to the source's own `ValidTo`, because some
+  tariffs switch between weekday and weekend prices within a month.
 - **Consumer filter** (`isConsumerLvHourly`, on by default): keeps only the
   residential low-voltage **"Nettarif C"** (0,4 kV household) tariff — using the
   `Note` field as the authoritative class. Drops commercial **B**/transmission
