@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "id": "it-vivigas-s-p-a-viviplan-fix24-lucegas-triorario-solo-con-un-altra-offerta",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Vivigas S.p.A.",
+    "plan": "viviplan fix24 lucegas (triorario, solo con un'altra offerta)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "other-purchase",
+        "description": "Another offer of the same seller, often gas: this one is not sold on its own"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000652ESFFL49XXVVPLANDFX24311226",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-31 to 2027-01-07. The seller may set other conditions. Contract length stated by the seller: 24 months. Who can take it, all conditions together: \"Another offer of the same seller, often gas: this one is not sold on its own\". The seller also lists discounts or bonuses, which are not included. On Italian national public holidays the whole day is charged at the F3 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-31",
+    "supply": {
+      "daily": 0.27945205
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.1981,
+          "role": "shoulder"
+        },
+        {
+          "id": "f2",
+          "name": "F2",
+          "rate": 0.2184,
+          "role": "peak"
+        },
+        {
+          "id": "f3",
+          "name": "F3",
+          "rate": 0.1859,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "08:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": "weekday",
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "07:00",
+          "to": "23:00",
+          "band": "f2"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "00:00",
+          "to": "07:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sat"
+          ],
+          "from": "23:00",
+          "to": "24:00",
+          "band": "f3"
+        },
+        {
+          "days": [
+            "sun"
+          ],
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f3"
+        }
+      ]
+    }
+  }
+}

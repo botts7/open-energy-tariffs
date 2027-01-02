@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "it-alleanza-luce-gas-s-p-a-in-breve-alg-s-p-a-coop-accendi-fix-36-mesi-biorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "ALLEANZA LUCE&GAS S.p.A. - in breve ALG S.p.A.",
+    "plan": "Coop Accendi Fix 36 mesi (biorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "membership",
+        "description": "Offerta riservata ai Soci Coop Alleanza 3.0, Soci Coop Reno e Soci Mastercoop Puglia."
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "023912ESFFL01XXY2701CAFIX36FFBIM",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2027-01-01 to 2027-01-15. The seller may set other conditions. Contract length stated by the seller: 36 months. Who can take it, all conditions together: \"Offerta riservata ai Soci Coop Alleanza 3.0, Soci Coop Reno e Soci Mastercoop Puglia\". The seller also lists discounts or bonuses, which are not included. On Italian national public holidays the whole day is charged at the F23 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2027-01-01",
+    "supply": {
+      "daily": 0.42739726
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.2,
+          "role": "peak"
+        },
+        {
+          "id": "f23",
+          "name": "F23",
+          "rate": 0.193,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "08:00",
+          "band": "f23"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "24:00",
+          "band": "f23"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f23"
+        }
+      ]
+    }
+  }
+}
