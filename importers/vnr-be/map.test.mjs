@@ -123,8 +123,13 @@ test('lists stored plans that are gone, and ignores those of other sources', () 
   assert.deepEqual(notReturned([...entries, other], entries.slice(1)), [entries[0].meta.id]);
 });
 
-test('the notes of a group purchase say who can take it', () => {
-  const notes = (product) => run(rows(2026, 'dec', BUY, { product })).entries[0].meta.notes;
-  assert.match(notes('Groepsaankoop Wikipower FIXED'), /only people who signed up/);
-  assert.doesNotMatch(notes('Vast'), /signed up/);
+test('a group purchase says who can take it', () => {
+  const meta = (product) => run(rows(2026, 'dec', BUY, { product })).entries[0].meta;
+  const group = meta('Groepsaankoop Wikipower FIXED');
+  assert.match(group.notes, /only people who signed up/);
+  assert.deepEqual(group.restrictions, [{ type: 'membership', description: 'People who signed up for the group purchase' }]);
+  for (const product of ['Vast', 'Testaankoop Fixed']) {
+    assert.doesNotMatch(meta(product).notes, /signed up/);
+    assert.equal(meta(product).restrictions, undefined);
+  }
 });

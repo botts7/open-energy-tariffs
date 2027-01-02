@@ -65,6 +65,9 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
 - When the prices are only one part of the bill, set `meta.priceScope`: `energy` (network
   charges come on top) or `network` (the energy comes on top). The map then leaves the
   plan out of its comparisons with complete prices. Leave it out when the source doesn't say.
+- When only some customers can take the plan (members, new customers, homes under 5,000 kWh a
+  year), list the conditions in `meta.restrictions`, and in `meta.notes` too. The map then shows them
+  and doesn't mark the plan as cheapest. Write a condition that fits no type as `other`, with its text.
 - **Licensing:** `manual`/`urdb` entries are `CC0-1.0`; `cdr` (AER) entries are
   `other` (public CDR Product Reference Data — see `LICENSING.md`). **Never** paste
   Octopus (or other non-redistributable) data into a stored entry — `source:

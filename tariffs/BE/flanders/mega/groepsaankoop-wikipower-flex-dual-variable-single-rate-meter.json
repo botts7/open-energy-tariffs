@@ -10,6 +10,12 @@
     "currency": "EUR",
     "taxBasis": "excluded",
     "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "membership",
+        "description": "People who signed up for the group purchase"
+      }
+    ],
     "unit": "kWh",
     "timezone": "Europe/Brussels",
     "source": "other",
