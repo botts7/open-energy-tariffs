@@ -1,0 +1,1994 @@
+{
+  "meta": {
+    "id": "be-flanders-engie-easy-variable-day-night-meter",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Flanders",
+    "provider": "ENGIE",
+    "plan": "Easy (variable, day/night meter)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "unit": "kWh",
+    "timezone": "Europe/Brussels",
+    "source": "other",
+    "sourceUrl": "https://assets.vlaamsenutsregulator.be/2026-12/202612-v-test-data-exclbtw%20v2_0.xlsx",
+    "license": "other",
+    "sourceUpdated": "2026-12",
+    "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
+    "updated": "2027-01-02",
+    "verified": false,
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is a formula on a price index, which is the one of the month or quarter of consumption; the index values are not included. The constant is the supplier's fixed amount plus its certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Formulas are for contracts signed in the month concerned. The price of a separate night-only meter is not included. The day/night hours are Fluvius's usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00."
+  },
+  "tariff": {
+    "kind": "indexed",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.168
+    },
+    "indices": [
+      {
+        "id": "endex-101",
+        "name": "Endex 101",
+        "unit": "EUR/MWh",
+        "period": "month",
+        "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+      }
+    ],
+    "import": {
+      "bands": [
+        {
+          "id": "day",
+          "name": "Dagtarief",
+          "role": "peak",
+          "formula": {
+            "index": "endex-101",
+            "factor": 1.29,
+            "constant": 0.041501
+          }
+        },
+        {
+          "id": "night",
+          "name": "Nachttarief",
+          "role": "offpeak",
+          "formula": {
+            "index": "endex-101",
+            "factor": 0.995,
+            "constant": 0.042461
+          }
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "07:00",
+          "band": "night"
+        },
+        {
+          "days": "weekday",
+          "from": "07:00",
+          "to": "22:00",
+          "band": "day"
+        },
+        {
+          "days": "weekday",
+          "from": "22:00",
+          "to": "24:00",
+          "band": "night"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "night"
+        }
+      ],
+      "scheduleIsDefault": true
+    },
+    "export": {
+      "bands": [
+        {
+          "id": "all",
+          "name": "Alle uren",
+          "formula": {
+            "index": "endex-101",
+            "factor": 0.478,
+            "constant": -0.00849
+          }
+        }
+      ],
+      "schedule": [
+        {
+          "days": "all",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "all"
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "validFrom": "2025-01-01",
+      "validTo": "2025-01-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.244,
+                "constant": 0.047697
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.016,
+                "constant": 0.046257
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.688,
+                "constant": -0.007
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.275,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        }
+      }
+    },
+    {
+      "validFrom": "2025-02-01",
+      "validTo": "2025-02-28",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.244,
+                "constant": 0.048832
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.015,
+                "constant": 0.047392
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.681,
+                "constant": -0.007
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.248,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        }
+      }
+    },
+    {
+      "validFrom": "2025-03-01",
+      "validTo": "2025-03-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.266,
+                "constant": 0.047258
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.007,
+                "constant": 0.045818
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.535,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-04-01",
+      "validTo": "2025-04-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.311,
+                "constant": 0.046952
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.98,
+                "constant": 0.045512
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.505,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-05-01",
+      "validTo": "2025-05-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.306,
+                "constant": 0.04481
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.978,
+                "constant": 0.04337
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.511,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-06-01",
+      "validTo": "2025-06-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.307,
+                "constant": 0.045457
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.972,
+                "constant": 0.044017
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.527,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-07-01",
+      "validTo": "2025-07-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.303,
+                "constant": 0.04537
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.981,
+                "constant": 0.04393
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.519,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-08-01",
+      "validTo": "2025-08-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.324,
+                "constant": 0.045815
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.969,
+                "constant": 0.044375
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.507,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-09-01",
+      "validTo": "2025-09-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.309,
+                "constant": 0.045383
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.982,
+                "constant": 0.043943
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.492,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-10-01",
+      "validTo": "2025-10-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.3,
+                "constant": 0.045341
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.989,
+                "constant": 0.043901
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.486,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-11-01",
+      "validTo": "2025-11-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.284,
+                "constant": 0.044548
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.003,
+                "constant": 0.043108
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.487,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2025-12-01",
+      "validTo": "2025-12-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.27,
+                "constant": 0.044893
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.016,
+                "constant": 0.043453
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.479,
+                "constant": -0.007
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-04-01",
+      "validTo": "2026-04-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.264,
+                "constant": 0.047733
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.006,
+                "constant": 0.048693
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.525,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-05-01",
+      "validTo": "2026-05-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.274,
+                "constant": 0.043648
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.997,
+                "constant": 0.044608
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.522,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-06-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.276,
+                "constant": 0.045844
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.989,
+                "constant": 0.046804
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.531,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.277,
+                "constant": 0.042974
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.981,
+                "constant": 0.043934
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.547,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-08-01",
+      "validTo": "2026-08-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.299,
+                "constant": 0.040133
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.965,
+                "constant": 0.041093
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.548,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-09-01",
+      "validTo": "2026-09-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.328,
+                "constant": 0.039163
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.97,
+                "constant": 0.040123
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.441,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-10-31",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.298,
+                "constant": 0.04221
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.986,
+                "constant": 0.04317
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.468,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "validFrom": "2026-11-01",
+      "validTo": "2026-11-30",
+      "tariff": {
+        "kind": "indexed",
+        "supply": {
+          "daily": 0.168
+        },
+        "indices": [
+          {
+            "id": "endex-101",
+            "name": "Endex 101",
+            "unit": "EUR/MWh",
+            "period": "month",
+            "sourceUrl": "https://business.engie.be/en/electricity-gas/invoice/indexation-parameters/electricity"
+          }
+        ],
+        "import": {
+          "bands": [
+            {
+              "id": "day",
+              "name": "Dagtarief",
+              "role": "peak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 1.287,
+                "constant": 0.041528
+              }
+            },
+            {
+              "id": "night",
+              "name": "Nachttarief",
+              "role": "offpeak",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.992,
+                "constant": 0.042488
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "night"
+            },
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "day"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "night"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "night"
+            }
+          ],
+          "scheduleIsDefault": true
+        },
+        "export": {
+          "bands": [
+            {
+              "id": "all",
+              "name": "Alle uren",
+              "formula": {
+                "index": "endex-101",
+                "factor": 0.48,
+                "constant": -0.00849
+              }
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "all"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
