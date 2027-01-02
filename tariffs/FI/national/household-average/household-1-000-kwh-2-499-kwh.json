@@ -11,9 +11,9 @@
     "source": "provider",
     "sourceUrl": "https://stat.fi/en/statistics/ehi",
     "license": "CC-BY-4.0",
-    "updated": "2026-10-01",
+    "updated": "2027-01-02",
     "verified": false,
-    "notes": "Finnish household electricity — average for \"1,000 kWh–2,499 kWh\" annual consumption, from Statistics Finland (Tilastokeskus), StatFin table 13rb. All-in 28.22 c/kWh = electric energy 8.83 + distribution 11.33 + taxes (electricity tax + VAT) 8.06. Licensed CC BY 4.0 — attribute Statistics Finland. A statistical average, not a shoppable plan. Period 2026M06.",
+    "notes": "Finnish household electricity — average for \"1,000 kWh–2,499 kWh\" annual consumption, from Statistics Finland (Tilastokeskus), StatFin table 13rb. All-in 28.73 c/kWh = electric energy 9.32 + distribution 11.25 + taxes (electricity tax + VAT) 8.16. Licensed CC BY 4.0 — attribute Statistics Finland. A statistical average, not a shoppable plan. Period 2026M09.",
     "coverage": {
       "national": true
     }
@@ -21,8 +21,20 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.2822
+      "flatRate": 0.28734
     },
-    "validFrom": "2026-06-01"
-  }
+    "validFrom": "2026-09-01"
+  },
+  "history": [
+    {
+      "validFrom": "2026-06-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.2822
+        }
+      }
+    }
+  ]
 }

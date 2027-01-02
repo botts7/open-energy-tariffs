@@ -14,7 +14,7 @@
     "source": "provider",
     "sourceUrl": "https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels",
     "license": "other",
-    "updated": "2026-12-29",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs. Tempo: the price depends on the colour of the day (Bleu, Blanc, Rouge), which RTE announces the day before. Colours are not part of this entry. A Tempo day runs from 06:00 to 06:00, and off-peak hours are 22:00-06:00 nationwide.",
     "coverage": {
@@ -138,7 +138,7 @@
       ]
     },
     "supply": {
-      "daily": 1.51364
+      "daily": 1.513644168
     },
     "calendars": [
       {

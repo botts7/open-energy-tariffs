@@ -13,14 +13,14 @@
     "source": "provider",
     "sourceUrl": "https://www.strompreis.elcom.admin.ch/",
     "license": "other",
-    "updated": "2026-10-01",
+    "updated": "2027-01-02",
     "verified": false,
-    "notes": "Swiss household electricity tariff — ElCom reference profile H4 (~4,500 kWh/yr), basic/standard supply (Grundversorgung) — from the Federal Electricity Commission (ElCom) via LINDAS (lindas.admin.ch). opendata.swiss \"Open use\" (terms_open); ElCom attributed as a courtesy. All-in 26.49 Rp/kWh = energy 12.00 + grid 10.02 + federal grid surcharge 2.30 + community/cantonal taxes; annual fixed 60 CHF. Serves 1 municipality. Period 2027."
+    "notes": "Swiss household electricity tariff — ElCom reference profile H4 (~4,500 kWh/yr), basic/standard supply (Grundversorgung) — from the Federal Electricity Commission (ElCom) via LINDAS (lindas.admin.ch). opendata.swiss \"Open use\" (terms_open); ElCom attributed as a courtesy. All-in 26.26 Rp/kWh = energy 12.00 + grid 9.79 + federal grid surcharge 2.30 + community/cantonal taxes; annual fixed 60 CHF. Serves 1 municipality. Period 2027."
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.26491
+      "flatRate": 0.26262
     },
     "supply": {
       "daily": 0.16438
