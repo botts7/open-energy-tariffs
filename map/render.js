@@ -182,7 +182,7 @@ OET.renderMap = function (plans, meta) {
     const bounds = recLayers.length ? recBounds(recLayers) : null;
     if (bounds) centers.push([bounds.getCenter().lat, bounds.getCenter().lng]);
     planRecs.push({
-      id: m.id, meta: m, tariff, rate, src, group: groups[src], layers: recLayers, bounds, located: !!bounds, _heavy: recHeavy,
+      id: m.id, meta: m, tariff, history: entry.history, rate, src, group: groups[src], layers: recLayers, bounds, located: !!bounds, _heavy: recHeavy,
       hay: [m.country, m.region, m.provider, m.plan, m.source, cov.gsp, cov.utilityId, (cov.postcodes || []).join(' ')].join(' ').toLowerCase(),
     });
   }

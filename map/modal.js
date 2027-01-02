@@ -35,6 +35,16 @@ window.OET = window.OET || {};
       + '.oet-cmp th{vertical-align:top;position:relative;min-width:130px}'
       + '.oet-cmp tbody th{text-align:left;color:var(--muted,#64748b);font-weight:600;white-space:nowrap;min-width:auto}'
       + '.oet-rm{position:absolute;top:0;right:0;border:none;background:var(--hover,#f1f5f9);color:var(--text,#1a2233);border-radius:4px;width:18px;height:18px;cursor:pointer;font-size:12px;line-height:1}'
+      + '.oet-ph{position:relative;margin:2px 0 8px}.oet-ph svg{display:block;touch-action:pan-y}.oet-ph svg:focus-visible{outline:2px solid var(--accent,#2563eb);border-radius:4px}'
+      + '.oet-ph text{font-size:11px;fill:var(--muted,#64748b)}.oet-ph .g{stroke:var(--border,#e2e8f0)}.oet-ph .x{stroke:var(--muted,#64748b)}.oet-ph path{fill:none;stroke-width:2;stroke-linejoin:round}'
+      + '.oet-ph-title{font-size:12px;color:var(--muted,#64748b);margin:6px 0 2px}'
+      + '.oet-ph-key{display:flex;gap:6px;align-items:baseline;font-size:12.5px;line-height:1.5}.oet-ph-key b{margin-left:auto;text-align:right}'
+      + '.oet-ph i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:5px;vertical-align:3px}.oet-ph-key i{flex:none;width:14px;height:3px;border-radius:2px;align-self:center}'
+      + '.oet-ph-tip{position:absolute;top:0;pointer-events:none;background:var(--panel,#fff);border:1px solid var(--input-bd,#cbd5e1);border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.2);padding:5px 8px;font-size:12px;line-height:1.5;white-space:nowrap}.oet-ph-tip div:first-child{color:var(--muted,#64748b)}.oet-ph-tip[hidden]{display:none}'
+      + '.oet-ph-form{display:flex;flex-wrap:wrap;gap:8px 12px;margin:4px 0 10px}.oet-ph-form label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;color:var(--muted,#64748b)}'
+      + '.oet-ph-form select,.oet-ph-form input{font:inherit;font-size:13px;padding:5px 7px;border:1px solid var(--input-bd,#cbd5e1);border-radius:6px;background:var(--input-bg,#fff);color:var(--text,#1a2233)}.oet-ph-form input{width:96px}.oet-ph-form [disabled]{opacity:.5}'
+      + '.oet-ph-sum{font-size:15px}.oet-ph-cost td:not(:first-child),.oet-ph-cost th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.oet-ph-cost .t td{font-weight:700;border-top:2px solid var(--border,#e2e8f0)}'
+      + '.oet-ph-table{margin-top:8px;font-size:12.5px}.oet-ph-table .d{white-space:nowrap}.oet-ph-table summary{cursor:pointer;color:var(--accent,#2563eb)}'
       + '.oet-best{background:rgba(22,163,74,.15)}';
     document.head.appendChild(s);
   }
@@ -154,6 +164,8 @@ window.OET = window.OET || {};
     body += OET.seasonalHtml(t, unit, (buy) => rateStructHtml(buy, unit, t));
     body += OET.discountsHtml(t, unit);
     body += OET.demandHtml(t, unit);
+    const today = new Date().toISOString().slice(0, 10);
+    body += OET.priceHistoryHtml(rec, today);
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
     if (blRec && blRec.tariff && OET.baselineComparable(rec) && blRec.id !== rec.id && blRec.meta.currency === cur) {
@@ -230,6 +242,7 @@ window.OET = window.OET || {};
       Promise.resolve(OET.loadRealCoverage ? OET.loadRealCoverage(rec.id) : false).then(() => close());
     });
     document.body.appendChild(backdrop);
+    OET.drawPriceHistory(backdrop, rec, today);
     document.addEventListener('keydown', onKey);
   };
 

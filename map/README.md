@@ -35,6 +35,8 @@ just open it or serve the folder.
 | `usage-file.js` | reads an uploaded usage file (NEM12, one row per day, one row per reading) into an average day; refuses unclear files |
 | `daytype.js` | day-type plans (e.g. EDF Tempo): loads their separate bundle, prices per day type; no annual estimate |
 | `indexed.js` | indexed plans (e.g. Belgian variable contracts): loads their separate bundle, shows the formula and its index; computes no price |
+| `price-history.js` | "Price over time" in the plan details, from `history[]`: yearly cost then and now, step charts with gaps left blank, and a table |
+| `history-cost.js` | the yearly cost of past and current prices, and typical usage per network |
 | `bill-pdf.js` | best-effort bill-PDF parser (lazy-loads pdf.js) → extracts total kWh to pre-fill usage |
 | `world-countries.js` / `provinces.js` | country + province polygons (Natural Earth, public domain) for national plans |
 | `au-postcodes.js` / `au-suburbs.js` | G-NAF postcode centroids + suburb→postcode (suburbs lazy-loaded) |

@@ -89,7 +89,7 @@ function page() {
   const element = () => { const e = { style: {}, innerHTML: '', addEventListener() {}, querySelector: () => null, querySelectorAll: () => [], appendChild() {}, remove() {} }; made.push(e); return e; };
   const host = element();
   const document = { createElement: element, head: element(), body: element(), addEventListener() {}, removeEventListener() {}, getElementById: (id) => (id === 'tableview' ? host : null), querySelector: () => null, querySelectorAll: () => [] };
-  const OET = load({ document, extra: ['modal', 'table'] });
+  const OET = load({ document, extra: ['history-cost', 'price-history', 'modal', 'table'] });
   OET.rateColor = () => '#999'; // the map's colour scale, in a file that needs Leaflet
   OET.PLANS = [single, dayNight, flat('a', 0.3)];
   return { OET, host, last: () => made.at(-1).innerHTML };
