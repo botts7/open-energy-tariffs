@@ -153,7 +153,8 @@
       {
         "id": "tariff-62",
         "name": "Tariff 62",
-        "rate": 0.127
+        "rate": 0.127,
+        "daily": 0.212
       }
     ],
     "validFrom": "2026-07-07"

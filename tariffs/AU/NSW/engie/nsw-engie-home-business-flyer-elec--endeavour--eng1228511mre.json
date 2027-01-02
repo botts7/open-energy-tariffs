@@ -242,6 +242,13 @@
         ]
       }
     ],
+    "discounts": [
+      {
+        "name": "13% Guaranteed Discount",
+        "percent": 13,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-12-23"
   }
 }

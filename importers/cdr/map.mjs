@@ -12,6 +12,7 @@
 import { slug, money, toHHMM, assignRoles } from '../_lib/canonical.mjs';
 import { auDate, nameId, providerIdOf } from './identity.mjs';
 import { mapDemand } from './demand.mjs';
+import { mapDiscounts, mapFees, mapTiers } from './charges.mjs';
 
 // Re-export the shared helpers so existing importers/tests can keep importing
 // them from this module.
@@ -74,7 +75,7 @@ function mapTimeOfUse(timeOfUseRates = []) {
   timeOfUseRates.forEach((tou, i) => {
     const label = tou.displayName || tou.type || `band-${i + 1}`;
     const rate = money(tou.rates?.[0]?.unitPrice) ?? 0;
-    const key = `${label}|${rate}`;
+    const key = `${label}|${rate}|${JSON.stringify(mapTiers(tou).step)}`;
     let id = byKey.get(key);
     if (id === undefined) {
       const base = slug(label) || `band-${i + 1}`;
@@ -83,7 +84,7 @@ function mapTimeOfUse(timeOfUseRates = []) {
       while (used.has(id)) id = `${base}-${j++}`;
       used.add(id);
       byKey.set(key, id);
-      bands.push({ id, name: label, rate });
+      bands.push({ id, name: label, rate, ...mapTiers(tou).step });
     }
     for (const w of tou.timeOfUse || []) {
       const from = toHHMM(w.startTime);
@@ -117,11 +118,36 @@ export function zeroPlaceholderRates(tariff) {
   const fix = (obj, key) => {
     if (obj?.[key] > 0 && obj[key] < PLACEHOLDER_BELOW) { obj[key] = 0; changed = true; }
   };
-  fix(tariff.import, 'flatRate');
   fix(tariff.export, 'flatRate');
-  for (const band of tariff.import?.bands ?? []) fix(band, 'rate');
+  for (const buy of [tariff.import, ...(tariff.seasonal ?? []).map((s) => s.import)]) {
+    fix(buy, 'flatRate');
+    for (const band of [...(buy?.bands ?? []), ...(buy?.tiers ?? [])]) { fix(band, 'rate'); for (const tier of band.tiers ?? []) fix(tier, 'rate'); }
+  }
   for (const load of tariff.controlledLoad ?? []) fix(load, 'rate');
   return changed;
+}
+
+// What a tariffPeriod charges per kWh and when.
+function mapImport(tp) {
+  const { step, period } = tp.timeOfUseRates ? {} : mapTiers(tp.singleRate);
+  if (!isTimeOfUse(tp)) return { flatRate: money(tp.singleRate?.rates?.[0]?.unitPrice) ?? 0, ...step, ...period };
+  const { bands, schedule } = mapTimeOfUse(tp.timeOfUseRates);
+  return { ...Object.assign({}, ...(tp.timeOfUseRates || []).map((r) => mapTiers(r).period)), bands: assignRoles(bands), schedule };
+}
+const isTimeOfUse = (tp) => tp.rateBlockUType === 'timeOfUseRates' || Array.isArray(tp.timeOfUseRates);
+
+// The other tariffPeriods of the year, where they charge something else than the first.
+function mapSeasonal(periods, base) {
+  const seen = new Set([`${periods[0]?.startDate}|${periods[0]?.endDate}`]), out = [];
+  for (const tp of periods.slice(1)) {
+    const from = String(tp.startDate || '').slice(-5), to = String(tp.endDate || '').slice(-5), dates = `${tp.startDate}|${tp.endDate}`;
+    // Periods with the same dates repeat the prices next to another demand charge.
+    if (seen.has(dates) || !/^\d\d-\d\d$/.test(from) || !/^\d\d-\d\d$/.test(to)) continue;
+    seen.add(dates);
+    const supply = mapSupply(tp), season = { ...(supply ? { supply } : {}), import: mapImport(tp) };
+    if (JSON.stringify(season) !== JSON.stringify(base)) out.push({ from, to, ...season });
+  }
+  return out.length ? out : undefined;
 }
 
 function mapSupply(tp) {
@@ -150,7 +176,7 @@ function mapControlledLoad(controlledLoad = []) {
     const tp = cl.singleRate || cl.timeOfUseRates?.[0];
     const rate = money(tp?.rates?.[0]?.unitPrice);
     if (rate != null) {
-      out.push({ id: slug(cl.displayName || `cl-${out.length + 1}`), name: cl.displayName || 'Controlled load', rate });
+      out.push({ id: slug(cl.displayName || `cl-${out.length + 1}`), name: cl.displayName || 'Controlled load', rate, ...(money(tp.dailySupplyCharge) > 0 ? { daily: money(tp.dailySupplyCharge) } : {}) });
     }
   }
   return out.length ? out : undefined;
@@ -182,23 +208,18 @@ export function mapPlanDetail(detail, opts = {}) {
   const region = DISTRIBUTOR_STATE[distributor] || '';
   const planName = plan.displayName || plan.planId || 'Unnamed plan';
 
-  // Use the first/primary tariffPeriod. (Seasonal multi-period support is a
-  // follow-up: would populate seasons[] + band.seasonRates.)
-  const tp = contract?.tariffPeriod?.[0] || {};
-  const isTou = tp.rateBlockUType === 'timeOfUseRates' || Array.isArray(tp.timeOfUseRates);
+  // Some periods hold only a demand charge (read by demand.mjs) and no rates.
+  const all = contract?.tariffPeriod || [], rated = all.filter((p) => p.singleRate || p.timeOfUseRates);
+  const periods = rated.length ? rated : all, tp = periods[0] || {};
+  const isTou = periods.some(isTimeOfUse);
 
   const tariff = { kind: isTou ? 'tou' : 'flat', import: {} };
   const supply = mapSupply(tp);
   if (supply) tariff.supply = supply;
 
-  if (isTou) {
-    const { bands, schedule } = mapTimeOfUse(tp.timeOfUseRates);
-    tariff.import.bands = assignRoles(bands);
-    tariff.import.schedule = schedule;
-  } else {
-    const rate = money(tp.singleRate?.rates?.[0]?.unitPrice);
-    tariff.import.flatRate = rate ?? 0;
-  }
+  tariff.import = mapImport(tp);
+  const seasonal = mapSeasonal(periods, { ...(supply ? { supply } : {}), import: tariff.import });
+  if (seasonal) tariff.seasonal = seasonal;
 
   const exp = mapExport(contract?.solarFeedInTariff);
   if (exp) tariff.export = exp;
@@ -206,6 +227,10 @@ export function mapPlanDetail(detail, opts = {}) {
   if (cl) tariff.controlledLoad = cl;
   const demand = mapDemand(contract, mapDays);
   if (demand) tariff.demand = demand;
+  const discounts = mapDiscounts(contract);
+  if (discounts) tariff.discounts = discounts;
+  const fees = mapFees(contract);
+  if (fees) tariff.fees = fees;
   zeroPlaceholderRates(tariff);
 
   const validFrom = auDate(plan.effectiveFrom);

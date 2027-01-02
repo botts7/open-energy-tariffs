@@ -230,6 +230,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -253,6 +254,15 @@
           "id": "super-off-peak",
           "name": "Super Off Peak",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.073646
+            }
+          ],
           "role": "offpeak"
         }
       ],

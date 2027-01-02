@@ -418,6 +418,87 @@
     "supply": {
       "daily": 1.818182
     },
+    "seasonal": [
+      {
+        "from": "05-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.818182
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.181818,
+              "role": "offpeak"
+            },
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.772727,
+              "role": "peak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.336364,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekend",
+              "from": "10:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "06:00",
+              "to": "09:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "17:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "06:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekday",
+              "from": "09:00",
+              "to": "17:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "16:00",
+              "to": "17:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "24:00",
+              "band": "shoulder"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },

@@ -267,12 +267,14 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled load 1",
-        "rate": 0.17535
+        "rate": 0.17535,
+        "daily": 0.04282
       },
       {
         "id": "controlled-load-2",
         "name": "Controlled load 2",
-        "rate": 0.20913
+        "rate": 0.20913,
+        "daily": 0.08071
       }
     ],
     "validFrom": "2026-07-03"

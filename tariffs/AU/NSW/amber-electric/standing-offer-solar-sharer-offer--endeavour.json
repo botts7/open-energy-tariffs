@@ -184,6 +184,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "endeavour-energy-solar-sharer-peak",
@@ -207,6 +208,15 @@
           "id": "endeavour-energy-solar-sharer-free-period",
           "name": "Endeavour Energy Solar Sharer Free Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.128972
+            }
+          ],
           "role": "offpeak"
         }
       ],

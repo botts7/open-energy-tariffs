@@ -146,6 +146,13 @@
         "unit": "kW"
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount on total usages",
+        "percent": 5,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-08-01"
   }
 }

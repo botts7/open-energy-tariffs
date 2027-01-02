@@ -91,6 +91,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -108,6 +109,15 @@
           "id": "smart-rate",
           "name": "Smart Rate",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 15,
+              "rate": 0
+            },
+            {
+              "rate": 0.1492
+            }
+          ],
           "role": "offpeak"
         }
       ],

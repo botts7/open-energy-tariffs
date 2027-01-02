@@ -141,7 +141,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.297763
+      "flatRate": 0.297763,
+      "tiers": [
+        {
+          "upTo": 5.48,
+          "rate": 0.297763
+        },
+        {
+          "rate": 0.245854
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.290532
@@ -153,7 +163,8 @@
       {
         "id": "tariff-43",
         "name": "Tariff 43",
-        "rate": 0.184304
+        "rate": 0.184304,
+        "daily": 0.172886
       }
     ],
     "validFrom": "2026-11-11"

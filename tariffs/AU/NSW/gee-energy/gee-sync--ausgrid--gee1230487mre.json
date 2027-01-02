@@ -293,6 +293,82 @@
     "supply": {
       "daily": 1.54454545
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.54454545
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak-midnight-to-3pm",
+              "name": "Off-Peak (midnight to 3pm)",
+              "rate": 0.18090909,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder-off-peak-rate",
+              "name": "Shoulder (off-peak rate)",
+              "rate": 0.18090909,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "15:00",
+              "band": "off-peak-midnight-to-3pm"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "24:00",
+              "band": "shoulder-off-peak-rate"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.54454545
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak-midnight-to-3pm",
+              "name": "Off-Peak (midnight to 3pm)",
+              "rate": 0.18090909,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder-off-peak-rate",
+              "name": "Shoulder (off-peak rate)",
+              "rate": 0.18090909,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "15:00",
+              "band": "off-peak-midnight-to-3pm"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "24:00",
+              "band": "shoulder-off-peak-rate"
+            }
+          ]
+        }
+      }
+    ],
     "controlledLoad": [
       {
         "id": "controlled-load",

@@ -88,6 +88,13 @@
         }
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount",
+        "percent": 5,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-11-20"
   }
 }

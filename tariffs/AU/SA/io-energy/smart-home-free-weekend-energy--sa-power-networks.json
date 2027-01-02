@@ -362,6 +362,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "off-peak",
@@ -385,6 +386,15 @@
           "id": "free-weekend-daytime",
           "name": "Free weekend daytime",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 15,
+              "rate": 0
+            },
+            {
+              "rate": 0.072727
+            }
+          ],
           "role": "offpeak"
         }
       ],

@@ -310,9 +310,134 @@
     "supply": {
       "daily": 1.463
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.463
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.446,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.427,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "peak"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "12-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.463
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.446,
+              "role": "peak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.444,
+              "role": "shoulder"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.427,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "18:00",
+              "band": "peak"
+            },
+            {
+              "days": "weekday",
+              "from": "12:00",
+              "to": "14:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekday",
+              "from": "18:00",
+              "to": "20:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "12:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.001
     },
+    "discounts": [
+      {
+        "name": "15% Guaranteed Discount",
+        "percent": 15,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-08-12"
   }
 }

@@ -287,11 +287,125 @@
     "supply": {
       "daily": 0.90786
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 0.90786
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.210921,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.210921,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 0.90786
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.496809,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.210921,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 0.90786
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.210921,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.210921,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "controlledLoad": [
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.213722
+        "rate": 0.213722,
+        "daily": 0.052927
       }
     ],
     "validFrom": "2026-11-09"

@@ -255,6 +255,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "time-of-use-peak",
@@ -272,6 +273,15 @@
           "id": "time-of-use-shoulder",
           "name": "Time of Use Shoulder",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250542
+            }
+          ],
           "role": "shoulder"
         }
       ],
@@ -305,16 +315,114 @@
     "supply": {
       "daily": 1.602159
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.602159
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.250542,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-sharer-offer-free-period",
+              "name": "Solar Sharer Offer Free Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250542
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "solar-sharer-offer-free-period"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.602159
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.250542,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-sharer-offer-free-period",
+              "name": "Solar Sharer Offer Free Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250542
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "solar-sharer-offer-free-period"
+            }
+          ]
+        }
+      }
+    ],
     "controlledLoad": [
       {
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
-        "rate": 0.175539
+        "rate": 0.175539,
+        "daily": 0.041623
       },
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.209136
+        "rate": 0.209136,
+        "daily": 0.080712
       }
     ],
     "validFrom": "2026-10-01"

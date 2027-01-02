@@ -352,6 +352,105 @@
     "supply": {
       "daily": 1.88
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.88
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "tariff-1",
+              "name": "Tariff 1",
+              "rate": 0.3398,
+              "role": "peak"
+            },
+            {
+              "id": "tariff-2",
+              "name": "Tariff 2",
+              "rate": 0.259,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "tariff-1"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "tariff-2"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "16:00",
+              "band": "tariff-2"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "tariff-2"
+            }
+          ]
+        }
+      },
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.88
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "tariff-1",
+              "name": "Tariff 1",
+              "rate": 0.259
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "tariff-1"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "11-30",
+        "supply": {
+          "daily": 1.88
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "tariff-1",
+              "name": "Tariff 1",
+              "rate": 0.259
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "tariff-1"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

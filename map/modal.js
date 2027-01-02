@@ -43,11 +43,11 @@ window.OET = window.OET || {};
 
   function rateStructHtml(rs, currency, tariff) {
     if (!rs) return '';
-    if (num(rs.flatRate) != null) return `<div>Flat: <b>${rs.flatRate} ${esc(currency)}/kWh</b></div>`;
+    if (num(rs.flatRate) != null) return `<div>Flat: <b>${OET.stepsHtml(rs.tiers, rs.tierPeriod, currency) || `${rs.flatRate} ${esc(currency)}/kWh`}</b></div>`;
     let html = '';
     if (Array.isArray(rs.bands) && rs.bands.length) {
       html += '<table class="oet-tbl"><thead><tr><th>Band</th><th>Rate</th></tr></thead><tbody>'
-        + rs.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name || b.id)}</td><td>${OET.isIndexed(tariff) ? OET.indexedBandHtml(tariff, b, currency) : num(b.rate) != null ? b.rate + ' ' + esc(currency) : '—'}</td></tr>`).join('')
+        + rs.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name || b.id)}</td><td>${OET.isIndexed(tariff) ? OET.indexedBandHtml(tariff, b, currency) : b.tiers ? OET.stepsHtml(b.tiers, rs.tierPeriod, currency) : num(b.rate) != null ? b.rate + ' ' + esc(currency) : '—'}</td></tr>`).join('')
         + '</tbody></table>';
     }
     if (Array.isArray(rs.schedule) && rs.schedule.length) {
@@ -128,6 +128,7 @@ window.OET = window.OET || {};
         + bd.bands.map((b) => `<tr><td>${OET.roleDot(b)}${esc(b.name)} <span style="color:#94a3b8">${Math.round(b.kwh).toLocaleString()} kWh @ ${b.rate} ${esc(unit)}</span></td><td>${Math.round(b.cost).toLocaleString()} ${esc(unit)}</td></tr>`).join('')
         + `<tr><td>Daily supply × 365</td><td>${Math.round(bd.supply).toLocaleString()} ${esc(unit)}</td></tr>`
         + OET.demandCostRows(bd.demand, unit)
+        + OET.chargeCostRows(bd, unit)
         + (bd.exportCredit ? `<tr><td>Solar export credit <span style="color:#94a3b8">${Math.round(bd.exportKwh).toLocaleString()} kWh</span></td><td>−${Math.round(bd.exportCredit).toLocaleString()} ${esc(unit)}</td></tr>` : '')
         + `<tr style="font-weight:700;border-top:2px solid #e2e8f0"><td>Total / year</td><td>${Math.round(bd.total).toLocaleString()} ${esc(unit)}</td></tr>`
         + '</tbody></table>';
@@ -149,6 +150,8 @@ window.OET = window.OET || {};
     body += OET.isDayType(t)
       ? `<div class="oet-sec">Import rates</div>${OET.dayTypeHtml(t, unit)}<div style="margin-top:8px">${OET.dayTypeNoteHtml(t)}</div>`
       : `<div class="oet-sec">Import rates</div>${rateStructHtml(t.import, unit, t) || '—'}`;
+    body += OET.seasonalHtml(t, unit, (buy) => rateStructHtml(buy, unit, t));
+    body += OET.discountsHtml(t, unit);
     body += OET.demandHtml(t, unit);
     // Side-by-side comparison vs the user's current plan, with coloured diffs.
     const blRec = OET._baseline && OET._baseline.rec;
@@ -185,7 +188,7 @@ window.OET = window.OET || {};
     if (OET.isIndexed(t)) body += `<div style="margin-top:8px">${OET.indexedNoteHtml(t)}</div>`;
     if (Array.isArray(t.controlledLoad) && t.controlledLoad.length) {
       body += '<div class="oet-sec">Controlled load</div><table class="oet-tbl"><tbody>'
-        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(unit) : '—'}</td></tr>`).join('')
+        + t.controlledLoad.map((c) => `<tr><td>${esc(c.name || c.id)}</td><td>${num(c.rate) != null ? c.rate + ' ' + esc(unit) : '—'}${c.daily ? ` + ${esc(c.daily)} a day` : ''}</td></tr>`).join('')
         + '</tbody></table>';
     }
     if (pcCount) body += `<div class="oet-sec">Coverage on map</div><div class="oet-note">The map shows an approximate coverage outline. <b>Exact boundary</b> fetches the real ABS postcode shapes${heavy ? ` — this plan serves <b>${pcCount}</b> postcodes, so it can take a few seconds and briefly lag the map.` : '.'}</div>`;

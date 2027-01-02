@@ -191,6 +191,75 @@
     "supply": {
       "daily": 4.21513
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "09-30",
+        "supply": {
+          "daily": 4.21513
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "tariff-75-peak",
+              "name": "Tariff 75 Peak",
+              "rate": 0.288206,
+              "role": "peak"
+            },
+            {
+              "id": "tariff-75-off-peak-rate",
+              "name": "Tariff 75 Off Peak Rate",
+              "rate": 0.131143,
+              "role": "offpeak"
+            },
+            {
+              "id": "tariff-75-shoulder",
+              "name": "Tariff 75 Shoulder",
+              "rate": 0.209874,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "tariff-75-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "tariff-75-off-peak-rate"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "tariff-75-off-peak-rate"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "07:00",
+              "band": "tariff-75-off-peak-rate"
+            },
+            {
+              "days": "weekend",
+              "from": "22:00",
+              "to": "24:00",
+              "band": "tariff-75-off-peak-rate"
+            },
+            {
+              "days": "weekend",
+              "from": "07:00",
+              "to": "22:00",
+              "band": "tariff-75-shoulder"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.11
     },

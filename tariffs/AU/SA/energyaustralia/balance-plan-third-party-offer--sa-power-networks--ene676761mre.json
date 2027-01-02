@@ -370,6 +370,13 @@
     "export": {
       "flatRate": 0.03
     },
+    "discounts": [
+      {
+        "name": "Guaranteed discount",
+        "percent": 7,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

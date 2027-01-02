@@ -411,6 +411,13 @@
         "unit": "kVA"
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount on total usages",
+        "percent": 15,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

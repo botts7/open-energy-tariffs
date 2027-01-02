@@ -83,6 +83,13 @@
         }
       }
     ],
+    "discounts": [
+      {
+        "name": "Discount off supply and usage charges",
+        "percent": 12,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-11-09"
   }
 }

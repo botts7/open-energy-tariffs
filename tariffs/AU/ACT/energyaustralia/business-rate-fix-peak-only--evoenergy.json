@@ -55,7 +55,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.41554
+      "flatRate": 0.41554,
+      "tiers": [
+        {
+          "upTo": 330,
+          "rate": 0.41554
+        },
+        {
+          "rate": 0.45385
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.609
@@ -63,6 +73,13 @@
     "export": {
       "flatRate": 0.033
     },
+    "discounts": [
+      {
+        "name": "Guaranteed Discount",
+        "percent": 2,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-10-01"
   },
   "history": [

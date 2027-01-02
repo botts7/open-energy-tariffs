@@ -230,6 +230,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "energex-solar-sharer-peak",
@@ -253,6 +254,15 @@
           "id": "energex-solar-sharer-free-period",
           "name": "Energex Solar Sharer Free Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.073646
+            }
+          ],
           "role": "offpeak"
         }
       ],
