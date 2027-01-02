@@ -14,9 +14,9 @@
     "source": "provider",
     "sourceUrl": "https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels",
     "license": "other",
-    "updated": "2026-12-02",
+    "updated": "2027-01-02",
     "verified": false,
-    "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs.",
+    "notes": "Regulated French electricity tariff (Tarif réglementé de vente / EDF Tarif Bleu). Source: Commission de régulation de l'énergie (CRE), open data via data.gouv.fr, retrieved on the meta.updated date. No formal open licence is stated for the dataset (data.gouv.fr: notspecified), hence license:other; the CRE legal notice allows reproduction if integrity is respected and source and date are cited. Unit conversion (annual fixed charge to daily) by open-energy-tariffs. Off-peak hours (heures creuses) here, 22:00-06:00, are a default: the grid operator sets them for each connection, so they can differ, and a reform is moving them for many customers until the end of 2027. Check your bill or your supplier before relying on them.",
     "coverage": {
       "national": true
     }
@@ -51,10 +51,11 @@
           "to": "22:00",
           "band": "hp"
         }
-      ]
+      ],
+      "scheduleIsDefault": true
     },
     "supply": {
-      "daily": 1.53817
+      "daily": 1.538171161
     },
     "validFrom": "2026-08-01"
   }

@@ -11,9 +11,9 @@
     "source": "provider",
     "sourceUrl": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85592NED",
     "license": "CC-BY-4.0",
-    "updated": "2026-11-20",
+    "updated": "2027-01-02",
     "verified": false,
-    "notes": "Dutch household electricity — NATIONAL AVERAGE from CBS (Statistics Netherlands), StatLine 85592NED, incl. VAT. All-in variable 0.2710 €/kWh = energy contract 0.1601 + renewable surcharge (ODE) 0.0000 + energy tax 0.1109. Annual fixed: transport €477 + supply €116, offset by the energy-tax rebate €-629/yr (heffingskorting). Standard (non-dynamic) contract. Licensed CC BY 4.0 — attribute CBS. A national average, not a shoppable plan. Period 2026MM10.",
+    "notes": "Dutch household electricity — NATIONAL AVERAGE from CBS (Statistics Netherlands), StatLine 85592NED, incl. VAT. All-in variable 0.2808 €/kWh = energy contract 0.1700 + renewable surcharge (ODE) 0.0000 + energy tax 0.1109. Annual fixed: transport €477 + supply €116, offset by the energy-tax rebate €-629/yr (heffingskorting). Standard (non-dynamic) contract. Licensed CC BY 4.0 — attribute CBS. A national average, not a shoppable plan. Period 2026MM11.",
     "coverage": {
       "national": true
     }
@@ -21,8 +21,20 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.27095
+      "flatRate": 0.28085
     },
-    "validFrom": "2026-10-01"
-  }
+    "validFrom": "2026-11-01"
+  },
+  "history": [
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-10-31",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.27095
+        }
+      }
+    }
+  ]
 }

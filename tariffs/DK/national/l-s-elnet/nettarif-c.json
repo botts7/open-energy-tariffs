@@ -14,15 +14,27 @@
     "source": "provider",
     "sourceUrl": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist",
     "license": "CC-BY-4.0",
-    "updated": "2026-06-24",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Danish DSO/TSO network tariff component — the per-kWh grid charge applied by hour — from Energinet's Energi Data Service \"DatahubPricelist\" dataset. Licensed CC BY 4.0; attribute Energinet / Energi Data Service. This is the NETWORK charge, not a full retail plan."
   },
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.3588
+      "flatRate": 0.3336
     },
-    "validFrom": "2025-01-01"
-  }
+    "validFrom": "2027-01-01"
+  },
+  "history": [
+    {
+      "validFrom": "2025-01-01",
+      "validTo": "2026-12-31",
+      "tariff": {
+        "kind": "flat",
+        "import": {
+          "flatRate": 0.3588
+        }
+      }
+    }
+  ]
 }

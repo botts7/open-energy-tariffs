@@ -14,7 +14,7 @@
     "source": "provider",
     "sourceUrl": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist",
     "license": "CC-BY-4.0",
-    "updated": "2026-12-02",
+    "updated": "2027-01-02",
     "verified": false,
     "notes": "Danish DSO/TSO network tariff component — the per-kWh grid charge applied by hour — from Energinet's Energi Data Service \"DatahubPricelist\" dataset. Licensed CC BY 4.0; attribute Energinet / Energi Data Service. This is the NETWORK charge, not a full retail plan."
   },
@@ -25,19 +25,19 @@
         {
           "id": "b1",
           "name": "Low",
-          "rate": 0.03875,
+          "rate": 0.0223,
           "role": "offpeak"
         },
         {
           "id": "b2",
           "name": "High",
-          "rate": 0.11625,
+          "rate": 0.0669,
           "role": "shoulder"
         },
         {
           "id": "b3",
           "name": "Peak",
-          "rate": 0.2325,
+          "rate": 0.2008,
           "role": "peak"
         }
       ],
@@ -51,6 +51,12 @@
         {
           "days": "all",
           "from": "06:00",
+          "to": "17:00",
+          "band": "b2"
+        },
+        {
+          "days": "all",
+          "from": "17:00",
           "to": "21:00",
           "band": "b3"
         },
@@ -62,6 +68,57 @@
         }
       ]
     },
-    "validFrom": "2026-11-30"
-  }
+    "validFrom": "2027-01-01"
+  },
+  "history": [
+    {
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-04",
+      "tariff": {
+        "kind": "tou",
+        "import": {
+          "bands": [
+            {
+              "id": "b1",
+              "name": "Low",
+              "rate": 0.03875,
+              "role": "offpeak"
+            },
+            {
+              "id": "b2",
+              "name": "High",
+              "rate": 0.11625,
+              "role": "shoulder"
+            },
+            {
+              "id": "b3",
+              "name": "Peak",
+              "rate": 0.2325,
+              "role": "peak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "06:00",
+              "band": "b1"
+            },
+            {
+              "days": "all",
+              "from": "06:00",
+              "to": "21:00",
+              "band": "b3"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "24:00",
+              "band": "b2"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
