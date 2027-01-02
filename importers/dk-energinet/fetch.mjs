@@ -108,10 +108,29 @@ export function toRecord(x) {
 }
 
 /**
+ * Last day of the price that started on `from`, by the source's own end dates. Some
+ * tariffs switch between weekday and weekend prices, so a price can end long before the
+ * next one we read. Rows that follow on with the same price count as one period.
+ * @param {object[]} rows  every row of one tariff
+ * @returns {string|undefined} undefined = no end date. A start date that the source no
+ *   longer lists gives a day before it, so that a withdrawn price isn't recorded.
+ */
+export function lastDay(rows, from) {
+  const day = (v) => (v || '').slice(0, 10);
+  const starting = (d) => rows.filter((r) => day(r.ValidFrom) === d).sort((a, b) => (day(a.ValidTo) || '9999').localeCompare(day(b.ValidTo) || '9999'))[0];
+  let row = starting(from);
+  if (!row) return '0000-01-01';
+  const price = JSON.stringify(hourlyPrices(row));
+  for (let next; day(row.ValidTo) > day(row.ValidFrom) && (next = starting(day(row.ValidTo))) && JSON.stringify(hourlyPrices(next)) === price;) row = next;
+  return row.ValidTo ? new Date(Date.parse(day(row.ValidTo)) - 864e5).toISOString().slice(0, 10) : undefined;
+}
+
+/**
  * Fetch each DSO's CURRENT 24-hour network tariff.
  * @param {object} [opts] { chargeType:'D03', cutoff:'2019-01-01', pageSize:4000,
  *                          today:'YYYY-MM-DD', onProgress }
- * @returns {Promise<object[]>} normalised records (one per current tariff)
+ * @returns {Promise<object[]>} normalised records (one per current tariff), each with
+ *   lastDay(from): the last day of the price that started on `from`
  */
 export async function fetchPricelist({
   chargeType = 'D03',
@@ -124,6 +143,7 @@ export async function fetchPricelist({
   const filter = { ChargeType: [chargeType] };
   const tomorrow = new Date(Date.parse(today) + 864e5).toISOString().slice(0, 10);
   const seen = new Map(); // key -> raw record (latest active 24h) or null (seen, not eligible)
+  const rows = new Map(); // key -> every row read, for the end dates of older prices
   let off = 0;
   for (;;) {
     const recs = await getPage(off, pageSize, filter, tomorrow);
@@ -133,6 +153,8 @@ export async function fetchPricelist({
       const vf = (x.ValidFrom || '').slice(0, 10);
       if (vf < cutoff) { belowCutoff = true; continue; }
       const key = `${x.ChargeOwner}|${x.ChargeTypeCode}|${x.Note || x.Description || ''}`;
+      if (!rows.has(key)) rows.set(key, []);
+      rows.get(key).push(x);
       if (seen.has(key)) continue; // first (latest) <=today row decides
       const vt = (x.ValidTo || '').slice(0, 10);
       const active = !vt || vt > today;
@@ -144,11 +166,11 @@ export async function fetchPricelist({
     if (off > 1_000_000) break; // safety backstop
   }
   const out = [];
-  for (const x of seen.values()) {
+  for (const [key, x] of seen) {
     if (!x) continue;
     if (consumerOnly && !isConsumerLvHourly(x.Note, x.Description)) continue;
     const rec = toRecord(x);
-    if (rec.prices) out.push(rec);
+    if (rec.prices) out.push({ ...rec, lastDay: (from) => lastDay(rows.get(key), from) });
   }
   return out;
 }

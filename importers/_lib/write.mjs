@@ -16,12 +16,12 @@ function canon(entry) {
 /**
  * Write `entry` to `file` only if its data differs from what's already committed
  * (meta.updated ignored). A price that `entry` replaces moves into history[]; `opts` are
- * the withHistory options. Returns 'added' | 'changed' | 'unchanged'.
+ * the withHistory options, or a function that returns them for the stored entry. Returns 'added' | 'changed' | 'unchanged'.
  */
 export async function writeEntryIfChanged(file, entry, opts) {
   let old = null;
   try { old = JSON.parse(await readFile(file, 'utf8')); } catch { /* new file */ }
-  entry = withHistory(old, entry, opts);
+  entry = withHistory(old, entry, typeof opts === 'function' ? old && opts(old) || {} : opts);
   if (old && canon(old) === canon(entry)) return 'unchanged';
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(entry, null, 2) + '\n');

@@ -55,6 +55,15 @@ test('days on which a missed version may have applied stay uncovered', () => {
   assert.equal(withHistory(plan(flat(0.3, '2026-09-01')), plan(flat(0.35, '2026-11-20')), { knownUntil: '2026-08-10' }).history, undefined);
 });
 
+test('a price that the source ended earlier is not stretched to the next one', () => {
+  const dec = plan(flat(0.3, '2026-12-01'));
+  assert.deepEqual(periods(sound(withHistory(dec, plan(flat(0.2, '2026-12-31')), { endedOn: '2026-12-04' }))), [['2026-12-01', '2026-12-04', 0.3]]);
+  // The same price again after a break is a new period; right after, it just goes on.
+  const again = sound(withHistory(dec, plan(flat(0.3, '2027-02-01')), { endedOn: '2026-12-04' }));
+  assert.deepEqual([periods(again), again.tariff.validFrom], [[['2026-12-01', '2026-12-04', 0.3]], '2027-02-01']);
+  assert.equal(withHistory(dec, plan(flat(0.3, '2026-12-05')), { endedOn: '2026-12-04' }).tariff.validFrom, '2026-12-01');
+});
+
 test('statistics: every period is recorded, equal or not, and a missed one is left out', () => {
   const july = plan(flat(0.25, '2026-07-01'));
   const aug = sound(withHistory(july, plan(flat(0.25, '2026-08-01')), { periodMonths: 1 }));

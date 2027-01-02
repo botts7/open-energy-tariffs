@@ -46,7 +46,7 @@ for (const rec of work) {
 
     const file = join(root, 'tariffs', 'DK', 'national', slug(entry.meta.provider), `${slug(entry.meta.plan)}.json`);
     if (dry) { console.log(`[dry] ${entry.meta.id} -> ${file}`); written++; }
-    else { (await writeEntryIfChanged(file, entry)) === 'unchanged' ? unchanged++ : written++; }
+    else { (await writeEntryIfChanged(file, entry, (old) => ({ endedOn: rec.lastDay(old.tariff.validFrom) }))) === 'unchanged' ? unchanged++ : written++; }
   } catch (e) {
     skipped++;
     console.warn(`skip ${rec.chargeOwner}/${rec.description}: ${e.message}`);
