@@ -23,6 +23,7 @@ source research in [SOURCES.md](SOURCES.md).
 | Octopus Energy (UK) | `octopus` | **No open licence** (ToS forbids distributing content) | ❌ **never** store/redistribute | display only via **on-device runtime fetch**; fixtures/sample use **illustrative** rates | ✅ no real rates committed |
 | CRE regulated tariffs (France, EDF Tarif Bleu) | `provider` | **`other`** — no licence stated on data.gouv.fr (`notspecified`); CRE legal notice applies (see §8) | ⚠️ on the CRE notice's terms; confirmation from the CRE outstanding | cite **CRE** + date, link the source, keep the data's integrity | ⚠️ terms carried in `meta.notes` |
 | MyElectricalData (France, market offers) | `other` | **CC BY 4.0**, for the rights it holds only (see §9) | ✅ rows whose `source_url` is the supplier's own price sheet | **Attribution** "Source: MyElectricalData (https://www.myelectricaldata.fr), CC BY 4.0, modified" in `meta.notes` | ✅ importer |
+| OSINERGMIN (Peru, regulated schedules) | `other` | **ODC-By 1.0** (see §10) | ✅ yes | **Notice** naming the dataset, OSINERGMIN and the licence, in `meta.notes` | ✅ importer |
 | Portale Offerte (Italy, fixed-price market offers) | `other` | **`other`** — no standard licence named; the [legal notice](https://www.ilportaleofferte.it/portaleOfferte/it/informazioni-legali.page) says the use of the "Open data" section is free ("il cui uso è libero") | ⚠️ on those terms; accepted by the maintainer (#159) | cite the source as **"Portale Offerte"**; no logos or trademarks | ✅ importer, credit in `meta.notes` |
 | Vlaamse Nutsregulator V-test (Belgium, Flanders) | `other` | **`other`** — [Gratis Open Data Licentie](https://www.vlaamsenutsregulator.be/disclaimer) (Modellicentie voor gratis hergebruik Vlaanderen v1.0), for its "Cijfers" datasets only | ✅ yes (adapt, publish, commercial use) | **Attribution** regulator's name + date, no suggestion of endorsement | ✅ importer, in `meta.notes` |
 | Community / your own plan | `manual` | **CC0-1.0** | ✅ yes | none | ✅ |
@@ -135,3 +136,11 @@ excludes their documents, marketing texts, brands and logos.
 We therefore import a price only when its row has a `source_url` on the supplier's own site
 ([#120](https://github.com/botts7/open-energy-tariffs/issues/120)), and we keep that address, the
 reading date and the SHA-256 of the document. EDF's regulated tariffs still come from the CRE (§8).
+
+## 10. OSINERGMIN (Peru): ODC-By
+
+The [dataset page](https://www.datosabiertos.gob.pe/dataset/pliegos-tarifarios-electricidad-aplicables-al-cliente-final)
+names the "Open Data Commons Attribution License", without a version; we read it as
+[ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/), the only one published. It is an
+attribution licence without share-alike, unlike ODbL from the same publisher. `meta.license` has no
+value for it, so entries say `other` and carry the licence's notice and our changes in `meta.notes`.

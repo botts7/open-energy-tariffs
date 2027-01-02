@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "id": "pe-electronoroeste-bt5b-no-residencial-corrales",
+    "schemaVersion": "1",
+    "country": "PE",
+    "distributor": "Electronoroeste",
+    "provider": "Electronoroeste",
+    "plan": "BT5B No Residencial - CORRALES",
+    "customerType": "business",
+    "currency": "PEN",
+    "taxBasis": "excluded",
+    "unit": "kWh",
+    "timezone": "America/Lima",
+    "source": "other",
+    "sourceUrl": "https://www.datosabiertos.gob.pe/dataset/pliegos-tarifarios-electricidad-aplicables-al-cliente-final",
+    "license": "other",
+    "sourceId": "ELNO|3|CORRALES|SEIN",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Regulated maximum price (Peru, option BT5B, non-residential) for tariff schedule CORRALES, sector 3, on the national grid (SEIN). It applies only in that schedule's area. Prices exclude VAT (IGV). Other items of the bill, such as public lighting, are not included. Contains information from \"Pliegos Tarifarios Electricidad aplicables al Cliente Final\" by OSINERGMIN, made available under the Open Data Commons Attribution License (https://opendatacommons.org/licenses/by/1-0/). Changed by open-energy-tariffs: céntimos to soles, monthly fixed charge to a daily one (x 12 / 365)."
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-04",
+    "supply": {
+      "daily": 0.12
+    },
+    "import": {
+      "flatRate": 0.7065
+    }
+  }
+}

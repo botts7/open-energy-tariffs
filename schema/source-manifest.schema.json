@@ -16,7 +16,7 @@
       "type": "string",
       "description": "Declared licence. Must be on the allow-list (see scripts/validate-submission.mjs). Permissive -> core; share-alike (CC-BY-SA / ODbL) -> extended repo; anything non-commercial / all-rights-reserved / unknown is rejected.",
       "enum": [
-        "CC0-1.0", "CC-BY-4.0", "CC-BY-3.0",
+        "CC0-1.0", "CC-BY-4.0", "CC-BY-3.0", "ODC-By-1.0",
         "Etalab-2.0", "OGL-3.0", "OGDL-TW", "opendata.swiss-open", "open-gov",
         "public-domain", "US-public-domain",
         "CC-BY-SA-4.0", "ODbL-1.0"
