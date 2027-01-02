@@ -10,7 +10,6 @@ const PLAN = 'BT5B No Residencial';
 // file's dictionary does not name the codes: README.md says how each was identified. A code
 // that is not here is skipped and reported, never guessed.
 export const COMPANIES = {
-  ADIL: 'Adinelsa',
   CHAV: 'Chavimochic',
   COEL: 'Coelvisac',
   EDLN: 'Pluz Energía Perú',
@@ -36,6 +35,9 @@ export const COMPANIES = {
   SEAL: 'SEAL',
   SERS: 'Sersa',
 };
+
+// Distributors left out on purpose until their prices are checked: README.md, "Adinelsa".
+const WITHHELD = new Set(['ADIL']); // Adinelsa
 
 const GRIDS = { SEIN: 'the national grid (SEIN)', AISL: 'an isolated system' };
 
@@ -107,6 +109,7 @@ export function mapRows(rows, { updated }) {
   const schedules = [], skipped = [];
   for (const [key, group] of byKey) {
     if (!group.some((r) => startOf(r) === newest)) continue;
+    if (WITHHELD.has(group[0].CO_EMPRESA)) continue;
     if (!COMPANIES[group[0].CO_EMPRESA]) { skipped.push(key); continue; }
     schedules.push(group.sort((a, b) => startOf(a).localeCompare(startOf(b))).map((r) => mapRow(r, { updated })));
   }

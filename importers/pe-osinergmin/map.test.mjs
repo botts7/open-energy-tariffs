@@ -42,6 +42,13 @@ test('only schedules with a row on the newest date, whatever the row order', () 
 
 test('an unknown company is reported, not named', () => assert.deepEqual(skipped, ['PME|COPAL URCO']));
 
+test('Adinelsa is left out, without a warning', () => {
+  const [row] = rows();
+  const out = mapRows([row, { ...row, CO_EMPRESA: 'ADIL', NO_PLIEGO: 'PSE CANTA' }], opts);
+  assert.equal(out.schedules.length, 1);
+  assert.deepEqual(out.skipped, []);
+});
+
 test('a missing, zero or renamed price column fails loudly', () => {
   const [row] = rows();
   for (const bad of [{ MO_C55: '' }, { MO_C55: '0' }, { MO_C55: undefined }, { MO_C53: '' }])

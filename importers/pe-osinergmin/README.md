@@ -7,7 +7,7 @@ Maps OSINERGMIN's [tariff schedules for final customers](https://www.datosabiert
   Recorded as `meta.license: "other"`, with the notice and our changes in `meta.notes`
   (LICENSING.md §10).
 - **In scope:** option **BT5B, non-residential** (`MO_C53` fixed charge, `MO_C55` energy), for every
-  schedule that has a row on the newest date of the file.
+  schedule that has a row on the newest date of the file, except Adinelsa's (see below).
 - **Not in scope:** residential BT5B, whose price depends on the month's consumption (0-30, 31-140 and
   over 140 kWh, with a step inside the second class), which v1 cannot store; time-of-use options
   BT5F and BT5I, whose hours are not in the file; options with a demand charge.
@@ -51,9 +51,10 @@ and the [2023 distribution yearbook](https://cdn.www.gob.pe/uploads/document/fil
 For Pluz and Luz del Sur the prices above confirm the match. `PME` (one schedule, COPAL URCO) is in
 neither list, so it is skipped and reported.
 
-## Adinelsa's prices
+## Adinelsa
 
-Adinelsa's 23 energy prices (2.01 to 2.28 PEN/kWh) are far above those of the other distributors (at
+Adinelsa (`ADIL`) is left out (`WITHHELD` in `map.mjs`) until its current prices are checked against a
+published price list. Its 23 energy prices (2.01 to 2.28 PEN/kWh) are far above those of the other distributors (at
 most 1.33). The file itself explains this by the cost of its networks, which serve rural systems. On
 4 December 2026, for option BT2, which prices energy and networks apart:
 
