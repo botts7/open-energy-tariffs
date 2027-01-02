@@ -1,14 +1,25 @@
 // Indexed tariffs (tariff.kind = "indexed"): the rate of a band can be a formula on a
-// price index that has one value per month or quarter. Index values never live in
-// tariff files: callers pass them in, in the unit of the index, as
-// { [indexId]: { '2027-01': 84.2, '2027-Q1': 91.5 } }.
+// price index that has one value per month, quarter, hour or quarter-hour. Index values
+// never live in tariff files: callers pass them in, in the unit of the index, as
+// { [indexId]: { '2027-01': 84.2, '2027-Q1': 91.5, '2027-01-02T13:15Z': 76.4 } }.
 
 import { coverageIssue, covers, localParts } from './schedule.mjs';
 
-/** The period of `index` that holds a local date: '2027-01' or '2027-Q1'. */
-export function indexPeriod(date, index) {
+const MINUTES = { hour: 60, 'quarter-hour': 15 };
+
+/**
+ * The period of `index` that holds a local date: '2027-01' or '2027-Q1'. An hour or a
+ * quarter-hour needs the instant too, and is named by its start in UTC, such as
+ * '2027-01-02T13:15Z': in October, local 02:00 comes twice.
+ */
+export function indexPeriod(date, index, instant) {
   if (index.period === 'month') return date.slice(0, 7);
   if (index.period === 'quarter') return `${date.slice(0, 4)}-Q${Math.ceil(Number(date.slice(5, 7)) / 3)}`;
+  const length = MINUTES[index.period];
+  if (length) {
+    if (instant === undefined) throw new Error(`indexPeriod: period "${index.period}" needs the instant`);
+    return `${new Date(Math.floor(new Date(instant) / (length * 60000)) * length * 60000).toISOString().slice(0, 16)}Z`;
+  }
   throw new Error(`indexPeriod: unknown period "${index.period}"`);
 }
 
@@ -46,7 +57,7 @@ export function indexedRateAt(entry, indexValues, instant, direction = 'import')
   if (!band.formula) return { band: band.id, rate: band.rate };
 
   const index = tariff.indices.find((i) => i.id === band.formula.index);
-  const period = indexPeriod(local.date, index);
+  const period = indexPeriod(local.date, index, instant);
   const value = indexValues?.[index.id]?.[period];
   if (value === undefined || value === null) return { gap: true, reason: 'missing-index', index: index.id, period };
   if (!Number.isFinite(value)) return { gap: true, reason: 'invalid-index', index: index.id, period, value };

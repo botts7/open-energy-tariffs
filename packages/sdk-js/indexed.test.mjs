@@ -47,7 +47,37 @@ test('the period is the local month or quarter', () => {
   near(indexedRateAt(entry, values, '2026-12-31T12:00:00Z'), 'day', 0.09);
   const quarter = { period: 'quarter' };
   assert.deepEqual(['2027-03-31', '2027-04-01', '2027-09-30', '2027-10-01'].map((d) => indexPeriod(d, quarter)), ['2027-Q1', '2027-Q2', '2027-Q3', '2027-Q4']);
-  assert.throws(() => indexPeriod('2027-01-01', { period: 'hour' }), /unknown period/);
+  assert.throws(() => indexPeriod('2027-01-01', { period: 'day' }), /unknown period/);
+});
+
+// The same plan, with an index that has one value per hour or quarter-hour.
+const spot = (period) => changed((t) => { t.indices[0].period = period; });
+
+test('an hour or a quarter-hour is named by its start in UTC', () => {
+  for (const period of ['hour', 'quarter-hour']) assert.ok(validate(spot(period)), JSON.stringify(validate.errors));
+  const at = (period, instant) => indexPeriod('', { period }, instant);
+  assert.equal(at('hour', '2027-01-12T14:29:59+01:00'), '2027-01-12T13:00Z');
+  assert.equal(at('quarter-hour', '2027-01-12T14:29:59+01:00'), '2027-01-12T13:15Z');
+  assert.equal(at('quarter-hour', new Date('2027-01-12T13:30:00Z')), '2027-01-12T13:30Z');
+  assert.equal(at('quarter-hour', Date.parse('2027-01-01T00:00:00+01:00')), '2026-12-31T23:00Z');
+  assert.throws(() => at('hour'), /needs the instant/);
+});
+
+test('each quarter-hour has its own price, and a missing one is a gap', () => {
+  const prices = { 'example-month': { '2027-01-12T13:00Z': 100, '2027-01-12T13:15Z': -50, '2027-01': 999 } };
+  near(indexedRateAt(spot('quarter-hour'), prices, '2027-01-12T14:14:59+01:00'), 'day', 0.15);
+  near(indexedRateAt(spot('quarter-hour'), prices, '2027-01-12T14:15:00+01:00'), 'day', -0.03);
+  near(indexedRateAt(spot('hour'), prices, '2027-01-12T14:45:00+01:00'), 'day', 0.15);
+  // Neither the previous quarter-hour, nor the hour, nor the month fills it.
+  assert.deepEqual(indexedRateAt(spot('quarter-hour'), prices, '2027-01-12T14:30:00+01:00'),
+    { gap: true, reason: 'missing-index', index: 'example-month', period: '2027-01-12T13:30Z' });
+});
+
+test('local 02:30 comes twice in October, with two prices', () => {
+  const e = changed((t) => { t.indices[0].period = 'quarter-hour'; t.indices.pop(); t.import = t.export; delete t.export; });
+  const prices = { 'example-month': { '2027-10-31T00:30Z': 100, '2027-10-31T01:30Z': 50 } };
+  near(indexedRateAt(e, prices, '2027-10-31T02:30:00+02:00'), 'all', 0.06);
+  near(indexedRateAt(e, prices, '2027-10-31T02:30:00+01:00'), 'all', 0.02);
 });
 
 test('an unknown index value is a gap, never 0 nor the value of another period', () => {
@@ -83,7 +113,7 @@ test('schema: what an indexed plan needs, and what belongs to it only', () => {
     'taxes included': (_, m) => { m.taxBasis = 'included'; },
     'no indices': (t) => delete t.indices,
     'indices on another kind': (t) => { t.kind = 'tou'; },
-    'hourly index': (t) => { t.indices[0].period = 'hour'; },
+    'daily index': (t) => { t.indices[0].period = 'day'; },
     'index values in the file': (t) => { t.indices[0].values = { '2027-01': 100 }; },
     'rate and formula': (t) => { day(t).rate = 0.1; },
     'neither rate nor formula': (t) => delete day(t).formula,

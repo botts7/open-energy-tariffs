@@ -55,10 +55,11 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
 - One plan per file. `meta.id` is unique across the repo; file path mirrors
   country/region/provider/plan.
 - Every band `id` must be referenced by the schedule; leave no time unpainted.
-- Dynamic/wholesale plans (Amber, Tibber, Nord Pool, Octopus Agile) are **not**
-  accepted as presets — they're live-price (see `SOURCES.md`).
-- A price that follows a monthly or quarterly index is stored as its formula
-  (`kind: "indexed"`), never as the price of one period. Don't store index values or
+- Live prices (Amber, Tibber, Nord Pool, Octopus Agile) are **not** accepted as
+  presets (see `SOURCES.md`).
+- A price that follows an index (monthly, quarterly, hourly or quarter-hourly) is stored
+  as its formula (`kind: "indexed"`), never as the price of one period. A plan that needs
+  more than one index per band, a floor, a cap or an extra term is not accepted. Don't store index values or
   forecasts. The formula is before taxes (`meta.taxBasis: "excluded"`).
 - Keep rates in the plan's native currency (`meta.currency`); the display symbol
   is the consuming app's concern.
