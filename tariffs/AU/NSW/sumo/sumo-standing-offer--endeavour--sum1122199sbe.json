@@ -196,12 +196,14 @@
       {
         "id": "general-controlled-load-1-usage",
         "name": "General Controlled Load 1 Usage",
-        "rate": 0.1876
+        "rate": 0.1876,
+        "daily": 0.1262
       },
       {
         "id": "general-controlled-load-2-usage",
         "name": "General Controlled Load 2 Usage",
-        "rate": 0.2007
+        "rate": 0.2007,
+        "daily": 0.1262
       }
     ],
     "validFrom": "2026-11-19"

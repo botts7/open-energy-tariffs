@@ -246,6 +246,75 @@
     "supply": {
       "daily": 1.80928
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.80928
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "non-summer-peak",
+              "name": "Non-summer Peak",
+              "rate": 0.428526,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-Peak",
+              "rate": 0.32446,
+              "role": "offpeak"
+            },
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.11225,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "non-summer-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "shoulder"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },
@@ -254,6 +323,13 @@
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
         "rate": 0.18767
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Guaranteed discount",
+        "percent": 12,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-11-25"

@@ -255,6 +255,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -272,6 +273,15 @@
           "id": "midday-free-power",
           "name": "Midday free power",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.25
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -311,6 +321,114 @@
     "supply": {
       "daily": 1.60363636
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.60363636
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-Peak",
+              "rate": 0.25,
+              "role": "offpeak"
+            },
+            {
+              "id": "midday-free-power",
+              "name": "Midday free power",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.25
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "midday-free-power"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.60363636
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off-Peak",
+              "rate": 0.25,
+              "role": "offpeak"
+            },
+            {
+              "id": "midday-free-power",
+              "name": "Midday free power",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.25
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "midday-free-power"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.029
     },

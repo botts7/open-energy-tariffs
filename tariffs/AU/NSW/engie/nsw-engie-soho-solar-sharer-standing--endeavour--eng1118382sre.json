@@ -160,6 +160,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "summer-peak",
@@ -183,6 +184,15 @@
           "id": "summer-off-peak",
           "name": "Summer Off-Peak",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.1289
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -228,6 +238,91 @@
     "supply": {
       "daily": 1.683
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.683
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "winter-peak",
+              "name": "Winter Peak",
+              "rate": 0.4431,
+              "role": "peak"
+            },
+            {
+              "id": "winter-off-peak",
+              "name": "Winter Off-Peak",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.1289
+                }
+              ],
+              "role": "offpeak"
+            },
+            {
+              "id": "winter-shoulder",
+              "name": "Winter Shoulder",
+              "rate": 0.1289,
+              "role": "shoulder"
+            },
+            {
+              "id": "winter-shoulder-2",
+              "name": "Winter Shoulder",
+              "rate": 0.3411,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "17:00",
+              "to": "19:00",
+              "band": "winter-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "winter-off-peak"
+            },
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "10:00",
+              "band": "winter-shoulder"
+            },
+            {
+              "days": "weekday",
+              "from": "19:00",
+              "to": "09:00",
+              "band": "winter-shoulder-2"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "17:00",
+              "band": "winter-shoulder-2"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "09:00",
+              "band": "winter-shoulder-2"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },

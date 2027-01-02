@@ -252,6 +252,81 @@
     "supply": {
       "daily": 2.345731
     },
+    "seasonal": [
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 2.345731
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "low-season-peak",
+              "name": "Low Season Peak",
+              "rate": 0.45671,
+              "role": "peak"
+            },
+            {
+              "id": "solar-sponge-soak",
+              "name": "Solar Sponge/Soak",
+              "rate": 0.129008,
+              "role": "offpeak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.352644,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "low-season-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "solar-sponge-soak"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "24:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

@@ -287,6 +287,107 @@
     "supply": {
       "daily": 1.60237
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.6023
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-peak",
+              "name": "Time of Use Peak",
+              "rate": 0.5472,
+              "role": "peak"
+            },
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.2185,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "time-of-use-peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "time-of-use-off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.6023
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.2185,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.6023
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.2185,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.08
     },

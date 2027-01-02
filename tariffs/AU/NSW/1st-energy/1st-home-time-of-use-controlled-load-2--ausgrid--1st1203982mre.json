@@ -287,6 +287,82 @@
     "supply": {
       "daily": 1.523
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.523
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.519,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.207,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.523
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.519,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.207,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },
@@ -294,7 +370,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.198
+        "rate": 0.198,
+        "daily": 0.077
       }
     ],
     "validFrom": "2026-10-14"

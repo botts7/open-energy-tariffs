@@ -49,18 +49,8 @@ OET.hourlyRates = function (tariff) {
 
 // Estimate annual cost (currency major units). usage may include exportKwh.
 OET.estimateAnnualCost = function (tariff, usage) {
-  if (!OET.canEstimate(tariff) || !usage) return null;
-  const r = OET.hourlyRates(tariff);
-  let energy = 0;
-  for (let h = 0; h < 24; h++) {
-    energy += (usage.weekday[h] || 0) * r.weekday[h] * WEEKDAY_DAYS
-      + (usage.weekend[h] || 0) * r.weekend[h] * WEEKEND_DAYS;
-  }
-  const supply = (r.supplyDaily || 0) * 365;
-  let credit = 0;
-  if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') credit = usage.exportKwh * tariff.export.flatRate;
-  const demand = OET.demandCost(tariff, usage);
-  return energy + supply + (demand ? demand.total : 0) - credit;
+  const b = OET.costBreakdown(tariff, usage);
+  return b ? b.total : null;
 };
 
 // --- Demand charges ---------------------------------------------------------
@@ -176,24 +166,95 @@ OET.bandHours = function (tariff) {
   return { weekday: fill(halves.weekday), weekend: fill(halves.weekend), rateById, nameById };
 };
 
-// Detailed annual breakdown for a usage profile: per-band {kWh, cost}, supply,
-// export credit, and the net total. -> { total, energy, supply, exportCredit,
-// exportKwh, annualKwh, bands:[{name,rate,kwh,cost}] }.
+// A list of thousands of plans is priced again on every change of a filter, so what depends
+// on the tariff alone is worked out once.
+const partsCache = new WeakMap();
+function partsOf(tariff) {
+  let parts = partsCache.get(tariff);
+  if (!parts) partsCache.set(tariff, parts = seasonsOf(tariff).map(({ days, tariff: t }) => ({ days, daily: t.supply ? t.supply.daily || 0 : 0, halves: OET.bandHours(t), steps: stepsOf(t.import || {}) })));
+  return parts;
+}
+
+// The year split into parts with one price each -> [{ days, tariff }]. Days that no
+// seasonal part covers have the tariff's own prices.
+function seasonsOf(tariff) {
+  if (!tariff.seasonal) return [{ days: 365, tariff }];
+  const dayOfYear = (md) => Math.round((Date.UTC(2026, Number(md.slice(0, 2)) - 1, Math.min(Number(md.slice(3)), md.slice(0, 2) === '02' ? 28 : 31)) - Date.UTC(2026, 0, 1)) / 864e5);
+  const count = tariff.seasonal.map(() => 0);
+  let rest = 0;
+  for (let d = 0; d < 365; d++) {
+    const i = tariff.seasonal.findIndex((s) => { const from = dayOfYear(s.from), to = dayOfYear(s.to); return from <= to ? d >= from && d <= to : d >= from || d <= to; });
+    if (i === -1) rest++; else count[i]++;
+  }
+  const parts = tariff.seasonal.map((s, i) => ({ days: count[i], tariff: { kind: s.import.bands ? 'tou' : 'flat', supply: s.supply || tariff.supply, import: s.import } }));
+  return [{ days: rest, tariff }, ...parts].filter((p) => p.days);
+}
+
+// Step prices by band id ('flat' without bands), and the days after which the count restarts.
+function stepsOf(imp) {
+  const byBand = {};
+  if (imp.bands) { for (const b of imp.bands) if (b.tiers) byBand[b.id] = b.tiers; } else if (imp.tiers) byBand.flat = imp.tiers;
+  return { byBand, days: { month: 365 / 12, quarter: 365 / 4, year: 365 }[imp.tierPeriod] || 1 };
+}
+
+// kWh in one period -> the share of it that each step prices.
+function splitSteps(tiers, kwh) {
+  if (!(kwh > 0)) return [];
+  let from = 0;
+  return tiers.map((t) => {
+    const to = t.upTo == null ? Infinity : t.upTo, part = Math.max(0, Math.min(kwh, to) - from);
+    from = to;
+    return { rate: t.rate, share: part / kwh };
+  }).filter((p) => p.share);
+}
+
+// Average kWh per day that a profile puts in one band.
+function averagePerDay(usage, halves, id) {
+  let sum = 0;
+  for (let i = 0; i < 48; i++) {
+    if (halves.weekday[i] === id) sum += (usage.weekday[i >> 1] || 0) / 2 * WEEKDAY_DAYS;
+    if (halves.weekend[i] === id) sum += (usage.weekend[i >> 1] || 0) / 2 * WEEKEND_DAYS;
+  }
+  return sum / 365;
+}
+
+// Detailed annual breakdown for a usage profile, counting every season, step price, discount
+// and fee. -> { total, energy, supply, demand, discount, fees, exportCredit, exportKwh,
+// annualKwh, bands:[{name,rate,kwh,cost}] }. discount is what comes off. bands holds one row
+// per band and rate.
 OET.costBreakdown = function (tariff, usage) {
   if (!OET.canEstimate(tariff) || !usage) return null;
-  const bh = OET.bandHours(tariff);
-  const WD = 261, WE = 104;
-  const acc = {};
-  let energy = 0;
-  const addb = (band, kwh) => { const rate = bh.rateById[band] != null ? bh.rateById[band] : 0; (acc[band] = acc[band] || { kwh: 0, cost: 0 }); acc[band].kwh += kwh; acc[band].cost += kwh * rate; energy += kwh * rate; };
-  for (let i = 0; i < 48; i++) { const h = i >> 1; addb(bh.weekday[i], (usage.weekday[h] || 0) / 2 * WD); addb(bh.weekend[i], (usage.weekend[h] || 0) / 2 * WE); }
-  const supply = (tariff.supply ? tariff.supply.daily || 0 : 0) * 365;
+  const rows = new Map();
+  let energy = 0, supply = 0, annualKwh = 0;
+  const add = (name, rate, kwh) => {
+    if (!kwh) return;
+    const key = name + '|' + rate, row = rows.get(key) || { name, rate, kwh: 0, cost: 0 };
+    row.kwh += kwh; row.cost += kwh * rate; rows.set(key, row);
+    energy += kwh * rate; annualKwh += kwh;
+  };
+  for (const { days, daily, halves, steps } of partsOf(tariff)) {
+    supply += daily * days;
+    for (const [kind, share] of [['weekday', WEEKDAY_DAYS / 365], ['weekend', WEEKEND_DAYS / 365]]) {
+      const perDay = {};
+      for (let i = 0; i < 48; i++) perDay[halves[kind][i]] = (perDay[halves[kind][i]] || 0) + (usage[kind][i >> 1] || 0) / 2;
+      for (const id of Object.keys(perDay)) {
+        const name = halves.nameById[id] || id, n = days * share;
+        if (!steps.byBand[id]) { add(name, halves.rateById[id] != null ? halves.rateById[id] : 0, perDay[id] * n); continue; }
+        // Steps of a day count each day's own use; longer ones count the average over the period.
+        const kwh = steps.days === 1 ? perDay[id] : averagePerDay(usage, halves, id) * steps.days;
+        const total = perDay[id] * n;
+        for (const part of splitSteps(steps.byBand[id], kwh)) add(name, part.rate, total * part.share);
+      }
+    }
+  }
+  const off = { bill: energy + supply, usage: energy, supply };
+  const discount = (tariff.discounts || []).reduce((sum, d) => sum + (off[d.on] || 0) * d.percent / 100, 0);
+  const fees = (tariff.fees || []).reduce((sum, f) => sum + f.perYear, 0);
   let exportCredit = 0;
   if (usage.exportKwh && tariff.export && typeof tariff.export.flatRate === 'number') exportCredit = usage.exportKwh * tariff.export.flatRate;
-  const bands = Object.keys(acc).map((id) => ({ name: bh.nameById[id] || id, rate: bh.rateById[id], kwh: acc[id].kwh, cost: acc[id].cost })).sort((a, b) => b.cost - a.cost);
-  const annualKwh = bands.reduce((s, b) => s + b.kwh, 0);
   const demand = OET.demandCost(tariff, usage);
-  return { total: energy + supply + (demand ? demand.total : 0) - exportCredit, energy, supply, demand, exportCredit, exportKwh: usage.exportKwh || 0, annualKwh, bands };
+  const bands = [...rows.values()].sort((a, b) => b.cost - a.cost);
+  return { total: energy + supply + (demand ? demand.total : 0) + fees - discount - exportCredit, energy, supply, demand, discount, fees, exportCredit, exportKwh: usage.exportKwh || 0, annualKwh, bands };
 };
 
 // Per-day load shapes (relative weights, 24h). Scaled to the user's annual kWh.
@@ -344,6 +405,11 @@ function averageDay(parsed) {
 // their data's period, then annualise. -> { periodCost, annual, days }.
 OET.estimateFromIntervals = function (tariff, parsed) {
   if (!OET.canEstimate(tariff) || !parsed || !parsed.intervals.length) return null;
+  // Readings keep no date, so seasons, steps and discounts are priced from the average day.
+  if (tariff.seasonal || tariff.discounts || tariff.fees || stepsOf(tariff.import || {}).byBand.flat || (tariff.import.bands || []).some((b) => b.tiers)) {
+    const annual = OET.estimateAnnualCost(tariff, averageDay(parsed));
+    return { periodCost: annual * parsed.days / 365, annual, days: parsed.days };
+  }
   const r = OET.hourlyRates(tariff);
   let energy = 0;
   for (const iv of parsed.intervals) energy += iv.kwh * (iv.we ? r.weekend : r.weekday)[iv.hour];

@@ -328,6 +328,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -345,6 +346,15 @@
           "id": "midday-load",
           "name": "Midday Load",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.25087
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -397,12 +407,14 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
-        "rate": 0.1808
+        "rate": 0.1808,
+        "daily": 0.1423
       },
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.2179
+        "rate": 0.2179,
+        "daily": 0.1423
       }
     ],
     "validFrom": "2026-09-01"

@@ -203,6 +203,75 @@
     "supply": {
       "daily": 1.672193
     },
+    "seasonal": [
+      {
+        "from": "10-04",
+        "to": "04-04",
+        "supply": {
+          "daily": 1.672193
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "tariff-94-peak",
+              "name": "Tariff 94 Peak",
+              "rate": 0.272229,
+              "role": "peak"
+            },
+            {
+              "id": "tariff-94-off-peak",
+              "name": "Tariff 94 Off Peak",
+              "rate": 0.115091,
+              "role": "offpeak"
+            },
+            {
+              "id": "tariff-94-shoulder-rate",
+              "name": "Tariff 94 Shoulder Rate",
+              "rate": 0.196763,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "08:00",
+              "to": "23:00",
+              "band": "tariff-94-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "08:00",
+              "band": "tariff-94-off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "23:00",
+              "to": "24:00",
+              "band": "tariff-94-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "08:00",
+              "band": "tariff-94-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "23:00",
+              "to": "24:00",
+              "band": "tariff-94-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "08:00",
+              "to": "23:00",
+              "band": "tariff-94-shoulder-rate"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.11
     },
@@ -210,7 +279,8 @@
       {
         "id": "tariff-63",
         "name": "Tariff 63",
-        "rate": 0.126195
+        "rate": 0.126195,
+        "daily": 0.210298
       }
     ],
     "validFrom": "2026-07-14"

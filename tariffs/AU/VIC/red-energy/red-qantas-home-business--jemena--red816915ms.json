@@ -91,17 +91,36 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
           "name": "PEAK",
           "rate": 0.2731,
+          "tiers": [
+            {
+              "upTo": 13.7,
+              "rate": 0.2731
+            },
+            {
+              "rate": 0.2685
+            }
+          ],
           "role": "peak"
         },
         {
           "id": "off-peak",
           "name": "OFF PEAK",
           "rate": 0.1566,
+          "tiers": [
+            {
+              "upTo": 13.7,
+              "rate": 0.1566
+            },
+            {
+              "rate": 0.1519
+            }
+          ],
           "role": "offpeak"
         }
       ],

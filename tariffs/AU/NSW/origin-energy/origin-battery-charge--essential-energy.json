@@ -401,12 +401,14 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled load 1",
-        "rate": 0.1943571
+        "rate": 0.1943571,
+        "daily": 0.1530347
       },
       {
         "id": "controlled-load-2",
         "name": "Controlled load 2",
-        "rate": 0.2343357
+        "rate": 0.2343357,
+        "daily": 0.1530347
       }
     ],
     "validFrom": "2026-10-27"

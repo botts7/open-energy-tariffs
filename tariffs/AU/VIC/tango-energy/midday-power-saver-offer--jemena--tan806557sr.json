@@ -91,6 +91,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -108,6 +109,15 @@
           "id": "midday-power-saver",
           "name": "Midday Power Saver",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.13
+            }
+          ],
           "role": "offpeak"
         },
         {

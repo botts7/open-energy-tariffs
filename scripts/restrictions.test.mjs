@@ -29,7 +29,7 @@ test('a condition carries what its type needs', () => {
 function load(document, ...extra) {
   const ctx = vm.createContext({ console, document });
   ctx.window = ctx;
-  for (const f of ['data', 'fx', 'income', 'cost', 'demand', 'daytype', 'indexed', 'ranking', 'baseline', 'baseline-logic', ...extra])
+  for (const f of ['data', 'fx', 'income', 'cost', 'demand', 'charges', 'daytype', 'indexed', 'ranking', 'baseline', 'baseline-logic', ...extra])
     vm.runInContext(read(`../map/${f}.js`), ctx);
   return ctx.OET;
 }

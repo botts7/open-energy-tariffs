@@ -223,7 +223,8 @@
       {
         "id": "single-rate-controlled-load",
         "name": "Single Rate Controlled Load",
-        "rate": 0.162432
+        "rate": 0.162432,
+        "daily": 0.126298
       }
     ],
     "validFrom": "2026-10-01"

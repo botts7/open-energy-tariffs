@@ -287,6 +287,82 @@
     "supply": {
       "daily": 0.932397
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 0.932397
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.216621,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.216621,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 0.932397
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.216621,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.216621,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },
@@ -294,7 +370,8 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
-        "rate": 0.190769
+        "rate": 0.190769,
+        "daily": 0.016045
       }
     ],
     "validFrom": "2026-11-11"

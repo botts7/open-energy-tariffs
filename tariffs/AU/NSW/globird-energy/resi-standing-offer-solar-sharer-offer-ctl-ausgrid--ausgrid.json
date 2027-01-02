@@ -255,6 +255,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak-usage",
@@ -272,6 +273,15 @@
           "id": "solar-share-free",
           "name": "Solar Share Free",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250543
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -311,6 +321,114 @@
     "supply": {
       "daily": 1.603733
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.603733
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "off-peak-usage",
+              "name": "Off Peak Usage",
+              "rate": 0.250543,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-share-free",
+              "name": "Solar Share Free",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250543
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "solar-share-free"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.603733
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "off-peak-usage",
+              "name": "Off Peak Usage",
+              "rate": 0.250543,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-share-free",
+              "name": "Solar Share Free",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.250543
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "24:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "off-peak-usage"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "solar-share-free"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },
@@ -318,7 +436,8 @@
       {
         "id": "controlled-load",
         "name": "Controlled Load",
-        "rate": 0.17554
+        "rate": 0.17554,
+        "daily": 0.043011
       }
     ],
     "validFrom": "2026-07-03"

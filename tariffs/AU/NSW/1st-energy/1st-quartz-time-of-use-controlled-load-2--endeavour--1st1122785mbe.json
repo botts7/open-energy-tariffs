@@ -240,6 +240,69 @@
     "supply": {
       "daily": 2.175
     },
+    "seasonal": [
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 2.175
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "summer-peak",
+              "name": "Summer Peak",
+              "rate": 0.442,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.345,
+              "role": "offpeak"
+            },
+            {
+              "id": "solar-soak",
+              "name": "Solar Soak",
+              "rate": 0.126,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "summer-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "14:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "14:00",
+              "to": "10:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "10:00",
+              "to": "14:00",
+              "band": "solar-soak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },
@@ -247,7 +310,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.2
+        "rate": 0.2,
+        "daily": 0.123
       }
     ],
     "validFrom": "2026-07-01"

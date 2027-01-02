@@ -391,7 +391,8 @@
       {
         "id": "general-controlled-load-2-usage",
         "name": "General Controlled Load 2 Usage",
-        "rate": 0.207
+        "rate": 0.207,
+        "daily": 0.1305
       }
     ],
     "demand": [

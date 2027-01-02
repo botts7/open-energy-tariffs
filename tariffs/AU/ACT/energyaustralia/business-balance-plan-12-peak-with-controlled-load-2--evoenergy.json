@@ -55,7 +55,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.41554
+      "flatRate": 0.41554,
+      "tiers": [
+        {
+          "upTo": 330,
+          "rate": 0.41554
+        },
+        {
+          "rate": 0.45385
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.609
@@ -68,6 +78,13 @@
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
         "rate": 0.2526
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount",
+        "percent": 5,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-10-01"

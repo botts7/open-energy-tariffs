@@ -360,7 +360,8 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled load 1",
-        "rate": 0.1808
+        "rate": 0.1808,
+        "daily": 0.14236
       },
       {
         "id": "controlled-load-2",

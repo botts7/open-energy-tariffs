@@ -362,6 +362,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "time-of-use-peak",
@@ -379,6 +380,15 @@
           "id": "time-of-use-shoulder",
           "name": "Time of Use Shoulder",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.178756
+            }
+          ],
           "role": "shoulder"
         },
         {

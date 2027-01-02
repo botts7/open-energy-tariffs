@@ -411,6 +411,51 @@
     "supply": {
       "daily": 1.6871
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.6871
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "winter-off-peak",
+              "name": "Winter Off Peak",
+              "rate": 0.3202,
+              "role": "offpeak"
+            },
+            {
+              "id": "winter-shoulder",
+              "name": "Winter Shoulder",
+              "rate": 0.3965,
+              "role": "shoulder"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "08:00",
+              "band": "winter-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "winter-off-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "08:00",
+              "to": "20:00",
+              "band": "winter-shoulder"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

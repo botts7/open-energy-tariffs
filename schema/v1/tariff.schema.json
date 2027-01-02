@@ -206,6 +206,7 @@
               "id": { "type": "string" },
               "name": { "type": "string" },
               "rate": { "type": "number", "minimum": 0 },
+              "daily": { "type": "number", "exclusiveMinimum": 0, "description": "Extra daily charge for this circuit, on top of supply." },
               "schedule": { "type": "array", "items": { "$ref": "#/$defs/interval" } }
             }
           }
@@ -222,6 +223,51 @@
               "name": { "type": "string" },
               "from": { "type": "integer", "minimum": 0, "maximum": 11 },
               "to": { "type": "integer", "minimum": 0, "maximum": 11 }
+            }
+          }
+        },
+        "seasonal": {
+          "type": "array",
+          "minItems": 1,
+          "description": "kind=flat or tou: parts of the year with their own prices or hours. On days from..to (every year, both included) supply and import here replace the ones above, which apply on all other days. Use seasons and seasonRates instead when only the rates differ. A client that ignores this prices the whole year at the rates above.",
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "import"],
+            "additionalProperties": false,
+            "properties": {
+              "from": { "$ref": "#/$defs/monthDay" },
+              "to": { "$ref": "#/$defs/monthDay" },
+              "supply": { "$ref": "#/properties/tariff/properties/supply" },
+              "import": { "$ref": "#/$defs/rateStructure" }
+            }
+          }
+        },
+        "discounts": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Discounts every customer on the plan gets, without a condition such as paying on time. The rates and charges in this tariff are BEFORE these discounts. They add up.",
+          "items": {
+            "type": "object",
+            "required": ["percent", "on"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string", "description": "Source-native display label." },
+              "percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 },
+              "on": { "type": "string", "enum": ["bill", "usage", "supply"], "description": "bill: energy and daily charges. usage: energy only. supply: daily charges only. Never demand charges or the feed-in credit." }
+            }
+          }
+        },
+        "fees": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Fixed fees every customer on the plan pays, such as a membership. Not fees for an event (connection, late payment).",
+          "items": {
+            "type": "object",
+            "required": ["name", "perYear"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string" },
+              "perYear": { "type": "number", "exclusiveMinimum": 0, "description": "Native unit per year, on the same tax basis as the rates." }
             }
           }
         },
@@ -354,12 +400,29 @@
   },
 
   "$defs": {
+    "monthDay": { "type": "string", "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$", "description": "MM-DD. A from later than its to wraps the year." },
+    "tiers": {
+      "type": "array",
+      "minItems": 2,
+      "description": "Step prices: the first kWh of each tierPeriod cost the first rate, and so on. upTo is the cumulative kWh at which a step ends; the last step has none. rate (or flatRate) repeats the first step.",
+      "items": {
+        "type": "object",
+        "required": ["rate"],
+        "additionalProperties": false,
+        "properties": {
+          "upTo": { "type": ["number", "null"], "description": "Upper kWh bound of this tier; null or absent = unbounded top tier." },
+          "rate": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
     "rateStructure": {
       "type": "object",
       "description": "A buy (import) or sell (export) structure: flat rate, or bands painted by an interval schedule.",
       "additionalProperties": false,
       "properties": {
         "flatRate": { "type": "number", "minimum": 0, "description": "Single per-unit rate (used when kind=flat, or a flat export rate)." },
+        "tiers": { "$ref": "#/$defs/tiers" },
+        "tierPeriod": { "type": "string", "enum": ["day", "month", "quarter", "year"], "default": "day", "description": "How often the kWh count of tiers starts again, for the tiers here and in bands. A band counts only its own kWh." },
         "bands": {
           "type": "array",
           "description": "Named rate bands referenced by the schedule.",
@@ -394,19 +457,7 @@
                 "description": "Per-season override rates keyed by season id.",
                 "additionalProperties": { "type": "number", "minimum": 0 }
               },
-              "tiers": {
-                "type": "array",
-                "description": "RESERVED (v1.1): stepped/block rates by cumulative usage.",
-                "items": {
-                  "type": "object",
-                  "required": ["rate"],
-                  "additionalProperties": false,
-                  "properties": {
-                    "upTo": { "type": ["number", "null"], "description": "Upper kWh bound of this tier; null = unbounded top tier." },
-                    "rate": { "type": "number", "minimum": 0 }
-                  }
-                }
-              }
+              "tiers": { "$ref": "#/$defs/tiers" }
             }
           }
         },

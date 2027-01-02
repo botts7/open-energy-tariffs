@@ -370,6 +370,13 @@
     "export": {
       "flatRate": 0.03
     },
+    "discounts": [
+      {
+        "name": "Guaranteed Discount on total usages",
+        "percent": 15,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-07-24"
   }
 }

@@ -230,7 +230,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.28
+      "flatRate": 0.28,
+      "tiers": [
+        {
+          "upTo": 25,
+          "rate": 0.28
+        },
+        {
+          "rate": 0.296
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.43

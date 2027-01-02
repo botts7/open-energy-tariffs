@@ -305,6 +305,82 @@
     "supply": {
       "daily": 1.6037
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 1.6037
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off peak",
+              "rate": 0.2505,
+              "role": "offpeak"
+            },
+            {
+              "id": "3-hour-free-usage-period",
+              "name": "3-hour free usage period",
+              "rate": 0,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "3-hour-free-usage-period"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.6037
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "off-peak",
+              "name": "Off peak",
+              "rate": 0.2505,
+              "role": "offpeak"
+            },
+            {
+              "id": "3-hour-free-usage-period",
+              "name": "3-hour free usage period",
+              "rate": 0,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "11:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "3-hour-free-usage-period"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.03
     },
@@ -312,7 +388,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled load 2",
-        "rate": 0.20913
+        "rate": 0.20913,
+        "daily": 0.08071
       }
     ],
     "validFrom": "2026-10-01"

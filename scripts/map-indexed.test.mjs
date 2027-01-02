@@ -9,7 +9,7 @@ const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 function load({ fetch, document, extra = [] } = {}) {
   const ctx = vm.createContext({ fetch, document, console });
   ctx.window = ctx;
-  for (const f of ['data', 'fx', 'income', 'cost', 'demand', 'daytype', 'indexed', 'ranking', 'baseline', 'baseline-logic', ...extra])
+  for (const f of ['data', 'fx', 'income', 'cost', 'demand', 'charges', 'daytype', 'indexed', 'ranking', 'baseline', 'baseline-logic', ...extra])
     vm.runInContext(read(`map/${f}.js`), ctx);
   return ctx.OET;
 }

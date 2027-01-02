@@ -318,7 +318,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled load 2",
-        "rate": 0.1924
+        "rate": 0.1924,
+        "daily": 0.0743
       }
     ],
     "demand": [

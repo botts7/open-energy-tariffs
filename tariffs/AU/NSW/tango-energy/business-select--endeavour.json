@@ -222,6 +222,51 @@
     "supply": {
       "daily": 1.57
     },
+    "seasonal": [
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.57
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "high-season-peak",
+              "name": "High Season Peak",
+              "rate": 0.515,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.3455,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "16:00",
+              "to": "20:00",
+              "band": "high-season-peak"
+            },
+            {
+              "days": "weekday",
+              "from": "20:00",
+              "to": "16:00",
+              "band": "off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },

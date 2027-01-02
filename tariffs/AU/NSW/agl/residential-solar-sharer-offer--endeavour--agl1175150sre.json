@@ -179,6 +179,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "time-of-use-peak",
@@ -196,6 +197,15 @@
           "id": "time-of-use-shoulder",
           "name": "Time of Use Shoulder",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.128971
+            }
+          ],
           "role": "shoulder"
         },
         {
@@ -251,12 +261,14 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
-        "rate": 0.18767
+        "rate": 0.18767,
+        "daily": 0.126298
       },
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.200682
+        "rate": 0.200682,
+        "daily": 0.126298
       }
     ],
     "validFrom": "2026-12-09"

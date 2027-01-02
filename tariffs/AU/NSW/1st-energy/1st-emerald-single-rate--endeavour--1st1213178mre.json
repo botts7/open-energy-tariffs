@@ -192,6 +192,13 @@
     "export": {
       "flatRate": 0.01
     },
+    "discounts": [
+      {
+        "name": "Guaranteed discount off usage and supply charges",
+        "percent": 4,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-10-26"
   }
 }

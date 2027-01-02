@@ -267,7 +267,8 @@
       {
         "id": "general-controlled-load-2-usage",
         "name": "General Controlled Load 2 Usage",
-        "rate": 0.2091
+        "rate": 0.2091,
+        "daily": 0.0807
       }
     ],
     "validFrom": "2026-11-19"
