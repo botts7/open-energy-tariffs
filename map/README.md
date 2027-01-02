@@ -31,6 +31,7 @@ just open it or serve the folder.
 | `render.js` | draw **areas** (exact polygon if bundled, else Voronoi-from-postcodes, else circle) coloured by rate; canvas renderer; exposes `PLANS`/`focusPlan`/`applyPlanFilter` |
 | `sidebar.js` | browse + filter plans (country / source / provider / price / text); list drives the map; click a plan to zoom; **"compare to my usage"** ranks plans by estimated annual cost |
 | `cost.js` | cost engine (browser mirror of `packages/sdk-js/cost.mjs`): `hourlyRates`, `usageFromAnnual`, `parseUsageCsv`, `estimateAnnualCost` |
+| `usage-file.js` | reads an uploaded usage file (NEM12, one row per day, one row per reading) into an average day; refuses unclear files |
 | `daytype.js` | day-type plans (e.g. EDF Tempo): loads their separate bundle, prices per day type; no annual estimate |
 | `bill-pdf.js` | best-effort bill-PDF parser (lazy-loads pdf.js) → extracts total kWh to pre-fill usage |
 | `world-countries.js` / `provinces.js` | country + province polygons (Natural Earth, public domain) for national plans |
