@@ -233,6 +233,7 @@ export function mapPlanDetail(detail, opts = {}) {
     currency: 'AUD',
     // The Consumer Data Standards define every price read here as exclusive of GST.
     taxBasis: 'excluded',
+    ...(auDate(plan.effectiveTo) ? { availableUntil: auDate(plan.effectiveTo) } : {}),
     unit: 'kWh',
     timezone: stateTz(region),
     source: 'cdr',

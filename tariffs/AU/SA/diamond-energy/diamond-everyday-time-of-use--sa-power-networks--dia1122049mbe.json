@@ -11,6 +11,7 @@
     "customerType": "business",
     "currency": "AUD",
     "taxBasis": "excluded",
+    "availableUntil": "2027-07-01",
     "unit": "kWh",
     "timezone": "Australia/Adelaide",
     "source": "cdr",

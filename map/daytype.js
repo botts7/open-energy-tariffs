@@ -106,11 +106,11 @@ window.OET = window.OET || {};
     };
     let id = null, min = Infinity;
     for (const r of recs) {
-      if (OET.isPartialPrice(r) || OET.isRestricted(r) || OET.isDynamic(r) || OET.isDayType(r.tariff)) continue;
+      if (OET.isPartialPrice(r) || OET.isRestricted(r) || OET.hasEnded(r) || OET.isDynamic(r) || OET.isDayType(r.tariff)) continue;
       const c = usdCost(r, r.tariff);
       if (c < min) { min = c; id = r.id; }
     }
-    const rivals = id == null ? [] : recs.filter((r) => OET.isDayType(r.tariff) && !OET.isPartialPrice(r) && !OET.isRestricted(r) && usdCost(r, OET.dayTypeFloor(r.tariff)) < min);
+    const rivals = id == null ? [] : recs.filter((r) => OET.isDayType(r.tariff) && !OET.isPartialPrice(r) && !OET.isRestricted(r) && !OET.hasEnded(r) && usdCost(r, OET.dayTypeFloor(r.tariff)) < min);
     return { id: rivals.length ? null : id, rivals };
   };
   OET.rivalsText = (n) => `No plan is marked cheapest: ${n} day-type plan${n === 1 ? '' : 's'} (such as Tempo) could cost less, depending on the type of each day.`;
