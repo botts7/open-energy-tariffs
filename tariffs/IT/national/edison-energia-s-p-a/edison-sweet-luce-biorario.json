@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "it-edison-energia-s-p-a-edison-sweet-luce-biorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Edison Energia S.p.A.",
+    "plan": "Edison Sweet Luce (biorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000190ESFFL41XXLECHOX001X41XXXX5",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-24 to 2027-01-06. The seller may set other conditions. Contract length stated by the seller: 24 months. The seller also lists discounts or bonuses, which are not included. The seller also lists additional products or services, which are not included. On Italian national public holidays the whole day is charged at the F23 price, which the schedule cannot express.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "tou",
+    "validFrom": "2026-12-24",
+    "supply": {
+      "daily": 0.32876712
+    },
+    "import": {
+      "bands": [
+        {
+          "id": "f1",
+          "name": "F1",
+          "rate": 0.2168,
+          "role": "peak"
+        },
+        {
+          "id": "f23",
+          "name": "F23",
+          "rate": 0.2127,
+          "role": "offpeak"
+        }
+      ],
+      "schedule": [
+        {
+          "days": "weekday",
+          "from": "08:00",
+          "to": "19:00",
+          "band": "f1"
+        },
+        {
+          "days": "weekday",
+          "from": "00:00",
+          "to": "08:00",
+          "band": "f23"
+        },
+        {
+          "days": "weekday",
+          "from": "19:00",
+          "to": "24:00",
+          "band": "f23"
+        },
+        {
+          "days": "weekend",
+          "from": "00:00",
+          "to": "24:00",
+          "band": "f23"
+        }
+      ]
+    }
+  }
+}

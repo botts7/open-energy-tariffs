@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "it-alleanza-luce-gas-s-p-a-in-breve-alg-s-p-a-coop-accendi-fix-36-mesi-monorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "ALLEANZA LUCE&GAS S.p.A. - in breve ALG S.p.A.",
+    "plan": "Coop Accendi Fix 36 mesi (monorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "membership",
+        "description": "Offerta riservata ai Soci Coop Alleanza 3.0, Soci Coop Reno e Soci Mastercoop Puglia."
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "023912ESFML01XXY2701CAFIX36FFMOM",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2027-01-01 to 2027-01-15. The seller may set other conditions. Contract length stated by the seller: 36 months. Who can take it, all conditions together: \"Offerta riservata ai Soci Coop Alleanza 3.0, Soci Coop Reno e Soci Mastercoop Puglia\". The seller also lists discounts or bonuses, which are not included.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2027-01-01",
+    "supply": {
+      "daily": 0.42739726
+    },
+    "import": {
+      "flatRate": 0.196
+    }
+  }
+}

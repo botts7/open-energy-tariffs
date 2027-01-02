@@ -1,7 +1,7 @@
 // Pure mapping: Portale Offerte free-market offers -> canonical v1 entries (Italy).
 //
 // Only fixed-price offers for homes, sold nationwide, whose price is fully described by codes
-// the operator documents (README.md). Everything else is left out and counted by reason.
+// the operator documents (README.md). Limits on who can take one go to meta.restrictions. Everything else is left out and counted by reason.
 //
 // Price scope: the seller's own components. Dispatching, network and system charges, excise
 // and VAT are set by others and are not in these entries.
@@ -44,18 +44,52 @@ const BAND_TYPES = {
 const UNIT = { '01': '01', '02': '03', '04': '03', '06': '03' };
 const ENERGY = new Set(['04', '06']); // energy, and energy from renewable sources
 
-// Conditions that sellers state only in the offer's name or description, while the fields say nothing.
-// Such an offer would be stored with a wrong price, or as open to everyone.
-const IN_NAME = [
-  [/\d\s*[km]wh\b/i, 'the name states a level of consumption'],
-  [/second[ae] cas[ae]/i, 'the name says it is for second homes'],
-];
-const IN_TEXT = [
+// What sellers state only in the offer's name or description, while the price fields say otherwise.
+// Such an offer would be stored with a wrong price.
+const WRONG_PRICE = [
   [/\bgratis\b|pari a 0 ?€ ?\/ ?kWh/i, 'the text announces free energy that the prices do not show'],
-  [/riservat[ao] ai soci|aderi(re|scono) alla fondazione/i, 'the text reserves it for members'],
-  [/che acquistano|prevede l['’]acquisto|riservat[ao] ai clienti che sottoscrivono contestualmente/i, 'the text requires buying another product'],
-  [/destinat[ao] ai clienti che desiderano rinegoziare|esclusivamente per nuova attivazione/i, 'the text limits it to some customers of the seller or to new connections'],
+  [/rata fissa mensile comprensiva di tutte le voci/i, 'the text announces one monthly payment that covers everything, taxes included'],
 ];
+
+/** The sentence of a text that a pattern matches, in the seller's words. */
+const sentence = (text, re) => text.split(/(?<=[a-zà-ù0-9)][.;])\s*(?=[A-ZÀ-Ù])/).find((s) => re.test(s))?.trim();
+const MEMBERS = /riservat[ao] ai soci|aderi(re|scono) alla fondazione/i;
+const PURCHASE = /clienti domestici che acquistano|prevede l['’]acquisto|e' subordinata alla condizione|riservat[ao] ai clienti che sottoscrivono contestualmente/i;
+const NEW = /(riservat[ao]|rivolt[ao]|dedicat[ao]) (solamente |esclusivamente )?ai? nuovi clienti|riservat[ao] a clienti che non sono già/i;
+const EXISTING_TOO = /già clienti (finali|vivi)[^.]*(trasferiscono|rinegozia)|clienti vivi energia che desiderano/i;
+
+/**
+ * Who can take an offer (meta.restrictions): from its fields, and from what sellers state only in
+ * the name or the description. Conditions anybody can meet, such as paying by direct debit, are left out.
+ */
+function restrictions(offer, name) {
+  const text = (at(offer, 'DettaglioOfferta', 'DESCRIZIONE')[0] ?? '').replace(/\s+/g, ' ').trim();
+  const list = [], add = (type, more) => list.push({ type, ...more });
+  const quote = (type, re) => { if (re.test(text)) add(type, { description: sentence(text, re) }); };
+  if (/esclusivamente per nuova attivazione/i.test(text)) quote('other', /esclusivamente per nuova attivazione/i);
+  else if (/destinat[ao] ai clienti che desiderano rinegoziare/i.test(text)) add('existing-customer');
+  else if (NEW.test(text) && !EXISTING_TOO.test(text)) add('new-customer');
+  quote('membership', MEMBERS);
+  quote('other-purchase', PURCHASE);
+  if (at(offer, 'DettaglioOfferta', 'OFFERTA_SINGOLA')[0] !== 'SI')
+    add('other-purchase', { description: 'Another offer of the same seller, often gas: this one is not sold on its own' });
+  const inName = /\bmax (\d+) ?mwh\/anno/i.exec(name);
+  if (!inName && /\d\s*[km]wh\b/i.test(name)) skip('the name states a level of consumption, without saying what it limits');
+  const min = limit(offer, 'CONSUMO_MIN'), max = limit(offer, 'CONSUMO_MAX') || (inName ? inName[1] * 1000 : 0);
+  if (min) add('min-consumption', { value: min, unit: 'kWh/year' });
+  if (max) add('max-consumption', { value: max, unit: 'kWh/year' });
+  const inText = /potenza (?:impegnata|contrattuale) (?:massima entro|non superiore ai?) ?(\d+(?:[.,]\d+)?) ?kW/i.exec(text);
+  const from = limit(offer, 'POTENZA_MIN'), to = limit(offer, 'POTENZA_MAX') || (inText ? Number(inText[1].replace(',', '.')) : 0);
+  if (from) add('min-power', { value: from, unit: 'kW' });
+  if (to) add('max-power', { value: to, unit: 'kW' });
+  if (/second[ae] cas[ae]/i.test(name)) add('second-home');
+  return list;
+}
+const IN_WORDS = {
+  'new-customer': 'new customers of the seller', 'existing-customer': 'existing customers of the seller', 'second-home': 'second homes',
+  'min-consumption': 'at least', 'max-consumption': 'at most', 'min-power': 'a contracted power of at least', 'max-power': 'a contracted power of at most',
+};
+const inWords = (r) => [IN_WORDS[r.type], r.value, r.unit, r.description && `"${r.description.replace(/\.$/, '')}"`].filter((x) => x !== undefined).join(' ');
 
 /** kebab-case slug that keeps accented letters. */
 export const slug = (s) => asciiSlug(String(s ?? '').normalize('NFD').replace(/\p{M}/gu, ''));
@@ -112,15 +146,12 @@ function mapOffer(offer, sellers, { today, updated }) {
   if (detail('TIPO_OFFERTA') !== '01') skip('not a fixed price');
   if (at(offer, 'RiferimentiPrezzoEnergia').length) skip('declared fixed, but refers to a price index');
   const name = detail('NOME_OFFERTA').replace(/\s+/g, ' '), text = `${name} ${detail('DESCRIZIONE') ?? ''}`.replace(/\s+/g, ' ');
-  for (const [re, reason] of IN_NAME) if (re.test(name)) skip(reason);
-  for (const [re, reason] of IN_TEXT) if (re.test(text)) skip(reason);
+  for (const [re, reason] of WRONG_PRICE) if (re.test(text)) skip(reason);
   const from = day(at(offer, 'ValiditaOfferta', 'DATA_INIZIO')[0]), to = day(at(offer, 'ValiditaOfferta', 'DATA_FINE')[0]);
   if (!from || !to) skip('no subscription dates');
   if (from > today || to < today) skip('not on offer today');
-  if (detail('OFFERTA_SINGOLA') !== 'SI') skip('not sold on its own');
   if (![undefined, '03'].includes(detail('DOMESTICO_RESIDENTE'))) skip('only for main homes, or only for second homes');
   if (at(offer, 'ZoneOfferta').some((z) => z !== '')) skip('not nationwide');
-  if (limit(offer, 'CONSUMO_MIN') || limit(offer, 'CONSUMO_MAX')) skip('only for some levels of consumption');
   if (at(offer, 'ComponentiRegolate', 'CODICE').length) skip('adds a regulated component');
   const dispatching = at(offer, 'Dispacciamento');
   if (dispatching.length !== 1 || dispatching[0].TIPO_DISPACCIAMENTO?.[0] !== '14' || Number(dispatching[0].VALORE_DISP?.[0] ?? 0))
@@ -132,16 +163,17 @@ function mapOffer(offer, sellers, { today, updated }) {
   const provider = sellers.get(at(offer, 'IdentificativiOfferta', 'PIVA_UTENTE')[0]);
   if (!provider) skip('seller not named in the files');
 
-  const plan = `${name} (${type.label})`;
+  const limits = restrictions(offer, name);
+  // A seller can list an offer twice under one name: sold alone, and only with another one.
+  const plan = `${name} (${type.label}${detail('OFFERTA_SINGOLA') === 'SI' ? '' : ', solo con un\'altra offerta'})`;
   const months = Number(detail('DURATA'));
-  const power = [['from', limit(offer, 'POTENZA_MIN')], ['up to', limit(offer, 'POTENZA_MAX')]].filter(([, kw]) => kw > 0);
   const notes = [
     'Source: Portale Offerte.',
     "Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses.",
     'NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff.',
     `For contracts signed from ${from} to ${to}. The seller may set other conditions.`,
     months > 0 ? `Contract length stated by the seller: ${months} months.` : '',
-    power.length ? `Only for a contracted power ${power.map((p) => p.join(' ')).join(' ')} kW.` : '',
+    limits.length ? `Who can take it, all conditions together: ${limits.map(inWords).join('; ')}.` : '',
     at(offer, 'Sconto').length ? 'The seller also lists discounts or bonuses, which are not included.' : '',
     at(offer, 'ProdottiServiziAggiuntivi').length ? 'The seller also lists additional products or services, which are not included.' : '',
     type.schedule ? `On Italian national public holidays the whole day is charged at the ${type.bands.at(-1)[2]} price, which the schedule cannot express.` : '',
@@ -158,6 +190,8 @@ function mapOffer(offer, sellers, { today, updated }) {
       customerType: 'residential',
       currency: 'EUR',
       taxBasis: 'excluded',
+      priceScope: 'energy',
+      ...(limits.length ? { restrictions: limits } : {}),
       unit: 'kWh',
       timezone: 'Europe/Rome',
       source: 'other',
@@ -190,12 +224,13 @@ function mapOffer(offer, sellers, { today, updated }) {
  * is kept, and none of them when two with different terms start that day.
  */
 export function mapOffers({ offers, sellers }, { today, updated = today }) {
-  const byId = new Map(), skipped = {};
+  const byId = new Map(), skipped = {}, texts = {};
   const count = (reason, n = 1) => { if (n) skipped[reason] = (skipped[reason] || 0) + n; };
   for (const offer of offers) {
     try {
       const entry = mapOffer(offer, sellers, { today, updated });
       byId.set(entry.meta.id, [...(byId.get(entry.meta.id) ?? []), entry]);
+      texts[entry.meta.sourceId] = (at(offer, 'DettaglioOfferta', 'DESCRIZIONE')[0] ?? '').replace(/\s+/g, ' ').trim();
     } catch (e) {
       if (!(e instanceof Skip)) throw e;
       count(e.message);
@@ -211,7 +246,7 @@ export function mapOffers({ offers, sellers }, { today, updated = today }) {
     count('same offer listed twice', latest.length - 1);
     entries.push(latest[0]);
   }
-  return { entries, skipped };
+  return { entries, skipped, texts };
 }
 
 /** Last day a stored plan could be signed, from the sentence mapOffer writes in its notes. */

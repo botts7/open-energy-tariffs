@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "it-vivigas-s-p-a-viviweb-allday-fix-lucegas-monorario-solo-con-un-altra-offerta",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Vivigas S.p.A.",
+    "plan": "viviweb allday fix lucegas (monorario, solo con un'altra offerta)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "new-customer"
+      },
+      {
+        "type": "other-purchase",
+        "description": "Another offer of the same seller, often gas: this one is not sold on its own"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000652ESFML33XXWEBALLDAYDF301226",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-30 to 2027-01-07. The seller may set other conditions. Contract length stated by the seller: 12 months. Who can take it, all conditions together: new customers of the seller; \"Another offer of the same seller, often gas: this one is not sold on its own\". The seller also lists discounts or bonuses, which are not included.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-30",
+    "supply": {
+      "daily": 0.36164384
+    },
+    "import": {
+      "flatRate": 0.1874
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "id": "it-segnoverde-s-p-a-segno-v-luce-relax-monorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "SEGNOVERDE S.P.A.",
+    "plan": "Segno-V-Luce Relax (monorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "new-customer"
+      },
+      {
+        "type": "min-consumption",
+        "value": 875,
+        "unit": "kWh/year"
+      },
+      {
+        "type": "max-consumption",
+        "value": 1200,
+        "unit": "kWh/year"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000453ESFML01XX52514SegnoXVXLSEV",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-15 to 2027-01-12. The seller may set other conditions. Contract length stated by the seller: 24 months. Who can take it, all conditions together: new customers of the seller; at least 875 kWh/year; at most 1200 kWh/year. The seller also lists discounts or bonuses, which are not included.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-15",
+    "supply": {
+      "daily": 0.39452055
+    },
+    "import": {
+      "flatRate": 0.15785
+    }
+  }
+}

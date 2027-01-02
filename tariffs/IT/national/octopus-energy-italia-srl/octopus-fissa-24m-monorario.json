@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "it-octopus-energy-italia-srl-octopus-fissa-24m-monorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "OCTOPUS ENERGY ITALIA SRL",
+    "plan": "Octopus Fissa 24M (monorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "max-consumption",
+        "value": 10000,
+        "unit": "kWh/year"
+      },
+      {
+        "type": "max-power",
+        "value": 10,
+        "unit": "kW"
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000129ESFML13XXXXOCTOFIXVIN24v13",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-30 to 2027-01-05. The seller may set other conditions. Contract length stated by the seller: 24 months. Who can take it, all conditions together: at most 10000 kWh/year; a contracted power of at most 10 kW.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-30",
+    "supply": {
+      "daily": 0.19726027
+    },
+    "import": {
+      "flatRate": 0.165
+    }
+  }
+}

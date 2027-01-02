@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "it-iren-mercato-spa-iren-stay-tech-luce-prezzo-fisso-monorario",
+    "schemaVersion": "1",
+    "country": "IT",
+    "provider": "Iren Mercato SpA",
+    "plan": "IREN STAY TECH LUCE PREZZO FISSO (monorario)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "restrictions": [
+      {
+        "type": "new-customer"
+      },
+      {
+        "type": "other-purchase",
+        "description": "Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV e B-Bike congiuntamente alla fornitura di energia elettrica."
+      }
+    ],
+    "unit": "kWh",
+    "timezone": "Europe/Rome",
+    "source": "other",
+    "sourceUrl": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+    "license": "other",
+    "sourceId": "000208ESFML19XX000IEDOITCE270117",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Portale Offerte. Only the seller's own prices: the yearly fixed fee, converted to a daily charge, and the price per kWh including grid losses. NOT included, and billed on top: the dispatching charge (CDISPd), network and system charges, excise and VAT. Do not compare these prices with an all-inclusive tariff. For contracts signed from 2026-12-29 to 2027-01-17. The seller may set other conditions. Contract length stated by the seller: 36 months. Who can take it, all conditions together: new customers of the seller; \"Offerta dedicata a nuovi clienti domestici che prevede l'acquisto della Smart TV e B-Bike congiuntamente alla fornitura di energia elettrica\". The seller also lists discounts or bonuses, which are not included.",
+    "coverage": {
+      "national": true
+    }
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-29",
+    "supply": {
+      "daily": 0.43561644
+    },
+    "import": {
+      "flatRate": 0.1791
+    }
+  }
+}
