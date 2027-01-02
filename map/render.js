@@ -34,7 +34,7 @@ function popupHtml(meta, tariff, rate) {
   const sName = OET.sourceName ? OET.sourceName(meta.source) : meta.source;
   return `<strong>${esc(meta.provider)}</strong> — ${esc(meta.plan)}<br>`
     + `<span style="color:#555">${esc(cName)}${meta.region ? ' / ' + esc(meta.region) : ''} · ${esc(sName)}</span><br>`
-    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''})<br>`
+    + `Rate: <strong>${OET.rateText({ rate, tariff }) || '—'} ${esc(OET.priceUnit(meta))}/kWh</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''}${OET.scopeText(meta) ? ', ' + OET.scopeText(meta) : ''})<br>`
     + `Coverage: ${where}`
     // data-id (HTML-attribute, esc'd) + delegated handler — NOT an inline onclick
     // built from data (esc() can't safely place data inside a JS-string-in-attribute).
@@ -207,7 +207,7 @@ OET.renderMap = function (plans, meta) {
     for (const c in byCountry) {
       if (hasNational[c]) continue; // already shaded by its own national plan
       const recs = byCountry[c];
-      const rates = recs.map((r) => r.rate).filter((v) => typeof v === 'number').sort((a, b) => a - b);
+      const rates = recs.filter((r) => !OET.isPartialPrice(r)).map((r) => r.rate).filter((v) => typeof v === 'number').sort((a, b) => a - b);
       if (!rates.length) continue;
       const medLocal = rates[Math.floor(rates.length / 2)];
       const medUsd = OET.toUsd ? OET.toUsd(medLocal, recs[0].meta.currency) : medLocal;

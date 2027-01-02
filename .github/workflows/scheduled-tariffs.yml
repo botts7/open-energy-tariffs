@@ -52,6 +52,11 @@ jobs:
         continue-on-error: true
         run: node importers/myelectricaldata-fr/run.mjs --updated "$UPDATED"
 
+      # Same here: unproven from a runner, and a warning lists plans that left the V-test.
+      - name: Belgium (Vlaamse Nutsregulator, V-test of Flanders)
+        continue-on-error: true
+        run: node importers/vnr-be/run.mjs --updated "$UPDATED"
+
       # --- Dev-lane stats offices: public APIs, CI-reachability unproven. Don't let
       #     one unreachable source fail the whole monthly refresh. ---
       - name: Switzerland (ElCom / LINDAS)
@@ -76,6 +81,12 @@ jobs:
         run: |
           node importers/myelectricaldata-fr/check-run.mjs \
             || echo "::warning title=French price check::It found a difference or could not run. See this step's log."
+
+      # The Flemish entries against the suppliers' price sheets. A warning only, as above.
+      - name: Belgium — cross-check the Flemish prices
+        run: |
+          node importers/vnr-be/check-run.mjs \
+            || echo "::warning title=Flemish price check::It found a difference or could not run. See this step's log."
 
       - name: Validate + PII + build
         run: npm run validate && npm run pii && npm run build

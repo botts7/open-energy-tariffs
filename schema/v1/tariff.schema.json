@@ -45,6 +45,11 @@
           "enum": ["included", "excluded", "mixed"],
           "description": "Whether the prices of this entry include consumption taxes and levies (VAT, GST, excise). included: all of them. excluded: none. mixed: some prices or some taxes only (say which in notes). Omit when the source does not say: absent = unknown, never a default."
         },
+        "priceScope": {
+          "type": "string",
+          "enum": ["energy", "network"],
+          "description": "Set when the prices of this entry are only one part of the electricity bill. energy: the retailer's part only, network charges come on top. network: network charges only, the energy comes on top. Taxes are a separate question, see taxBasis. Absent = not stated, never a default. Such prices are not compared with complete ones."
+        },
         "timezone": { "type": "string", "description": "IANA TZ the schedule from/to times are local to, e.g. Australia/Sydney." },
         "source": {
           "type": "string",

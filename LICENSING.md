@@ -24,6 +24,7 @@ source research in [SOURCES.md](SOURCES.md).
 | CRE regulated tariffs (France, EDF Tarif Bleu) | `provider` | **`other`** — no licence stated on data.gouv.fr (`notspecified`); CRE legal notice applies (see §8) | ⚠️ on the CRE notice's terms; confirmation from the CRE outstanding | cite **CRE** + date, link the source, keep the data's integrity | ⚠️ terms carried in `meta.notes` |
 | MyElectricalData (France, market offers) | `other` | **CC BY 4.0**, for the rights it holds only (see §9) | ✅ rows whose `source_url` is the supplier's own price sheet | **Attribution** "Source: MyElectricalData (https://www.myelectricaldata.fr), CC BY 4.0, modified" in `meta.notes` | ✅ importer |
 | OSINERGMIN (Peru, regulated schedules) | `other` | **ODC-By 1.0** (see §10) | ✅ yes | **Notice** naming the dataset, OSINERGMIN and the licence, in `meta.notes` | ✅ importer |
+| Vlaamse Nutsregulator V-test (Belgium, Flanders) | `other` | **`other`** — [Gratis Open Data Licentie](https://www.vlaamsenutsregulator.be/disclaimer) (Modellicentie voor gratis hergebruik Vlaanderen v1.0), for its "Cijfers" datasets only | ✅ yes (adapt, publish, commercial use) | **Attribution** regulator's name + date, no suggestion of endorsement | ✅ importer, in `meta.notes` |
 | Community / your own plan | `manual` | **CC0-1.0** | ✅ yes | none | ✅ |
 
 Dynamic providers (Amber, Tibber, Nord Pool, aWATTar, Octopus Agile) are **not
