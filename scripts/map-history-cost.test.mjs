@@ -49,13 +49,28 @@ test('discounts, fees and the daily charge of controlled load count, also on old
   near(c.load, 236.5); near(c.fees, 100); near(c.discount, -(1200 + 365 + 236.5) * 0.1);
   near(c.total, (1200 + 365 + 236.5) * 0.9 + 100);
   near(OET.yearlyCost({ ...full, discounts: [{ percent: 10, on: 'usage' }] }, use(4000, { loadKwh: 2000 })).discount, -140);
-  const loads = [OET.yearlyCosts([{ ...full, controlledLoad: plan.controlledLoad }, full], use(4000, { loadKwh: 2000 }))[0], OET.yearlyCosts([{ ...full, controlledLoad: plan.controlledLoad }, full], use(4000))[0]];
-  assert.equal(loads[0], null); assert.ok(loads[1]);
 });
 
-test('an old price without the seasons, steps, discounts or fees of today is not compared', () => {
-  for (const more of [{ seasonal: [{ from: '06-01', to: '08-31', import: { flatRate: 0.4 } }] }, { discounts: [{ percent: 10, on: 'bill' }] }, { fees: [{ name: 'F', perYear: 1 }] }, { import: { flatRate: 0.3, tiers: [{ upTo: 5, rate: 0.3 }, { rate: 0.2 }] } }]) {
-    assert.equal(OET.yearlyCosts([plan, { ...plan, ...more }], use(4000))[0], null);
-    assert.ok(OET.yearlyCosts([{ ...plan, ...more }, { ...plan, ...more }], use(4000))[0]);
+test('prices stored without every charge are compared on the charges they do have', () => {
+  const now = { ...plan, controlledLoad: [{ rate: 0.1, daily: 0.1 }], discounts: [{ percent: 10, on: 'bill' }], fees: [{ name: 'F', perYear: 50 }] };
+  const old = { ...plan, controlledLoad: [{ rate: 0.1 }] }, u = use(4000, { loadKwh: 2000 });
+  const { tariffs, left } = OET.likeForLike([old, now], [true, false]);
+  assert.match(left.join(), /discount \(now 10%\).*fee.*controlled load/);
+  const [a, b] = OET.yearlyCosts(tariffs, u, [true, false]);
+  near(a.total, b.total); // nothing that is known changed
+  // Complete prices keep everything: a discount that was added is a real change.
+  const full = OET.likeForLike([old, now], [false, false]);
+  assert.equal(full.left.length, 0);
+  const [c, d] = OET.yearlyCosts(full.tariffs, u, [false, false]);
+  assert.ok(d.total < c.total);
+  assert.equal(OET.isPartialPrice({ source: 'cdr' }, '2026-12-08'), true);
+  assert.equal(OET.isPartialPrice({ source: 'cdr' }, '2027-01-02'), false);
+  assert.equal(OET.isPartialPrice({ source: 'provider' }, '2026-12-08'), false);
+});
+
+test('a price stored without seasons or steps is not compared with one that has them', () => {
+  for (const more of [{ seasonal: [{ from: '06-01', to: '08-31', import: { flatRate: 0.4 } }] }, { import: { flatRate: 0.3, tiers: [{ upTo: 5, rate: 0.3 }, { rate: 0.2 }] } }]) {
+    assert.equal(OET.yearlyCosts([plan, { ...plan, ...more }], use(4000), [true, false])[0], null);
+    assert.ok(OET.yearlyCosts([plan, { ...plan, ...more }], use(4000), [false, false])[0]);
   }
 });

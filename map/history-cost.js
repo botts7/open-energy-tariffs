@@ -51,13 +51,31 @@ window.OET = window.OET || {};
 
   /**
    * The cost of each tariff for one usage. A tariff that lacks a charge the current one has
-   * (or the other way round) is null: it is more likely missing in our data than free. Prices
-   * stored before January 2027 have no seasons, steps, discounts or fees, even if the plan had.
+   * (or the other way round) is null: it is more likely missing in our data than free.
+   * partial[i]: tariff i was stored without seasons and steps, even if the plan had them.
    */
-  OET.yearlyCosts = function (tariffs, usage) {
+  OET.yearlyCosts = function (tariffs, usage, partial = []) {
     const now = tariffs[tariffs.length - 1], steps = (t) => [t.import, ...((t.import || {}).bands || [])].some((b) => b && b.tiers);
-    const loadDaily = (t) => !!usage.loadKwh && loadRates(t).some((c) => c.daily);
-    const has = (t) => [t.supply, OET.hasDemand(t), t.seasonal, t.discounts, t.fees, steps(t), loadDaily(t)].map(Boolean).join();
-    return tariffs.map((t) => (has(t) === has(now) ? OET.yearlyCost(t, usage) : null));
+    const has = (t) => [t.supply, OET.hasDemand(t)].map(Boolean).join();
+    return tariffs.map((t, i) => (has(t) === has(now) && !(partial[i] && (now.seasonal || steps(now))) ? OET.yearlyCost(t, usage) : null));
+  };
+
+  // The day the Australian plans got every charge. Versions that ended before it were stored
+  // without seasons, steps, discounts, yearly fees and the daily charge of controlled load.
+  const AU_COMPLETE = '2027-01-02';
+  OET.isPartialPrice = (meta, to) => meta.source === 'cdr' && to < AU_COMPLETE;
+
+  /**
+   * The same charges for every tariff, so that they compare fairly: with a partial one among
+   * them, what those never record is taken off all. { tariffs, left: [what was taken off] }
+   */
+  OET.likeForLike = function (tariffs, partial) {
+    if (!partial.some(Boolean)) return { tariffs, left: [] };
+    const left = [], any = (q) => tariffs.some(q);
+    const off = tariffs[tariffs.length - 1].discounts;
+    if (any((t) => t.discounts)) left.push(`the guaranteed discount${off ? ` (now ${off.map((d) => `${d.percent}%`).join(' and ')})` : ''}`);
+    if (any((t) => t.fees)) left.push('the yearly fee');
+    if (any((t) => (t.controlledLoad || []).some((c) => c.daily))) left.push('the daily charge for controlled load');
+    return { left, tariffs: tariffs.map(({ discounts, fees, controlledLoad, ...t }) => ({ ...t, ...(controlledLoad ? { controlledLoad: controlledLoad.map(({ daily, ...c }) => c) } : {}) })) };
   };
 })();

@@ -113,3 +113,17 @@ test('writeEntryIfChanged stores the old price once, and re-running changes noth
   assert.equal(await writeEntryIfChanged(file, plan(flat(0.32, '2026-07-01'), undefined, '2026-08-02')), 'unchanged');
   assert.deepEqual(periods(JSON.parse(await readFile(file, 'utf8'))), [['2026-01-01', '2026-06-30', 0.3]]);
 });
+
+test('a change in seasons, steps, discounts or fees is a new price, a new name for them is not', () => {
+  const base = { kind: 'flat', supply: { daily: 1 }, import: { flatRate: 0.3, tiers: [{ upTo: 10, rate: 0.3 }, { rate: 0.2 }], tierPeriod: 'day' }, seasonal: [{ from: '06-01', to: '08-31', import: { bands: [{ id: 'a', name: 'Peak', rate: 0.5 }], schedule: [{ days: 'all', start: '00:00', end: '24:00', band: 'a' }] } }], discounts: [{ name: 'Guaranteed', percent: 5, on: 'bill' }], fees: [{ name: 'Fee', perYear: 10 }] };
+  const changed = (edit) => { const t = structuredClone(base); edit(t); return !samePrice(base, t); };
+  assert.ok(changed((t) => { t.import.tiers[1].rate = 0.25; }));
+  assert.ok(changed((t) => { t.import.tierPeriod = 'month'; }));
+  assert.ok(changed((t) => { t.seasonal[0].import.bands[0].rate = 0.6; }));
+  assert.ok(changed((t) => { t.discounts[0].percent = 6; }));
+  assert.ok(changed((t) => { t.fees[0].perYear = 12; }));
+  assert.ok(!changed((t) => { t.discounts[0].name = '5% off'; t.fees[0].name = 'Membership'; Object.assign(t.seasonal[0].import.bands[0], { id: 'b', name: 'High' }); t.seasonal[0].import.schedule[0].band = 'b'; }));
+  const next = withHistory({ meta: {}, tariff: { ...base, validFrom: '2027-01-01' } }, { meta: {}, tariff: { ...base, discounts: [{ percent: 8, on: 'bill' }], validFrom: '2027-03-01' } });
+  assert.equal(next.history[0].tariff.discounts[0].percent, 5);
+  assert.equal(next.history[0].tariff.seasonal.length, 1);
+});

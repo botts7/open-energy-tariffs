@@ -77,7 +77,7 @@ window.OET = window.OET || {};
 
     const found = new Map(); // key -> band
     const rates = ratesOf(raw.map((p) => p.tariff), found);
-    const periods = raw.map((p, i) => ({ from: p.from, to: p.to, current: !!p.current, rates: rates[i], tariff: p.tariff, hours: hoursOf(p.tariff), ...otherPrices(p.tariff) }));
+    const periods = raw.map((p, i) => ({ from: p.from, to: p.to, current: !!p.current, rates: rates[i], tariff: p.tariff, partial: !p.current && OET.isPartialPrice(rec.meta || {}, p.to), hours: hoursOf(p.tariff), ...otherPrices(p.tariff) }));
     // Bands that always cost the same are one line ("Peak, Shoulder").
     const merged = new Map();
     for (const s of found.values()) {
@@ -127,12 +127,12 @@ window.OET = window.OET || {};
     const now = rec.tariff;
     if (now.discounts) notes.push('These rates are before the guaranteed discount.');
     if (now.seasonal) notes.push('Rates for other parts of the year are not on the chart.');
-    const cost = OET.yearlyCosts(periods.map((p) => p.tariff), OET.usageFromAnnual(1000, 'flat'));
+    const cost = OET.yearlyCosts(periods.map((p) => p.tariff), OET.usageFromAnnual(1000, 'flat'), periods.map((p) => p.partial));
     const comparable = num((cost[cost.length - 1] || {}).total) && cost.slice(0, -1).some(Boolean);
     // With a cost chart these stand under it, where the dates are first seen.
     const dates = dateNotes(h, rec);
     if (!comparable) notes.push(...dates);
-    if (!comparable && num((cost[cost.length - 1] || {}).total)) notes.push('We can’t compare yearly costs, because the old and the current price don’t list the same charges in our data.');
+    if (!comparable && num((cost[cost.length - 1] || {}).total)) notes.push('We can’t compare yearly costs, because we have no record of the seasonal or step prices, or another charge, in the old price.');
     if (notes.length) html += `<div class="oet-note" style="margin-top:8px">${notes.join(' ')}</div>`;
 
     const cols = series.map((s) => [s.name, (p) => p.rates[s.key]]);
@@ -161,7 +161,7 @@ window.OET = window.OET || {};
 
   // The usage form and the comparison under it. The choice is kept for the next plan opened.
   function costSection(el, h, rec) {
-    const { periods } = h, tariffs = periods.map((p) => p.tariff), typical = OET.typicalUse(rec.meta);
+    const { periods } = h, partial = periods.map((p) => p.partial), { tariffs, left } = OET.likeForLike(periods.map((p) => p.tariff), partial), typical = OET.typicalUse(rec.meta);
     const mine = OET._usage && OET.costBreakdown(rec.tariff, OET._usage);
     const hasLoad = tariffs.some((t) => (t.controlledLoad || []).length), hasSolar = tariffs.some((t) => t.export && t.export.flatRate > 0);
     const byHour = tariffs.some((t) => t.kind === 'tou'), unit = esc(OET.priceUnit(rec.meta));
@@ -198,7 +198,7 @@ window.OET = window.OET || {};
     const update = () => {
       const own = f('set').value === 'mine';
       const usage = { ...(own ? OET._usage : OET.usageFromAnnual(val('kwh'), f('shape') ? f('shape').value : 'flat')), exportKwh: val('solar'), loadKwh: val('load') };
-      const costs = OET.yearlyCosts(tariffs, usage), now = costs[costs.length - 1];
+      const costs = OET.yearlyCosts(tariffs, usage, partial), now = costs[costs.length - 1];
       // Start from the chosen period, or else the oldest one that can be priced.
       let i = f('from') ? Number(f('from').value) : 0;
       if (!costs[i] && !f('from')) i = costs.findIndex(Boolean);
@@ -216,15 +216,16 @@ window.OET = window.OET || {};
           const d = Math.round(now[k] - then[k]);
           return `<tr${k === 'total' ? ' class="t"' : ''}><td>${label}</td><td>${cell(then[k])}</td><td>${cell(now[k])}</td><td style="color:${!d ? 'inherit' : d > 0 ? '#dc2626' : '#16a34a'}">${!d ? '–' : (d > 0 ? '+' : '−') + whole(Math.abs(d))}</td></tr>`;
         }).join('') + '</tbody></table>'
+        + (left.length ? `<div class="oet-note" style="margin-top:8px">Both prices are without ${esc(left.join(' and '))}, because we have no record of it for the old price. What you pay now can therefore differ from the cost here.</div>` : '')
         + `<div class="oet-note" style="margin-top:8px">${f('set').value === 'typical' ? `Typical usage is ${esc(typical.source)}. ` : ''}`
         + `${then.load || now.load ? 'Controlled load is priced at the average of its rates. ' : ''}`
-        + `${now.demand ? esc(OET.demandBasisText(OET.demandCost(rec.tariff, usage))) + ' ' : ''}An estimate for a full year at each price, without one-off fees or discounts that have a condition.${rec.meta.source === 'cdr' ? ' For old prices we have no record of discounts, so a past price may have been lower than shown.' : ''}</div>`;
+        + `${now.demand ? esc(OET.demandBasisText(OET.demandCost(rec.tariff, usage))) + ' ' : ''}An estimate for a full year at each price, without one-off fees or discounts that have a condition.${partial.some(Boolean) && !left.length ? ' We have no record of discounts on the old prices, so a past price may have been lower than shown.' : ''}</div>`;
       const byPeriod = new Map(periods.map((p, n) => [p, costs[n] ? Math.round(costs[n].total) : null]));
       const line = [{ name: `${OET.priceUnit(rec.meta)} a year`, color: '#2563eb', get: (p) => byPeriod.get(p) }];
       responsive(out.querySelector('.oet-ph'), (box) => draw(box, h, line, `Yearly cost over time. Use the left and right arrow keys to read each period.`));
     };
     // Start at the oldest price that can be compared.
-    if (f('from')) f('from').value = Math.max(0, OET.yearlyCosts(tariffs, { ...OET.usageFromAnnual(1000, 'flat'), exportKwh: val('solar'), loadKwh: val('load') }).slice(0, -1).findIndex(Boolean));
+    if (f('from')) f('from').value = Math.max(0, OET.yearlyCosts(tariffs, { ...OET.usageFromAnnual(1000, 'flat'), exportKwh: val('solar'), loadKwh: val('load') }, partial).slice(0, -1).findIndex(Boolean));
     const keep = () => { OET._historyUse = { set: f('set').value, kwh: val('kwh'), ...(f('load') ? { load: val('load') } : {}), ...(f('solar') ? { solar: val('solar') } : {}), ...(f('shape') ? { shape: f('shape').value } : {}) }; };
     el.querySelector('.oet-ph-form').addEventListener('input', (e) => {
       const name = e.target.dataset.f;

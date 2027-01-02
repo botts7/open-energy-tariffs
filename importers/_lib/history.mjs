@@ -23,15 +23,18 @@ function priceKey(tariff) {
   const structure = (s) => {
     if (!s) return undefined;
     const price = new Map((s.bands || []).map(({ id, name, role, color, ...rates }) => [id, rates]));
-    return { flatRate: s.flatRate, schedule: (s.schedule || []).map((i) => ({ ...i, band: price.get(i.band) })) };
+    return { flatRate: s.flatRate, tiers: s.tiers, tierPeriod: s.tierPeriod, schedule: (s.schedule || []).map((i) => ({ ...i, band: price.get(i.band) })) };
   };
-  const { validFrom, import: buy, export: sell, controlledLoad, demand, indices, ...rest } = tariff;
+  const { validFrom, import: buy, export: sell, controlledLoad, demand, indices, seasonal, discounts, fees, ...rest } = tariff;
   return JSON.stringify(sorted({
     ...rest,
     import: structure(buy),
     export: structure(sell),
     controlledLoad: (controlledLoad || []).map(({ id, name, ...load }) => load),
     indices: (indices || []).map(({ name, sourceUrl, ...index }) => index),
+    seasonal: (seasonal || []).map((s) => ({ ...s, import: structure(s.import) })),
+    discounts: (discounts || []).map(({ name, ...discount }) => discount),
+    fees: (fees || []).map(({ name, ...fee }) => fee),
     demand: (demand || []).map(({ name, ...charge }) => charge),
   }));
 }
