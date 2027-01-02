@@ -1,15 +1,17 @@
-// Pure mapping: the fixed-price sheets of the V-test workbook -> canonical v1 entries (Flanders).
+// Pure mapping: the V-test workbook -> canonical v1 entries (Flanders). This file has what the
+// two kinds of sheets share, and the fixed prices; the variable ones are in variable.mjs.
 //
 // Licence: Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0),
 // https://www.vlaamsenutsregulator.be/disclaimer. Recorded as license:"other"; see LICENSING.md §2.
 
+import { isDeepStrictEqual } from 'node:util';
 import { slug as asciiSlug, requireRate, round } from '../_lib/canonical.mjs';
 import { samePrice } from '../_lib/history.mjs';
 import { PAGE } from './fetch.mjs';
 
 const HEADER = ['Jaar', 'Maand', 'Segment', 'Energietype', 'Contracttype', 'Handelsnaam', 'Productnaam', 'Vast/variabel/dynamisch', 'Prijsonderdeel', 'Prijs'];
 const MONTHS = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
-const COMPONENTS = {
+export const COMPONENTS = {
   'Enkelvoudige meter dagtarief (c€/kWh)': 'single',
   'Tweevoudige meter dagtarief (c€/kWh)': 'day',
   'Tweevoudige meter nachttarief (c€/kWh)': 'night',
@@ -42,20 +44,45 @@ const monthNumber = (year, name) => {
   return year * 12 + m;
 };
 
+/** Throws unless `header` starts with these titles. */
+export function checkHeader(name, header, titles) {
+  titles.forEach((title, i) => {
+    if (header[i] !== title) throw new Error(`sheet "${name}", column ${i + 1}: expected "${title}", got "${header[i]}"`);
+  });
+}
+
 /**
- * The fixed electricity products for households, as Map(key -> { provider, plan, months }),
+ * How to read one kind of sheets:
+ * - label, type: what it holds, and its value in the column Vast/variabel/dynamisch
+ * - components: title in the workbook -> id
+ * - reader(name, header, rows): checks the layout, and returns (row, id) -> the value of a component
+ * - mapMonth(prices, meter): { tariff } or { reason }
+ * - meter(label): the end of the plan name, price: what the notes say about the rate
+ */
+export const FIXED = {
+  label: 'fixed',
+  type: 'Vast',
+  components: COMPONENTS,
+  reader: (name, header) => { checkHeader(name, header, HEADER); return (row) => row[9]; },
+  mapMonth,
+  meter: (label) => label,
+  price: ' The rate is the energy price plus the supplier\'s certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge.' +
+    ' Prices are for contracts signed in the month concerned.',
+};
+
+/**
+ * The electricity products for households, as Map(key -> { provider, plan, months }),
  * where months is Map(month number -> { buy, sell, unknown }). A component the mapping does
  * not know goes in `unknown`.
  */
-export function readProducts(sheets) {
-  if (!sheets.size) throw new Error('the workbook has no sheet with fixed prices');
+export function readProducts(sheets, layout = FIXED) {
+  if (!sheets.size) throw new Error(`the workbook has no sheet with ${layout.label} prices`);
   const products = new Map();
   for (const [name, [header = [], ...rows]] of sheets) {
-    HEADER.forEach((title, i) => {
-      if (header[i] !== title) throw new Error(`sheet "${name}", column ${i + 1}: expected "${title}", got "${header[i]}"`);
-    });
-    for (const [year, monthName, segment, energy, contract, supplier, product, type, component, price] of rows) {
-      if (segment !== 'Woning' || energy !== 'Elektriciteit' || type !== 'Vast') continue;
+    const read = layout.reader(name, header, rows);
+    for (const row of rows) {
+      const [year, monthName, segment, energy, contract, supplier, product, type, component] = row;
+      if (segment !== 'Woning' || energy !== 'Elektriciteit' || type !== layout.type) continue;
       const side = SIDES[contract];
       if (!side) throw new Error(`sheet "${name}": unknown Contracttype "${contract}"`);
       const provider = brand(supplier), plan = product.trim();
@@ -65,16 +92,16 @@ export function readProducts(sheets) {
       const p = products.get(key), month = monthNumber(year, monthName);
       Object.assign(p, { provider, plan }); // the latest spelling: rows are in date order
       if (!p.months.has(month)) p.months.set(month, { buy: {}, sell: {}, unknown: [] });
-      const prices = p.months.get(month), id = COMPONENTS[component];
+      const prices = p.months.get(month), id = layout.components[component];
       if (!id) { prices.unknown.push(component); continue; }
       if (id in prices[side]) throw new Error(`${key}, ${year} ${monthName}: "${component}" twice`);
-      prices[side][id] = price;
+      prices[side][id] = read(row, id);
     }
   }
   return products;
 }
 
-const METERS = {
+export const METERS = {
   single: { label: 'single-rate meter', needs: ['single'] },
   dual: { label: 'day/night meter', needs: ['day', 'night'] },
 };
@@ -87,17 +114,21 @@ const SCHEDULE = [
   { days: 'weekday', from: '22:00', to: '24:00', band: 'night' },
   { days: 'weekend', from: '00:00', to: '24:00', band: 'night' },
 ];
-const dayNight = (day, night) => ({
+/** A day and a night band; each price is { rate } or { formula }. */
+export const dayNight = (day, night) => ({
   bands: [
-    { id: 'day', name: 'Dagtarief', role: 'peak', rate: day },
-    { id: 'night', name: 'Nachttarief', role: 'offpeak', rate: night },
+    { id: 'day', name: 'Dagtarief', role: 'peak', ...day },
+    { id: 'night', name: 'Nachttarief', role: 'offpeak', ...night },
   ],
   schedule: SCHEDULE.map((i) => ({ ...i })),
   scheduleIsDefault: true,
 });
 
-const isNumber = (v) => typeof v === 'number' && Number.isFinite(v);
-const euros = (cents) => round(cents / 100, 7); // the workbook has up to five decimals of a cent
+export const isNumber = (v) => typeof v === 'number' && Number.isFinite(v);
+export const euros = (cents) => round(cents / 100, 7); // the workbook has up to five decimals of a cent
+
+/** A yearly fee per day. Eight decimals are enough to get the yearly amount back to the cent. */
+export const perDay = (fee) => round(fee / 365, 8);
 
 /** What one month's prices cost on a meter, or why they can't be imported: { tariff } or { reason }. */
 export function mapMonth({ buy, sell, unknown }, meter) {
@@ -113,14 +144,13 @@ export function mapMonth({ buy, sell, unknown }, meter) {
   const rate = (id) => requireRate(euros(buy[id] + buy.green + buy.chp), id);
   const tariff = {
     kind: meter === 'dual' ? 'tou' : 'flat',
-    // Eight decimals are enough to get the yearly amount back to the cent.
-    supply: { daily: round(buy.fee / 365, 8) },
-    import: meter === 'dual' ? dayNight(rate('day'), rate('night')) : { flatRate: rate('single') },
+    supply: { daily: perDay(buy.fee) },
+    import: meter === 'dual' ? dayNight({ rate: rate('day') }, { rate: rate('night') }) : { flatRate: rate('single') },
   };
   // The schema has no negative price and no fee on injection: leave such a price out.
   if (needs.every((id) => isNumber(sell[id]) && sell[id] >= 0) && !sell.fee)
     tariff.export = meter === 'dual' && sell.day !== sell.night
-      ? dayNight(euros(sell.day), euros(sell.night)) : { flatRate: euros(sell[needs[0]]) };
+      ? dayNight({ rate: euros(sell.day) }, { rate: euros(sell.night) }) : { flatRate: euros(sell[needs[0]]) };
   if (isNumber(buy.nightOnly))
     tariff.controlledLoad = [{ id: 'night-only', name: 'Uitsluitend nachtmeter', rate: rate('nightOnly') }];
   return { tariff };
@@ -130,7 +160,7 @@ export function mapMonth({ buy, sell, unknown }, meter) {
  * Months in order -> { tariff, history }. Consecutive months at the same price are one
  * period; a month without a usable price is a gap, never filled.
  */
-export function buildPeriods(months, meter) {
+function buildPeriods(months, meter, { mapMonth }) {
   const periods = [];
   for (const [month, prices] of [...months].sort(([a], [b]) => a - b)) {
     const { tariff } = mapMonth(prices, meter);
@@ -144,6 +174,9 @@ export function buildPeriods(months, meter) {
   return { tariff: { kind, validFrom: firstDay(from), ...rest }, ...(history.length ? { history } : {}) };
 }
 
+/** Does a day/night meter pay one price? Equal formulas are a single band. */
+const sameBands = ({ bands: [day, night] }) => !night || (day.rate === night.rate && isDeepStrictEqual(day.formula, night.formula));
+
 // Opens meta.notes of every entry made here, so that stored ones can be told apart.
 const CREDIT = 'Source: Vlaamse Nutsregulator, V-test data';
 
@@ -153,39 +186,39 @@ export function notReturned(stored, entries) {
   return stored.filter(({ meta }) => meta.notes?.startsWith(CREDIT) && !returned.has(meta.id)).map(({ meta }) => meta.id).sort();
 }
 
-const notes = (month, tariff, plan) =>
+const notes = (month, tariff, plan, layout) =>
   `${CREDIT} of ${MONTH_NAMES[month % 12]} ${Math.floor(month / 12)} (${PAGE}), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator.` +
   ' Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can\'t be compared with one.' +
-  ' The rate is the energy price plus the supplier\'s certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge.' +
-  ' Prices are for contracts signed in the month concerned.' +
+  layout.price +
   (/groepsaankoop/i.test(plan) ? ' This is a group purchase: only people who signed up for it can take this plan.' : '') +
-  (tariff.export ? '' : ' The source has no usable fixed injection price for this product.') +
-  (tariff.kind === 'tou' ? ' The day/night hours are Fluvius\'s usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00.' : '') +
+  (tariff.export ? '' : ` The source has no usable ${layout.label} injection price for this product.`) +
+  (tariff.import.scheduleIsDefault ? ' The day/night hours are Fluvius\'s usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00.' : '') +
   (tariff.controlledLoad ? ' The night-only rate is for a separate night meter.' : '');
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 /**
  * All the entries of a workbook's latest month, with the earlier prices in history[].
- * @param {Map} sheets  the fixed-price sheets (readSheets with isFixedSheet)
+ * @param {Map} sheets  the sheets of one kind (readSheets with isFixedSheet or isVariableSheet)
  * @param {object} source  { url, sha256, updated:'YYYY-MM-DD' }
+ * @param {object} [layout]  FIXED or VARIABLE
  * @returns {{ month: string, firstDay: string, entries: object[], skipped: string[] }}
  */
-export function mapWorkbook(sheets, { url, sha256, updated }) {
-  const products = readProducts(sheets);
+export function mapWorkbook(sheets, { url, sha256, updated }, layout = FIXED) {
+  const products = readProducts(sheets, layout);
   const all = [...products.values()].flatMap((p) => [...p.months.keys()]);
-  if (!all.length) throw new Error('the workbook has no fixed electricity product for households');
+  if (!all.length) throw new Error(`the workbook has no ${layout.label} electricity product for households`);
   const latest = all.reduce((a, b) => Math.max(a, b));
   const entries = [], skipped = [];
   for (const { provider, plan, months } of products.values()) {
     if (!months.has(latest)) continue;
     for (const meter of Object.keys(METERS)) {
-      const name = `${plan} (${METERS[meter].label})`;
-      const { reason } = mapMonth(months.get(latest), meter);
+      const name = `${plan} (${layout.meter(METERS[meter].label)})`;
+      const { reason } = layout.mapMonth(months.get(latest), meter);
       if (reason) { skipped.push(`${provider} ${name}: ${reason}`); continue; }
-      const { tariff, history } = buildPeriods(months, meter);
+      const { tariff, history } = buildPeriods(months, meter, layout);
       // Nothing to choose between when day and night always cost the same.
       const versions = [tariff, ...(history ?? []).map((h) => h.tariff)];
-      if (meter === 'dual' && versions.every((t) => t.import.bands[0].rate === t.import.bands[1].rate && !t.export?.bands)) continue;
+      if (meter === 'dual' && versions.every((t) => sameBands(t.import) && !(t.export?.bands?.length > 1))) continue;
       entries.push({
         meta: {
           id: ['be', 'flanders', provider, name].map(slug).join('-'),
@@ -207,7 +240,7 @@ export function mapWorkbook(sheets, { url, sha256, updated }) {
           sourceSha256: sha256,
           updated,
           verified: false,
-          notes: notes(latest, tariff, plan),
+          notes: notes(latest, tariff, plan, layout),
         },
         tariff,
         ...(history ? { history } : {}),
