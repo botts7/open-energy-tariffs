@@ -27,9 +27,9 @@ on:
         required: false
         default: ''
       limit:
-        description: 'Max rates to fetch per utility.'
+        description: 'Max rates to fetch per utility (0 = all). With a limit, nothing is removed.'
         required: false
-        default: '50'
+        default: '0'
 
 permissions:
   contents: write
@@ -55,7 +55,7 @@ jobs:
           UTILITY: ${{ inputs.utility }}
           STATE: ${{ inputs.state }}
           TIMEZONE: ${{ inputs.timezone }}
-          LIMIT: ${{ inputs.limit || '50' }}
+          LIMIT: ${{ inputs.limit || '0' }}
         run: |
           if [ -z "$URDB_API_KEY" ]; then
             if [ "$EVENT" = "schedule" ]; then
@@ -65,7 +65,7 @@ jobs:
             echo "::error::URDB_API_KEY secret is not set. Add it under Settings -> Secrets and variables -> Actions."
             exit 1
           fi
-          echo "$LIMIT" | grep -qE '^[0-9]+$' || { echo "::error::limit must be a positive integer"; exit 1; }
+          echo "$LIMIT" | grep -qE '^[0-9]+$' || { echo "::error::limit must be an integer"; exit 1; }
           if [ -n "$UTILITY" ]; then
             echo "Single-utility import: $UTILITY"
             node importers/urdb/run.mjs \
@@ -93,7 +93,7 @@ jobs:
           title: 'data(US): URDB residential rates import'
           body: |
             Automated URDB import (CC0, source:urdb). Review the new/changed
-            `tariffs/US/**` before merging. Rates are unverified (`verified:false`)
+            `tariffs/US/**` before merging. Rates no longer in force are removed. Rates are unverified (`verified:false`)
             until checked against an authoritative source.
 
             - Trigger: `import-urdb` workflow_dispatch

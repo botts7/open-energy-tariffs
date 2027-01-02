@@ -15,11 +15,18 @@
     "updated": "2026-06-20",
     "verified": false,
     "notes": "Imported from OpenEI URDB (CC0). User-submitted data — verify against an authoritative source/bill.",
-    "coverage": { "utilityId": "14006" }
+    "coverage": {
+      "utilityId": "14006"
+    }
   },
   "tariff": {
     "kind": "flat",
-    "supply": { "daily": 0.61721 },
-    "import": { "flatRate": 0.16776 }
+    "supply": {
+      "daily": 0.61721
+    },
+    "import": {
+      "flatRate": 0.16776
+    },
+    "validFrom": "2026-04-10"
   }
 }

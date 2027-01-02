@@ -97,6 +97,8 @@ export function mapRate(item, opts = {}) {
   const provider = item.utility || 'Unknown';
   const planName = item.name || item.label || 'Unnamed rate';
   const region = opts.state || '';
+  // Since when the price applies. Unix seconds, at midnight or later of that day in the US.
+  if (Number.isFinite(item.startdate)) tariff.validFrom = new Date(item.startdate * 1000).toISOString().slice(0, 10);
   const id = [country.toLowerCase(), region, provider, planName].filter(Boolean).map(slug).filter(Boolean).join('-');
   const view = isUS ? 'USURDB' : 'IURDB';
   const coverage = item.eiaid != null ? { utilityId: String(item.eiaid) } : undefined;
@@ -127,7 +129,9 @@ export function mapRate(item, opts = {}) {
   // (IL/OH/MD...) URDB lists ComEd-style "Delivery Class (Unbundled)" wires charges
   // that are NOT a full retail price (supply is bought separately) and badly mislead
   // a price comparison — e.g. IL delivery-only rates of $0.015-0.05/kWh.
-  if (/\bunbundled\b|\bdelivery\b|distribution[- ]only/i.test(planName || ''))
+  // URDB's servicetype says it outright ("Delivery with Standard Offer" is a full price);
+  // the name is only a hint for rates without one.
+  if (item.servicetype === 'Delivery' || (!item.servicetype && /\bunbundled\b|\bdelivery\b|distribution[- ]only/i.test(planName || '')))
     throw new Error('unbundled delivery/distribution component (not a full retail price) — skipped');
 
   // Skip plans with no usable energy rate (URDB has demand-only / rider tariffs

@@ -11,6 +11,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchRates } from './fetch.mjs';
 import { mapRate } from './map.mjs';
+import { selectCurrent } from './select.mjs';
 import { loadProviderIds } from '../_lib/providers.mjs';
 import { slug } from '../_lib/canonical.mjs';
 
@@ -28,11 +29,12 @@ const state = arg('state', '');
 const timezone = arg('timezone');
 const currency = arg('currency');           // for IURDB international items (US defaults USD)
 const updated = arg('updated');
-const limit = Number(arg('limit', '50')) || 50;
+const limit = Number(arg('limit', '0')) || 0;
 const dry = Boolean(arg('dry', false));
 
-const items = await fetchRates({ ratesforutility, limit });
-console.log(`fetched ${items.length} URDB item(s)`);
+const fetched = await fetchRates({ ratesforutility, limit });
+const { current: items, skipped: leftOut } = selectCurrent(fetched);
+console.log(`fetched ${fetched.length} URDB item(s), kept ${items.length} in force; left out: ${JSON.stringify(leftOut)}`);
 
 const providerIds = await loadProviderIds('US');
 const seen = new Set();
