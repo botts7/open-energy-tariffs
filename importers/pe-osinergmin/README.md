@@ -19,6 +19,9 @@ node importers/pe-osinergmin/run.mjs --updated 2027-01-01
 node importers/pe-osinergmin/run.mjs --csv path/to/tarifas_electricidad_0.csv   # offline
 ```
 
+The portal refuses some automated requests (HTTP 418), so the monthly workflow may not reach it. In
+that case, download the CSV from the dataset page in a browser and pass it with `--csv`.
+
 Writes `tariffs/PE/national/<distributor>/<plan>.json`. It reports schedules that are stored but no
 longer in force, and does not remove them.
 
@@ -47,6 +50,20 @@ code and schedule names with OSINERGMIN's lists of distributors
 and the [2023 distribution yearbook](https://cdn.www.gob.pe/uploads/document/file/7549014/6411602-capitulo-5-distribucion-de-energia-electrica-2023.pdf), section 5.1).
 For Pluz and Luz del Sur the prices above confirm the match. `PME` (one schedule, COPAL URCO) is in
 neither list, so it is skipped and reported.
+
+## Adinelsa's prices
+
+Adinelsa's 23 energy prices (2.01 to 2.28 PEN/kWh) are far above those of the other distributors (at
+most 1.33). The file itself explains this by the cost of its networks, which serve rural systems. On
+4 December 2026, for option BT2, which prices energy and networks apart:
+
+| | Adinelsa | Other imported distributors |
+|---|---|---|
+| Off-peak energy, `MO_C25` (céntimos/kWh) | 24.78 to 30.93 | 25.12 to 59.72 |
+| Distribution capacity, `MO_C27` (soles/kW-month) | 289.08 to 295.44 | 56.16 to 127.29 |
+
+BT5B puts both in one price per kWh. Adinelsa's prices are at this level in every version since January
+2024. They have not been compared with a schedule published outside this file.
 
 ## Old prices
 
