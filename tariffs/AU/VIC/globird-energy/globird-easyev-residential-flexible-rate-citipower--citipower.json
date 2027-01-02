@@ -76,6 +76,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "flexible",
@@ -93,6 +94,15 @@
           "id": "flexible-3",
           "name": "Flexible",
           "rate": 0.072727,
+          "tiers": [
+            {
+              "upTo": 30,
+              "rate": 0.072727
+            },
+            {
+              "rate": 0.18
+            }
+          ],
           "role": "offpeak"
         }
       ],

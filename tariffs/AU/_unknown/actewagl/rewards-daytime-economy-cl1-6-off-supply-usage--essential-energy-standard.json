@@ -120,7 +120,15 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled Load 1",
-        "rate": 0.180806
+        "rate": 0.180806,
+        "daily": 0.142368
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Discount off supply and usage charges",
+        "percent": 6,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-11-05"

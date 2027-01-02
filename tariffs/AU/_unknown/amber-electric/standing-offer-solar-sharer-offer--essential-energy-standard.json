@@ -287,6 +287,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "essential-energy-solar-sharer-peak",
@@ -304,6 +305,15 @@
           "id": "essential-energy-solar-sharer-free-period",
           "name": "Essential Energy Solar Sharer Free Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250871
+            }
+          ],
           "role": "offpeak"
         }
       ],

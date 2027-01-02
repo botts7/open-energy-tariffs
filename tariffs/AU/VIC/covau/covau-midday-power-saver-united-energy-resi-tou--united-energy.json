@@ -129,6 +129,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "off-peak",
@@ -140,6 +141,15 @@
           "id": "free-usage-period",
           "name": "Free usage period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.1763
+            }
+          ],
           "role": "offpeak"
         },
         {

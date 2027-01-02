@@ -185,6 +185,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak-usage",
@@ -202,6 +203,15 @@
           "id": "solar-share-free",
           "name": "Solar Share Free",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.128972
+            }
+          ],
           "role": "offpeak"
         },
         {

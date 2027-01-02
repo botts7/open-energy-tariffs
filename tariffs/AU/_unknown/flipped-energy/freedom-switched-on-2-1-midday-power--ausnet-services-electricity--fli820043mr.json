@@ -291,6 +291,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "evening",
@@ -314,6 +315,15 @@
           "id": "solar-soak",
           "name": "Solar Soak",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.220399
+            }
+          ],
           "role": "offpeak"
         }
       ],

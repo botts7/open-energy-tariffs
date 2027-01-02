@@ -287,6 +287,82 @@
     "supply": {
       "daily": 0.880068
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 0.880068
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.204464,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.204464,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 0.880068
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "peak",
+              "rate": 0.204464,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off-peak",
+              "rate": 0.204464,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "09:00",
+              "to": "15:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "09:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0
     },
@@ -294,7 +370,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled Load 2",
-        "rate": 0.207179
+        "rate": 0.207179,
+        "daily": 0.051307
       }
     ],
     "validFrom": "2026-10-16"

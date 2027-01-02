@@ -56,7 +56,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.4122
+      "flatRate": 0.4122,
+      "tiers": [
+        {
+          "upTo": 330,
+          "rate": 0.4122
+        },
+        {
+          "rate": 0.44
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 1.7
@@ -69,6 +79,13 @@
         "id": "controlled-load-night",
         "name": "Controlled Load Night",
         "rate": 0.2525
+      }
+    ],
+    "discounts": [
+      {
+        "name": "Discount off supply and usage charges",
+        "percent": 12,
+        "on": "bill"
       }
     ],
     "validFrom": "2026-11-09"

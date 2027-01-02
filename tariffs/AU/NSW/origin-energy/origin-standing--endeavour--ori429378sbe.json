@@ -184,7 +184,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.31381
+      "flatRate": 0.31381,
+      "tiers": [
+        {
+          "upTo": 328.7671,
+          "rate": 0.31381
+        },
+        {
+          "rate": 0.32797
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 2.21934
@@ -196,7 +206,8 @@
       {
         "id": "controlled-load-1",
         "name": "Controlled load 1",
-        "rate": 0.18767
+        "rate": 0.18767,
+        "daily": 0.12629
       }
     ],
     "validFrom": "2026-07-02"

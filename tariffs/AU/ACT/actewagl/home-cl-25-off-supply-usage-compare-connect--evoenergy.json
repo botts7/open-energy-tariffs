@@ -76,6 +76,13 @@
         "rate": 0.2525
       }
     ],
+    "discounts": [
+      {
+        "name": "Discount off supply and usage charges",
+        "percent": 25,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-11-11"
   },
   "history": [

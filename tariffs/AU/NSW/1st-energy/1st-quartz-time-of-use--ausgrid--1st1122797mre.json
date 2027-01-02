@@ -287,6 +287,82 @@
     "supply": {
       "daily": 1.282
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.282
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.437,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.174,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.282
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.437,
+              "role": "peak"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off Peak",
+              "rate": 0.174,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "15:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

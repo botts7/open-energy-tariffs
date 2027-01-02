@@ -196,7 +196,8 @@
       {
         "id": "controlled-load-2",
         "name": "Controlled load 2",
-        "rate": 0.1847
+        "rate": 0.1847,
+        "daily": 0.1162
       }
     ],
     "validFrom": "2026-10-01"

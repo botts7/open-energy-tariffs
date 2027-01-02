@@ -328,6 +328,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak",
@@ -345,6 +346,15 @@
           "id": "midday-free-power",
           "name": "Midday free power",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.23545455
+            }
+          ],
           "role": "offpeak"
         }
       ],

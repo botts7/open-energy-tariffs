@@ -173,6 +173,13 @@
         ]
       }
     ],
+    "discounts": [
+      {
+        "name": "Daytime Rebate (11am - 4pm)",
+        "percent": 1,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-08-01"
   }
 }

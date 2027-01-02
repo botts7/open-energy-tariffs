@@ -412,6 +412,51 @@
     "supply": {
       "daily": 1.5521
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 1.5521
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "time-of-use-shoulder",
+              "name": "Time of Use Shoulder",
+              "rate": 0.3648,
+              "role": "shoulder"
+            },
+            {
+              "id": "time-of-use-off-peak",
+              "name": "Time of Use Off Peak",
+              "rate": 0.2946,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "07:00",
+              "to": "21:00",
+              "band": "time-of-use-shoulder"
+            },
+            {
+              "days": "weekday",
+              "from": "21:00",
+              "to": "07:00",
+              "band": "time-of-use-off-peak"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "time-of-use-off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.01
     },

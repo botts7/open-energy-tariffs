@@ -299,6 +299,82 @@
     "supply": {
       "daily": 3.0738
     },
+    "seasonal": [
+      {
+        "from": "04-01",
+        "to": "05-31",
+        "supply": {
+          "daily": 3.0738
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.18332,
+              "role": "shoulder"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off peak",
+              "rate": 0.18332,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      },
+      {
+        "from": "09-01",
+        "to": "10-31",
+        "supply": {
+          "daily": 3.0738
+        },
+        "import": {
+          "bands": [
+            {
+              "id": "shoulder",
+              "name": "Shoulder",
+              "rate": 0.18332,
+              "role": "shoulder"
+            },
+            {
+              "id": "off-peak",
+              "name": "Off peak",
+              "rate": 0.18332,
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "weekday",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "shoulder"
+            },
+            {
+              "days": "weekend",
+              "from": "00:00",
+              "to": "24:00",
+              "band": "off-peak"
+            }
+          ]
+        }
+      }
+    ],
     "export": {
       "flatRate": 0.02
     },

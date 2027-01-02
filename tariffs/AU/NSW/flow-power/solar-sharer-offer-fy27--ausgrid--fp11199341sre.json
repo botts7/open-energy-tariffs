@@ -256,6 +256,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "other-usage",
@@ -267,6 +268,15 @@
           "id": "free-period",
           "name": "Free Period",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.25054273
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -294,6 +304,150 @@
     "supply": {
       "daily": 1.60373273
     },
+    "seasonal": [
+      {
+        "from": "06-01",
+        "to": "08-31",
+        "supply": {
+          "daily": 1.60373273
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.57925182,
+              "role": "peak"
+            },
+            {
+              "id": "other-usage",
+              "name": "Other usage",
+              "rate": 0.25054273,
+              "role": "shoulder"
+            },
+            {
+              "id": "free-period",
+              "name": "Free Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.25054273
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "15:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "24:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "free-period"
+            }
+          ]
+        }
+      },
+      {
+        "from": "11-01",
+        "to": "03-31",
+        "supply": {
+          "daily": 1.60373273
+        },
+        "import": {
+          "tierPeriod": "day",
+          "bands": [
+            {
+              "id": "peak",
+              "name": "Peak",
+              "rate": 0.57925182,
+              "role": "peak"
+            },
+            {
+              "id": "other-usage",
+              "name": "Other usage",
+              "rate": 0.25054273,
+              "role": "shoulder"
+            },
+            {
+              "id": "free-period",
+              "name": "Free Period",
+              "rate": 0,
+              "tiers": [
+                {
+                  "upTo": 24,
+                  "rate": 0
+                },
+                {
+                  "rate": 0.25054273
+                }
+              ],
+              "role": "offpeak"
+            }
+          ],
+          "schedule": [
+            {
+              "days": "all",
+              "from": "15:00",
+              "to": "21:00",
+              "band": "peak"
+            },
+            {
+              "days": "all",
+              "from": "00:00",
+              "to": "11:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "14:00",
+              "to": "15:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "21:00",
+              "to": "24:00",
+              "band": "other-usage"
+            },
+            {
+              "days": "all",
+              "from": "11:00",
+              "to": "14:00",
+              "band": "free-period"
+            }
+          ]
+        }
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

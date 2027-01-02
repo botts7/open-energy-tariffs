@@ -56,7 +56,17 @@
   "tariff": {
     "kind": "flat",
     "import": {
-      "flatRate": 0.285081
+      "flatRate": 0.285081,
+      "tiers": [
+        {
+          "upTo": 165,
+          "rate": 0.285081
+        },
+        {
+          "rate": 0.315005
+        }
+      ],
+      "tierPeriod": "day"
     },
     "supply": {
       "daily": 2.07
@@ -64,6 +74,13 @@
     "export": {
       "flatRate": 0.027
     },
+    "discounts": [
+      {
+        "name": "Discount off supply and usage charges",
+        "percent": 25,
+        "on": "bill"
+      }
+    ],
     "validFrom": "2026-11-11"
   },
   "history": [

@@ -288,6 +288,7 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "peak-usage",
@@ -305,6 +306,15 @@
           "id": "solar-share-free",
           "name": "Solar Share Free",
           "rate": 0,
+          "tiers": [
+            {
+              "upTo": 24,
+              "rate": 0
+            },
+            {
+              "rate": 0.250871
+            }
+          ],
           "role": "offpeak"
         }
       ],
@@ -363,7 +373,8 @@
       {
         "id": "controlled-load",
         "name": "Controlled Load",
-        "rate": 0.180806
+        "rate": 0.180806,
+        "daily": 0.142368
       }
     ],
     "validFrom": "2026-10-01"

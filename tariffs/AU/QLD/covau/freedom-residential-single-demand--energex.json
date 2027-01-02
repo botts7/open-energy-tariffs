@@ -251,6 +251,13 @@
         }
       }
     ],
+    "discounts": [
+      {
+        "name": "Guaranteed Discount on total usages",
+        "percent": 18,
+        "on": "usage"
+      }
+    ],
     "validFrom": "2026-10-01"
   }
 }

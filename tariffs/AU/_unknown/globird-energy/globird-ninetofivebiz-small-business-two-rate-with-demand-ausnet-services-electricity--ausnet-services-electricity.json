@@ -290,11 +290,21 @@
   "tariff": {
     "kind": "tou",
     "import": {
+      "tierPeriod": "day",
       "bands": [
         {
           "id": "time-of-use",
           "name": "Time of Use",
           "rate": 0.26,
+          "tiers": [
+            {
+              "upTo": 30,
+              "rate": 0.26
+            },
+            {
+              "rate": 0.285
+            }
+          ],
           "role": "offpeak"
         },
         {

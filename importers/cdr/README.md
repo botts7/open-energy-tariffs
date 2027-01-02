@@ -129,7 +129,12 @@ Tested against a live Ergon plan detail. Real-shape fixes already folded in:
 - Solar `singleTariff` carries `rates[].unitPrice` (handled).
 - `geography.includedPostcodes`/`excludedPostcodes` → `meta.coverage` (for maps).
 
-Remaining follow-ups (not in the sampled plan): seasonal multi-`tariffPeriod`
-(→ `seasons[]` + `band.seasonRates`), time-varying solar export, stepped/
-`steppedRate` blocks (→ reserved `band.tiers[]`) + controlled load. Add a
-fixture for each as you encounter them.
+Read by `charges.mjs` and `map.mjs`:
+
+- `tariffPeriod[]` after the first become `seasonal[]` where they charge something else.
+  Periods with only a demand charge go to `demand[]`.
+- `rates[]` with several blocks become `tiers[]`. A first step under 365 kWh "per year" is per day.
+- `GUARANTEED` discounts become `discounts[]`; conditional ones are left out. Rates stay before the discount.
+- `MEMBERSHIP` fees become `fees[]`, without GST. Fees are the only amounts the feed gives with GST.
+
+Not read yet: time-varying and stepped solar feed-in, and steps or times within controlled load.

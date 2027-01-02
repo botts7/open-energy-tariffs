@@ -47,6 +47,13 @@
     "export": {
       "flatRate": 0.06
     },
+    "discounts": [
+      {
+        "name": "Discount off supply charges",
+        "percent": 50,
+        "on": "supply"
+      }
+    ],
     "validFrom": "2026-11-03"
   },
   "history": [
