@@ -37,6 +37,7 @@ function popupHtml(meta, tariff, rate) {
     + `Rate: <strong>${esc(OET.indexedText({ meta, tariff }) || `${OET.rateText({ rate, tariff }) || '—'} ${OET.priceUnit(meta)}/kWh`)}</strong> (${OET.isDayType(tariff) ? 'depends on day type' : esc(tariff.kind)}${supply}${OET.hasDemand(tariff) ? ', plus demand charge' : ''}${OET.scopeText(meta) ? ', ' + OET.scopeText(meta) : ''})<br>`
     + (OET.isIndexed(tariff) ? OET.indexedIndicesHtml(tariff) + '<br>' : '')
     + (OET.isRestricted({ meta }) ? `Who can take it: ${OET.restrictionTexts(meta).map(esc).join('; ')}<br>` : '')
+    + (meta.availableUntil ? `Open to new customers: ${esc(OET.signUpText(meta))}<br>` : '')
     + `Coverage: ${where}`
     // data-id (HTML-attribute, esc'd) + delegated handler — NOT an inline onclick
     // built from data (esc() can't safely place data inside a JS-string-in-attribute).

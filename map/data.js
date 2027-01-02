@@ -117,14 +117,36 @@ OET.restrictionTexts = (meta) => ((meta && meta.restrictions) || []).map((r) => 
   return r.description ? `${text}: ${r.description}` : text;
 });
 OET.isRestricted = (rec) => OET.restrictionTexts(rec && rec.meta).length > 0;
+// Last day to sign up (meta.availableUntil), when the source states one. The retailer often
+// renews an offer that day under a new number, so a past date says "ended", not "gone": the
+// next import renews or removes the plan. Until then it is not "Cheapest".
+const dayText = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+OET.signUpDaysLeft = function (meta, now) {
+  const until = Date.parse((meta && meta.availableUntil) || '');
+  if (Number.isNaN(until)) return null;
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: meta.timezone || 'UTC', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now || new Date());
+  return Math.round((until - Date.parse(today)) / 864e5);
+};
+OET.hasEnded = (rec, now) => { const d = OET.signUpDaysLeft(rec && rec.meta, now); return d != null && d < 0; };
+OET.signUpText = function (meta, now) {
+  const left = OET.signUpDaysLeft(meta, now);
+  if (left == null) return '';
+  return left < 0 ? `ended ${dayText(meta.availableUntil)}, check with the retailer if it was renewed` : `until ${dayText(meta.availableUntil)}`;
+};
+// The same for lists, only when it matters: ended, or 30 days or less to go.
+OET.signUpBadge = function (meta, now) {
+  const left = OET.signUpDaysLeft(meta, now);
+  return left == null || left > 30 ? '' : `${left < 0 ? 'ended' : 'sign up by'} ${dayText(meta.availableUntil)}`;
+};
 // Savings against the user's baseline mean something only when both cover the same part
 // of the bill. A typed-in bill or rate (no priceScope) counts as complete.
 OET.baselineComparable = (rec) => OET.scopeText(rec.meta) === OET.scopeText(OET._baseline && OET._baseline.rec && OET._baseline.rec.meta);
 // What tells same-named Australian plans apart: a retailer sells one plan name as several
 // offers, e.g. per customer type, or with and without controlled load. Elsewhere, only
-// what part of the bill a partial price covers, and whether some customers can't take it.
+// what part of the bill a partial price covers, whether some customers can't take it, and a
+// sign-up period that is over or nearly so.
 OET.variantText = function (rec) {
-  const m = rec.meta, t = rec.tariff, limits = [OET.scopeText(m), OET.isRestricted(rec) ? 'restricted' : ''];
+  const m = rec.meta, t = rec.tariff, limits = [OET.scopeText(m), OET.isRestricted(rec) ? 'restricted' : '', OET.signUpBadge(m)];
   if (m.source !== 'cdr') return limits.filter(Boolean).join(', ');
   return [m.customerType === 'business' ? 'Business' : m.customerType === 'residential' ? 'Residential' : '',
     t.kind === 'tou' ? 'time of use' : t.kind === 'flat' ? 'single rate' : '',
