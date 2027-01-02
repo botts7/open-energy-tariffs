@@ -45,3 +45,17 @@ test('the fetched record knows when older prices ended', async (t) => {
   const rec = (await fetchPricelist({ today: '2027-01-02' })).find((r) => r.chargeTypeCode === 'NEW');
   assert.equal(rec.lastDay('2026-10-01'), '2026-12-31');
 });
+
+test('an empty page in the middle of the list is read again, not taken for its end', async (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async (url) => {
+    const off = Number(new URL(url).searchParams.get('offset'));
+    const empty = ++calls === 2;
+    if (empty) setImmediate(() => setImmediate(() => t.mock.timers.tick(60000)));
+    return new Response(JSON.stringify({ records: empty ? [] : ROWS.slice(1).slice(off, off + 2) }));
+  });
+  const recs = await fetchPricelist({ today: '2027-01-01', pageSize: 2 });
+  assert.deepEqual(recs.map((r) => r.chargeTypeCode), ['NEW', 'OLD']);
+  assert.equal(calls, 3);
+});

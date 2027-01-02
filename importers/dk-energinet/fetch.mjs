@@ -10,7 +10,7 @@
 //   - `end=<tomorrow>` caps ValidFrom to today (drops future-dated schedules): the API
 //     leaves out rows that start at `end` itself, and prices often change on the 1st,
 //     the day the monthly refresh runs,
-//   - `sort=ValidFrom desc` so the first row we see per tariff is the latest,
+//   - sorted by ValidFrom, newest first, so the first row we see per tariff is the latest,
 //   - page in small batches (large pages get connection-reset) with retry,
 //   - keep the first <=today row per (owner, code, note) if it's active + 24h,
 //   - stop once ValidFrom drops below `cutoff` (older rows can't be newer).
@@ -18,6 +18,9 @@
 // Uses global fetch (Node >= 18).
 
 const BASE = 'https://api.energidataservice.dk/dataset/DatahubPricelist';
+// Hundreds of rows share a start date, so fix their order too: otherwise a row could move
+// between pages and never be read.
+const SORT = 'ValidFrom desc,ChargeOwner,ChargeTypeCode,Note,Description';
 
 // Pull Price1..Price24 into a 24-slot array. Full hourly set -> the 24 values;
 // a single Price1 (flat C tariff) -> 24 copies (map collapses uniform to flat);
@@ -76,7 +79,7 @@ function backoffMs(attempt, retryAfter) {
 
 async function getPage(off, pageSize, filter, end, attempt = 0) {
   const f = encodeURIComponent(JSON.stringify(filter));
-  const url = `${BASE}?limit=${pageSize}&offset=${off}&end=${end}T00:00&sort=${encodeURIComponent('ValidFrom desc')}&filter=${f}`;
+  const url = `${BASE}?limit=${pageSize}&offset=${off}&end=${end}T00:00&sort=${encodeURIComponent(SORT)}&filter=${f}`;
   let retryAfter;
   try {
     const res = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(60000) });
@@ -84,8 +87,10 @@ async function getPage(off, pageSize, filter, end, attempt = 0) {
       retryAfter = res.headers.get('retry-after');
       throw new Error(`EDS ${res.status} ${res.statusText}`);
     }
-    const body = await res.json();
-    return body?.records ?? [];
+    const records = (await res.json())?.records ?? [];
+    // The API sometimes answers a page in the middle of the list with no rows.
+    if (!records.length) throw new Error(`EDS returned no rows at offset ${off}`);
+    return records;
   } catch (e) {
     if (attempt < MAX_ATTEMPTS - 1) {
       await sleep(backoffMs(attempt, retryAfter));
@@ -147,7 +152,6 @@ export async function fetchPricelist({
   let off = 0;
   for (;;) {
     const recs = await getPage(off, pageSize, filter, tomorrow);
-    if (!recs.length) break;
     let belowCutoff = false;
     for (const x of recs) {
       const vf = (x.ValidFrom || '').slice(0, 10);
@@ -161,7 +165,7 @@ export async function fetchPricelist({
       seen.set(key, active && hourlyPrices(x) ? x : null);
     }
     if (onProgress) onProgress(seen.size, off + recs.length);
-    if (belowCutoff) break;
+    if (belowCutoff || recs.length < pageSize) break;
     off += pageSize;
     if (off > 1_000_000) break; // safety backstop
   }
