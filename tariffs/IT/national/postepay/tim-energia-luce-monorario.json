@@ -15,6 +15,7 @@
         "description": "La sottoscrizione dell'Offerta e' subordinata alla condizione che sia gia' attivo un prodotto TIM o che si attivino congiuntamente all'Offerta i prodotti TIM WiFi casa o TIM Mobile."
       }
     ],
+    "availableUntil": "2027-01-21",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

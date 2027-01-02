@@ -38,6 +38,7 @@ test('one band: a flat plan that states its scope and its source', () => {
   assert.equal(meta.license, 'other');
   assert.equal(meta.taxBasis, 'excluded');
   assert.equal(meta.priceScope, 'energy');
+  assert.equal(meta.availableUntil, '2027-01-31');
   assert.equal(meta.restrictions, undefined);
   for (const text of ['Source: Portale Offerte', 'NOT included', 'CDISPd', 'VAT', 'from 2026-12-01 to 2027-01-31', '12 months']) assert.ok(meta.notes.includes(text), text);
   assert.deepEqual(tariff, { kind: 'flat', validFrom: '2026-12-01', supply: { daily: 0.4 }, import: { flatRate: 0.2 } });

@@ -36,7 +36,7 @@ jobs:
           title: 'data(IT): remove the plans closed to new customers'
           body: |
             These plans of the Portale Offerte can't be signed any more: their subscription period, in
-            `meta.notes`, is over. To add the current ones, run the importer on your own
+            `meta.availableUntil`, is over. To add the current ones, run the importer on your own
             computer (`importers/portale-offerte-it/README.md`, "Refresh").
           add-paths: |
             tariffs/IT/**

@@ -15,6 +15,7 @@
         "description": "offerta a prezzo fisso per la fornitura di energia elettrica (bt)), riservata ai nuovi clienti finali domestici che non siano già clienti vivi energia che sottoscrivono un nuovo contratto luce con vivi energia esclusivamente per nuova attivazione e ai già clienti finali domestici vivi energia che si trasferiscono in una nuova abitazione e desiderano attivare un'offerta luce con vivi energia anche presso la nuova abitazione."
       }
     ],
+    "availableUntil": "2027-01-07",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

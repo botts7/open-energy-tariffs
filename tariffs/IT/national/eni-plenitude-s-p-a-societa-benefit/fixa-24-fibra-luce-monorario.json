@@ -15,6 +15,7 @@
         "description": "Offerta riservata ai clienti che sottoscrivono contestualmente il contratto Plenitude Fibra."
       }
     ],
+    "availableUntil": "2027-01-19",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",

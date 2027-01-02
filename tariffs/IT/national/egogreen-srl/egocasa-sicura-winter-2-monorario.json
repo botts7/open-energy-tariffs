@@ -9,6 +9,7 @@
     "currency": "EUR",
     "taxBasis": "excluded",
     "priceScope": "energy",
+    "availableUntil": "2027-01-15",
     "unit": "kWh",
     "timezone": "Europe/Rome",
     "source": "other",
