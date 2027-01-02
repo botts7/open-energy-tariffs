@@ -8,6 +8,7 @@
     "providerId": "dk-hjerting-transformatorforening",
     "plan": "C-Kunde Nettarif",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

@@ -8,6 +8,7 @@
     "providerId": "dk-hjerting-transformatorforening",
     "plan": "Nettarif C skabelon (annual meter)",
     "currency": "DKK",
+    "priceScope": "network",
     "unit": "kWh",
     "timezone": "Europe/Copenhagen",
     "source": "provider",

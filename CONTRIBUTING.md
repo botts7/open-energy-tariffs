@@ -59,6 +59,9 @@ number, NMI/MPAN/meter id, address, name). Only the plan *structure*.
   accepted as presets — they're live-price (see `SOURCES.md`).
 - Keep rates in the plan's native currency (`meta.currency`); the display symbol
   is the consuming app's concern.
+- When the prices are only one part of the bill, set `meta.priceScope`: `energy` (network
+  charges come on top) or `network` (the energy comes on top). The map then leaves the
+  plan out of its comparisons with complete prices. Leave it out when the source doesn't say.
 - **Licensing:** `manual`/`urdb` entries are `CC0-1.0`; `cdr` (AER) entries are
   `other` (public CDR Product Reference Data — see `LICENSING.md`). **Never** paste
   Octopus (or other non-redistributable) data into a stored entry — `source:

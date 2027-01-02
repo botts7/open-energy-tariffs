@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "id": "be-flanders-luminus-maxxfix-single-rate-meter",
+    "schemaVersion": "1",
+    "country": "BE",
+    "region": "Flanders",
+    "provider": "Luminus",
+    "plan": "MaxxFix (single-rate meter)",
+    "customerType": "residential",
+    "currency": "EUR",
+    "taxBasis": "excluded",
+    "priceScope": "energy",
+    "unit": "kWh",
+    "timezone": "Europe/Brussels",
+    "source": "other",
+    "sourceUrl": "https://assets.vlaamsenutsregulator.be/2026-12/202612-v-test-data-exclbtw%20v2_0.xlsx",
+    "license": "other",
+    "sourceUpdated": "2026-12",
+    "sourceSha256": "d41fe54f139e412e094b8d416a7f64cfaa8a6c899b7cdf2794ba4319e32e57c5",
+    "updated": "2027-01-01",
+    "verified": false,
+    "notes": "Source: Vlaamse Nutsregulator, V-test data of December 2026 (https://www.vlaamsenutsregulator.be/cijfers/v-test-data-en-energieprijscurves), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator. Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can't be compared with one. The rate is the energy price plus the supplier's certificate costs for green power and combined heat and power; the yearly fee is converted to a daily charge. Prices are for contracts signed in the month concerned. The source has no usable fixed injection price for this product. The night-only rate is for a separate night meter."
+  },
+  "tariff": {
+    "kind": "flat",
+    "validFrom": "2026-12-01",
+    "supply": {
+      "daily": 0.16800205
+    },
+    "import": {
+      "flatRate": 0.2303488
+    },
+    "controlledLoad": [
+      {
+        "id": "night-only",
+        "name": "Uitsluitend nachtmeter",
+        "rate": 0.2029891
+      }
+    ]
+  },
+  "history": [
+    {
+      "validFrom": "2025-01-01",
+      "validTo": "2025-01-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.168
+        },
+        "import": {
+          "flatRate": 0.1823
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1646
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-02-01",
+      "validTo": "2025-02-28",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800219
+        },
+        "import": {
+          "flatRate": 0.187808
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.169629
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-03-01",
+      "validTo": "2025-03-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800219
+        },
+        "import": {
+          "flatRate": 0.183115
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.165667
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-04-01",
+      "validTo": "2025-04-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1809704
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1630705
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-05-01",
+      "validTo": "2025-05-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.175128
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1579218
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-06-01",
+      "validTo": "2025-06-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1806103
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1626397
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-07-01",
+      "validTo": "2025-07-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1794583
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1614705
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-08-01",
+      "validTo": "2025-08-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1735326
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.156086
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-09-01",
+      "validTo": "2025-09-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1739876
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1563006
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-10-01",
+      "validTo": "2025-10-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1732981
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1555789
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-11-01",
+      "validTo": "2025-11-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1691494
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1514563
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2025-12-01",
+      "validTo": "2025-12-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1612164
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1438302
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-01-01",
+      "validTo": "2026-01-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1547351
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1386521
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-02-01",
+      "validTo": "2026-02-28",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1595407
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1427792
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-03-01",
+      "validTo": "2026-03-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.168
+        },
+        "import": {
+          "flatRate": 0.1527
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.137
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-04-01",
+      "validTo": "2026-04-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1866221
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1665422
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-05-01",
+      "validTo": "2026-05-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1714898
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1533607
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-06-01",
+      "validTo": "2026-06-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.177685
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1588265
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-07-01",
+      "validTo": "2026-07-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.1741432
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1556813
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-08-01",
+      "validTo": "2026-08-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.2001156
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1785924
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-09-01",
+      "validTo": "2026-09-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.2058949
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1838276
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-10-01",
+      "validTo": "2026-10-31",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.2233722
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.1988826
+          }
+        ]
+      }
+    },
+    {
+      "validFrom": "2026-11-01",
+      "validTo": "2026-11-30",
+      "tariff": {
+        "kind": "flat",
+        "supply": {
+          "daily": 0.16800205
+        },
+        "import": {
+          "flatRate": 0.25315
+        },
+        "controlledLoad": [
+          {
+            "id": "night-only",
+            "name": "Uitsluitend nachtmeter",
+            "rate": 0.224328
+          }
+        ]
+      }
+    }
+  ]
+}

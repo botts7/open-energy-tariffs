@@ -375,6 +375,7 @@ timezone**; `days` is a day-set. Lossless; the Wallbox adapter projects it to th
     "plan": "Night Saver EV",
     "currency": "AUD",                            // ISO 4217
     "taxBasis": "excluded",                       // included|excluded|mixed; absent = unknown
+    "priceScope": "energy",                       // energy|network when the price is only that part of the bill; absent = not stated
     "unit": "kWh",
     "timezone": "Australia/Sydney",               // meter-local TZ for from/to
     "source": "cdr",                              // manual|cdr|urdb|octopus|provider|other

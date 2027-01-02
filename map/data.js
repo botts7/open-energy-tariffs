@@ -83,14 +83,23 @@ OET.loadPlans = async function () {
 // Australian CDR prices exclude GST: the Consumer Data Standards define every plan
 // price that way, and the importer copies them unchanged. Say so beside each price.
 OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr';
+// An entry whose price is only one part of the bill (meta.priceScope): 'energy only' or
+// 'network only', '' elsewhere. Such a price always looks cheap beside a complete one,
+// so it stays out of the country ranking, the reference comparison and "Cheapest".
+OET.scopeText = (meta) => ({ energy: 'energy only', network: 'network only' })[meta && meta.priceScope] || '';
+OET.isPartialPrice = (rec) => !!OET.scopeText(rec && rec.meta);
+// Savings against the user's baseline mean something only when both cover the same part
+// of the bill. A typed-in bill or rate (no priceScope) counts as complete.
+OET.baselineComparable = (rec) => OET.scopeText(rec.meta) === OET.scopeText(OET._baseline && OET._baseline.rec && OET._baseline.rec.meta);
 // What tells same-named Australian plans apart: a retailer sells one plan name as several
-// offers, e.g. per customer type, or with and without controlled load. '' elsewhere.
+// offers, e.g. per customer type, or with and without controlled load. Elsewhere, only
+// what part of the bill a partial price covers.
 OET.variantText = function (rec) {
   const m = rec.meta, t = rec.tariff;
-  if (m.source !== 'cdr') return '';
+  if (m.source !== 'cdr') return OET.scopeText(m);
   return [m.customerType === 'business' ? 'Business' : m.customerType === 'residential' ? 'Residential' : '',
     t.kind === 'tou' ? 'time of use' : t.kind === 'flat' ? 'single rate' : '',
-    t.controlledLoad ? 'controlled load' : ''].filter(Boolean).join(', ');
+    t.controlledLoad ? 'controlled load' : '', OET.scopeText(m)].filter(Boolean).join(', ');
 };
 // Currency label for a displayed price: "AUD ex GST" or just "EUR". Not escaped.
 // The no-break space keeps "ex GST" together where a cell wraps.

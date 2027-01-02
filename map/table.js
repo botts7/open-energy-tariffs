@@ -30,7 +30,7 @@ window.OET = window.OET || {};
   const medianCache = {};
   function countryMedianUsd(cc) {
     if (cc in medianCache) return medianCache[cc];
-    const vals = (OET.PLANS || []).filter((r) => r.meta.country === cc).map((r) => usd(repRate(r), r.meta.currency)).filter((v) => v > 0).sort((a, b) => a - b);
+    const vals = (OET.PLANS || []).filter((r) => r.meta.country === cc && !OET.isPartialPrice(r)).map((r) => usd(repRate(r), r.meta.currency)).filter((v) => v > 0).sort((a, b) => a - b);
     return (medianCache[cc] = vals.length ? vals[vals.length >> 1] : null);
   }
   // Reference price for this plan: EIA per-state (US), Eurostat (EU), else the
@@ -46,7 +46,7 @@ window.OET = window.OET || {};
   function hasBaseline() { return !!(OET._tableUsageReal && OET._baseline && OET._baseline.cost > 0); }
   function savingsCell(r) {
     const b = OET._baseline, c = annualCost(r);
-    if (c == null || (b.rec && b.rec.meta.currency !== r.meta.currency)) return '<td data-label="Savings">—</td>';
+    if (c == null || !OET.baselineComparable(r) || (b.rec && b.rec.meta.currency !== r.meta.currency)) return '<td data-label="Savings">—</td>';
     const s = b.cost - c; // positive = cheaper than your baseline
     const fg = s > 1 ? '#15803d' : s < -1 ? '#dc2626' : 'var(--muted,#64748b)';
     const txt = s > 1 ? '−' + Math.round(s).toLocaleString() + ' ' + esc(r.meta.currency) : s < -1 ? '+' + Math.round(-s).toLocaleString() + ' ' + esc(r.meta.currency) : '≈';
@@ -54,6 +54,7 @@ window.OET = window.OET || {};
   }
   // "% vs reference" cell: green below (cheaper), red above; — when no reference.
   function refCell(r) {
+    if (OET.isPartialPrice(r)) return `<td class="tv-ref" data-label="vs ref" title="Not compared: the price covers the ${OET.scopeText(r.meta)}">—</td>`;
     const pr = planRef(r), mine = pr && usd(repRate(r), r.meta.currency);
     if (!pr || mine == null || !isFinite(mine)) return '<td class="tv-ref" data-label="vs ref">—</td>';
     const pct = Math.round((mine / pr.ref - 1) * 100);
@@ -101,6 +102,7 @@ window.OET = window.OET || {};
     const real = OET._tableUsageReal;
     // cheapest FIXED plan (by estimated cost, USD-normalised) gets a badge —
     // wholesale/spot plans are excluded (their rate isn't fixed/comparable).
+    // So are prices that cover only part of the bill.
     // Nor is it given while a day-type plan, which has no estimate, could cost less.
     const { id: cheapestId, rivals } = OET.cheapestPlan(all, (t) => OET.estimateAnnualCost(t, OET._tableUsage));
     const plbl = PERIODS[period].lbl, div = PERIODS[period].div;

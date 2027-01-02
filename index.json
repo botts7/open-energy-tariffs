@@ -87246,6 +87246,250 @@
     }
   },
   "BE": {
+    "Flanders": {
+      "Bolt": [
+        {
+          "id": "be-flanders-bolt-bolt-vast-single-rate-meter",
+          "plan": "Bolt Vast (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-bolt-plenty-vast-single-rate-meter",
+          "plan": "Plenty Vast (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Elegant": [
+        {
+          "id": "be-flanders-elegant-zeker-vast-day-night-meter",
+          "plan": "Zeker & Vast (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-elegant-zeker-vast-single-rate-meter",
+          "plan": "Zeker & Vast (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Eneco Belgium": [
+        {
+          "id": "be-flanders-eneco-belgium-eneco-zon-wind-fix-one-day-night-meter",
+          "plan": "Eneco Zon & Wind Fix One (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-eneco-belgium-eneco-zon-wind-fix-one-single-rate-meter",
+          "plan": "Eneco Zon & Wind Fix One (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Energie.be": [
+        {
+          "id": "be-flanders-energie-be-elektriciteit-vast-online-single-rate-meter",
+          "plan": "Elektriciteit vast online (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "EnergyVision": [
+        {
+          "id": "be-flanders-energyvision-goedkope-stroom-3-jaar-vast-single-rate-meter",
+          "plan": "Goedkope stroom 3 jaar vast (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-energyvision-goedkope-stroom-5-jaar-vast-single-rate-meter",
+          "plan": "Goedkope stroom 5 jaar vast (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-energyvision-wikipower-groepsaankoop-10-2026-vast-single-rate-meter",
+          "plan": "Wikipower groepsaankoop 10-2026 - vast (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "ENGIE": [
+        {
+          "id": "be-flanders-engie-easy-day-night-meter",
+          "plan": "Easy (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-engie-easy-single-rate-meter",
+          "plan": "Easy (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-engie-empower-day-night-meter",
+          "plan": "Empower (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-engie-empower-single-rate-meter",
+          "plan": "Empower (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Luminus": [
+        {
+          "id": "be-flanders-luminus-basicfix-online-day-night-meter",
+          "plan": "BasicFix Online (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-basicfix-online-single-rate-meter",
+          "plan": "BasicFix Online (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-comfy-day-night-meter",
+          "plan": "Comfy (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-comfy-plus-day-night-meter",
+          "plan": "Comfy+ (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-comfy-plus-single-rate-meter",
+          "plan": "Comfy+ (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-comfy-single-rate-meter",
+          "plan": "Comfy (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-maxxfix-day-night-meter",
+          "plan": "MaxxFix (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-luminus-maxxfix-single-rate-meter",
+          "plan": "MaxxFix (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Mega": [
+        {
+          "id": "be-flanders-mega-cosy-green-fixed-day-night-meter",
+          "plan": "COSY GREEN FIXED (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-cosy-green-fixed-single-rate-meter",
+          "plan": "COSY GREEN FIXED (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-groepsaankoop-wikipower-fixed-day-night-meter",
+          "plan": "Groepsaankoop Wikipower FIXED (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-groepsaankoop-wikipower-fixed-single-rate-meter",
+          "plan": "Groepsaankoop Wikipower FIXED (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-online-fixed-day-night-meter",
+          "plan": "ONLINE FIXED (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-online-fixed-single-rate-meter",
+          "plan": "ONLINE FIXED (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-smart-green-fixed-day-night-meter",
+          "plan": "SMART GREEN FIXED (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-smart-green-fixed-single-rate-meter",
+          "plan": "SMART GREEN FIXED (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-speciale-aanbieding-testaankoop-fixed-day-night-meter",
+          "plan": "Speciale aanbieding Testaankoop Fixed (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-speciale-aanbieding-testaankoop-fixed-single-rate-meter",
+          "plan": "Speciale aanbieding Testaankoop Fixed (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-zen-3-jaar-vast-day-night-meter",
+          "plan": "Zen 3 Jaar Vast (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-mega-zen-3-jaar-vast-single-rate-meter",
+          "plan": "Zen 3 Jaar Vast (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "OCTA+ ENERGIE": [
+        {
+          "id": "be-flanders-octa-plus-energie-boost-fix-day-night-meter",
+          "plan": "Boost Fix (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-octa-plus-energie-boost-fix-single-rate-meter",
+          "plan": "Boost Fix (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-octa-plus-energie-eco-boost-fix-day-night-meter",
+          "plan": "Eco Boost Fix (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-octa-plus-energie-eco-boost-fix-single-rate-meter",
+          "plan": "Eco Boost Fix (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "TotalEnergies": [
+        {
+          "id": "be-flanders-totalenergies-mycomfort-vast-day-night-meter",
+          "plan": "myComfort Vast (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-totalenergies-mycomfort-vast-single-rate-meter",
+          "plan": "myComfort Vast (single-rate meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-totalenergies-myessential-vast-day-night-meter",
+          "plan": "myEssential Vast (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-totalenergies-myessential-vast-single-rate-meter",
+          "plan": "myEssential Vast (single-rate meter)",
+          "verified": false
+        }
+      ],
+      "Trevion": [
+        {
+          "id": "be-flanders-trevion-trevion-groene-energie-vast-day-night-meter",
+          "plan": "Trevion Groene Energie Vast (day/night meter)",
+          "verified": false
+        },
+        {
+          "id": "be-flanders-trevion-trevion-groene-energie-vast-single-rate-meter",
+          "plan": "Trevion Groene Energie Vast (single-rate meter)",
+          "verified": false
+        }
+      ]
+    },
     "": {
       "National average": [
         {

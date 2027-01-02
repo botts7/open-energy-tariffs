@@ -30,6 +30,7 @@ window.OET = window.OET || {};
     const by = {};
     for (const r of P) {
       if (r.rate == null) continue; // day-type plan: no single rate to rank
+      if (OET.isPartialPrice(r)) continue; // only the energy or the network part of the bill
       const cc = r.meta.country;
       (by[cc] = by[cc] || { rates: [], cur: r.meta.currency, unit: OET.priceUnit(r.meta), srcs: new Set() }).rates.push(r.rate);
       by[cc].srcs.add(r.meta.source);
@@ -156,7 +157,7 @@ window.OET = window.OET || {};
       + '<div class="oet-rsummary" style="display:none"></div>'
       + '<div class="oet-rhelp"></div>'
       + '<div class="oet-rbody"></div>'
-      + `<div class="oet-rfoot">Ranked cheapest→dearest by the median of our community plans; the bar shows each country’s min–max spread. `
+      + `<div class="oet-rfoot">Ranked cheapest→dearest by the median of our community plans; the bar shows each country’s min–max spread. Plans that price only the energy or only the network are left out, and so are countries that have no other plan. `
       + `${OET.maturityPill ? OET.maturityPill('beta') + ' = real source / corroborated · ' + OET.maturityPill('experimental') + ' = illustrative. ' : ''}`
       + `<b>✓ ref</b> = within 25% of the Eurostat household reference; <b>⚠ ref</b> = diverges (check the basis). `
       + `Baseline: Eurostat nrg_pc_204 ${OET.BASELINE_AS_OF || ''} (CC BY 4.0). Income/PPP: World Bank (CC BY 4.0); FX ${OET.FX_AS_OF || 'n/a'} via exchangerate-api.com. Prices: community-maintained, verify your bill.</div>`
