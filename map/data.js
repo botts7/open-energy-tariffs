@@ -88,18 +88,34 @@ OET.isExGst = (meta) => !!meta && meta.country === 'AU' && meta.source === 'cdr'
 // so it stays out of the country ranking, the reference comparison and "Cheapest".
 OET.scopeText = (meta) => ({ energy: 'energy only', network: 'network only' })[meta && meta.priceScope] || '';
 OET.isPartialPrice = (rec) => !!OET.scopeText(rec && rec.meta);
+// Who can take the plan (meta.restrictions), one text per condition. [] = nothing stated.
+// A restricted plan is never "Cheapest", since the user may not be able to take it, but it
+// is a real offer: it stays in the country ranking and the reference comparison.
+const RESTRICTION_TEXT = {
+  'new-customer': 'new customers only', 'existing-customer': 'existing customers only', 'new-connection': 'new connections only',
+  membership: 'members only', 'other-purchase': 'with another purchase only', equipment: 'with some equipment only',
+  'main-home': 'main homes only', 'second-home': 'second homes only', other: 'special conditions',
+};
+OET.restrictionTexts = (meta) => ((meta && meta.restrictions) || []).map((r) => {
+  const limit = /^(min|max)-(consumption|power)$/.exec(r.type);
+  const text = limit ? `${limit[1] === 'min' ? 'at least' : 'at most'} ${Number(r.value).toLocaleString('en')} ${r.unit}` : RESTRICTION_TEXT[r.type] || r.type;
+  // These types say nothing without their description, and nothing more than it.
+  if (r.description && /^(membership|other-purchase|equipment|other)$/.test(r.type)) return r.description;
+  return r.description ? `${text}: ${r.description}` : text;
+});
+OET.isRestricted = (rec) => OET.restrictionTexts(rec && rec.meta).length > 0;
 // Savings against the user's baseline mean something only when both cover the same part
 // of the bill. A typed-in bill or rate (no priceScope) counts as complete.
 OET.baselineComparable = (rec) => OET.scopeText(rec.meta) === OET.scopeText(OET._baseline && OET._baseline.rec && OET._baseline.rec.meta);
 // What tells same-named Australian plans apart: a retailer sells one plan name as several
 // offers, e.g. per customer type, or with and without controlled load. Elsewhere, only
-// what part of the bill a partial price covers.
+// what part of the bill a partial price covers, and whether some customers can't take it.
 OET.variantText = function (rec) {
-  const m = rec.meta, t = rec.tariff;
-  if (m.source !== 'cdr') return OET.scopeText(m);
+  const m = rec.meta, t = rec.tariff, limits = [OET.scopeText(m), OET.isRestricted(rec) ? 'restricted' : ''];
+  if (m.source !== 'cdr') return limits.filter(Boolean).join(', ');
   return [m.customerType === 'business' ? 'Business' : m.customerType === 'residential' ? 'Residential' : '',
     t.kind === 'tou' ? 'time of use' : t.kind === 'flat' ? 'single rate' : '',
-    t.controlledLoad ? 'controlled load' : '', OET.scopeText(m)].filter(Boolean).join(', ');
+    t.controlledLoad ? 'controlled load' : '', ...limits].filter(Boolean).join(', ');
 };
 // Currency label for a displayed price: "AUD ex GST" or just "EUR". Not escaped.
 // The no-break space keeps "ex GST" together where a cell wraps.

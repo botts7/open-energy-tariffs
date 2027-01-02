@@ -98,5 +98,5 @@ names the index; its values are not included.
 - A negative fixed injection price, or any with a yearly fee, is left out. A fixed product can also have a
   variable injection price, which is not imported.
 - Group purchases (`groepsaankoop`) are in the V-test too, and only open to those who signed up;
-  the notes of those plans say so. Mega's Testaankoop offer is not one of them: it is open to
+  `meta.restrictions` and the notes of those plans say so. Mega's Testaankoop offer is not one of them: it is open to
   everybody, without membership ([conditions](https://www.test-aankoop.be/woning-energie/gas-elektriciteit-mazout-pellets/simulator/speciale-actie-faq)).

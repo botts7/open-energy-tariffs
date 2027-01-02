@@ -84,6 +84,7 @@ window.OET = window.OET || {};
     if (OET.hasDemand(t)) add('Demand charge', 'yes, see below');
     if (m.priceScope === 'energy') add('Price covers', 'Energy only, network charges come on top');
     if (m.priceScope === 'network') add('Price covers', 'Network charges only, the energy comes on top');
+    add('Who can take it', OET.restrictionTexts(m).map(esc).join('<br>'));
     add('Source', esc(sName));
     add('Updated', esc(m.updated) + (OET.freshPill ? ' ' + OET.freshPill(m.updated) : ''));
     add('Verified', (m.verified ? 'yes' : 'no') + (OET.maturityPill ? ' ' + OET.maturityPill(OET.countryMaturity(m.country)) : ''));
@@ -250,17 +251,19 @@ window.OET = window.OET || {};
       // Nor between prices that don't cover the same part of the bill.
       const sameScope = new Set(recs.map((r) => OET.scopeText(r.meta))).size === 1;
       const rateComparable = oneCur && sameScope && recs.every((r) => r.rate != null);
-      const minRate = rateComparable ? Math.min.apply(null, recs.map((r) => r.rate)) : null;
+      // A plan with conditions is not highlighted: the user may not be able to take it.
+      const open = (r) => !OET.isRestricted(r);
+      const minRate = rateComparable ? Math.min.apply(null, recs.filter(open).map((r) => r.rate)) : null;
       const costs = recs.map((r) => (usage && OET.estimateAnnualCost) ? OET.estimateAnnualCost(r.tariff, usage) : null);
       const costComparable = oneCur && sameScope && usage && costs.every((c) => c != null);
-      const minCost = costComparable ? Math.min.apply(null, costs) : null;
+      const minCost = costComparable ? Math.min.apply(null, costs.filter((c, i) => open(recs[i]))) : null;
       const row = (label, fn, best) => `<tr><th>${label}</th>${recs.map((r, i) => `<td${best && best(r, i) ? ' class="oet-best"' : ''}>${fn(r, i)}</td>`).join('')}</tr>`;
       let html = '<div style="overflow-x:auto"><table class="oet-tbl oet-cmp"><thead><tr><th></th>'
         + recs.map((r) => `<th><div>${esc(r.meta.provider)}</div><div style="font-weight:400;color:#64748b">${esc(r.meta.plan)}${OET.variantText(r) ? '<br>' + esc(OET.variantText(r)) : ''}</div><button class="oet-rm" data-rm="${esc(r.id)}" title="Remove">×</button></th>`).join('')
         + '</tr></thead><tbody>';
       html += row('Country', (r) => esc(cName(r)) + (r.meta.region ? ' / ' + esc(r.meta.region) : ''));
       html += row('Type', (r) => OET.isDayType(r.tariff) ? 'Day type' : esc(r.tariff.kind));
-      html += row('Rate /kWh', (r) => r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => r.rate === minRate : null);
+      html += row('Rate /kWh', (r) => r.rate == null ? (OET.rateText(r) ? `${OET.rateText(r)} ${cur(r)}` : '—') : `${r.rate} ${cur(r)}`, rateComparable ? (r) => open(r) && r.rate === minRate : null);
       html += row('Daily supply', (r) => (r.tariff.supply && num(r.tariff.supply.daily) != null) ? `${OET.supplyText(r.tariff.supply.daily)} ${cur(r)}` : '—');
       if (recs.some((r) => OET.hasDemand(r.tariff))) html += row('Demand charge', (r, i) => {
         if (!OET.hasDemand(r.tariff)) return 'none';
@@ -269,12 +272,14 @@ window.OET = window.OET || {};
       });
       html += row('Export', (r) => (r.tariff.export && r.tariff.export.flatRate != null) ? `${r.tariff.export.flatRate} ${cur(r)}` : '—');
       html += row('Coverage', (r) => { const c = r.meta.coverage || {}; return c.national ? 'National' : (c.postcodes ? c.postcodes.length + ' pc' : (c.gsp ? 'GSP ' + esc(c.gsp) : (c.utilityId ? 'utility' : '—'))); });
+      if (recs.some(OET.isRestricted)) html += row('Who can take it', (r) => OET.restrictionTexts(r.meta).map(esc).join('<br>') || 'not stated');
       html += row('Source', (r) => esc(sName(r)));
-      if (usage) html += row('~Annual cost', (r, i) => costs[i] == null ? '—' : `${Math.round(costs[i]).toLocaleString()} ${cur(r)}`, costComparable ? (r, i) => costs[i] === minCost : null);
+      if (usage) html += row('~Annual cost', (r, i) => costs[i] == null ? '—' : `${Math.round(costs[i]).toLocaleString()} ${cur(r)}`, costComparable ? (r, i) => open(r) && costs[i] === minCost : null);
       html += '</tbody></table></div>';
       if (!usage) html += '<div class="oet-note" style="margin-top:10px">Enter your usage in the sidebar (“Compare to my usage”) to add an estimated annual-cost row.</div>';
       if (recs.some((r) => OET.isDayType(r.tariff))) html += '<div class="oet-note" style="margin-top:10px">A day-type plan has no yearly cost estimate, because its price depends on the type of each day. So the cheapest plan is not highlighted.</div>';
       if (!sameScope) html += '<div class="oet-note" style="margin-top:10px">Some of these prices cover only the energy or only the network. So the cheapest plan is not highlighted.</div>';
+      if (recs.some(OET.isRestricted)) html += '<div class="oet-note" style="margin-top:10px">Only some customers can take a plan with conditions, so it is never highlighted as cheapest.</div>';
       if (usage && !oneCur) html += '<div class="oet-note" style="margin-top:10px">Plans span different currencies — cheapest is not highlighted.</div>';
       body = html;
     }

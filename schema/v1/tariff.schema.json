@@ -55,6 +55,45 @@
           "enum": ["energy", "network"],
           "description": "Set when the prices of this entry are only one part of the electricity bill. energy: the retailer's part only, network charges come on top. network: network charges only, the energy comes on top. Taxes are a separate question, see taxBasis. Absent = not stated, never a default. Such prices are not compared with complete ones."
         },
+        "restrictions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Who can take this plan, when it is not open to everyone: a customer must meet every item. Absent = not stated, never 'open to everyone'. A condition of the source that fits no type is 'other', with its text, and is never dropped. Location belongs in coverage. A condition that only changes the price, such as a direct-debit discount, is not a restriction. Repeat it in notes, for clients that don't read this field.",
+          "items": {
+            "type": "object",
+            "required": ["type"],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["new-customer", "existing-customer", "new-connection", "membership", "other-purchase", "min-consumption", "max-consumption", "min-power", "max-power", "main-home", "second-home", "equipment", "other"],
+                "description": "new-customer, existing-customer: relation with the retailer. new-connection: the supply point is being connected. membership: member of an organisation, or signed up for a group purchase. other-purchase: another product or contract has to be taken too. min-/max-consumption: yearly consumption, limit included. min-/max-power: contracted power, limit included. main-home, second-home: use of the home. equipment: solar panels, battery, smart meter and so on. other: anything else."
+              },
+              "value": { "type": "number", "minimum": 0, "description": "The limit, for min-* and max-* only." },
+              "unit": { "type": "string", "enum": ["kWh/year", "kW", "kVA"], "description": "Unit of value: kWh/year for consumption, kW or kVA for power." },
+              "description": { "type": "string", "pattern": "\\S", "description": "The condition in words. Required for membership, other-purchase, equipment and other." }
+            },
+            "allOf": [
+              {
+                "if": { "properties": { "type": { "enum": ["membership", "other-purchase", "equipment", "other"] } } },
+                "then": { "required": ["description"] }
+              },
+              {
+                "if": { "properties": { "type": { "enum": ["min-consumption", "max-consumption"] } } },
+                "then": { "required": ["value", "unit"], "properties": { "unit": { "const": "kWh/year" } } }
+              },
+              {
+                "if": { "properties": { "type": { "enum": ["min-power", "max-power"] } } },
+                "then": { "required": ["value", "unit"], "properties": { "unit": { "enum": ["kW", "kVA"] } } }
+              },
+              {
+                "if": { "properties": { "type": { "not": { "enum": ["min-consumption", "max-consumption", "min-power", "max-power"] } } } },
+                "then": { "properties": { "value": false, "unit": false } }
+              }
+            ]
+          }
+        },
         "timezone": { "type": "string", "description": "IANA TZ the schedule from/to times are local to, e.g. Australia/Sydney." },
         "source": {
           "type": "string",

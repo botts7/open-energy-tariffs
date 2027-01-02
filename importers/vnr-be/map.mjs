@@ -186,11 +186,14 @@ export function notReturned(stored, entries) {
   return stored.filter(({ meta }) => meta.notes?.startsWith(CREDIT) && !returned.has(meta.id)).map(({ meta }) => meta.id).sort();
 }
 
+/** Group purchases are open to those who signed up. Mega's Testaankoop offer is not one of them (README.md). */
+const isGroupPurchase = (plan) => /groepsaankoop/i.test(plan);
+
 const notes = (month, tariff, plan, layout) =>
   `${CREDIT} of ${MONTH_NAMES[month % 12]} ${Math.floor(month / 12)} (${PAGE}), reused under the Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0, https://www.vlaamsenutsregulator.be/disclaimer), modified: not endorsed by the regulator.` +
   ' Energy part only, excluding VAT: network tariffs and levies come on top, so this is not a complete price and can\'t be compared with one.' +
   layout.price +
-  (/groepsaankoop/i.test(plan) ? ' This is a group purchase: only people who signed up for it can take this plan.' : '') +
+  (isGroupPurchase(plan) ? ' This is a group purchase: only people who signed up for it can take this plan.' : '') +
   (tariff.export ? '' : ` The source has no usable ${layout.label} injection price for this product.`) +
   (tariff.import.scheduleIsDefault ? ' The day/night hours are Fluvius\'s usual ones (day on weekdays 07:00-22:00), not stated in the source: some municipalities use 06:00-21:00.' : '') +
   (tariff.controlledLoad ? ' The night-only rate is for a separate night meter.' : '');
@@ -231,6 +234,7 @@ export function mapWorkbook(sheets, { url, sha256, updated }, layout = FIXED) {
           currency: 'EUR',
           taxBasis: 'excluded',
           priceScope: 'energy',
+          ...(isGroupPurchase(plan) ? { restrictions: [{ type: 'membership', description: 'People who signed up for the group purchase' }] } : {}),
           unit: 'kWh',
           timezone: 'Europe/Brussels',
           source: 'other',

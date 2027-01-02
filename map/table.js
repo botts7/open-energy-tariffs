@@ -102,7 +102,7 @@ window.OET = window.OET || {};
     const real = OET._tableUsageReal;
     // cheapest FIXED plan (by estimated cost, USD-normalised) gets a badge —
     // wholesale/spot plans are excluded (their rate isn't fixed/comparable).
-    // So are prices that cover only part of the bill.
+    // So are prices that cover only part of the bill, and plans not open to everyone.
     // Nor is it given while a day-type plan, which has no estimate, could cost less.
     const { id: cheapestId, rivals } = OET.cheapestPlan(all, (t) => OET.estimateAnnualCost(t, OET._tableUsage));
     const plbl = PERIODS[period].lbl, div = PERIODS[period].div;
