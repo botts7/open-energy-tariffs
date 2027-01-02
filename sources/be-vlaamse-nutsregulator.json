@@ -20,5 +20,5 @@
     "Prijs": 19
   },
   "contact": "@juherr",
-  "notes": "sourceUrl is the page that links the workbook, whose name changes every month. Licence: Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0), only for the datasets under \"Cijfers\". It allows reuse for any lawful purpose, including publishing, adapting and commercial use, with the source and date named and no suggestion of endorsement. Recorded as open-gov because the list has no value of its own for it. Flanders only; energy part only, excluding VAT, network tariffs and levies. Only fixed household offers are imported (importers/vnr-be)."
+  "notes": "sourceUrl is the page that links the workbook, whose name changes every month. Licence: Gratis Open Data Licentie (Modellicentie voor gratis hergebruik Vlaanderen v1.0), only for the datasets under \"Cijfers\". It allows reuse for any lawful purpose, including publishing, adapting and commercial use, with the source and date named and no suggestion of endorsement. Recorded as open-gov because the list has no value of its own for it. Flanders only; energy part only, excluding VAT, network tariffs and levies. Fixed and variable household offers are imported (importers/vnr-be), dynamic ones are not."
 }
